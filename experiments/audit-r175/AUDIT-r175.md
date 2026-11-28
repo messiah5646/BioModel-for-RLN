@@ -49,3 +49,15 @@ No claim rests on n < 10 patients. No downgrades.
 ## Verdict
 **PASS on code and labels**, one display fix applied. W3 batch-K freezes proceed under AMENDMENT-W3-batchK unchanged;
 `lumen reset-check` stays shipped (supporting, Hypothetical) with the corrected wording. Branch rounds-70-72 is ready to merge.
+
+## Addendum (second, overlapping run, 2026-11-28T20:24-21:25Z; independent re-check, no new comparisons)
+A second scheduled run took A175 believing the 19:24Z run had stalled (no commit for an hour); its own audit commits were
+discarded in favour of this one. Its independent clean-worktree checks agree (tests, W3 batch-1 rerun identical, 8/8
+freezes, cure_ident full rerun identical, cure4 seeded 10-scenario subset 10/10 identical, same 13/48 finding). Two small
+wording points this audit missed:
+- r174 "R2 keeps Lomax FP <= 0.10 ... (pi 50%: n 50 x 15 y, ...)": n 50 x 15 y is 0.105 (> 0.10; subset re-run
+  identical). At pi 0.5 the R2 Lomax-robust designs are n 100 x 15 y, n 200 x 10-15 y, n 400 x 10-15 y. Post hoc,
+  descriptive; no decision depends on it.
+- r174 "R3's FP rises to 0.12-0.18 at n 400 when k 0.3": it already exceeds 0.10 at n 50 x 10 y (0.105) and
+  n 100 x 10 y (0.115); 0.155-0.18 at n 400. Descriptive; CURE5 checks R3's optimiser.
+Verdict unchanged: PASS.
