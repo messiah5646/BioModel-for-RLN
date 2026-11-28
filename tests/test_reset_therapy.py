@@ -35,3 +35,15 @@ def test_rounds_down_to_grid():
 def test_registry_reset_therapy_not_shipped():
     m = [x for x in registry.REGISTRY if x.name == "reset_therapy.design_check"][0]
     assert m.status != "shipped" and "Hypothetical" in m.evidence
+
+
+def test_least_favourable_weibull_caveat():
+    """Audit r175: where R3's FP vs the closest-fitting Weibull exceeds 0.10, the verdict says so."""
+    out = rt.check(400, 15)
+    if out.get("can_distinguish_pi"):
+        if out["fp_weib_lf_max"] > 0.10:
+            assert "closest-fitting Weibull" in out["verdict"]
+        assert "matched Weibull" in out["verdict"]
+    small = rt.check(25, 10)
+    if small.get("can_distinguish_pi") and small["fp_weib_lf_max"] <= 0.10:
+        assert "closest-fitting Weibull" not in small["verdict"]

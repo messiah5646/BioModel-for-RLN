@@ -55,7 +55,7 @@ REGISTRY = [
            "122", "clinical history", "none (clinical-only)", "new data type"),
     Module("reset_therapy.design_check", "reset-therapy", "supporting",
            "Hypothetical (simulation, no patient data; CURE4 round 174, 200 sims/scenario); open data: cure not identifiable (n 23 patients, current-status; round 173)",
-           "163, 173, 174", "planned n and years of drug-free follow-up", "which cure fractions a design can tell from Weibull-type long remission (criterion R3), with frailty caveat",
+           "163, 173, 174", "planned n and years of drug-free follow-up", "which cure fractions a design can tell from the matched Weibull long remission (criterion R3; closest-fitting Weibull FP > 0.10 at 13/48 separating designs, audit r175), with frailty caveat",
            "per-patient relapse times with >= 10 y follow-up in an open cohort, or a pre-registered frailty-robust criterion (CURE5)"),
     Module("mechanistic_core", "mechanistic", "supporting",
            "loses to 0-1 parameter rules on 6 observables (rounds 50-85); used for exchangeability and horizons only",

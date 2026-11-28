@@ -82,11 +82,20 @@ def check(n: int, years: float, data: str = "exact") -> dict:
     out["by_cure_fraction"] = rows
     out["can_distinguish_pi"] = ok
     if ok:
-        v = (f"this design can tell a cure fraction of {', '.join(f'{int(100*x)}%' for x in ok)} from a Weibull-type "
-             f"long remission (power >= 0.80, false-positive <= 0.10) using criterion {crit} only")
+        v = (f"this design can tell a cure fraction of {', '.join(f'{int(100*x)}%' for x in ok)} from the matched "
+             f"Weibull long remission (shape 0.5, same 24-month remission; power >= 0.80, false-positive <= 0.10) "
+             f"using criterion {crit} only")
+        # Audit round 175 (display only; decision rule unchanged): the separation rule uses the matched Weibull.
+        # Against the least-favourable (closest-fitting) Weibull, R3's false-positive rate exceeds 0.10 at 13 of its
+        # 48 separating designs (0.105-0.295, mostly 15 y or n >= 200), so the claim is not 'any Weibull'.
+        wlf = max(rows[f"{x:.1f}"]["fp_weib_lf"] for x in ok)
+        out["fp_weib_lf_max"] = wlf
+        if wlf > 0.10:
+            v += (f"; against the closest-fitting Weibull the false-positive rate is up to {wlf:.2f} (> 0.10), so it "
+                  f"does not exclude every Weibull-type long remission at this design")
         if caveat:
             v += ("; it CANNOT exclude a frailty-type long remission (Lomax) that mimics the cure curve: "
-                  "'only against Weibull-type long remission'")
+                  "'only against the matched Weibull long remission'")
         out["verdict"] = v
     else:
         out["verdict"] = "this design cannot distinguish cure (30-70%) from long remission; report remission duration only"
