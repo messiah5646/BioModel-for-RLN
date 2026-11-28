@@ -1,0 +1,3145 @@
+{
+ "_meta": {
+  "prereg": "experiments/lumen-bench/prospective/w3/PREREG-W3.md",
+  "item": "W3",
+  "batch": 1,
+  "round": 171,
+  "event": "registered endpoint at registered visit, each active arm vs its own control, log OR (PREREG-W3 s6)",
+  "inclusion": "PREREG-W3 section 4 table (17 trials), unchanged",
+  "excluded": [],
+  "exclusion_screen": "experiments/lumen-bench/prospective/w3/topline_screen_2026-11-28.md",
+  "sources_manifest": "experiments/lumen-bench/prospective/w3/sources/MANIFEST.tsv",
+  "targets": "experiments/lumen-bench/prospective/w3/w3_targets.csv (registry text; unknown -> unknown)",
+  "rec1_params": {
+   "w_mixture": 0.26,
+   "T_descriptive": 1.58,
+   "from": "frozen_REC1_2026-11-28.json"
+  },
+  "p0_nominal_control_rate": {
+   "ln": {
+    "median": 0.3058,
+    "n_trials": 20
+   },
+   "sri4": {
+    "median": 0.4234,
+    "n_trials": 40
+   },
+   "bicla": {
+    "median": 0.3288,
+    "n_trials": 26
+   }
+  },
+  "O1_inputs": "full-table late arms (<= 104 wk), as run_o1.freeze_w1",
+  "O3_inputs": "as run_o3.freeze_w1, registry phase",
+  "O2": {
+   "note": "control-rate predictives for the TRUE control logit (no arm se2), trained on all O2 units of the stratum; BICLA: not frozen (no BICLA control pool in RT-2/O2)",
+   "by_table": {
+    "ln": {
+     "n_units": 20,
+     "R1": {
+      "mean_logit": -0.9163,
+      "rate_at_mean": 0.2857,
+      "rate_95_true": [
+       0.0377,
+       0.8029
+      ]
+     },
+     "B1": {
+      "mean_logit": -0.7826,
+      "rate_at_mean": 0.3138,
+      "rate_95_true": [
+       0.129,
+       0.5853
+      ]
+     },
+     "B2": {
+      "mean_logit": -0.9567,
+      "rate_at_mean": 0.2775,
+      "rate_95_true": [
+       0.0923,
+       0.592
+      ]
+     }
+    },
+    "sri4": {
+     "n_units": 40,
+     "R1": {
+      "mean_logit": -0.3266,
+      "rate_at_mean": 0.4191,
+      "rate_95_true": [
+       0.0674,
+       0.8781
+      ]
+     },
+     "B1": {
+      "mean_logit": -0.3483,
+      "rate_at_mean": 0.4138,
+      "rate_95_true": [
+       0.2613,
+       0.5849
+      ]
+     },
+     "B2": {
+      "mean_logit": -0.4159,
+      "rate_at_mean": 0.3975,
+      "rate_95_true": [
+       0.1506,
+       0.7106
+      ]
+     }
+    }
+   }
+  },
+  "assurance_formula": "Phi((M1 - 1.96 se_ant) / sqrt(sd^2 + se_ant^2)); se_ant = freeze_rec1.se_ant2(enrolment/n_arms, table median p0, M1)",
+  "lumen_forecast_md5": "2c11b9a5aba5c047c0817140c7d5cbe6",
+  "tables_md5": {
+   "ln": "3ce67bdb51c6597bce6666d914618778",
+   "sri4": "b37dd7cd72c9e912ba079088532c3765",
+   "bicla": "99eb279e207302973fef6899f0e86722"
+  },
+  "assurance_W1_21": {
+   "note": "assurance only, from the frozen REC1 M1/v/se_ant; other fields not back-filled (PREREG-W3 s4)",
+   "trials": {
+    "NCT05138133": {
+     "trial": "IRIS anifrolumab ph3",
+     "table": "ln",
+     "M1": 0.319,
+     "sd": 0.307,
+     "se_ant": 0.2223,
+     "assurance": 0.3791
+    },
+    "NCT06406205": {
+     "trial": "QLG1074 (voclosporin) ph3 China",
+     "table": "ln",
+     "M1": 0.319,
+     "sd": 0.307,
+     "se_ant": 0.2577,
+     "assurance": 0.3212
+    },
+    "NCT05039619": {
+     "trial": "obinutuzumab paediatric ph2",
+     "table": "ln",
+     "M1": 0.319,
+     "sd": 0.307,
+     "se_ant": 0.82,
+     "assurance": 0.0706
+    },
+    "NCT07044115": {
+     "trial": "MIL62 (anti-CD20) ph1/2",
+     "table": "ln",
+     "M1": 0.319,
+     "sd": 0.307,
+     "se_ant": 0.6613,
+     "assurance": 0.0901
+    },
+    "NCT05126277": {
+     "trial": "SIRIUS-LN ianalumab ph3",
+     "table": "ln",
+     "M1": 0.319,
+     "sd": 0.307,
+     "se_ant": 0.2439,
+     "assurance": 0.3425
+    },
+    "NCT05201469": {
+     "trial": "VIBRANT dazodalibep (VIB4920) ph2",
+     "table": "ln",
+     "M1": 0.319,
+     "sd": 0.307,
+     "se_ant": 0.4923,
+     "assurance": 0.1328
+    },
+    "NCT04643470": {
+     "trial": "zanubrutinib ph2",
+     "table": "ln",
+     "M1": 0.319,
+     "sd": 0.307,
+     "se_ant": 0.4501,
+     "assurance": 0.1506
+    },
+    "NCT05810948": {
+     "trial": "efgartigimod ph2",
+     "table": "ln",
+     "M1": 0.319,
+     "sd": 0.307,
+     "se_ant": 0.4956,
+     "assurance": 0.1316
+    },
+    "NCT05268289": {
+     "trial": "iptacopan ph2 (terminated)",
+     "table": "ln",
+     "M1": 0.319,
+     "sd": 0.307,
+     "se_ant": 0.744,
+     "assurance": 0.0785
+    },
+    "NCT07363460": {
+     "trial": "HSK39297 ph2",
+     "table": "ln",
+     "M1": 0.319,
+     "sd": 0.307,
+     "se_ant": 0.5061,
+     "assurance": 0.1278
+    },
+    "NCT07229742": {
+     "trial": "SHR-2173 ph2",
+     "table": "ln",
+     "M1": 0.319,
+     "sd": 0.307,
+     "se_ant": 0.593,
+     "assurance": 0.1033
+    },
+    "NCT07038382": {
+     "trial": "HLX79 + HLX01 ph2",
+     "table": "ln",
+     "M1": 0.319,
+     "sd": 0.307,
+     "se_ant": 1.0587,
+     "assurance": 0.0556
+    },
+    "NCT07201129": {
+     "trial": "cenerimod ph3",
+     "table": "ln",
+     "M1": 0.319,
+     "sd": 0.307,
+     "se_ant": 0.2445,
+     "assurance": 0.3415
+    },
+    "NCT05039840": {
+     "trial": "frexalimab APATURA ph2",
+     "table": "sri4",
+     "M1": 0.313,
+     "sd": 0.17,
+     "se_ant": 0.3854,
+     "assurance": 0.1468
+    },
+    "NCT06559163": {
+     "trial": "obexelimab SunStone ph2",
+     "table": "bicla",
+     "M1": 0.259,
+     "sd": 0.237,
+     "se_ant": 0.3033,
+     "assurance": 0.1917
+    },
+    "NCT05672576": {
+     "trial": "cenerimod OPUS-1 ph3",
+     "table": "sri4",
+     "M1": 0.313,
+     "sd": 0.17,
+     "se_ant": 0.1895,
+     "assurance": 0.4092
+    },
+    "NCT05648500": {
+     "trial": "cenerimod OPUS-2 ph3",
+     "table": "sri4",
+     "M1": 0.313,
+     "sd": 0.17,
+     "se_ant": 0.1856,
+     "assurance": 0.4201
+    },
+    "NCT05843643": {
+     "trial": "upadacitinib SELECT-SLE ph3",
+     "table": "bicla",
+     "M1": 0.259,
+     "sd": 0.237,
+     "se_ant": 0.3216,
+     "assurance": 0.1763
+    },
+    "NCT05639114": {
+     "trial": "ianalumab SIRIUS-SLE 1 ph3",
+     "table": "sri4",
+     "M1": 0.313,
+     "sd": 0.17,
+     "se_ant": 0.236,
+     "assurance": 0.3036
+    },
+    "NCT05624749": {
+     "trial": "ianalumab SIRIUS-SLE 2 ph3",
+     "table": "sri4",
+     "M1": 0.313,
+     "sd": 0.17,
+     "se_ant": 0.2371,
+     "assurance": 0.3015
+    },
+    "NCT06015230": {
+     "trial": "GR1603 ph1b/2",
+     "table": "bicla",
+     "M1": 0.259,
+     "sd": 0.237,
+     "se_ant": 0.5669,
+     "assurance": 0.0827
+    }
+   }
+  },
+  "frozen_utc": "2026-11-28T15:28:05Z",
+  "git_head": "181448c",
+  "prereg_commit": "ec6a487 2026-11-28T13:28:35+00:00"
+ },
+ "NCT06791772": {
+  "trial": "CM313 ph2",
+  "molecule": "CM313",
+  "target": "unknown",
+  "target_source": "registry text names no target",
+  "table": "sri4",
+  "endpoint": "SRI-4",
+  "primary_week": 24,
+  "primary_registry": [
+   {
+    "measure": "Proportion of subjects achieving Systemic Lupus Erythematosus Responder Index -4 (SRI-4)",
+    "timeFrame": "Up to week 24"
+   }
+  ],
+  "status": "NOT_YET_RECRUITING",
+  "primary_completion": "2026-10",
+  "registry_phases": [
+   "PHASE2"
+  ],
+  "enrollment": {
+   "count": 150,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 3,
+  "control_arms": [
+   "Group C"
+  ],
+  "active_arms": [
+   "Group A",
+   "Group B"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17,
+   "OR": 1.37,
+   "OR_95": [
+    0.98,
+    1.91
+   ],
+   "logOR_95": [
+    -0.02,
+    0.646
+   ],
+   "P_benefit_legacy": 0.97
+  },
+  "M3_anchored_secondary": {
+   "anchor": "none (pooled; mechanism class not used)",
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17
+  },
+  "n_per_arm_anticipated": 50.0,
+  "se_ant": 0.4024,
+  "REC1_style": {
+   "P1": 0.7632,
+   "P_a": 0.6947,
+   "P_b": 0.6735,
+   "P_c": 0.74,
+   "P_cf_member": 0.74,
+   "B": 0.74,
+   "D_legacy_latent": 0.9672,
+   "C05": 0.5,
+   "P_T_descriptive": 0.6749,
+   "vz_posterior": {
+    "z": 1.8412,
+    "q": [
+     0.2775,
+     0.3555,
+     0.3265,
+     0.0405
+    ],
+    "m": [
+     0.4993,
+     1.2308,
+     1.5162,
+     1.7851
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     0.0184,
+     0.6076
+    ],
+    "a_50": [
+     -0.074,
+     0.5351
+    ],
+    "b_50": [
+     -0.0964,
+     0.484
+    ],
+    "P1_and_c_member_95": [
+     -0.5432,
+     1.1692
+    ],
+    "a_95": [
+     -0.6423,
+     1.1172
+    ],
+    "b_95": [
+     -0.6456,
+     1.0407
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.3,
+    "sd": 0.171,
+    "df": 78,
+    "logOR_95": [
+     -0.041,
+     0.641
+    ]
+   },
+   "O1b": {
+    "mean": 0.3,
+    "sd": 0.174,
+    "logOR_95": [
+     -0.04,
+     0.641
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE2"
+   ],
+   "ph3": 0,
+   "fallback": false,
+   "mean": 0.257,
+   "sd": 0.174,
+   "logOR_95": [
+    -0.083,
+    0.597
+   ]
+  },
+  "O2_control_rate": {
+   "n_units": 40,
+   "R1": {
+    "mean_logit": -0.3266,
+    "rate_at_mean": 0.4191,
+    "rate_95_true": [
+     0.0674,
+     0.8781
+    ]
+   },
+   "B1": {
+    "mean_logit": -0.3483,
+    "rate_at_mean": 0.4138,
+    "rate_95_true": [
+     0.2613,
+     0.5849
+    ]
+   },
+   "B2": {
+    "mean_logit": -0.4159,
+    "rate_at_mean": 0.3975,
+    "rate_95_true": [
+     0.1506,
+     0.7106
+    ]
+   }
+  },
+  "assurance": 0.1381,
+  "C0_slots": []
+ },
+ "NCT06859931": {
+  "trial": "TQB3702 ph2",
+  "molecule": "TQB3702",
+  "target": "unknown",
+  "target_source": "registry text 'selective kinase inhibitor' (kinase not named)",
+  "table": "sri4",
+  "endpoint": "SRI-4",
+  "primary_week": 24,
+  "primary_registry": [
+   {
+    "measure": "SLE response index -4 (SRI-4)",
+    "timeFrame": "Baseline to week 24"
+   }
+  ],
+  "status": "NOT_YET_RECRUITING",
+  "primary_completion": "2026-12",
+  "registry_phases": [
+   "PHASE2"
+  ],
+  "enrollment": {
+   "count": 120,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 3,
+  "control_arms": [
+   "TQB3702 Placebo"
+  ],
+  "active_arms": [
+   "TQB3702 Tablets",
+   "TQB3702 Tablets+TQB3702 Placebo"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17,
+   "OR": 1.37,
+   "OR_95": [
+    0.98,
+    1.91
+   ],
+   "logOR_95": [
+    -0.02,
+    0.646
+   ],
+   "P_benefit_legacy": 0.97
+  },
+  "M3_anchored_secondary": {
+   "anchor": "none (pooled; mechanism class not used)",
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17
+  },
+  "n_per_arm_anticipated": 40.0,
+  "se_ant": 0.4499,
+  "REC1_style": {
+   "P1": 0.7424,
+   "P_a": 0.6794,
+   "P_b": 0.6582,
+   "P_c": 0.74,
+   "P_cf_member": 0.74,
+   "B": 0.74,
+   "D_legacy_latent": 0.9672,
+   "C05": 0.5,
+   "P_T_descriptive": 0.6598,
+   "vz_posterior": {
+    "z": 1.8412,
+    "q": [
+     0.2775,
+     0.3555,
+     0.3265,
+     0.0405
+    ],
+    "m": [
+     0.4993,
+     1.2308,
+     1.5162,
+     1.7851
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     -0.0114,
+     0.6374
+    ],
+    "a_50": [
+     -0.1025,
+     0.5639
+    ],
+    "b_50": [
+     -0.1265,
+     0.5142
+    ],
+    "P1_and_c_member_95": [
+     -0.6296,
+     1.2556
+    ],
+    "a_95": [
+     -0.7279,
+     1.2008
+    ],
+    "b_95": [
+     -0.7338,
+     1.1278
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.3,
+    "sd": 0.171,
+    "df": 78,
+    "logOR_95": [
+     -0.041,
+     0.641
+    ]
+   },
+   "O1b": {
+    "mean": 0.3,
+    "sd": 0.174,
+    "logOR_95": [
+     -0.04,
+     0.641
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE2"
+   ],
+   "ph3": 0,
+   "fallback": false,
+   "mean": 0.257,
+   "sd": 0.174,
+   "logOR_95": [
+    -0.083,
+    0.597
+   ]
+  },
+  "O2_control_rate": {
+   "n_units": 40,
+   "R1": {
+    "mean_logit": -0.3266,
+    "rate_at_mean": 0.4191,
+    "rate_95_true": [
+     0.0674,
+     0.8781
+    ]
+   },
+   "B1": {
+    "mean_logit": -0.3483,
+    "rate_at_mean": 0.4138,
+    "rate_95_true": [
+     0.2613,
+     0.5849
+    ]
+   },
+   "B2": {
+    "mean_logit": -0.4159,
+    "rate_at_mean": 0.3975,
+    "rate_95_true": [
+     0.1506,
+     0.7106
+    ]
+   }
+  },
+  "assurance": 0.1185,
+  "C0_slots": [
+   {
+    "measure": "SLE response index -4 (SRI-4)",
+    "timeFrame": "Baseline to weeks 4 and 12",
+    "earlier_weeks": [
+     4,
+     12
+    ]
+   }
+  ]
+ },
+ "NCT07447986": {
+  "trial": "SG301 ph2",
+  "molecule": "SG301",
+  "target": "unknown",
+  "target_source": "registry text names no target",
+  "table": "sri4",
+  "endpoint": "SRI-4",
+  "primary_week": 25,
+  "primary_registry": [
+   {
+    "measure": "Proportion of subjects achieving Systemic Lupus Erythematosus Responder Index -4 (SRI-4)",
+    "timeFrame": "From baseline to week 25"
+   }
+  ],
+  "status": "RECRUITING",
+  "primary_completion": "2027-09-30",
+  "registry_phases": [
+   "PHASE2"
+  ],
+  "enrollment": {
+   "count": 120,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 3,
+  "control_arms": [
+   "Placebo"
+  ],
+  "active_arms": [
+   "SG301 SC - A",
+   "SG301 SC -B"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17,
+   "OR": 1.37,
+   "OR_95": [
+    0.98,
+    1.91
+   ],
+   "logOR_95": [
+    -0.02,
+    0.646
+   ],
+   "P_benefit_legacy": 0.97
+  },
+  "M3_anchored_secondary": {
+   "anchor": "none (pooled; mechanism class not used)",
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17
+  },
+  "n_per_arm_anticipated": 40.0,
+  "se_ant": 0.4499,
+  "REC1_style": {
+   "P1": 0.7424,
+   "P_a": 0.6794,
+   "P_b": 0.6582,
+   "P_c": 0.74,
+   "P_cf_member": 0.74,
+   "B": 0.74,
+   "D_legacy_latent": 0.9672,
+   "C05": 0.5,
+   "P_T_descriptive": 0.6598,
+   "vz_posterior": {
+    "z": 1.8412,
+    "q": [
+     0.2775,
+     0.3555,
+     0.3265,
+     0.0405
+    ],
+    "m": [
+     0.4993,
+     1.2308,
+     1.5162,
+     1.7851
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     -0.0114,
+     0.6374
+    ],
+    "a_50": [
+     -0.1025,
+     0.5639
+    ],
+    "b_50": [
+     -0.1265,
+     0.5142
+    ],
+    "P1_and_c_member_95": [
+     -0.6296,
+     1.2556
+    ],
+    "a_95": [
+     -0.7279,
+     1.2008
+    ],
+    "b_95": [
+     -0.7338,
+     1.1278
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.3,
+    "sd": 0.171,
+    "df": 78,
+    "logOR_95": [
+     -0.041,
+     0.641
+    ]
+   },
+   "O1b": {
+    "mean": 0.3,
+    "sd": 0.174,
+    "logOR_95": [
+     -0.04,
+     0.641
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE2"
+   ],
+   "ph3": 0,
+   "fallback": false,
+   "mean": 0.257,
+   "sd": 0.174,
+   "logOR_95": [
+    -0.083,
+    0.597
+   ]
+  },
+  "O2_control_rate": {
+   "n_units": 40,
+   "R1": {
+    "mean_logit": -0.3266,
+    "rate_at_mean": 0.4191,
+    "rate_95_true": [
+     0.0674,
+     0.8781
+    ]
+   },
+   "B1": {
+    "mean_logit": -0.3483,
+    "rate_at_mean": 0.4138,
+    "rate_95_true": [
+     0.2613,
+     0.5849
+    ]
+   },
+   "B2": {
+    "mean_logit": -0.4159,
+    "rate_at_mean": 0.3975,
+    "rate_95_true": [
+     0.1506,
+     0.7106
+    ]
+   }
+  },
+  "assurance": 0.1185,
+  "C0_slots": []
+ },
+ "NCT07509892": {
+  "trial": "TQH3906 ph2",
+  "molecule": "TQH3906",
+  "target": "TYK2",
+  "target_source": "registry text 'Tyrosine Kinase 2 (TYK2) inhibitor'",
+  "table": "sri4",
+  "endpoint": "SRI-4",
+  "primary_week": 32,
+  "primary_registry": [
+   {
+    "measure": "The percentage of participants who achieved Systemic Lupus Erythematosus Responder Index 4 (SRI-4)",
+    "timeFrame": "Baseline to week 32."
+   }
+  ],
+  "status": "RECRUITING",
+  "primary_completion": "2027-11",
+  "registry_phases": [
+   "PHASE2"
+  ],
+  "enrollment": {
+   "count": 198,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 3,
+  "control_arms": [
+   "TQH3906 placebo"
+  ],
+  "active_arms": [
+   "16 mg TQH3906 capsule",
+   "24 mg TQH3906 capsules"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17,
+   "OR": 1.37,
+   "OR_95": [
+    0.98,
+    1.91
+   ],
+   "logOR_95": [
+    -0.02,
+    0.646
+   ],
+   "P_benefit_legacy": 0.97
+  },
+  "M3_anchored_secondary": {
+   "anchor": "target",
+   "prior_logOR": 0.344,
+   "prior_sd": 0.196
+  },
+  "n_per_arm_anticipated": 66.0,
+  "se_ant": 0.3502,
+  "REC1_style": {
+   "P1": 0.7893,
+   "P_a": 0.7141,
+   "P_b": 0.6936,
+   "P_c": 0.74,
+   "P_cf_member": 0.74,
+   "B": 0.74,
+   "D_legacy_latent": 0.9672,
+   "C05": 0.5,
+   "P_T_descriptive": 0.6946,
+   "vz_posterior": {
+    "z": 1.8412,
+    "q": [
+     0.2775,
+     0.3555,
+     0.3265,
+     0.0405
+    ],
+    "m": [
+     0.4993,
+     1.2308,
+     1.5162,
+     1.7851
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     0.0504,
+     0.5756
+    ],
+    "a_50": [
+     -0.0439,
+     0.5044
+    ],
+    "b_50": [
+     -0.064,
+     0.4512
+    ],
+    "P1_and_c_member_95": [
+     -0.4501,
+     1.0761
+    ],
+    "a_95": [
+     -0.5499,
+     1.0277
+    ],
+    "b_95": [
+     -0.55,
+     0.9468
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.3,
+    "sd": 0.171,
+    "df": 78,
+    "logOR_95": [
+     -0.041,
+     0.641
+    ]
+   },
+   "O1b": {
+    "mean": 0.3,
+    "sd": 0.174,
+    "logOR_95": [
+     -0.04,
+     0.641
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE2"
+   ],
+   "ph3": 0,
+   "fallback": false,
+   "mean": 0.257,
+   "sd": 0.174,
+   "logOR_95": [
+    -0.083,
+    0.597
+   ]
+  },
+  "O2_control_rate": {
+   "n_units": 40,
+   "R1": {
+    "mean_logit": -0.3266,
+    "rate_at_mean": 0.4191,
+    "rate_95_true": [
+     0.0674,
+     0.8781
+    ]
+   },
+   "B1": {
+    "mean_logit": -0.3483,
+    "rate_at_mean": 0.4138,
+    "rate_95_true": [
+     0.2613,
+     0.5849
+    ]
+   },
+   "B2": {
+    "mean_logit": -0.4159,
+    "rate_at_mean": 0.3975,
+    "rate_95_true": [
+     0.1506,
+     0.7106
+    ]
+   }
+  },
+  "assurance": 0.1687,
+  "C0_slots": [
+   {
+    "measure": "The percentage of participants who achieved SRI-4",
+    "timeFrame": "Baseline to week 24, baseline to week 48",
+    "earlier_weeks": [
+     24
+    ]
+   }
+  ]
+ },
+ "NCT07299422": {
+  "trial": "SHR-2173 ph2",
+  "molecule": "SHR-2173",
+  "target": "unknown",
+  "target_source": "registry text names no target",
+  "table": "sri4",
+  "endpoint": "SRI-4",
+  "primary_week": 24,
+  "primary_registry": [
+   {
+    "measure": "The proportion of participants achieving Systemic Lupus Erythematosus Responder Index-4 (SRI-4) at Week 24.",
+    "timeFrame": "At Week 24."
+   }
+  ],
+  "status": "RECRUITING",
+  "primary_completion": "2028-03",
+  "registry_phases": [
+   "PHASE2"
+  ],
+  "enrollment": {
+   "count": 248,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 2,
+  "control_arms": [
+   "SHR-2173 Injection Placebo Group"
+  ],
+  "active_arms": [
+   "SHR-2173 Injection Group"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17,
+   "OR": 1.37,
+   "OR_95": [
+    0.98,
+    1.91
+   ],
+   "logOR_95": [
+    -0.02,
+    0.646
+   ],
+   "P_benefit_legacy": 0.97
+  },
+  "M3_anchored_secondary": {
+   "anchor": "none (pooled; mechanism class not used)",
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17
+  },
+  "n_per_arm_anticipated": 124.0,
+  "se_ant": 0.2555,
+  "REC1_style": {
+   "P1": 0.8461,
+   "P_a": 0.7561,
+   "P_b": 0.7417,
+   "P_c": 0.74,
+   "P_cf_member": 0.74,
+   "B": 0.74,
+   "D_legacy_latent": 0.9672,
+   "C05": 0.5,
+   "P_T_descriptive": 0.7407,
+   "vz_posterior": {
+    "z": 1.8412,
+    "q": [
+     0.2775,
+     0.3555,
+     0.3265,
+     0.0405
+    ],
+    "m": [
+     0.4993,
+     1.2308,
+     1.5162,
+     1.7851
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     0.106,
+     0.52
+    ],
+    "a_50": [
+     0.0062,
+     0.4528
+    ],
+    "b_50": [
+     -0.0076,
+     0.3938
+    ],
+    "P1_and_c_member_95": [
+     -0.2885,
+     0.9145
+    ],
+    "a_95": [
+     -0.3882,
+     0.8744
+    ],
+    "b_95": [
+     -0.3816,
+     0.7838
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.3,
+    "sd": 0.171,
+    "df": 78,
+    "logOR_95": [
+     -0.041,
+     0.641
+    ]
+   },
+   "O1b": {
+    "mean": 0.3,
+    "sd": 0.174,
+    "logOR_95": [
+     -0.04,
+     0.641
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE2"
+   ],
+   "ph3": 0,
+   "fallback": false,
+   "mean": 0.257,
+   "sd": 0.174,
+   "logOR_95": [
+    -0.083,
+    0.597
+   ]
+  },
+  "O2_control_rate": {
+   "n_units": 40,
+   "R1": {
+    "mean_logit": -0.3266,
+    "rate_at_mean": 0.4191,
+    "rate_95_true": [
+     0.0674,
+     0.8781
+    ]
+   },
+   "B1": {
+    "mean_logit": -0.3483,
+    "rate_at_mean": 0.4138,
+    "rate_95_true": [
+     0.2613,
+     0.5849
+    ]
+   },
+   "B2": {
+    "mean_logit": -0.4159,
+    "rate_at_mean": 0.3975,
+    "rate_95_true": [
+     0.1506,
+     0.7106
+    ]
+   }
+  },
+  "assurance": 0.2703,
+  "C0_slots": []
+ },
+ "NCT07760155": {
+  "trial": "ESG206 ph2",
+  "molecule": "ESG206",
+  "target": "BAFF-R",
+  "target_source": "registry text 'Anti-BAFF-R Monoclonal Antibody' (no BAFF-R row in table; anchors only if target string matches)",
+  "table": "sri4",
+  "endpoint": "SRI-4",
+  "primary_week": 25,
+  "primary_registry": [
+   {
+    "measure": "SLE Responder Index (SRI)-4 response rate at Week 25 compared with placebo",
+    "timeFrame": "Up to approximately 25 weeks"
+   }
+  ],
+  "status": "NOT_YET_RECRUITING",
+  "primary_completion": "2028-03-31",
+  "registry_phases": [
+   "PHASE2"
+  ],
+  "enrollment": {
+   "count": 40,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 3,
+  "control_arms": [
+   "Placebo"
+  ],
+  "active_arms": [
+   "ESG206 High Dose",
+   "ESG206 Low Dose"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17,
+   "OR": 1.37,
+   "OR_95": [
+    0.98,
+    1.91
+   ],
+   "logOR_95": [
+    -0.02,
+    0.646
+   ],
+   "P_benefit_legacy": 0.97
+  },
+  "M3_anchored_secondary": {
+   "anchor": "none (pooled; mechanism class not used)",
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17
+  },
+  "n_per_arm_anticipated": 13.33,
+  "se_ant": 0.7792,
+  "REC1_style": {
+   "P1": 0.6526,
+   "P_a": 0.6129,
+   "P_b": 0.5966,
+   "P_c": 0.6526,
+   "P_cf_member": 0.74,
+   "B": 0.74,
+   "D_legacy_latent": 0.9672,
+   "C05": 0.5,
+   "P_T_descriptive": 0.5981,
+   "vz_posterior": {
+    "z": 1.8412,
+    "q": [
+     0.2775,
+     0.3555,
+     0.3265,
+     0.0405
+    ],
+    "m": [
+     0.4993,
+     1.2308,
+     1.5162,
+     1.7851
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     -0.225,
+     0.851
+    ],
+    "a_50": [
+     -0.3116,
+     0.7742
+    ],
+    "b_50": [
+     -0.3413,
+     0.7297
+    ],
+    "P1_and_c_member_95": [
+     -1.2502,
+     1.8762
+    ],
+    "a_95": [
+     -1.3435,
+     1.8103
+    ],
+    "b_95": [
+     -1.3608,
+     1.7514
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.3,
+    "sd": 0.171,
+    "df": 78,
+    "logOR_95": [
+     -0.041,
+     0.641
+    ]
+   },
+   "O1b": {
+    "mean": 0.3,
+    "sd": 0.174,
+    "logOR_95": [
+     -0.04,
+     0.641
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE2"
+   ],
+   "ph3": 0,
+   "fallback": false,
+   "mean": 0.257,
+   "sd": 0.174,
+   "logOR_95": [
+    -0.083,
+    0.597
+   ]
+  },
+  "O2_control_rate": {
+   "n_units": 40,
+   "R1": {
+    "mean_logit": -0.3266,
+    "rate_at_mean": 0.4191,
+    "rate_95_true": [
+     0.0674,
+     0.8781
+    ]
+   },
+   "B1": {
+    "mean_logit": -0.3483,
+    "rate_at_mean": 0.4138,
+    "rate_95_true": [
+     0.2613,
+     0.5849
+    ]
+   },
+   "B2": {
+    "mean_logit": -0.4159,
+    "rate_at_mean": 0.3975,
+    "rate_95_true": [
+     0.1506,
+     0.7106
+    ]
+   }
+  },
+  "assurance": 0.0639,
+  "C0_slots": []
+ },
+ "NCT07311200": {
+  "trial": "D-2570 ph2",
+  "molecule": "D-2570",
+  "target": "unknown",
+  "target_source": "registry text names no target",
+  "table": "sri4",
+  "endpoint": "SRI-4",
+  "primary_week": 32,
+  "primary_registry": [
+   {
+    "measure": "Proportion of subjects achieving the Systemic Lupus Erythematosus Responder Index-4 (SRI-4) at Week 32",
+    "timeFrame": "Week 32"
+   }
+  ],
+  "status": "RECRUITING",
+  "primary_completion": "2028-08-31",
+  "registry_phases": [
+   "PHASE2"
+  ],
+  "enrollment": {
+   "count": 120,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 4,
+  "control_arms": [
+   "Placebo Control Group"
+  ],
+  "active_arms": [
+   "Group A: D-2570 and placebo",
+   "Group B: D-2570 and placebo",
+   "Group C: D-2570"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17,
+   "OR": 1.37,
+   "OR_95": [
+    0.98,
+    1.91
+   ],
+   "logOR_95": [
+    -0.02,
+    0.646
+   ],
+   "P_benefit_legacy": 0.97
+  },
+  "M3_anchored_secondary": {
+   "anchor": "none (pooled; mechanism class not used)",
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17
+  },
+  "n_per_arm_anticipated": 30.0,
+  "se_ant": 0.5195,
+  "REC1_style": {
+   "P1": 0.7166,
+   "P_a": 0.6602,
+   "P_b": 0.6398,
+   "P_c": 0.7166,
+   "P_cf_member": 0.74,
+   "B": 0.74,
+   "D_legacy_latent": 0.9672,
+   "C05": 0.5,
+   "P_T_descriptive": 0.6415,
+   "vz_posterior": {
+    "z": 1.8412,
+    "q": [
+     0.2775,
+     0.3555,
+     0.3265,
+     0.0405
+    ],
+    "m": [
+     0.4993,
+     1.2308,
+     1.5162,
+     1.7851
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     -0.0557,
+     0.6817
+    ],
+    "a_50": [
+     -0.1453,
+     0.6072
+    ],
+    "b_50": [
+     -0.1711,
+     0.5591
+    ],
+    "P1_and_c_member_95": [
+     -0.7583,
+     1.3843
+    ],
+    "a_95": [
+     -0.8554,
+     1.3261
+    ],
+    "b_95": [
+     -0.8646,
+     1.2573
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.3,
+    "sd": 0.171,
+    "df": 78,
+    "logOR_95": [
+     -0.041,
+     0.641
+    ]
+   },
+   "O1b": {
+    "mean": 0.3,
+    "sd": 0.174,
+    "logOR_95": [
+     -0.04,
+     0.641
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE2"
+   ],
+   "ph3": 0,
+   "fallback": false,
+   "mean": 0.257,
+   "sd": 0.174,
+   "logOR_95": [
+    -0.083,
+    0.597
+   ]
+  },
+  "O2_control_rate": {
+   "n_units": 40,
+   "R1": {
+    "mean_logit": -0.3266,
+    "rate_at_mean": 0.4191,
+    "rate_95_true": [
+     0.0674,
+     0.8781
+    ]
+   },
+   "B1": {
+    "mean_logit": -0.3483,
+    "rate_at_mean": 0.4138,
+    "rate_95_true": [
+     0.2613,
+     0.5849
+    ]
+   },
+   "B2": {
+    "mean_logit": -0.4159,
+    "rate_at_mean": 0.3975,
+    "rate_95_true": [
+     0.1506,
+     0.7106
+    ]
+   }
+  },
+  "assurance": 0.0985,
+  "C0_slots": [
+   {
+    "measure": "Proportion of subjects achieving SRI-4 at Weeks 4, 12, 24, and 48",
+    "timeFrame": "Weeks 4, 12, 24, and 48",
+    "earlier_weeks": [
+     4,
+     12,
+     24
+    ]
+   }
+  ]
+ },
+ "NCT07405970": {
+  "trial": "MIL62 ph3",
+  "molecule": "MIL62",
+  "target": "unknown",
+  "target_source": "registry text names no target",
+  "table": "sri4",
+  "endpoint": "SRI-4",
+  "primary_week": 52,
+  "primary_registry": [
+   {
+    "measure": "Percentage of participants achieving SRI-4 at Week 52",
+    "timeFrame": "at Week 52"
+   }
+  ],
+  "status": "RECRUITING",
+  "primary_completion": "2028-12",
+  "registry_phases": [
+   "PHASE3"
+  ],
+  "enrollment": {
+   "count": 316,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 2,
+  "control_arms": [
+   "Placebo"
+  ],
+  "active_arms": [
+   "MIL62"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17,
+   "OR": 1.37,
+   "OR_95": [
+    0.98,
+    1.91
+   ],
+   "logOR_95": [
+    -0.02,
+    0.646
+   ],
+   "P_benefit_legacy": 0.97
+  },
+  "M3_anchored_secondary": {
+   "anchor": "none (pooled; mechanism class not used)",
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17
+  },
+  "n_per_arm_anticipated": 158.0,
+  "se_ant": 0.2264,
+  "REC1_style": {
+   "P1": 0.8656,
+   "P_a": 0.7705,
+   "P_b": 0.7603,
+   "P_c": 0.74,
+   "P_cf_member": 0.74,
+   "B": 0.74,
+   "D_legacy_latent": 0.9672,
+   "C05": 0.5,
+   "P_T_descriptive": 0.758,
+   "vz_posterior": {
+    "z": 1.8412,
+    "q": [
+     0.2775,
+     0.3555,
+     0.3265,
+     0.0405
+    ],
+    "m": [
+     0.4993,
+     1.2308,
+     1.5162,
+     1.7851
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     0.1221,
+     0.5039
+    ],
+    "a_50": [
+     0.0196,
+     0.4386
+    ],
+    "b_50": [
+     0.0088,
+     0.377
+    ],
+    "P1_and_c_member_95": [
+     -0.2419,
+     0.8679
+    ],
+    "a_95": [
+     -0.3405,
+     0.8306
+    ],
+    "b_95": [
+     -0.3319,
+     0.7368
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.3,
+    "sd": 0.171,
+    "df": 78,
+    "logOR_95": [
+     -0.041,
+     0.641
+    ]
+   },
+   "O1b": {
+    "mean": 0.3,
+    "sd": 0.174,
+    "logOR_95": [
+     -0.04,
+     0.641
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE3"
+   ],
+   "ph3": 1,
+   "fallback": false,
+   "mean": 0.358,
+   "sd": 0.173,
+   "logOR_95": [
+    0.019,
+    0.696
+   ]
+  },
+  "O2_control_rate": {
+   "n_units": 40,
+   "R1": {
+    "mean_logit": -0.3266,
+    "rate_at_mean": 0.4191,
+    "rate_95_true": [
+     0.0674,
+     0.8781
+    ]
+   },
+   "B1": {
+    "mean_logit": -0.3483,
+    "rate_at_mean": 0.4138,
+    "rate_95_true": [
+     0.2613,
+     0.5849
+    ]
+   },
+   "B2": {
+    "mean_logit": -0.4159,
+    "rate_at_mean": 0.3975,
+    "rate_95_true": [
+     0.1506,
+     0.7106
+    ]
+   }
+  },
+  "assurance": 0.3222,
+  "C0_slots": [
+   {
+    "measure": "Proportion of participants achieving SRI-4 at Week 24",
+    "timeFrame": "at Week 24",
+    "earlier_weeks": [
+     24
+    ]
+   }
+  ]
+ },
+ "NCT07438496": {
+  "trial": "nipocalimab ph3",
+  "molecule": "nipocalimab",
+  "target": "unknown",
+  "target_source": "registry text names no target",
+  "table": "sri4",
+  "endpoint": "SRI-4",
+  "primary_week": 52,
+  "primary_registry": [
+   {
+    "measure": "Percentage of Participants Achieving Systemic Lupus Erythematosus (SLE) Responder Index (SRI)-4 Composite Response at Week 52",
+    "timeFrame": "Week 52"
+   }
+  ],
+  "status": "RECRUITING",
+  "primary_completion": "2028-12-06",
+  "registry_phases": [
+   "PHASE3"
+  ],
+  "enrollment": {
+   "count": 600,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 2,
+  "control_arms": [
+   "Placebo"
+  ],
+  "active_arms": [
+   "Nipocalimab"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17,
+   "OR": 1.37,
+   "OR_95": [
+    0.98,
+    1.91
+   ],
+   "logOR_95": [
+    -0.02,
+    0.646
+   ],
+   "P_benefit_legacy": 0.97
+  },
+  "M3_anchored_secondary": {
+   "anchor": "none (pooled; mechanism class not used)",
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17
+  },
+  "n_per_arm_anticipated": 300.0,
+  "se_ant": 0.1643,
+  "REC1_style": {
+   "P1": 0.9072,
+   "P_a": 0.8014,
+   "P_b": 0.8059,
+   "P_c": 0.74,
+   "P_cf_member": 0.74,
+   "B": 0.74,
+   "D_legacy_latent": 0.9672,
+   "C05": 0.5,
+   "P_T_descriptive": 0.799,
+   "vz_posterior": {
+    "z": 1.8412,
+    "q": [
+     0.2775,
+     0.3555,
+     0.3265,
+     0.0405
+    ],
+    "m": [
+     0.4993,
+     1.2308,
+     1.5162,
+     1.7851
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     0.1535,
+     0.4725
+    ],
+    "a_50": [
+     0.0425,
+     0.4133
+    ],
+    "b_50": [
+     0.0408,
+     0.3435
+    ],
+    "P1_and_c_member_95": [
+     -0.1503,
+     0.7763
+    ],
+    "a_95": [
+     -0.243,
+     0.7451
+    ],
+    "b_95": [
+     -0.2316,
+     0.6447
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.3,
+    "sd": 0.171,
+    "df": 78,
+    "logOR_95": [
+     -0.041,
+     0.641
+    ]
+   },
+   "O1b": {
+    "mean": 0.3,
+    "sd": 0.174,
+    "logOR_95": [
+     -0.04,
+     0.641
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE3"
+   ],
+   "ph3": 1,
+   "fallback": false,
+   "mean": 0.358,
+   "sd": 0.173,
+   "logOR_95": [
+    0.019,
+    0.696
+   ]
+  },
+  "O2_control_rate": {
+   "n_units": 40,
+   "R1": {
+    "mean_logit": -0.3266,
+    "rate_at_mean": 0.4191,
+    "rate_95_true": [
+     0.0674,
+     0.8781
+    ]
+   },
+   "B1": {
+    "mean_logit": -0.3483,
+    "rate_at_mean": 0.4138,
+    "rate_95_true": [
+     0.2613,
+     0.5849
+    ]
+   },
+   "B2": {
+    "mean_logit": -0.4159,
+    "rate_at_mean": 0.3975,
+    "rate_95_true": [
+     0.1506,
+     0.7106
+    ]
+   }
+  },
+  "assurance": 0.4848,
+  "C0_slots": []
+ },
+ "NCT06535412": {
+  "trial": "IMC-002/IMM0306S ph1/2",
+  "molecule": "IMC-002;IMM0306S",
+  "target": "unknown",
+  "target_source": "registry text names no target; two active molecules each vs placebo (same pooled prior)",
+  "table": "sri4",
+  "endpoint": "SRI-4",
+  "primary_week": 24,
+  "primary_registry": [
+   {
+    "measure": "SLE Responder Index (SRI-4)",
+    "timeFrame": "week 24"
+   },
+   {
+    "measure": "AEs and SAEs",
+    "timeFrame": "week 52"
+   },
+   {
+    "measure": "Pharmacokinetics profiles",
+    "timeFrame": "week 52"
+   }
+  ],
+  "status": "RECRUITING",
+  "primary_completion": "2028-12-17",
+  "registry_phases": [
+   "PHASE1",
+   "PHASE2"
+  ],
+  "enrollment": {
+   "count": 218,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 3,
+  "control_arms": [
+   "Placebo + SOC"
+  ],
+  "active_arms": [
+   "IMC-002 + SOC",
+   "IMM0306S + SOC"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17,
+   "OR": 1.37,
+   "OR_95": [
+    0.98,
+    1.91
+   ],
+   "logOR_95": [
+    -0.02,
+    0.646
+   ],
+   "P_benefit_legacy": 0.97
+  },
+  "M3_anchored_secondary": {
+   "anchor": "none (pooled; mechanism class not used)",
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17
+  },
+  "n_per_arm_anticipated": 72.67,
+  "se_ant": 0.3338,
+  "REC1_style": {
+   "P1": 0.7983,
+   "P_a": 0.7207,
+   "P_b": 0.7008,
+   "P_c": 0.74,
+   "P_cf_member": 0.74,
+   "B": 0.74,
+   "D_legacy_latent": 0.9672,
+   "C05": 0.5,
+   "P_T_descriptive": 0.7015,
+   "vz_posterior": {
+    "z": 1.8412,
+    "q": [
+     0.2775,
+     0.3555,
+     0.3265,
+     0.0405
+    ],
+    "m": [
+     0.4993,
+     1.2308,
+     1.5162,
+     1.7851
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     0.0603,
+     0.5657
+    ],
+    "a_50": [
+     -0.0346,
+     0.495
+    ],
+    "b_50": [
+     -0.0539,
+     0.441
+    ],
+    "P1_and_c_member_95": [
+     -0.4212,
+     1.0472
+    ],
+    "a_95": [
+     -0.5212,
+     1.0001
+    ],
+    "b_95": [
+     -0.5201,
+     0.9177
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.3,
+    "sd": 0.171,
+    "df": 78,
+    "logOR_95": [
+     -0.041,
+     0.641
+    ]
+   },
+   "O1b": {
+    "mean": 0.3,
+    "sd": 0.174,
+    "logOR_95": [
+     -0.04,
+     0.641
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "ph3": 0,
+   "fallback": false,
+   "mean": 0.257,
+   "sd": 0.174,
+   "logOR_95": [
+    -0.083,
+    0.597
+   ]
+  },
+  "O2_control_rate": {
+   "n_units": 40,
+   "R1": {
+    "mean_logit": -0.3266,
+    "rate_at_mean": 0.4191,
+    "rate_95_true": [
+     0.0674,
+     0.8781
+    ]
+   },
+   "B1": {
+    "mean_logit": -0.3483,
+    "rate_at_mean": 0.4138,
+    "rate_95_true": [
+     0.2613,
+     0.5849
+    ]
+   },
+   "B2": {
+    "mean_logit": -0.4159,
+    "rate_at_mean": 0.3975,
+    "rate_95_true": [
+     0.1506,
+     0.7106
+    ]
+   }
+  },
+  "assurance": 0.1812,
+  "C0_slots": [
+   {
+    "measure": "SLE Responder Index (SRI-4)",
+    "timeFrame": "week 12 and 52",
+    "earlier_weeks": [
+     12
+    ]
+   }
+  ]
+ },
+ "NCT07409181": {
+  "trial": "BI 3000202 ph2",
+  "molecule": "BI 3000202",
+  "target": "unknown",
+  "target_source": "registry text names no target",
+  "table": "sri4",
+  "endpoint": "SRI-4",
+  "primary_week": 32,
+  "primary_registry": [
+   {
+    "measure": "Achievement of a Systemic Lupus Erythematosus Responder Index (SRI)-4 response",
+    "timeFrame": "At Week 32"
+   }
+  ],
+  "status": "RECRUITING",
+  "primary_completion": "2029-02-04",
+  "registry_phases": [
+   "PHASE2"
+  ],
+  "enrollment": {
+   "count": 405,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 5,
+  "control_arms": [
+   "Arm 5: Placebo"
+  ],
+  "active_arms": [
+   "Arm 1: BI 3000202 dose 1",
+   "Arm 2: BI 3000202 dose 2",
+   "Arm 3: BI 3000202 dose 3",
+   "Arm 4: BI 3000202 dose 4"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17,
+   "OR": 1.37,
+   "OR_95": [
+    0.98,
+    1.91
+   ],
+   "logOR_95": [
+    -0.02,
+    0.646
+   ],
+   "P_benefit_legacy": 0.97
+  },
+  "M3_anchored_secondary": {
+   "anchor": "none (pooled; mechanism class not used)",
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17
+  },
+  "n_per_arm_anticipated": 81.0,
+  "se_ant": 0.3162,
+  "REC1_style": {
+   "P1": 0.8084,
+   "P_a": 0.7282,
+   "P_b": 0.709,
+   "P_c": 0.74,
+   "P_cf_member": 0.74,
+   "B": 0.74,
+   "D_legacy_latent": 0.9672,
+   "C05": 0.5,
+   "P_T_descriptive": 0.7095,
+   "vz_posterior": {
+    "z": 1.8412,
+    "q": [
+     0.2775,
+     0.3555,
+     0.3265,
+     0.0405
+    ],
+    "m": [
+     0.4993,
+     1.2308,
+     1.5162,
+     1.7851
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     0.0709,
+     0.5551
+    ],
+    "a_50": [
+     -0.025,
+     0.485
+    ],
+    "b_50": [
+     -0.0432,
+     0.4302
+    ],
+    "P1_and_c_member_95": [
+     -0.3906,
+     1.0166
+    ],
+    "a_95": [
+     -0.4907,
+     0.9709
+    ],
+    "b_95": [
+     -0.4884,
+     0.8868
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.3,
+    "sd": 0.171,
+    "df": 78,
+    "logOR_95": [
+     -0.041,
+     0.641
+    ]
+   },
+   "O1b": {
+    "mean": 0.3,
+    "sd": 0.174,
+    "logOR_95": [
+     -0.04,
+     0.641
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE2"
+   ],
+   "ph3": 0,
+   "fallback": false,
+   "mean": 0.257,
+   "sd": 0.174,
+   "logOR_95": [
+    -0.083,
+    0.597
+   ]
+  },
+  "O2_control_rate": {
+   "n_units": 40,
+   "R1": {
+    "mean_logit": -0.3266,
+    "rate_at_mean": 0.4191,
+    "rate_95_true": [
+     0.0674,
+     0.8781
+    ]
+   },
+   "B1": {
+    "mean_logit": -0.3483,
+    "rate_at_mean": 0.4138,
+    "rate_95_true": [
+     0.2613,
+     0.5849
+    ]
+   },
+   "B2": {
+    "mean_logit": -0.4159,
+    "rate_at_mean": 0.3975,
+    "rate_95_true": [
+     0.1506,
+     0.7106
+    ]
+   }
+  },
+  "assurance": 0.1965,
+  "C0_slots": []
+ },
+ "NCT06617325": {
+  "trial": "dapirolizumab pegol ph3",
+  "molecule": "dapirolizumab",
+  "target": "CD40L",
+  "target_source": "molecule already in bicla_table.csv (target from table)",
+  "table": "bicla",
+  "endpoint": "BICLA",
+  "primary_week": 48,
+  "primary_registry": [
+   {
+    "measure": "Achievement of British Isles Lupus Assessment Group Disease Activity Index 2004 (BILAG 2004)-based Composite Lupus Assessment (BICLA) response at Week 48",
+    "timeFrame": "Week 48"
+   }
+  ],
+  "status": "RECRUITING",
+  "primary_completion": "2028-05-31",
+  "registry_phases": [
+   "PHASE3"
+  ],
+  "enrollment": {
+   "count": 450,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 2,
+  "control_arms": [
+   "Placebo"
+  ],
+  "active_arms": [
+   "Dapirolizumab pegol"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.259,
+   "prior_sd": 0.237,
+   "OR": 1.3,
+   "OR_95": [
+    0.81,
+    2.06
+   ],
+   "logOR_95": [
+    -0.206,
+    0.724
+   ],
+   "P_benefit_legacy": 0.86
+  },
+  "M3_anchored_secondary": {
+   "anchor": "molecule",
+   "prior_logOR": 0.417,
+   "prior_sd": 0.286
+  },
+  "n_per_arm_anticipated": 225.0,
+  "se_ant": 0.1971,
+  "REC1_style": {
+   "P1": 0.7996,
+   "P_a": 0.7217,
+   "P_b": 0.6988,
+   "P_c": 0.7996,
+   "P_cf_member": 0.885,
+   "B": 0.66,
+   "D_legacy_latent": 0.8628,
+   "C05": 0.5,
+   "P_T_descriptive": 0.7026,
+   "vz_posterior": {
+    "z": 1.0928,
+    "q": [
+     0.394,
+     0.3264,
+     0.2528,
+     0.0267
+    ],
+    "m": [
+     0.2964,
+     0.7305,
+     0.8999,
+     1.0595
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     0.0511,
+     0.4669
+    ],
+    "a_50": [
+     -0.0241,
+     0.3947
+    ],
+    "b_50": [
+     -0.0403,
+     0.3236
+    ],
+    "P1_and_c_member_95": [
+     -0.3452,
+     0.8632
+    ],
+    "a_95": [
+     -0.3614,
+     0.8225
+    ],
+    "b_95": [
+     -0.3739,
+     0.6975
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.225,
+    "sd": 0.245,
+    "df": 51,
+    "logOR_95": [
+     -0.268,
+     0.718
+    ]
+   },
+   "O1b": {
+    "mean": 0.228,
+    "sd": 0.249,
+    "logOR_95": [
+     -0.26,
+     0.716
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE3"
+   ],
+   "ph3": 1,
+   "fallback": false,
+   "mean": 0.591,
+   "sd": 0.255,
+   "logOR_95": [
+    0.091,
+    1.092
+   ]
+  },
+  "O2_control_rate": "not frozen: no BICLA control pool",
+  "assurance": 0.3398,
+  "C0_slots": []
+ },
+ "NCT07515014": {
+  "trial": "E6742 ph2",
+  "molecule": "E6742",
+  "target": "unknown",
+  "target_source": "registry text names no target",
+  "table": "bicla",
+  "endpoint": "BICLA",
+  "primary_week": 24,
+  "primary_registry": [
+   {
+    "measure": "Percentage of Participants who Achieve a BICLA Response with Low Dose of OCS (Prednisone or Equivalent) at Week 24",
+    "timeFrame": "At Week 24"
+   }
+  ],
+  "status": "RECRUITING",
+  "primary_completion": "2028-08-05",
+  "registry_phases": [
+   "PHASE2"
+  ],
+  "enrollment": {
+   "count": 256,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 4,
+  "control_arms": [
+   "Placebo"
+  ],
+  "active_arms": [
+   "E6742 Dose A",
+   "E6742 Dose B",
+   "E6742 Dose C"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.259,
+   "prior_sd": 0.237,
+   "OR": 1.3,
+   "OR_95": [
+    0.81,
+    2.06
+   ],
+   "logOR_95": [
+    -0.206,
+    0.724
+   ],
+   "P_benefit_legacy": 0.86
+  },
+  "M3_anchored_secondary": {
+   "anchor": "none (pooled; mechanism class not used)",
+   "prior_logOR": 0.259,
+   "prior_sd": 0.237
+  },
+  "n_per_arm_anticipated": 64.0,
+  "se_ant": 0.3696,
+  "REC1_style": {
+   "P1": 0.7224,
+   "P_a": 0.6646,
+   "P_b": 0.6348,
+   "P_c": 0.66,
+   "P_cf_member": 0.66,
+   "B": 0.66,
+   "D_legacy_latent": 0.8628,
+   "C05": 0.5,
+   "P_T_descriptive": 0.6456,
+   "vz_posterior": {
+    "z": 1.0928,
+    "q": [
+     0.394,
+     0.3264,
+     0.2528,
+     0.0267
+    ],
+    "m": [
+     0.2964,
+     0.7305,
+     0.8999,
+     1.0595
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     -0.0371,
+     0.5551
+    ],
+    "a_50": [
+     -0.1071,
+     0.4837
+    ],
+    "b_50": [
+     -0.1357,
+     0.4227
+    ],
+    "P1_and_c_member_95": [
+     -0.6015,
+     1.1195
+    ],
+    "a_95": [
+     -0.6459,
+     1.0656
+    ],
+    "b_95": [
+     -0.6613,
+     0.9651
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.225,
+    "sd": 0.245,
+    "df": 51,
+    "logOR_95": [
+     -0.268,
+     0.718
+    ]
+   },
+   "O1b": {
+    "mean": 0.228,
+    "sd": 0.249,
+    "logOR_95": [
+     -0.26,
+     0.716
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE2"
+   ],
+   "ph3": 0,
+   "fallback": false,
+   "mean": 0.17,
+   "sd": 0.238,
+   "logOR_95": [
+    -0.298,
+    0.637
+   ]
+  },
+  "O2_control_rate": "not frozen: no BICLA control pool",
+  "assurance": 0.1446,
+  "C0_slots": []
+ },
+ "NCT05835310": {
+  "trial": "anifrolumab paediatric ph3 Part B",
+  "molecule": "anifrolumab",
+  "target": "IFNAR",
+  "target_source": "molecule already in bicla_table.csv (target from table)",
+  "table": "bicla",
+  "endpoint": "BICLA",
+  "primary_week": 52,
+  "primary_registry": [
+   {
+    "measure": "Part A- Anifrolumab serum concentration",
+    "timeFrame": "Pre-dose Day 29"
+   },
+   {
+    "measure": "Part A - Maximum observed serum (peak) drug concentration (Cmax)",
+    "timeFrame": "Up to Day 29"
+   },
+   {
+    "measure": "Part A - Area under the serum concentration curve (AUC)",
+    "timeFrame": "Up to Day 29"
+   },
+   {
+    "measure": "Part A - Minimum observed serum concentration (Cmin)",
+    "timeFrame": "Up to Day 29"
+   },
+   {
+    "measure": "Part B - Number of participants who are British Isles Lupus Assessment Group-based Composite Lupus Assessment (BICLA) responders (yes/no)",
+    "timeFrame": "At Week 52"
+   }
+  ],
+  "status": "RECRUITING",
+  "primary_completion": "2028-10-05",
+  "registry_phases": [
+   "PHASE3"
+  ],
+  "enrollment": {
+   "count": 100,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 2,
+  "control_arms": [
+   "Placebo"
+  ],
+  "active_arms": [
+   "Anifrolumab"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.259,
+   "prior_sd": 0.237,
+   "OR": 1.3,
+   "OR_95": [
+    0.81,
+    2.06
+   ],
+   "logOR_95": [
+    -0.206,
+    0.724
+   ],
+   "P_benefit_legacy": 0.86
+  },
+  "M3_anchored_secondary": {
+   "anchor": "molecule",
+   "prior_logOR": 0.424,
+   "prior_sd": 0.26
+  },
+  "n_per_arm_anticipated": 50.0,
+  "se_ant": 0.4181,
+  "REC1_style": {
+   "P1": 0.705,
+   "P_a": 0.6517,
+   "P_b": 0.6226,
+   "P_c": 0.705,
+   "P_cf_member": 0.8054,
+   "B": 0.66,
+   "D_legacy_latent": 0.8628,
+   "C05": 0.5,
+   "P_T_descriptive": 0.6335,
+   "vz_posterior": {
+    "z": 1.0928,
+    "q": [
+     0.394,
+     0.3264,
+     0.2528,
+     0.0267
+    ],
+    "m": [
+     0.2964,
+     0.7305,
+     0.8999,
+     1.0595
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     -0.0652,
+     0.5832
+    ],
+    "a_50": [
+     -0.1345,
+     0.5123
+    ],
+    "b_50": [
+     -0.1651,
+     0.4526
+    ],
+    "P1_and_c_member_95": [
+     -0.683,
+     1.201
+    ],
+    "a_95": [
+     -0.7313,
+     1.1446
+    ],
+    "b_95": [
+     -0.7483,
+     1.0495
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.225,
+    "sd": 0.245,
+    "df": 51,
+    "logOR_95": [
+     -0.268,
+     0.718
+    ]
+   },
+   "O1b": {
+    "mean": 0.228,
+    "sd": 0.249,
+    "logOR_95": [
+     -0.26,
+     0.716
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE3"
+   ],
+   "ph3": 1,
+   "fallback": false,
+   "mean": 0.591,
+   "sd": 0.255,
+   "logOR_95": [
+    0.091,
+    1.092
+   ]
+  },
+  "O2_control_rate": "not frozen: no BICLA control pool",
+  "assurance": 0.1218,
+  "C0_slots": []
+ },
+ "NCT07937501": {
+  "trial": "IPG11406 ph2",
+  "molecule": "IPG11406",
+  "target": "unknown",
+  "target_source": "registry text names no target",
+  "table": "ln",
+  "endpoint": "CRR",
+  "primary_week": 24,
+  "primary_registry": [
+   {
+    "measure": "The proportion of participants who achieved complete renal remission (Completerenalresponse, CRR) at the 24th week.",
+    "timeFrame": "From enrollment to the end of treatment at 24 weeks"
+   }
+  ],
+  "status": "NOT_YET_RECRUITING",
+  "primary_completion": "2028-11-20",
+  "registry_phases": [
+   "PHASE2"
+  ],
+  "enrollment": {
+   "count": 192,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 4,
+  "control_arms": [
+   "the placebo group"
+  ],
+  "active_arms": [
+   "10mg IPG11406 tablet group",
+   "20mg IPG11406 tablet group",
+   "40mg IPG11406 tablet group"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.319,
+   "prior_sd": 0.307,
+   "OR": 1.38,
+   "OR_95": [
+    0.75,
+    2.51
+   ],
+   "logOR_95": [
+    -0.283,
+    0.921
+   ],
+   "P_benefit_legacy": 0.85
+  },
+  "M3_anchored_secondary": {
+   "anchor": "none (pooled; mechanism class not used)",
+   "prior_logOR": 0.319,
+   "prior_sd": 0.307
+  },
+  "n_per_arm_anticipated": 48.0,
+  "se_ant": 0.4322,
+  "REC1_style": {
+   "P1": 0.7263,
+   "P_a": 0.6675,
+   "P_b": 0.6378,
+   "P_c": 0.62,
+   "P_cf_member": 0.62,
+   "B": 0.62,
+   "D_legacy_latent": 0.8506,
+   "C05": 0.5,
+   "P_T_descriptive": 0.6483,
+   "vz_posterior": {
+    "z": 1.0391,
+    "q": [
+     0.4006,
+     0.3243,
+     0.249,
+     0.0261
+    ],
+    "m": [
+     0.2818,
+     0.6946,
+     0.8557,
+     1.0074
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     -0.0386,
+     0.6766
+    ],
+    "a_50": [
+     -0.1238,
+     0.5862
+    ],
+    "b_50": [
+     -0.1578,
+     0.5085
+    ],
+    "P1_and_c_member_95": [
+     -0.72,
+     1.358
+    ],
+    "a_95": [
+     -0.7658,
+     1.2915
+    ],
+    "b_95": [
+     -0.7836,
+     1.159
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.249,
+    "sd": 0.334,
+    "df": 27,
+    "logOR_95": [
+     -0.437,
+     0.934
+    ]
+   },
+   "O1b": {
+    "mean": 0.253,
+    "sd": 0.348,
+    "logOR_95": [
+     -0.429,
+     0.934
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE2"
+   ],
+   "ph3": 0,
+   "fallback": false,
+   "mean": 0.302,
+   "sd": 0.321,
+   "logOR_95": [
+    -0.328,
+    0.931
+   ]
+  },
+  "O2_control_rate": {
+   "n_units": 20,
+   "R1": {
+    "mean_logit": -0.9163,
+    "rate_at_mean": 0.2857,
+    "rate_95_true": [
+     0.0377,
+     0.8029
+    ]
+   },
+   "B1": {
+    "mean_logit": -0.7826,
+    "rate_at_mean": 0.3138,
+    "rate_95_true": [
+     0.129,
+     0.5853
+    ]
+   },
+   "B2": {
+    "mean_logit": -0.9567,
+    "rate_at_mean": 0.2775,
+    "rate_95_true": [
+     0.0923,
+     0.592
+    ]
+   }
+  },
+  "assurance": 0.1596,
+  "C0_slots": []
+ },
+ "NCT03673748": {
+  "trial": "allogeneic MSC ph2",
+  "molecule": "MSC",
+  "target": "unknown",
+  "target_source": "registry text names no target",
+  "table": "ln",
+  "endpoint": "CRR",
+  "primary_week": 24,
+  "primary_registry": [
+   {
+    "measure": "Proportion of patients who have achieved complete response",
+    "timeFrame": "0-24 weeks"
+   },
+   {
+    "measure": "Proportion of patients who have achieved partial response",
+    "timeFrame": "0-24 weeks"
+   }
+  ],
+  "status": "RECRUITING",
+  "primary_completion": "2027-12",
+  "registry_phases": [
+   "PHASE2"
+  ],
+  "enrollment": {
+   "count": 20,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 2,
+  "control_arms": [
+   "Placebo"
+  ],
+  "active_arms": [
+   "Mesenchymal stem cells (MSC)"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.319,
+   "prior_sd": 0.307,
+   "OR": 1.38,
+   "OR_95": [
+    0.75,
+    2.51
+   ],
+   "logOR_95": [
+    -0.283,
+    0.921
+   ],
+   "P_benefit_legacy": 0.85
+  },
+  "M3_anchored_secondary": {
+   "anchor": "none (pooled; mechanism class not used)",
+   "prior_logOR": 0.319,
+   "prior_sd": 0.307
+  },
+  "n_per_arm_anticipated": 10.0,
+  "se_ant": 0.9469,
+  "REC1_style": {
+   "P1": 0.6257,
+   "P_a": 0.593,
+   "P_b": 0.5716,
+   "P_c": 0.62,
+   "P_cf_member": 0.62,
+   "B": 0.62,
+   "D_legacy_latent": 0.8506,
+   "C05": 0.5,
+   "P_T_descriptive": 0.5804,
+   "vz_posterior": {
+    "z": 1.0391,
+    "q": [
+     0.4006,
+     0.3243,
+     0.249,
+     0.0261
+    ],
+    "m": [
+     0.2818,
+     0.6946,
+     0.8557,
+     1.0074
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     -0.3524,
+     0.9904
+    ],
+    "a_50": [
+     -0.4351,
+     0.9045
+    ],
+    "b_50": [
+     -0.4822,
+     0.8358
+    ],
+    "P1_and_c_member_95": [
+     -1.632,
+     2.27
+    ],
+    "a_95": [
+     -1.7029,
+     2.1892
+    ],
+    "b_95": [
+     -1.7355,
+     2.0954
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.249,
+    "sd": 0.334,
+    "df": 27,
+    "logOR_95": [
+     -0.437,
+     0.934
+    ]
+   },
+   "O1b": {
+    "mean": 0.253,
+    "sd": 0.348,
+    "logOR_95": [
+     -0.429,
+     0.934
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE2"
+   ],
+   "ph3": 0,
+   "fallback": false,
+   "mean": 0.302,
+   "sd": 0.321,
+   "logOR_95": [
+    -0.328,
+    0.931
+   ]
+  },
+  "O2_control_rate": {
+   "n_units": 20,
+   "R1": {
+    "mean_logit": -0.9163,
+    "rate_at_mean": 0.2857,
+    "rate_95_true": [
+     0.0377,
+     0.8029
+    ]
+   },
+   "B1": {
+    "mean_logit": -0.7826,
+    "rate_at_mean": 0.3138,
+    "rate_95_true": [
+     0.129,
+     0.5853
+    ]
+   },
+   "B2": {
+    "mean_logit": -0.9567,
+    "rate_at_mean": 0.2775,
+    "rate_95_true": [
+     0.0923,
+     0.592
+    ]
+   }
+  },
+  "assurance": 0.0613,
+  "C0_slots": []
+ },
+ "NCT07678203": {
+  "trial": "dapagliflozin ph1/2",
+  "molecule": "dapagliflozin",
+  "target": "unknown",
+  "target_source": "registry time frame 'one month and three months' -> 3 months = 13 wk (derived)",
+  "table": "ln",
+  "endpoint": "KDIGO-2024 renal remission (scored as CRR)",
+  "primary_week": 13,
+  "primary_registry": [
+   {
+    "measure": "Definition of renal remission in lupus nephritis proposed by the KDIGO 2024 guideline (Kidney Disease: Improving Global Outcomes, Clinical practice guideline for the management of lupus nephritis).",
+    "timeFrame": "The monitoring of our overall objective will be evaluated one month and three months after the start of enlistment."
+   }
+  ],
+  "status": "ACTIVE_NOT_RECRUITING",
+  "primary_completion": "2027-01-28",
+  "registry_phases": [
+   "PHASE1",
+   "PHASE2"
+  ],
+  "enrollment": {
+   "count": 30,
+   "type": "ESTIMATED"
+  },
+  "n_arms": 2,
+  "control_arms": [
+   "Monitoring Group"
+  ],
+  "active_arms": [
+   "Dapagliflozin Group"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.319,
+   "prior_sd": 0.307,
+   "OR": 1.38,
+   "OR_95": [
+    0.75,
+    2.51
+   ],
+   "logOR_95": [
+    -0.283,
+    0.921
+   ],
+   "P_benefit_legacy": 0.85
+  },
+  "M3_anchored_secondary": {
+   "anchor": "none (pooled; mechanism class not used)",
+   "prior_logOR": 0.319,
+   "prior_sd": 0.307
+  },
+  "n_per_arm_anticipated": 15.0,
+  "se_ant": 0.7731,
+  "REC1_style": {
+   "P1": 0.6493,
+   "P_a": 0.6105,
+   "P_b": 0.586,
+   "P_c": 0.62,
+   "P_cf_member": 0.62,
+   "B": 0.62,
+   "D_legacy_latent": 0.8506,
+   "C05": 0.5,
+   "P_T_descriptive": 0.5959,
+   "vz_posterior": {
+    "z": 1.0391,
+    "q": [
+     0.4006,
+     0.3243,
+     0.249,
+     0.0261
+    ],
+    "m": [
+     0.2818,
+     0.6946,
+     0.8557,
+     1.0074
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     -0.2421,
+     0.8801
+    ],
+    "a_50": [
+     -0.325,
+     0.7933
+    ],
+    "b_50": [
+     -0.3696,
+     0.7227
+    ],
+    "P1_and_c_member_95": [
+     -1.3114,
+     1.9494
+    ],
+    "a_95": [
+     -1.3781,
+     1.8708
+    ],
+    "b_95": [
+     -1.4067,
+     1.7689
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.249,
+    "sd": 0.334,
+    "df": 27,
+    "logOR_95": [
+     -0.437,
+     0.934
+    ]
+   },
+   "O1b": {
+    "mean": 0.253,
+    "sd": 0.348,
+    "logOR_95": [
+     -0.429,
+     0.934
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "ph3": 0,
+   "fallback": false,
+   "mean": 0.302,
+   "sd": 0.321,
+   "logOR_95": [
+    -0.328,
+    0.931
+   ]
+  },
+  "O2_control_rate": {
+   "n_units": 20,
+   "R1": {
+    "mean_logit": -0.9163,
+    "rate_at_mean": 0.2857,
+    "rate_95_true": [
+     0.0377,
+     0.8029
+    ]
+   },
+   "B1": {
+    "mean_logit": -0.7826,
+    "rate_at_mean": 0.3138,
+    "rate_95_true": [
+     0.129,
+     0.5853
+    ]
+   },
+   "B2": {
+    "mean_logit": -0.9567,
+    "rate_at_mean": 0.2775,
+    "rate_95_true": [
+     0.0923,
+     0.592
+    ]
+   }
+  },
+  "assurance": 0.0752,
+  "C0_slots": []
+ }
+}
