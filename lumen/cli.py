@@ -1,13 +1,15 @@
 """lumen CLI.
   lumen forecast MOLECULE TARGET [--table ln|sri4|bicla] [--early WEEK R_DRUG N_DRUG R_CTRL N_CTRL] [--anchor] [--holdout TRIAL]
   lumen reset-check N YEARS [--data exact|current-status]   can a single-arm reset study tell cure from long remission (simulation)
+  lumen simulate MOLECULE TARGET --n-per-arm N [--table ln|sri4|bicla] [--effects E ...] [--sims S] [--seed K]
+                      fast-forward a planned two-arm trial: observed-OR spread, assurance (not validated), power
   lumen status        which modules ship, at which evidence label and n
   lumen verify        md5 of every frozen input
 Research and simulation only. Not clinical guidance.
 """
 from __future__ import annotations
 import argparse, json, sys
-from .layers import drug_effect, reset_therapy
+from .layers import drug_effect, reset_therapy, simulate
 from . import registry, provenance
 
 
@@ -23,12 +25,20 @@ def main(argv=None):
     r = sub.add_parser("reset-check")
     r.add_argument("n", type=int); r.add_argument("years", type=float)
     r.add_argument("--data", default="exact", choices=("exact", "current-status"))
+    s = sub.add_parser("simulate")
+    s.add_argument("molecule"); s.add_argument("target")
+    s.add_argument("--n-per-arm", type=int, required=True)
+    s.add_argument("--table", default="ln", choices=sorted(drug_effect.TABLES))
+    s.add_argument("--effects", nargs="+", type=float)
+    s.add_argument("--sims", type=int, default=20000); s.add_argument("--seed", type=int, default=20261128)
     sub.add_parser("status"); sub.add_parser("verify")
     x = ap.parse_args(argv)
     if x.cmd == "forecast":
         out = drug_effect.forecast(x.molecule, x.target, x.table, x.early, x.holdout, x.anchor, x.use_early_update)
     elif x.cmd == "reset-check":
         out = reset_therapy.check(x.n, x.years, x.data)
+    elif x.cmd == "simulate":
+        out = simulate.run(x.molecule, x.target, x.n_per_arm, x.table, x.effects, x.sims, x.seed)
     elif x.cmd == "status":
         out = registry.as_table()
     else:
