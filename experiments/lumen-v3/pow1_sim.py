@@ -262,7 +262,10 @@ def main():
         out['git_head'] = subprocess.run(['git', '-C', ROOT, 'rev-parse', '--short', 'HEAD'], capture_output=True,
                                          text=True).stdout.strip()
         out['stamp_note'] = f'lumen.provenance.stamp not used: {ex}'
-    json.dump(out, open(os.path.join(HERE, 'pow1_result.json'), 'w'), indent=1, default=str)
+    # R-20261128-5 (round 176): committed result is write-once; a re-run goes to .reruns/ and must match minus stamps
+    from lumen.provenance import write_once
+    res = write_once(os.path.join(HERE, 'pow1_result.json'), out, indent=1, default=str)
+    print('wrote', res)
     print(json.dumps(out, indent=1, default=str)[:200])
 
 
