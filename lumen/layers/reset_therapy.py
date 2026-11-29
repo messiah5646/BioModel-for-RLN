@@ -14,6 +14,7 @@ Research and simulation only. Not clinical guidance.
 from __future__ import annotations
 import json, math
 from ..provenance import REPO
+from .. import registry
 
 RESULT = REPO / "experiments" / "cure" / "cure4_result.json"
 OPEN_DATA_VERDICT = ("cure not identifiable from open data (n 23 patients, current-status, <= 46 months follow-up; "
@@ -42,7 +43,9 @@ def chosen_criterion(res=None):
 
 def check(n: int, years: float, data: str = "exact") -> dict:
     res = result()
-    out = {"label": LABEL, "open_data": OPEN_DATA_VERDICT, "design": {"n": n, "followup_years": years, "data": data}}
+    out = {"label": LABEL, "open_data": OPEN_DATA_VERDICT, "design": {"n": n, "followup_years": years, "data": data},
+           "layer": {"name": "reset_therapy", "status": registry.status_of("reset_therapy"),
+                     "evidence": "Hypothetical (simulation, CURE4 round 174); supporting, never a headline"}}
     if data != "exact":
         out["verdict"] = ("current-status data (one visit per patient) were simulated only as a sensitivity; "
                           "LUMEN gives no design guarantee for them. " + OPEN_DATA_VERDICT)

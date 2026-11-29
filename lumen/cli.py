@@ -3,7 +3,7 @@
   lumen reset-check N YEARS [--data exact|current-status]   can a single-arm reset study tell cure from long remission (simulation)
   lumen simulate MOLECULE TARGET --n-per-arm N [--table ln|sri4|bicla] [--effects E ...] [--sims S] [--seed K]
                       fast-forward a planned two-arm trial: observed-OR spread, assurance (not validated), power
-  lumen status        which modules ship, at which evidence label and n
+  lumen status [--json]  the L3 map: each slot shipped / failed / gated, evidence label + n, re-open condition
   lumen verify        md5 of every frozen input
 Research and simulation only. Not clinical guidance.
 """
@@ -31,7 +31,8 @@ def main(argv=None):
     s.add_argument("--table", default="ln", choices=sorted(drug_effect.TABLES))
     s.add_argument("--effects", nargs="+", type=float)
     s.add_argument("--sims", type=int, default=20000); s.add_argument("--seed", type=int, default=20261128)
-    sub.add_parser("status"); sub.add_parser("verify")
+    st = sub.add_parser("status"); st.add_argument("--json", action="store_true")
+    sub.add_parser("verify")
     x = ap.parse_args(argv)
     if x.cmd == "forecast":
         out = drug_effect.forecast(x.molecule, x.target, x.table, x.early, x.holdout, x.anchor, x.use_early_update)
@@ -40,7 +41,10 @@ def main(argv=None):
     elif x.cmd == "simulate":
         out = simulate.run(x.molecule, x.target, x.n_per_arm, x.table, x.effects, x.sims, x.seed)
     elif x.cmd == "status":
-        out = registry.as_table()
+        if not x.json:
+            print(registry.status_map())
+            return 0 if not registry.final_form_ok() else 1
+        out = registry.as_json()
     else:
         out = provenance.verify_all()
     json.dump(out, sys.stdout, indent=1); print()

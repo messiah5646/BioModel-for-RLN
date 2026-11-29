@@ -2,7 +2,15 @@
 
 A module may produce headline output only if status == 'shipped', which requires a gate verdict of PASS on a
 pre-registered held-out test (lumen.gate). Everything else is printed, if at all, as 'not validated'.
-Entries copy claude/where-this-stands.md (round 145); they add no new claims.
+Entries copy claude/where-this-stands.md (round 145; slot map round 181 copies the round-175 refresh); they add no
+new claims.
+
+SLOTS (F3, round 181) is the L3 map: one entry per slot of the final form (queue rule 14). A slot is
+  shipped  it has a shipped module and may name a headline;
+  failed   its question was tested and lost to a trivial baseline (or did not beat it); no output beyond a note;
+  gated    not tested to a verdict that ships, or not consumed; output, if any, is labelled 'not validated'.
+Every slot states an evidence label (rule 3; counts/procedures as 'Count:'/'Procedural:'), n where the label is
+Supported/Established (rule 12), and the one condition that would re-open it.
 """
 from __future__ import annotations
 from dataclasses import dataclass, asdict
@@ -41,8 +49,9 @@ REGISTRY = [
            "112, 127, 136, 141", "early by-arm read-out", "posterior log OR (flag only)",
            "W1 prospective results, >= 5 frozen trials reporting both visits"),
     Module("control_rate", "drug-effect", "not-implemented",
-           "meta-regression did not beat pooled: INCONCLUSIVE 1.06x, n 60 trials; LN FAIL 1.17x, n 20",
-           "129", "control arms", "none (pooled, not modelled)", "a new covariate pre-registered against the pooled rate"),
+           "meta-regression did not beat pooled: INCONCLUSIVE 1.06x, n 60 trials; LN FAIL 1.17x, n 20; robust MAP prior FAIL (O2, round 154, n 50 trials)",
+           "129, 154", "control arms", "none (pooled, not modelled)",
+           "W3 prospective scoring of the frozen O2 predictive at n >= 20 (rule 8, POW1), or a new covariate pre-registered against the pooled rate"),
     Module("patient_state.ifn_setpoint", "patient-state", "standalone",
            "IFN set point Supported n 135 placebo patients; only 6-11% better than carry-forward; no consumer",
            "96, 117, 121, 123", "baseline IFN score", "IFN(t)", "a LUMEN module that consumes f(t) before day 90"),
@@ -62,9 +71,128 @@ REGISTRY = [
            "161, 177, 178", "molecule/target, n per arm, table", "observed-OR spread, assurance (labelled not validated), power at user effects, historical success rate H2",
            "AMENDMENT-W3-assurance prospective look at n 50 (then 100) scored W3+W1 trials: PASS -> shipped with n; FAIL -> assurance dropped"),
     Module("mechanistic_core", "mechanistic", "supporting",
-           "loses to 0-1 parameter rules on 6 observables (rounds 50-85); used for exchangeability and horizons only",
+           "lost to a 0-1 parameter rule on six observables and harnesses (rounds 50, 53, 61, 78, 82, 83, 85); used for exchangeability and horizons only",
            "50, 53, 61, 78, 82, 83, 85", "parameters", "identifiability verdicts", "beats persistence out-of-sample on levels"),
 ]
+
+
+SLOT_STATUSES = ("shipped", "failed", "gated")
+L3_SLOTS = ("drug_effect", "reset_therapy", "simulate", "control_rate", "patient_state", "cell_state", "flare",
+            "mechanistic")
+LABEL_PREFIXES = ("Established", "Supported", "Emerging", "Hypothetical", "Count:", "Procedural:")
+
+
+@dataclass(frozen=True)
+class Slot:
+    name: str
+    status: str
+    label: str             # evidence label first (rule 3), n where Supported/Established (rule 12)
+    modules: tuple         # registry modules in this slot; the first is the one the CLI layer reports
+    headline: str          # what `lumen` may headline from this slot, or 'none'
+    reopen_if: str
+
+
+SLOTS = [
+    Slot("drug_effect", "shipped",
+         "Supported, n 50 trials time-forward (LN 15, SLE 35): pooled prior beats null (round 127); no refinement beats it "
+         "(O1/O2/O3, n 50 trials each, rounds 151-154); no early rule validated (RT-1 Emerging, n 7 trials); printed "
+         "probability not calibrated (CAL1 Supported, n 50 trials)",
+         ("drug_effect.pooled_prior", "drug_effect.anchor_molecule_target", "drug_effect.early_update"),
+         "pooled-prior log OR with 95% interval (no --early); with --early: NONE",
+         "W1 prospective scoring (>= 5 scored frozen trials; gross errors only, POW1); O1/O3 via W3 at n >= 50"),
+    Slot("reset_therapy", "gated",
+         "Hypothetical (simulation, CURE4 round 174, no patient data); open data cannot identify cure "
+         "(Count: 23 patients, current-status, round 173)",
+         ("reset_therapy.design_check",), "none",
+         "CURE5 frailty-robust criterion (pre-registered simulation), or open per-patient relapse times with >= 10 y follow-up"),
+    Slot("simulate", "gated",
+         "Procedural: 10 synthetic checks pass (round 178); assurance not validated (retrospective CAL1(b) INCONCLUSIVE, "
+         "n 50 trials)",
+         ("simulate.trial_assurance",), "none",
+         "AMENDMENT-W3-assurance prospective look at n 50 (then 100) scored W3+W1 trials: PASS -> shipped with n; FAIL -> assurance dropped"),
+    Slot("control_rate", "failed",
+         "Supported, n 50 trials: robust MAP control-rate prior does not beat pooled (O2 FAIL, round 154); covariates "
+         "do not beat pooled (RT-2 INCONCLUSIVE 1.06x, Supported n 60 trials; LN FAIL 1.17x, n 20, round 129)",
+         ("control_rate",), "none",
+         "W3 prospective scoring of the frozen O2 predictive at n >= 20 (rule 8, POW1)"),
+    Slot("patient_state", "gated",
+         "Supported, n 135 placebo patients (2 trials): blood IFN is a patient set point, only 6-11% better than own-baseline "
+         "carry-forward (rounds 117, 120); no LUMEN module consumes it (round 123)",
+         ("patient_state.ifn_setpoint",), "none",
+         "a LUMEN module that consumes the set point, pre-registered against carry-forward"),
+    Slot("cell_state", "failed",
+         "Emerging, n 11 patients: learned virtual-cell predictor 1.32x worse than the population average, 0/11 wins "
+         "(VC-1, round 142)",
+         ("cell_state.vc1_learned",), "none",
+         "an open longitudinal single-cell lupus set with >= 30 patients (W2 watches)"),
+    Slot("flare", "failed",
+         "Supported, n 39 patients (34 flares, one cohort): baseline BCMA, IFN6 and SLEDAI do not order time to flare "
+         "(round 122); flare stays clinical-only",
+         ("flare",), "none", "a new data type (e.g. open longitudinal urine or kidney data)"),
+    Slot("mechanistic", "failed",
+         "Count: lost to a 0-1 parameter rule on six observables and harnesses (rounds 50, 53, 61, 78, 82, 83, 85); "
+         "kept only to choose exchangeable evidence and read-out horizons, no numeric output",
+         ("mechanistic_core",), "none",
+         "beats persistence out-of-sample on levels in a pre-registered test"),
+]
+
+
+def status_of(name: str) -> str:
+    """Status of a module, or of a slot's reporting (first) module when given a slot / CLI layer name."""
+    for m in REGISTRY:
+        if m.name == name:
+            return m.status
+    for s in SLOTS:
+        if s.name == name:
+            return status_of(s.modules[0])
+    raise KeyError(name)
+
+
+def final_form_ok() -> list:
+    """Problems that stop the rule-14 final-form condition ('every L3 slot shipped, failed or gated with a re-open
+    condition'); [] when it holds."""
+    probs, mods = [], {m.name: m for m in REGISTRY}
+    names = [s.name for s in SLOTS]
+    for want in L3_SLOTS:
+        if names.count(want) != 1:
+            probs.append(f"slot {want}: present {names.count(want)} times")
+    owned = [m for s in SLOTS for m in s.modules]
+    for m in mods:
+        if owned.count(m) != 1:
+            probs.append(f"module {m}: in {owned.count(m)} slots")
+    for s in SLOTS:
+        if s.status not in SLOT_STATUSES:
+            probs.append(f"{s.name}: status {s.status}")
+        if not s.label.startswith(LABEL_PREFIXES):
+            probs.append(f"{s.name}: no evidence label")
+        if s.label.startswith(("Supported", "Established")) and "n " not in s.label:
+            probs.append(f"{s.name}: Supported/Established without n")
+        if not s.reopen_if.strip():
+            probs.append(f"{s.name}: no re-open condition")
+        unknown = [m for m in s.modules if m not in mods]
+        if unknown or not s.modules:
+            probs.append(f"{s.name}: modules {unknown or 'none'}")
+            continue
+        if (s.status == "shipped") != any(mods[m].status == "shipped" for m in s.modules):
+            probs.append(f"{s.name}: slot status disagrees with module statuses")
+        if s.status != "shipped" and s.headline != "none":
+            probs.append(f"{s.name}: headline from a slot that is not shipped")
+    return probs
+
+
+def status_map() -> str:
+    """`lumen status`: the L3 map as plain text."""
+    lines = ["LUMEN L3 map (queue rule 14). Only 'shipped' slots may headline. Research and simulation only.", ""]
+    for s in SLOTS:
+        lines += [f"{s.name:<14} {s.status.upper()}",
+                  f"  evidence : {s.label}",
+                  f"  headline : {s.headline}",
+                  f"  modules  : " + ", ".join(f"{m} ({status_of(m)})" for m in s.modules),
+                  f"  re-open  : {s.reopen_if}", ""]
+    p = final_form_ok()
+    lines.append("final-form map check: " + ("OK, every slot shipped, failed or gated with a re-open condition"
+                                             if not p else "PROBLEMS: " + "; ".join(p)))
+    return "\n".join(lines)
 
 
 def shipped():
@@ -73,3 +201,7 @@ def shipped():
 
 def as_table():
     return [asdict(m) for m in REGISTRY]
+
+
+def as_json():
+    return {"slots": [asdict(s) for s in SLOTS], "modules": as_table(), "final_form_problems": final_form_ok()}

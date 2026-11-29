@@ -8,7 +8,7 @@ A research codebase for a **biology world model** — a JEPA-style predictive mo
 >
 > ```
 > pip install -e .            # then:
-> lumen status                # which modules ship, with evidence label and n
+> lumen status [--json]       # the L3 map: each slot shipped / failed / gated, evidence label + n, re-open condition
 > lumen forecast frexalimab CD40L --table sri4
 > lumen verify                # md5 of every frozen input
 > python -m pytest -q         # reproduces every frozen forecast exactly

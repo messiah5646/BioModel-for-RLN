@@ -14,6 +14,7 @@ so frozen forecasts (r90, W1 LN, W1 SLE) and audits keep reproducing. This modul
 from __future__ import annotations
 import importlib.util, math
 from ..provenance import verify
+from .. import registry
 
 TABLES = {
     "ln": "experiments/lumen-bench/resp_table.csv",          # LN complete renal response, 20 trials
@@ -88,6 +89,12 @@ def forecast(molecule: str, target: str, table_name: str = "ln", early=None, hol
     if table_name == "bicla":
         out["P_benefit_note"] += "; calibration scored on LN CRR + SLE SRI-4 only"
     out["control_rate"] = "pooled, not modelled; absolute arm rates not output (round 129, RT-2 PREREG d5b5f84)"
-    out["layer"] = {"name": "drug_effect", "table": table_name, "status": "shipped",
+    if early and use_early_update:
+        out["headline"] = "NONE: early update is an Emerging option, not validated (RT-1 lost to carry-forward by 77%, n 7 trials)"
+        out["layer"] = {"name": "drug_effect.early_update", "table": table_name,
+                        "status": registry.status_of("drug_effect.early_update"),
+                        "evidence": "lost to carry-forward by 77%, Emerging n 7 trials (RT-1, round 127)"}
+        return out
+    out["layer"] = {"name": "drug_effect", "table": table_name, "status": registry.status_of("drug_effect"),
                     "evidence": "pooled prior beats null time-forward: Supported, n 50 trials (round 127)"}
     return out

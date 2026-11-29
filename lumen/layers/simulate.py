@@ -19,6 +19,7 @@ from __future__ import annotations
 import math
 import numpy as np
 from . import drug_effect
+from .. import registry
 
 SCORED_K = 0          # prospectively scored W3+W1 trials (0 of 38 frozen have reported as of 2026-11-28, round 175/177)
 LOOK_N = 50
@@ -92,6 +93,6 @@ def run(molecule: str, target: str, n_per_arm: int, table_name: str = "ln", effe
         "historical_success_rate_H2": {"value": round(float((P.lor / P.se > 1.96).mean()), 3), "n_arms": int(len(P)),
                                        "n_trials": int(P.trial.nunique()),
                                        "label": "share of past arms significant (strongest trivial baseline, AMENDMENT-W3-assurance)"},
-        "layer": {"name": "simulate", "status": "supporting",
+        "layer": {"name": "simulate", "status": registry.status_of("simulate"),
                   "evidence": "synthetic checks only (tests/test_simulate.py); assurance not validated, CAL1(b) INCONCLUSIVE n 50 trials"},
         "disclaimer": "Research and simulation only. Not clinical or drug-development guidance."}
