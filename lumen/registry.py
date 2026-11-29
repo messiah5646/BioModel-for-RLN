@@ -45,7 +45,7 @@ REGISTRY = [
            "anchor 31% worse than pooled, Supported n 23 trials (SLE); LN missed margin (20 trials)",
            "86, 116", "arm counts", "log OR", "kept only as frozen M3 secondary"),
     Module("drug_effect.early_update", "drug-effect", "option-emerging",
-           "lost to carry-forward by 77%, Emerging n 7 trials (RT-1); RT-3/RT-4 UNDERPOWERED; settled (rule 8)",
+           "IV-MSE 1.77x carry-forward's, Emerging n 7 trials (RT-1); RT-3/RT-4 UNDERPOWERED; settled (rule 8)",
            "112, 127, 136, 141", "early by-arm read-out", "posterior log OR (flag only)",
            "W1 prospective results, >= 5 frozen trials reporting both visits"),
     Module("control_rate", "drug-effect", "not-implemented",

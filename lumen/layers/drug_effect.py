@@ -61,7 +61,7 @@ def forecast(molecule: str, target: str, table_name: str = "ln", early=None, hol
             wk, rd, nd, rc, nc = early
             a, b, c, d = rd + .5, nd - rd + .5, rc + .5, nc - rc + .5
             le = math.log(a * d / (b * c)); se = math.sqrt(1 / a + 1 / b + 1 / c + 1 / d)
-            out["early_note"] = ("No early read-out rule is validated: RT-1 (round 127) shrunk update lost to carry-forward by 77% "
+            out["early_note"] = ("No early read-out rule is validated: RT-1 (round 127) shrunk update IV-MSE 1.77x carry-forward's "
                                  "(Emerging, n 7 trials); RT-3 and RT-4 UNDERPOWERED (rounds 136, 141); settled under rule 8 until "
                                  "W1 prospective results. Full text: python experiments/lumen-bench/lumen_forecast.py ... --early")
             out["headline"] = ("NONE: no validated rule; pooled lost to carry-forward on the all-trial early subsets "
@@ -90,10 +90,10 @@ def forecast(molecule: str, target: str, table_name: str = "ln", early=None, hol
         out["P_benefit_note"] += "; calibration scored on LN CRR + SLE SRI-4 only"
     out["control_rate"] = "pooled, not modelled; absolute arm rates not output (round 129, RT-2 PREREG d5b5f84)"
     if early and use_early_update:
-        out["headline"] = "NONE: early update is an Emerging option, not validated (RT-1 lost to carry-forward by 77%, n 7 trials)"
+        out["headline"] = "NONE: early update is an Emerging option, not validated (RT-1: IV-MSE 1.77x carry-forward's, n 7 trials)"
         out["layer"] = {"name": "drug_effect.early_update", "table": table_name,
                         "status": registry.status_of("drug_effect.early_update"),
-                        "evidence": "lost to carry-forward by 77%, Emerging n 7 trials (RT-1, round 127)"}
+                        "evidence": "IV-MSE 1.77x carry-forward's, Emerging n 7 trials (RT-1, round 127)"}
         return out
     out["layer"] = {"name": "drug_effect", "table": table_name, "status": registry.status_of("drug_effect"),
                     "evidence": "pooled prior beats null time-forward: Supported, n 50 trials (round 127)"}
