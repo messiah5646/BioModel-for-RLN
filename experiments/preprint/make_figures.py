@@ -56,7 +56,7 @@ for s in ("left", "bottom"): ax.spines[s].set_color(INK2)
 ax.tick_params(colors=INK2); ax.yaxis.grid(True, color=GRID); ax.set_axisbelow(True)
 ax.set_ylim(0, 0.5); ax.legend(frameon=False, fontsize=8.5, ncol=4, loc="upper right")
 fig.text(0.01, 0.005, "LN r86: anchor beat pooled but missed its pre-registered 10% margin over class. SLE r116: anchor 31% worse than pooled (FAIL).\n"
-         "Time-forward (r127): anchor = pooled within 3-5%; secondary analysis of a 12b-timed test. Pooled beats null in every panel.", fontsize=7, color=INK2)
+         "Time-forward (r127): anchor vs pooled within 1-5% (LN 1.3% better, SLE 4.6% worse); secondary analysis of a 12b-timed test. Pooled beats null in every panel.", fontsize=7, color=INK2)
 fig.tight_layout(rect=(0, 0.06, 1, 1))
 fig.savefig(os.path.join(OUT, "fig1_forecast_error_by_model.png")); plt.close(fig)
 
