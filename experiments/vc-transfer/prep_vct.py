@@ -123,29 +123,93 @@ def r_ms():
         if M.shape[0]: yield 'MS', p, t, d, M, sym
 
 
-def r_ocrz():
-    """A2: GSE316688 discovery cohort (MS, ocrelizumab). rna modality, raw counts (layer 'counts' if present).
-    Timepoint column = first obs column whose name contains 'time' or 'visit'; baseline -> pre; early -> 14 d;
-    every later visit -> 180 d (pre-infusion, ~6-monthly)."""
-    import mudata as md
-    m = md.read_h5mu(os.path.join(D, 'gse316688', 'GSE316688_annotated_discovery.h5mu'), backed=True)
-    a = m['rna']
-    X = a.layers['counts'] if 'counts' in a.layers else (a.raw.X if a.raw is not None else a.X)
-    var = a.raw.var if (a.raw is not None and 'counts' not in a.layers) else a.var
-    sym = (var['feature_name'] if 'feature_name' in var else var.index.to_series()).astype(str).to_numpy()
-    o = a.obs.reset_index(drop=True)
-    pc = [c for c in o.columns if c.lower() in ('donor', 'donor_id', 'patient', 'participant', 'sample_donor')][0]
-    tc = [c for c in o.columns if 'time' in c.lower() or 'visit' in c.lower()][0]
-    for (p, t), idx in o.groupby([pc, tc], observed=True).indices.items():
-        tl = str(t).lower()
-        if 'base' in tl or tl in ('pre', 'bl', 't0'): tp, dt = 'pre', 0.0
-        elif 'early' in tl or '2w' in tl or 'week 2' in tl: tp, dt = 'post', 14.0
-        else: tp, dt = 'post', 180.0
-        for s0 in range(0, len(idx), CHUNK):
-            yield 'OCRZ', 'OCRZ_' + str(p), tp, dt, sp.csr_matrix(X[np.sort(idx[s0:s0 + CHUNK])]), sym
+OCRZ_H5 = os.path.join(D, 'gse316688', 'GSE316688_annotated_discovery.h5mu')
+OCRZ_T = {'Baseline': ('pre', 0.0), 'Early': ('post', 14.0), 'Late': ('post', 180.0)}
 
 
-READERS = {'A319': r_a319, 'GSE263931': r_gse263931, 'GSE304878': r_gse304878, 'ZUMA1': r_zuma1, 'MS': r_ms, 'OCRZ': r_ocrz}
+def _cat(g):
+    cats = np.array([x.decode() if isinstance(x, bytes) else x for x in g['categories'][:]], object)
+    return cats[g['codes'][:]]
+
+
+def ocrz_meta():
+    import h5py
+    f = h5py.File(OCRZ_H5, 'r'); o = f['obs']; R = f['mod']['RNA']
+    donor = _cat(o['donor']); cond = _cat(o['condition']); lib = o['nCount_RNA'][:].astype(np.float64)
+    sym = _cat(R['var']['gene_symbol']).astype(str)
+    return f, R['layers']['counts'], donor, cond, lib, sym
+
+
+def ocrz_gene_blocks(L, cols, bs=400):
+    """Yield (col_ids, csc block cells x len(col_ids)) for the requested gene columns of the CSC counts layer."""
+    indptr = L['indptr'][:]; n = int(L.attrs['shape'][0]); cols = np.sort(np.asarray(cols))
+    for i in range(0, len(cols), bs):
+        cc = cols[i:i + bs]; parts_d, parts_i, ptr = [], [], [0]
+        for c in cc:
+            a, b = indptr[c], indptr[c + 1]
+            parts_d.append(L['data'][a:b].astype(np.float32)); parts_i.append(L['indices'][a:b].astype(np.int32)); ptr.append(ptr[-1] + (b - a))
+        yield cc, sp.csc_matrix((np.concatenate(parts_d), np.concatenate(parts_i), np.array(ptr)), shape=(n, len(cc)))
+
+
+def ocrz_labels(model):
+    """CellTypist on the model's feature genes only, normalised with the full library (nCount_RNA); a dummy column
+    holds the remaining counts so each row sums to 1e4 as CellTypist requires (dummy is not a model feature)."""
+    out = os.path.join(W, 'ocrz_labels.npy')
+    if os.path.exists(out): return np.load(out, allow_pickle=True)
+    f, L, donor, cond, lib, sym = ocrz_meta()
+    feats = set(model.features); cols = [i for i, g in enumerate(sym) if g in feats]
+    blocks = [b for _, b in ocrz_gene_blocks(L, cols)]
+    M = sp.hstack(blocks, format='csc'); del blocks  # stay CSC (memory); rows sliced per chunk
+    gsym = sym[np.sort(cols)]
+    lab = np.empty(M.shape[0], object)
+    for s0 in range(0, M.shape[0], 20000):
+        S = M[s0:s0 + 20000].tocsr().astype(np.float64); l = lib[s0:s0 + 20000]
+        rest = np.maximum(l - np.asarray(S.sum(1)).ravel(), 0)
+        S = sp.hstack([S, sp.csr_matrix(rest[:, None])], format='csr')
+        S = sp.diags(1e4 / np.maximum(l, 1)) @ S; S.data = np.log1p(S.data)
+        a = ad.AnnData(S.astype(np.float32), var=pd.DataFrame(index=pd.Index(list(gsym) + ['__rest__'])))
+        a.var_names_make_unique()
+        lab[s0:s0 + 20000] = celltypist.annotate(a, model=model, majority_voting=False).predicted_labels['predicted_labels'].astype(str).map(L2C).to_numpy()
+        print('OCRZ annotate', s0, flush=True)
+    np.save(out, lab); return lab
+
+
+def ocrz_groups(lab, donor, cond):
+    keys = {}
+    for i, (d, c, t) in enumerate(zip(donor, cond, lab)):
+        if t is None or (isinstance(t, float) and np.isnan(t)) or c not in OCRZ_T: continue
+        tp, dt = OCRZ_T[c]; keys.setdefault(('OCRZ_' + d, tp, dt, t), []).append(i)
+    return {k: np.array(v) for k, v in keys.items()}
+
+
+def ocrz_pass1(model):
+    f, L, donor, cond, lib, sym = ocrz_meta(); lab = ocrz_labels(model)
+    grp = ocrz_groups(lab, donor, cond); keys = sorted(grp)
+    G = sp.csr_matrix((np.ones(sum(len(grp[k]) for k in keys), np.float32),
+                       (np.concatenate([grp[k] for k in keys]), np.concatenate([[j] * len(grp[k]) for j, k in enumerate(keys)]))),
+                      shape=(len(lib), len(keys)))
+    S = np.zeros((len(keys), len(sym)), np.float32)
+    for cc, B in ocrz_gene_blocks(L, np.arange(len(sym))):
+        S[:, cc] = (B.T @ G).T.toarray()
+    np.savez_compressed(os.path.join(W, 'p1_OCRZ.npz'), keys=np.array(keys, dtype=object), syms=sym, S=S,
+                        n=np.array([len(grp[k]) for k in keys]))
+
+
+def ocrz_pass2(model, genes, seed):
+    f, L, donor, cond, lib, sym = ocrz_meta(); lab = ocrz_labels(model)
+    grp = ocrz_groups(lab, donor, cond); keys = sorted(grp); rng = np.random.default_rng(seed)
+    col = pd.Series(range(len(sym)), index=sym); col = col[~col.index.duplicated()]; gi = col.reindex(genes).to_numpy()
+    rows = np.concatenate([grp[k] for k in keys]); colj = np.concatenate([[j] * len(grp[k]) for j, k in enumerate(keys)])
+    Wb = [sp.csr_matrix((rng.poisson(1.0, len(rows)).astype(np.float32), (rows, colj)), shape=(len(lib), len(keys))) for _ in range(NBOOT)]
+    order = np.argsort(gi); R = np.zeros((len(keys), NBOOT, len(genes)), np.float32)
+    for cc, B in ocrz_gene_blocks(L, gi[order]):
+        pos = order[np.searchsorted(gi[order], cc)]
+        for b in range(NBOOT): R[:, b, pos] = (B.T @ Wb[b]).T.toarray()
+    Lb = np.vstack([Wb[b].T @ lib for b in range(NBOOT)]).T          # keys x NBOOT
+    return {k: (R[j], Lb[j]) for j, k in enumerate(keys)}
+
+
+READERS = {'A319': r_a319, 'GSE263931': r_gse263931, 'GSE304878': r_gse304878, 'ZUMA1': r_zuma1, 'MS': r_ms, 'OCRZ': None}
 GROUP = {'A319': 'lupus', 'GSE263931': 'lupus', 'GSE304878': 'lupus', 'ZUMA1': 'transfer', 'MS': 'transfer', 'OCRZ': 'transfer'}
 
 
@@ -206,7 +270,7 @@ def main():
     a = ap.parse_args()
     model = models.Model.load('Immune_All_Low.pkl')
     if a.stage in ('all', 'p1'):
-        for s in a.source: pass1(s, model)
+        for s in a.source: ocrz_pass1(model) if s == 'OCRZ' else pass1(s, model)
     if a.stage in ('all', 'combine'):
         P = {s: np.load(os.path.join(W, f'p1_{s}.npz'), allow_pickle=True) for s in a.source}
         common = set.intersection(*[set(P[s]['syms']) for s in P]); common = sorted(g for g in common if not EXCL.match(g))
@@ -227,7 +291,7 @@ def main():
         X = np.load(os.path.join(W, 'p1_X.npy'))
         R = np.zeros((len(U), NBOOT, len(genes)), np.float32)
         for si, s in enumerate(a.source):
-            reps = pass2(s, model, genes, 186 + si)
+            reps = ocrz_pass2(model, genes, 186 + si) if s == 'OCRZ' else pass2(s, model, genes, 186 + si)
             for i, r in U[U.source == s].iterrows():
                 k = (r.patient, r.tp, float(r.dt), r.ctype)
                 if k in reps: R[i] = np.log1p(reps[k][0] / np.maximum(reps[k][1], 1)[:, None] * 1e4)
