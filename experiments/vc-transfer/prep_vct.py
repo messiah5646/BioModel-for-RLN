@@ -171,13 +171,13 @@ def pass2(src, model, genes, seed):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--source', nargs='*', default=list(READERS)); ap.add_argument('--stage', default='all')
+    ap = argparse.ArgumentParser(); ap.add_argument('--source', nargs='*', default=[k for k in READERS if k != 'ZUMA1'])  # ZUMA1 excluded: rna csv files carry no gene identifiers (format rule, see RESULT); ap.add_argument('--stage', default='all')
     a = ap.parse_args()
     model = models.Model.load('Immune_All_Low.pkl')
     if a.stage in ('all', 'p1'):
         for s in a.source: pass1(s, model)
     if a.stage in ('all', 'combine'):
-        P = {s: np.load(os.path.join(W, f'p1_{s}.npz'), allow_pickle=True) for s in READERS}
+        P = {s: np.load(os.path.join(W, f'p1_{s}.npz'), allow_pickle=True) for s in a.source}
         common = set.intersection(*[set(P[s]['syms']) for s in P]); common = sorted(g for g in common if not EXCL.match(g))
         rows, full, nc = [], [], []
         for s in P:
@@ -195,7 +195,7 @@ def main():
         U = pd.read_csv(os.path.join(W, 'p1_units.csv')); genes = json.load(open(os.path.join(W, 'hvg.json')))
         X = np.load(os.path.join(W, 'p1_X.npy'))
         R = np.zeros((len(U), NBOOT, len(genes)), np.float32)
-        for si, s in enumerate(READERS):
+        for si, s in enumerate(a.source):
             reps = pass2(s, model, genes, 186 + si)
             for i, r in U[U.source == s].iterrows():
                 k = (r.patient, r.tp, float(r.dt), r.ctype)
