@@ -14,7 +14,8 @@ import torch, torch.nn as nn
 from sklearn.decomposition import PCA
 
 ROOT = os.path.dirname(os.path.abspath(__file__)); W = os.path.join(ROOT, 'work')
-NPC = 50; SEEDS = 5; EPOCH_GRID = (50, 100, 200); FT_EPOCHS = 50; NBOOT_USE = 20; BOOT_B = 2000
+NPC = 50; SEEDS = 5; EPOCH_GRID = (50, 100, 200); FT_EPOCHS = 50; FIXED_EPOCHS = 50;  # A3: VC-1 inner LOPO chose 50 in 11/11 folds; no inner tuning
+ NBOOT_USE = 20; BOOT_B = 2000
 CTYPES = ['CD4 T', 'CD8 T', 'other T', 'NK', 'B', 'plasma', 'cMono', 'ncMono', 'DC']
 torch.set_num_threads(2)
 
@@ -173,7 +174,7 @@ def fit_T2(U, X, R, train_lupus, transfer_pats, srcs, use_transfer, tune, seeds=
     rng = np.random.default_rng(186)
     Pl = pairs_of(U, train_lupus); Pt = pairs_of(U, transfer_pats) if use_transfer else []
     pca = make_enc(X, Pl + Pt)
-    epochs = 100
+    epochs = FIXED_EPOCHS
     if tune:
         errs = {}
         for e in EPOCH_GRID:
@@ -221,7 +222,7 @@ def main():
     scored = [p for p in lup if len({U.ctype[x] for x, _ in pairs_of(U, [p])}) >= 3]
     n_tr = len([p for p in trp if pairs_of(U, [p])])
     under = len(scored) < 18 or n_tr < 15
-    tune = not a.quick; seeds = 2 if a.quick else SEEDS
+    tune = False; seeds = 2 if a.quick else SEEDS  # A3
     rows = []
     for h in lup:
         Ph = pairs_of(U, [h])
