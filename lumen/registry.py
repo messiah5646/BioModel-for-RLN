@@ -122,7 +122,8 @@ SLOTS = [
          "a LUMEN module that consumes the set point, pre-registered against carry-forward"),
     Slot("cell_state", "failed",
          "Emerging, n 11 patients: learned virtual-cell predictor 1.32x worse than the population average, 0/11 wins "
-         "(VC-1, round 142)",
+         "(VC-1, round 142); transfer from 18 MS anti-CD20/CD19-CAR-T patients did not help: 1.31x worse than the "
+         "shrunk population average, 5/23 wins, Emerging n 23 patients (VC-T, round 187)",
          ("cell_state.vc1_learned",), "none",
          "an open longitudinal single-cell lupus set with >= 30 patients (W2 watches)"),
     Slot("flare", "failed",
