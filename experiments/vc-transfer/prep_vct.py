@@ -293,7 +293,7 @@ def main():
         for si, s in enumerate(a.source):
             reps = ocrz_pass2(model, genes, 186 + si) if s == 'OCRZ' else pass2(s, model, genes, 186 + si)
             for i, r in U[U.source == s].iterrows():
-                k = (r.patient, r.tp, float(r.dt), r.ctype)
+                k = (r['patient'], r['tp'], float(r['dt']), r['ctype'])
                 if k in reps: R[i] = np.log1p(reps[k][0] / np.maximum(reps[k][1], 1)[:, None] * 1e4)
         el = (U.n >= MIN_CELLS).to_numpy(); U = U[el].reset_index(drop=True); X = X[el]; R = R[el]
         post = U.tp == 'post'; U['pair'] = -1
