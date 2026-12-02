@@ -92,7 +92,7 @@ def r_ms():
     pre = os.path.join(D, 'gse324824', 'GSE324824_PBMC_RNA_')
     feat = pd.read_csv(pre + 'features.tsv.gz', sep='\t', header=None)
     keepg = (feat[2] == 'Gene Expression').to_numpy() if feat.shape[1] > 2 else np.ones(len(feat), bool)
-    sym = feat[1].to_numpy()[keepg].astype(str); G = len(feat)
+    sym = feat[1 if feat.shape[1] > 1 else 0].to_numpy()[keepg].astype(str); G = len(feat)  # MS file: symbols only
     bc = pd.read_csv(pre + 'barcodes.tsv.gz', header=None)[0].astype(str)
     meta = pd.read_csv(os.path.join(D, 'gse324824', 'GSE324824_PBMC_metadata_per_cell.csv.gz'))
     meta = meta.set_index(meta.columns[0]).reindex(bc)
