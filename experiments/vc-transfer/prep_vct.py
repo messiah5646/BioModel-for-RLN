@@ -102,8 +102,30 @@ def r_ms():
         yield 'MS', 'MS_' + p, T[t][0], T[t][1], M[idx], sym
 
 
-READERS = {'A319': r_a319, 'GSE263931': r_gse263931, 'GSE304878': r_gse304878, 'ZUMA1': r_zuma1, 'MS': r_ms}
-GROUP = {'A319': 'lupus', 'GSE263931': 'lupus', 'GSE304878': 'lupus', 'ZUMA1': 'transfer', 'MS': 'transfer'}
+def r_ocrz():
+    """A2: GSE316688 discovery cohort (MS, ocrelizumab). rna modality, raw counts (layer 'counts' if present).
+    Timepoint column = first obs column whose name contains 'time' or 'visit'; baseline -> pre; early -> 14 d;
+    every later visit -> 180 d (pre-infusion, ~6-monthly)."""
+    import mudata as md
+    m = md.read_h5mu(os.path.join(D, 'gse316688', 'GSE316688_annotated_discovery.h5mu'), backed=True)
+    a = m['rna']
+    X = a.layers['counts'] if 'counts' in a.layers else (a.raw.X if a.raw is not None else a.X)
+    var = a.raw.var if (a.raw is not None and 'counts' not in a.layers) else a.var
+    sym = (var['feature_name'] if 'feature_name' in var else var.index.to_series()).astype(str).to_numpy()
+    o = a.obs.reset_index(drop=True)
+    pc = [c for c in o.columns if c.lower() in ('donor', 'donor_id', 'patient', 'participant', 'sample_donor')][0]
+    tc = [c for c in o.columns if 'time' in c.lower() or 'visit' in c.lower()][0]
+    for (p, t), idx in o.groupby([pc, tc], observed=True).indices.items():
+        tl = str(t).lower()
+        if 'base' in tl or tl in ('pre', 'bl', 't0'): tp, dt = 'pre', 0.0
+        elif 'early' in tl or '2w' in tl or 'week 2' in tl: tp, dt = 'post', 14.0
+        else: tp, dt = 'post', 180.0
+        for s0 in range(0, len(idx), CHUNK):
+            yield 'OCRZ', 'OCRZ_' + str(p), tp, dt, sp.csr_matrix(X[np.sort(idx[s0:s0 + CHUNK])]), sym
+
+
+READERS = {'A319': r_a319, 'GSE263931': r_gse263931, 'GSE304878': r_gse304878, 'ZUMA1': r_zuma1, 'MS': r_ms, 'OCRZ': r_ocrz}
+GROUP = {'A319': 'lupus', 'GSE263931': 'lupus', 'GSE304878': 'lupus', 'ZUMA1': 'transfer', 'MS': 'transfer', 'OCRZ': 'transfer'}
 
 
 # ------------------------------------------------------------------ pass 1
