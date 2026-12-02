@@ -8,7 +8,8 @@ def get(u):
         try: return urllib.request.urlopen(u, timeout=60).read()
         except Exception as e: time.sleep(3); err = e
     raise err
-term = '(lupus OR "lupus nephritis") AND gse[ETYP] AND ("single cell" OR "single-cell" OR scRNA-seq OR snRNA-seq OR "single nucleus" OR spatial OR CITE-seq)'
+# Round 185 fix: GEO summaries that say only "SLE" were missed (GSE304878, 5 SLE pts pre/post BCMA/CD19 CAR-T).
+term = '(lupus OR "lupus nephritis" OR SLE OR "systemic lupus") AND gse[ETYP] AND ("single cell" OR "single-cell" OR scRNA-seq OR snRNA-seq OR "single nucleus" OR spatial OR CITE-seq)'
 r = json.loads(get(E_+"esearch.fcgi?db=gds&retmax=2000&retmode=json&term="+urllib.parse.quote(term)))
 ids = r["esearchresult"]["idlist"]; print("esearch hits", len(ids))
 rows = []

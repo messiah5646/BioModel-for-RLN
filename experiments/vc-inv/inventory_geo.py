@@ -5,7 +5,7 @@ def get(u):
         try: return urllib.request.urlopen(u,timeout=60).read()
         except Exception as e: time.sleep(3)
     raise
-term='(lupus OR "lupus nephritis") AND gse[ETYP] AND "Homo sapiens"[ORGN] AND ("single cell" OR "single-cell" OR scRNA-seq OR snRNA-seq OR "single nucleus" OR CITE-seq OR spatial)'
+term='(lupus OR "lupus nephritis" OR SLE OR "systemic lupus") AND gse[ETYP] AND "Homo sapiens"[ORGN] AND ("single cell" OR "single-cell" OR scRNA-seq OR snRNA-seq OR "single nucleus" OR CITE-seq OR spatial)'
 r=json.loads(get(E+"esearch.fcgi?db=gds&retmax=2000&retmode=json&term="+urllib.parse.quote(term)))
 ids=r["esearchresult"]["idlist"]; print("hits",len(ids))
 out=[]
