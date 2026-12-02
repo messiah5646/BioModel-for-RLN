@@ -15,7 +15,7 @@ from sklearn.decomposition import PCA
 
 ROOT = os.path.dirname(os.path.abspath(__file__)); W = os.path.join(ROOT, 'work')
 NPC = 50; SEEDS = 5; EPOCH_GRID = (50, 100, 200); FT_EPOCHS = 50; FIXED_EPOCHS = 50;  # A3: VC-1 inner LOPO chose 50 in 11/11 folds; no inner tuning
- NBOOT_USE = 20; BOOT_B = 2000
+NBOOT_USE = 20; BOOT_B = 2000
 CTYPES = ['CD4 T', 'CD8 T', 'other T', 'NK', 'B', 'plasma', 'cMono', 'ncMono', 'DC']
 torch.set_num_threads(2)
 
