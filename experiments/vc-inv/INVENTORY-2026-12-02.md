@@ -1,4 +1,4 @@
-> **Correction (round 185, same day):** the GEO query searched "lupus" but not "SLE", and missed **GSE304878** (5 SLE patients, whole PBMC 10x, pre and post BCMA/CD19 dual CAR-T after B-cell reconstitution). Corrected counts: **36 patients any design; 23 harmonisable (11 + 7 + 5)**. Still < 30, so the decision (cell_state stays failed, no PREREG-VC2) is unchanged. The same blind spot was in W2's scan_w2.py; both queries now include SLE / "systemic lupus" (12 extra hits, GSE304878 the only lupus treatment series).
+> **Correction to round 184 (same day; checked in audit round 185):** the GEO query searched "lupus" but not "SLE", and missed **GSE304878** (5 SLE patients, whole PBMC 10x, pre and post BCMA/CD19 dual CAR-T after B-cell reconstitution). Corrected counts: **36 patients any design; 23 harmonisable (11 + 7 + 5)**. Still < 30, so the decision (cell_state stays failed, no PREREG-VC2) is unchanged. The same blind spot was in W2's scan_w2.py; both queries now include SLE / "systemic lupus" (12 extra hits, GSE304878 the only lupus treatment series).
 
 # VC-INV (round 184): open paired pre/post-treatment single-cell SLE/LN data, full inventory, 2026-12-02
 
