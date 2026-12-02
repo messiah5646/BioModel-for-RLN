@@ -171,7 +171,9 @@ def pass2(src, model, genes, seed):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--source', nargs='*', default=[k for k in READERS if k != 'ZUMA1'])  # ZUMA1 excluded: rna csv files carry no gene identifiers (format rule, see RESULT); ap.add_argument('--stage', default='all')
+    # ZUMA1 excluded: rna csv files carry no gene identifiers (format rule, FORMAT-CHECK.md)
+    ap = argparse.ArgumentParser(); ap.add_argument('--source', nargs='*', default=[k for k in READERS if k != 'ZUMA1'])
+    ap.add_argument('--stage', default='all')
     a = ap.parse_args()
     model = models.Model.load('Immune_All_Low.pkl')
     if a.stage in ('all', 'p1'):
