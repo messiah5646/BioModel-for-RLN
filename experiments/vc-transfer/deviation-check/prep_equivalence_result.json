@@ -1,0 +1,58 @@
+{
+ "check": "R-20261203-2 prep_vct.py pre-fetch vs HEAD, lupus path",
+ "pre_fetch_commit": "460d2a9",
+ "post_commit": "336d5c0",
+ "ast_identical_lupus_defs": {
+  "r_a319": true,
+  "r_gse263931": true,
+  "r_gse304878": true,
+  "read_mtx_triplet": true,
+  "annotate": true,
+  "=MAP": true,
+  "=L2C": true,
+  "=EXCL": true,
+  "=GROUP": true,
+  "=MIN_CELLS": true,
+  "=NHVG": true,
+  "=NBOOT": true,
+  "=CHUNK": true
+ },
+ "defs_changed": [
+  "=OCRZ_H5",
+  "=OCRZ_T",
+  "=READERS",
+  "_cat",
+  "cell_groups",
+  "main",
+  "ocrz_gene_blocks",
+  "ocrz_groups",
+  "ocrz_labels",
+  "ocrz_meta",
+  "ocrz_pass1",
+  "ocrz_pass2",
+  "pass1",
+  "pass2",
+  "r_ms",
+  "r_ocrz"
+ ],
+ "n_synthetic_units": 30,
+ "pass1_S_md5": {
+  "old": "8b276557d183a0f04401fd91341d6863",
+  "new": "8b276557d183a0f04401fd91341d6863"
+ },
+ "pass2_rep_md5": {
+  "old": "8170c7826e0b6b71ba2df596421ddca5",
+  "new": "8170c7826e0b6b71ba2df596421ddca5"
+ },
+ "run_identical": {
+  "keys": true,
+  "S_md5": true,
+  "n": true,
+  "rep_keys": true,
+  "rep_md5": true
+ },
+ "verdict": "IDENTICAL",
+ "run_utc": "2026-12-03T07:25:50Z",
+ "git_head": "336d5c0",
+ "prereg_commit": "af4d7d6 2026-12-02T10:55:39+00:00"
+}

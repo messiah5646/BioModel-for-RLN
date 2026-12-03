@@ -46,6 +46,34 @@ data type. [Scope narrowed in round 188, R-20261203-1: this paragraph earlier sa
 whole CD19/CD20 therapy class was settled.]
 LUMEN's cell-state fallback stays the shrunk population average (B3, VC-1's best trivial rule).
 
+## Deviations from the PREREG (added round 189, R-20261203-2)
+Six deviations from PREREG-VCT (af4d7d6). None touches the lupus outcome pipeline or a decision rule.
+1. **(a) Stage-1 epochs not tuned.** PREREG s5 chose stage-1 epochs from {50, 100, 200} by inner LOPO. A3 (de32757,
+   before any fetch) fixed them at 50 for T2 and T2-noT (compute: > 15 h; VC-1's identical tuning chose 50 in 11/11
+   folds). The primary challenger is therefore untuned, as is its lupus-only twin.
+2. **(b) Encoder replaced.** A1 (e7723c4, synthetic data only, before any fetch) replaced the PCA bottleneck with
+   pre-PCA input + delta-basis output and tightened S6 to the strongest baseline.
+3. **(c) Inclusion.** A2 (4d5b215, before any fetch) added GSE316688 (MS ocrelizumab, 14 patients with a pair).
+   ZUMA-1 was dropped at FORMAT-CHECK (80f7daf) because its matrices carry **no gene identifiers**; the PREREG's
+   format rule named only "not raw counts", so this applies the rule in spirit, not as written. S4 not computable.
+4. **(d) prep_vct.py edited after the first fetch (12:24:11Z): six commits, not four.** 80f7daf (default sources
+   exclude ZUMA1; this shifts the pass-2 bootstrap seeds of the transfer sources MS/OCRZ by -1 but leaves the lupus
+   seeds 186/187/188 unchanged), 0d6dcfb (restore --stage argument), 13a5973 (MS mtx streamed in cell blocks;
+   pass1/pass2 grouping via cell_groups), 8ca996f (MS features file has one column), 1054492 (GSE316688 reader
+   rewritten for the CSC h5mu; the pre-fetch r_ocrz assumed a layout the file does not have), 3fec097 (pandas
+   attribute clash). Check (deviation-check/check_prep_equivalence.py, result prep_equivalence_result.json): pre-fetch
+   460d2a9 vs HEAD, **the 3 lupus readers, annotate(), MAP/L2C/EXCL/GROUP and constants are AST-identical, and the
+   shared pass1/pass2 on a synthetic lupus-style source give byte-identical sums, cell counts and pass-2 bootstrap
+   replicates (30 units; md5 match)**. So the "no logic change" claim holds for the lupus side. What the edits do
+   change is the transfer readers, which also feed the cross-source gene intersection and HVG selection (PREREG s4
+   uses all sources' pre pseudobulks), so the 2,000 scored genes depend on the post-fetch MS/OCRZ readers; that is
+   the PREREG's design, not a logic change, but it is not testable without re-running prep on the 7 GB of data.
+**Robustness of the verdict:** T2 loses to B3 by 31% (CI 1.18-1.45, i.e. >= 18% at the lower bound; FAIL needs >=
+10%), the untuned T2-noT loses by the same amount (1.30x) and transfer adds nothing (S2 1.005). Deviations (a)-(d)
+would have to move the T2/B3 ratio by more than 0.08 at the CI lower bound and in T2's favour only; tuning that VC-1
+always resolved to 50 epochs cannot plausibly do that. The verdict and label (FAIL, Emerging, n 23 lupus, 12b-timed)
+stand.
+
 ## Limitations
 ZUMA-1 (31 lymphoma patients) could not be used (no gene identifiers in the deposited matrices). Late visits in
 GSE316688 pooled at a nominal 180 d. CellTypist coarse labels are automatic, not curated. Post-treatment times differ
