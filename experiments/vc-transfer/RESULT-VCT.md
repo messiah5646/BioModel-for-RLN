@@ -3,8 +3,10 @@
 PREREG af4d7d6 (10:55:39Z) -> A1 e7723c4 (11:15Z, encoder fix, synthetic only) -> A2 4d5b215 (11:18Z, adds GSE316688)
 -> A3 de32757 (11:22Z, fixed 50 epochs; indentation fix 11:23Z) -> downloads via fetch.sh from 12:24:11Z (manifest
 MANIFEST-vct.tsv; A-319 md5 = round-137 harvest) -> FORMAT-CHECK (ZUMA-1 excluded: no gene identifiers) -> S6 synthetic
-controls committed -> real run 13:31-13:53Z (git_head 9dd1372). Lupus side **12b-timed** (A-319, GSE263931, GSE304878
-seen before); transfer side **verifiably pre-registered** (MS sets fetched > 1 h after the last amendment, never seen).
+controls committed -> real run 13:31-13:53Z (git_head 9dd1372). Label: **12b-timed** (the scored outcome is the lupus
+post-therapy state, and A-319, GSE263931, GSE304878 were seen before; rule 12b ties "verifiably pre-registered" to
+the outcome data). Procedural note: the MS transfer sets were fetched > 1 h after the last amendment and never seen
+before. [Corrected in round 188, R-20261203-1: this line earlier said "transfer side verifiably pre-registered".]
 
 ## Verdict: FAIL (rule 2b), Emerging, n 23 lupus patients
 Leave-one-lupus-patient-out, 23/23 patients scored (all >= 3 coarse types), 18 transfer patients with a pair
@@ -36,8 +38,12 @@ observed post-treatment pseudobulk, equal weight over a patient's scored cell ty
   the best predictor of a lupus patient's post-therapy blood state.
 
 ## Decision applied (PREREG section 2)
-FAIL -> cell_state stays **failed**; cross-disease transfer for CD19/CD20-type therapy is added to rule 8's settled
-list (re-open only with a new data type, e.g. a harmonisable lupus set >= 30 patients, or lupus kidney tissue).
+FAIL -> cell_state stays **failed**. Added to rule 8: MS B-cell-depletion patients (n 18; 4 CD19 CAR-T, 14
+ocrelizumab) as transfer for a lupus post-therapy blood state: FAIL (n 23 lupus, 12b-timed); re-open only with a
+harmonisable lupus set >= 30 patients or a new data type (e.g. lupus kidney tissue). Lymphoma CAR-T (ZUMA-1) transfer
+is untested, not settled; re-openable only via a harmonisable ZUMA-1 gene order (VC-T2 in FORMAT-CHECK.md) or a new
+data type. [Scope narrowed in round 188, R-20261203-1: this paragraph earlier said cross-disease transfer for the
+whole CD19/CD20 therapy class was settled.]
 LUMEN's cell-state fallback stays the shrunk population average (B3, VC-1's best trivial rule).
 
 ## Limitations
