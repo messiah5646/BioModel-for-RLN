@@ -33,3 +33,6 @@ Descriptive/procedural only: forecasters, prompt text, trials, metrics and decis
    (NCT, forecaster, replicate) slots and the verbatim BOOTSTRAP.txt. A coordinator only launches fresh general-purpose
    forecasting subagents with that text and never reads prompts or replies itself. Forecasting subagents are the same type,
    with the same input, as replies 1-18.
+   **Outcome of 9:** the coordinators had no Agent tool (subagents cannot spawn subagents) and launched nothing (0 calls; they
+   read no prompt or reply). Dispatch continues directly from the run session, as for replies 1-18; prompt copies moved to a
+   shorter folder holding only byte copies of the prompts (`/home/claude/g1p`), replies to `/home/claude/g1r`.
