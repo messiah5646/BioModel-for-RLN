@@ -28,3 +28,8 @@ Descriptive/procedural only: forecasters, prompt text, trials, metrics and decis
 8. **Incremental commits.** Raw replies are copied unchanged into `raw/` and committed after each batch, so a further stall can
    resume without re-asking. A replicate already in `raw/` is never re-requested; a replicate is re-requested once only if its
    reply is missing or does not parse (PREREG s6 retry).
+9. **Dispatch via coordinators (from reply 19 on).** To keep the dispatching session from stalling again (each hand-back fills its
+   context), the remaining calls are launched by 6 coordinator subagents (general-purpose), each given a list of
+   (NCT, forecaster, replicate) slots and the verbatim BOOTSTRAP.txt. A coordinator only launches fresh general-purpose
+   forecasting subagents with that text and never reads prompts or replies itself. Forecasting subagents are the same type,
+   with the same input, as replies 1-18.
