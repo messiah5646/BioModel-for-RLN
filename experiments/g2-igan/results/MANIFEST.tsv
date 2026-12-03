@@ -1,0 +1,16 @@
+fetch_utc	url	outfile	bytes	md5	http_last_modified
+2026-12-03T14:24:25Z	https://clinicaltrials.gov/api/v2/studies/NCT00793585?format=json	NCT00793585.json	15971	a7a43f1deb2115473aefdde7411e00bc	NA
+2026-12-03T14:24:25Z	https://clinicaltrials.gov/api/v2/studies/NCT00318474?format=json	NCT00318474.json	18813	9787a6314f2e82ffab2a36269666840b	NA
+2026-12-03T14:24:26Z	https://clinicaltrials.gov/api/v2/studies/NCT00498368?format=json	NCT00498368.json	26081	60d746bc9a11c2b73139c01573281679	NA
+2026-12-03T14:24:26Z	https://clinicaltrials.gov/api/v2/studies/NCT02112838?format=json	NCT02112838.json	61056	0487e190e13c622cc5caf5109735b5a5	NA
+2026-12-03T14:24:26Z	https://clinicaltrials.gov/api/v2/studies/NCT03373461?format=json	NCT03373461.json	200797	b1a480a68cf0894d52297ef9bcf5f1be	NA
+2026-12-03T14:24:26Z	https://clinicaltrials.gov/api/v2/studies/NCT03841448?format=json	NCT03841448.json	92493	b986ba2adf336fec6093afe6abc83658	NA
+2026-12-03T14:24:26Z	https://clinicaltrials.gov/api/v2/studies/NCT03762850?format=json	NCT03762850.json	93312	8f6e7846c178eb97d6ec714137b779d4	NA
+2026-12-03T14:24:27Z	https://clinicaltrials.gov/api/v2/studies/NCT04287985?format=json	NCT04287985.json	164975	f85adf29f1d57b581fcbd25439e81f21	NA
+2026-12-03T14:24:27Z	https://clinicaltrials.gov/api/v2/studies/NCT03643965?format=json	NCT03643965.json	82309	906f45b60187f790386949941102b151	NA
+2026-12-03T14:24:27Z	https://clinicaltrials.gov/api/v2/studies/NCT05097989?format=json	NCT05097989.json	221062	ee259314503759123c3d13dad793c4e1	NA
+2026-12-03T14:24:27Z	https://clinicaltrials.gov/api/v2/studies/NCT03608033?format=json	NCT03608033.json	74305	2cae46f1bc8b0d765d292a18c0806a69	NA
+2026-12-03T14:24:28Z	https://clinicaltrials.gov/api/v2/studies/NCT04564339?format=json	NCT04564339.json	169401	54018bd0cd31155ef0bbd5fc7c284a47	NA
+2026-12-03T14:24:28Z	https://clinicaltrials.gov/api/v2/studies/NCT05065970?format=json	NCT05065970.json	140802	aaee3db519d3ae68ec6ada2bca4585b3	NA
+2026-12-03T14:24:28Z	https://clinicaltrials.gov/api/v2/studies/NCT04716231?format=json	NCT04716231.json	24961	ffdfabbfbe011a706fd2db205b85c4f7	NA
+2026-12-03T14:24:28Z	https://clinicaltrials.gov/api/v2/studies/NCT04578834?format=json	NCT04578834.json	207347	4a890c9a3b15915baf087371f87230cf	NA
