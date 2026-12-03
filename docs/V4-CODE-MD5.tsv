@@ -44,3 +44,4 @@ tests/test_reset_therapy.py	687ab5bfc83b8ad676891aa5ad14a92b
 tests/test_simulate.py	328c59e0b7e4a91e8a1d452abd428b01
 tests/test_status_map.py	8b2c741854ecab44987f1be55a24ab40
 # v4.1 (round 187, ecc35ad; recorded in audit 190): lumen/registry.py cell_state slot text gained the VC-T line (display text only; status failed unchanged)	new md5 321e124bd075b5717eae31bb2efcc4c0
+# v4.2 (round 194, G2): lumen/registry.py drug_effect slot text gained the IgAN-transfer scope line (display text only; status shipped unchanged)	new md5 357643abf7bfab65d7e69a459aa94f6d

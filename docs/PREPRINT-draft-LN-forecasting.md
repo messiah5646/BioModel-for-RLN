@@ -15,6 +15,7 @@
 *v0.2.1 (round 157, reviewer R-20261127-1): the inconclusive O3 result is no longer turned into a direction claim. Abstract (1), §3.1 and §4 now say "no evidence of phase-2 optimism (SLE n 40; LN uninformative)"; the 0.75 phase-3 coverage is marked "post hoc, arm-level, n 14 trials". Wording only; no verdict or label changes.*
 *v0.2.2 (round 168, reviewer R-20261128-1): §3.1 adds the CAL1 calibration rows (round 161). The printed P_benefit was over-confident; the historical base rate that replaced it is in-sample, and its time-forward analogue over-predicted by the same amount (+0.11, 0.80 vs 0.69, n 50 trials). LUMEN now labels it "calibration not shown". Display/wording only; no re-test (rule 8).*
 *v0.3.1 (audit round 180): wording only, no result changes. §3.7 CURE4 row: R2's frailty-robust designs at π 0.5 are n 100 × 15 y and n 200–400 × 10–15 y (n 50 × 15 y has false-positive 0.105; audit-175 addendum had not reached v0.3.0). Fig. 1 footnote: time-forward anchor vs pooled differ by 1–5% (LN 1.3% better, SLE 4.6% worse), not 3–5%.*
+*v0.3.2 (round 194, G2): §5 adds the scope line: transfer of the pooled prior to IgA nephropathy untested, too few open trials (Count: 6 scored < 8). No label change.*
 *v0.3.0 (round 179, F2): no new test. Abstract (1) gains the CAL1 sentence; abstract (6), §2.6 and §3.7 add the reset-therapy cure track (rounds 163, 173, 174, 175; simulation, Hypothetical); §2.7 and §3.8 add the trial simulator `lumen simulate` (round 178; arithmetic checked, assurance not validated); §3.3 brings the prospective record to 38 write-once frozen trials (rounds 166, 171) and the POW1 detectability limit (round 167); §3.5 fills the round-82 numbers; §4 adds the MBMA comparison (descriptive, post hoc); Figures 1 and 2 drawn by script from committed result files; audits 160–175 listed. No verdict or label changes.*
 
 ---
@@ -192,6 +193,7 @@ Interpretation: "drug-free remission" after reset therapy is real in the publish
 - The trial simulator inherits the pooled prior's spread and uses the empirical historical control rates; it has no covariates, no dose, no dropout and no multiplicity.
 - Literature-derived refractory cohorts are uncontrolled and publication-biased.
 - A GEO deposit used (GSE294789) has mislabelled pooled libraries; we verified identity with TCR clonotypes and report the affected samples.
+- Scope: the pooled prior is tested in lupus only. A pre-registered transfer test to IgA nephropathy (G2, round 194; proteinuria log ratio, time-forward) was UNDERPOWERED: transfer to IgAN untested, too few open trials (Count: 11 of 15 results-posted IgAN RCTs extractable, 6 scored after a 5-trial burn-in, minimum 8). Descriptive only: pooled-prior IV-MSE 0.050 vs null 0.139.
 - No clinician, trial statistician or pharmacometrician has yet reviewed these results.
 
 ## 6. Data and code availability
