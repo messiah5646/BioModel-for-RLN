@@ -1,0 +1,34 @@
+Trial: NCT05835310
+Brief title: An Efficacy and Safety Study of Intravenous Anifrolumab to Treat Systemic Lupus Erythematosus in Pediatric Participants
+Official title: A Phase III, Randomized, Double-blind, Parallel-group, Placebo-controlled Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Efficacy, and Safety of IV Anifrolumab in Pediatric Participants 5 to < 18 Years of Age With Moderate to Severe Active Systemic Lupus Erythematosus While on Background Standard of Care Therapy
+Sponsor: AstraZeneca
+Conditions: Systemic Lupus Erythematosus
+Phase: PHASE3
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2024-03-14
+Enrollment: 100 (ESTIMATED)
+Arms:
+  - Anifrolumab [EXPERIMENTAL]: Randomized participants will receive anifrolumab via intravenous (IV) infusion every 4 weeks
+    interventions: Biological: Anifrolumab
+  - Placebo [PLACEBO_COMPARATOR]: Randomized participants will receive matching placebo via IV infusion
+    interventions: Drug: Placebo
+Interventions:
+  - BIOLOGICAL: Anifrolumab: Participants will receive anifrolumab via IV infusion.
+  - DRUG: Placebo: Participants will receive matching placebo via IV infusion
+Primary outcomes:
+  - Part A- Anifrolumab serum concentration (time frame: Pre-dose Day 29)
+  - Part A - Maximum observed serum (peak) drug concentration (Cmax) (time frame: Up to Day 29)
+  - Part A - Area under the serum concentration curve (AUC) (time frame: Up to Day 29)
+  - Part A - Minimum observed serum concentration (Cmin) (time frame: Up to Day 29)
+  - Part B - Number of participants who are British Isles Lupus Assessment Group-based Composite Lupus Assessment (BICLA) responders (yes/no) (time frame: At Week 52)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+* Participant's parent/caregiver/legally authorized representative and participant (if required per local country regulation) capable of giving signed informed consent, which includes compliance with the requirements and restrictions listed in the ICF and in this protocol. Informed assent is to be provided by the participant per local country regulation.
+* Diagnosis of SLE according to the 2019 European League Against Rheumatism/American College of Rheumatology (EULAR/ACR) criteria for at least 3 months prior to signing the ICF.
+* At Screening, participant must have moderate to severe active SLE disease, as adjudicated by the Central Adjudication Committee, defined as:
+
+  (a) SLEDAI-2K activity of: (i) ≥ 6 points with at least 4 points (≥ 4 points) coming from the following clinical components ('Clinical' SLEDAI-2K score): arthritis, myositis, rash, alopecia, mucosal ulcers, pleurisy, pericarditis, or vasculitis and excluding points attributed to a fever, SLE headache, and organic brain syndrome (ii) Clinical SLEDAI score of ≥ 4 points verified at Day 1 (b) BILAG-2004 activity of: (i) ≥ 1 BILAG A score; or (ii) ≥ 2 BILAG B scores (c) PGA score ≥ 1.0 on a 0 to 3 VAS
+* Participant should meet all of following tuberculosis (TB) criteria:
+
+A. No signs or symptoms of active TB B. No medical history or past physical examinations suggestive of active TB C. No recent contact with a person with active TB or if there has been such contact, referral to a TB speciali

@@ -1,0 +1,47 @@
+Trial: NCT05201469
+Brief title: VIBRANT: VIB4920 for Active Lupus Nephritis
+Official title: A Phase 2a Randomized Placebo-Controlled Double-Blind Multicenter Trial of VIB4920 for Active Lupus Nephritis (ITN091AI)
+Sponsor: National Institute of Allergy and Infectious Diseases (NIAID)
+Conditions: Lupus Nephritis
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: DOUBLE
+Start date: 2022-12-15
+Enrollment: 74 (ESTIMATED)
+Arms:
+  - VIB4920 [EXPERIMENTAL]: Participants will receive VIB4920 1500 mg intravenously at Weeks 0, 2, 4, 8, 12, 16, 20, and 24.
+
+Participants who previously received 1000 mg of methylprednisolone IV within 42 days of Visit 0 will not receive additional methylprednisolone IV on Day 0. Participants who previously received less than 1000 mg of methylprednisolone IV within 42 days of Visit 0 will receive an additional dose of methylprednisolone IV at Day 0, according to the following formula, where X is the intravenous dose previously received and Y is the intravenous dose administered on Day 0: 1000 mg - X = Y. Participants will begin MMF 2-3 g per day and prednisone 25 mg per day, tapered to 5 mg per day by Week 8. The prednisone dose may be tapered more rapidly and to a dose lower than 5 mg/d, at the discretion of the site investigator. Prednisone of no more than 5 mg/d will be continued until Week 60.
+    interventions: Drug: VIB4920
+  - VIB4920 Placebo [PLACEBO_COMPARATOR]: Participants will receive VIB4920 placebo intravenously at Weeks 0, 2, 4, 8, 12, 16, 20, and 24.
+
+Participants who previously received 1000 mg of methylprednisolone IV within 42 days of Visit 0 will not receive additional methylprednisolone IV on Day 0. Participants who previously received less than 1000 mg of methylprednisolone IV within 42 days of Visit 0 will receive an additional dose of methylprednisolone IV at Day 0, according to the following formula, where X is the intravenous dose previously received and Y is the intravenous dose administered on Day 0: 1000 mg - X = Y. Participants will begin MMF 2-3 g per day and prednisone 25 mg per day, tapered to 5 mg per day by Week 8. The prednisone dose may be tapered more rapidly and to a dose lower than 5 mg/d, at the discretion of the site investigator. Prednisone of no more than 5 mg/d will be continued until Week 60.
+    interventions: Drug: Placebo for VIB4920
+Interventions:
+  - DRUG: VIB4920: Participants will receive 1500 mg of VIB4920 at Weeks 0, 2, 4, 8, 12, 16, 20, and 24 while continuing on MMF and prednisone
+  - DRUG: Placebo for VIB4920: Participants will receive placebo for VIB4920 at Weeks 0, 2, 4, 8, 12, 16, 20, and 24 while continuing on MMF and prednisone
+Primary outcomes:
+  - Proportion of participants achieving a complete renal response at week 36 (time frame: Week 36)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+Individuals who meet all of the following criteria are eligible for enrollment as study participants:
+
+1. Age 18 years or older.
+2. Classification of Systemic Lupus Erythematosus (SLE) by any of the following criteria: the 1997 update of the 1982 American College of Rheumatology (ACR) criteria, the 2012 Systemic Lupus International Collaborating Clinics (SLICC) criteria, or the 2019 European League Against Rheumatism (EULAR)/ACR criteria.
+3. UPCR ≥ 1.0 based on a 24-hour urine collection at Visit -1 or within 14 days prior to Visit -1.
+4. Renal biopsy within 24 weeks prior to Visit -1 of ISN/RPS LN with both of the following:
+
+   1. Class III, Class IV, or Class V in combination with Class III or IV, and
+   2. Modified NIH Activity Index ≥ 1.
+
+Exclusion Criteria:
+
+Individuals who meet any of these criteria are not eligible for enrollment as study participants:
+
+1. Inability or unwillingness to give written informed consent or comply with study protocol.
+2. Contraindication to treatment with MMF or mycophenolate sodium; or treatment with MMF or mycophenolate sodium is inappropriate in the opinion of the investigator.
+3. Treatment with a biologic agent, except belimumab, or investigational agent within 90 days or 5 half-lives prior to Visit 0, whichever is longer.
+4. Rituximab or other B cell depleting agent within 6 months prior to Visit 0.
+5. Prior treatment with VIB4920.
+6. Receipt of a live attenuated vaccine within 4 weeks prior to Visit 0.
+7. Comorbid

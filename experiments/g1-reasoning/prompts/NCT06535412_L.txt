@@ -1,0 +1,58 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT06535412
+Brief title: A Study of IMC-002 for the Treatment of Active Systemic Lupus Erythematosus
+Official title: A Multi-center, Randomized, Double-blind, Placebo Control Phase 1b/II Study to Evaluate the Safety and Efficacy of IMC-002 for the Treatment of Active Systemic Lupus Erythematosus
+Sponsor: ImmuneCare Biopharmaceuticals (Shanghai) Co., Ltd.
+Conditions: Systemic Lupus Erythematosus
+Phase: PHASE1, PHASE2
+Allocation: RANDOMIZED; masking: DOUBLE
+Start date: 2024-10-10
+Enrollment: 218 (ESTIMATED)
+Arms:
+  - IMC-002 + SOC [EXPERIMENTAL]: 
+    interventions: Drug: IMC-002 + SOC
+  - Placebo + SOC [PLACEBO_COMPARATOR]: 
+    interventions: Drug: Placebo + SOC
+  - IMM0306S + SOC [EXPERIMENTAL]: 
+    interventions: Drug: IMM0306S + SOC
+Interventions:
+  - DRUG: IMC-002 + SOC: intravenous injection of 0.8mg/kg、1.2mg/kg and1.6mg/kg
+  - DRUG: Placebo + SOC: intravenous or subcutaneous injection of Placebo
+  - DRUG: IMM0306S + SOC: subcutaneous injection of 2.0 mg/kg，4.0 mg/kg and 6.0mg/kg
+Primary outcomes:
+  - SLE Responder Index (SRI-4) (time frame: week 24)
+  - AEs and SAEs (time frame: week 52)
+  - Pharmacokinetics profiles (time frame: week 52)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+* Has had a diagnosis of SLE for at least 12 weeks prior to the screening Visit.
+* SLEDAI-2000 score ≥8. For screening eligibility only, headache and fever items shall be excluded from SLEDAI-2K scoring. Skin lesions shall meet morphological and distributive characteristics of active cutaneous lupus, with a total active Cutaneous Lupus Erythematosus Area and Severity Index (CLASI) score ≥2.
+* BILAG-2004 organ system scores of at least 1 A or 2 B at screening.
+* Currently receiving at least one of the SOC SLE medications: oral corticosteroid, antimalarial and/or immunosuppressive agent.
+* Other protocol defined inclusion criteria may apply.
+
+Exclusion Criteria:
+
+* Active or unstable neuropsychiatric SLE or lupus nephritis
+* Autoimmune or rheumatic disease other than SLE
+* Significant, uncontrolled medical conditions not related to SLE
+* Active and/or severe viral, bacterial or fungal infection
+* History of malignancy within 5 years
+* Other protocol defined exclusion criteria may apply.
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "IMC-002 + SOC" vs control arm "Placebo + SOC", endpoint SRI-4 at week 24
+[1] arm "IMM0306S + SOC" vs control arm "Placebo + SOC", endpoint SRI-4 at week 24
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

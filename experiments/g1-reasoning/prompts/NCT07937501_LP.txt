@@ -1,0 +1,54 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT07937501
+Brief title: A Study of IPG11406 Tablets in Participants With Lupus Nephritis
+Official title: A Phase IIb, Multicenter, Randomized, Double-Blind, Placebo-Controlled Clinical Trial To Evaluate The Safety, Efficacy, And Pharmacokinetics Of IPG11406 Tablets In Participants With Lupus Nephritis
+Sponsor: Nanjing Immunophage Biotech Co., Ltd
+Conditions: Lupus Nephritis
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2026-11-20
+Enrollment: 192 (ESTIMATED)
+Arms:
+  - 10mg IPG11406 tablet group [EXPERIMENTAL]: 
+    interventions: Drug: IPG11406 tablet; Drug: placebo
+  - 20mg IPG11406 tablet group [EXPERIMENTAL]: 
+    interventions: Drug: IPG11406 tablet; Drug: placebo
+  - 40mg IPG11406 tablet group [EXPERIMENTAL]: 
+    interventions: Drug: IPG11406 tablet
+  - the placebo group [PLACEBO_COMPARATOR]: 
+    interventions: Drug: placebo
+Interventions:
+  - DRUG: IPG11406 tablet: Twice daily, oral administration for 24 weeks.
+  - DRUG: placebo: Twice daily, oral administration for 24 weeks.
+Primary outcomes:
+  - The proportion of participants who achieved complete renal remission (Completerenalresponse, CRR) at the 24th week. (time frame: From enrollment to the end of treatment at 24 weeks)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+1. Age: 18 - 70 years old (inclusive of 18 and 70), gender not restricted.
+2. Participants must meet the SLICC (Systemic Lupus International Collaborating Clinics, SLICC) criteria and have been diagnosed with systemic lupus erythematosus before screening.
+3. The 24-hour urine total protein of the participants is ≥ 1g or the urine protein-to-creatinine ratio (UPCR) is ≥ 1g/g (based on the collected 24-hour urine sample).
+4. The estimated glomerular filtration rate (eGFR) calculated using the CKD-EPI formula is \> 45 ml/min/1.73 m\^2.
+5. According to the 2018 International Society of Nephrology/Renal Pathology Society (ISN/RPS) classification criteria, there is active, biopsy-proven type III or IV lupus nephritis (with or without type V); if there is no biopsy result from the 6 months before the screening visit, a biopsy must be conducted during the screening period to determine if the participant meets this inclusion criteria.
+6. According to the researcher's opinion, the participant has active lupus nephritis and requires induction therapy with high-dose glucocorticoids combined with mycophenolate mofetil.
+7. The participant is willing to take oral mycophenolate mofetil (MMF) during the study period. If the participant has previously taken MMF, they can continue with the previous MMF treatment. If the participant has not taken MMF before, it can be initiated based on the baseline.
+8. For participants who are taking drugs that may affect renal function (su
+
+LUMEN's pooled prior for this endpoint's table (ln): log OR mean 0.319, sd 0.307 (95% interval -0.28 to 0.92); share of past active arms with observed log OR > 0 in this table: 0.62; nominal control-arm rate p0 0.31; anticipated per-arm n 48.
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "10mg IPG11406 tablet group" vs control arm "the placebo group", endpoint CRR at week 24
+[1] arm "20mg IPG11406 tablet group" vs control arm "the placebo group", endpoint CRR at week 24
+[2] arm "40mg IPG11406 tablet group" vs control arm "the placebo group", endpoint CRR at week 24
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

@@ -1,0 +1,37 @@
+Trial: NCT07311200
+Brief title: A Study of D-2570 in Patients With Active Systemic Lupus Erythematosus (SLE)
+Official title: A Phase II, Multicenter, Randomized, Double-Blind, Placebo-Controlled Clinical Study to Evaluate the Efficacy and Safety of D-2570 in Patients With Active Systemic Lupus Erythematosus
+Sponsor: InventisBio Co., Ltd
+Conditions: Active Systemic Lupus Erythematosus
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2026-02-12
+Enrollment: 120 (ESTIMATED)
+Arms:
+  - Group A: D-2570 and placebo [EXPERIMENTAL]: 
+    interventions: Drug: D-2570; Drug: D-2570 Placebo
+  - Group B: D-2570 and placebo [EXPERIMENTAL]: 
+    interventions: Drug: D-2570; Drug: D-2570 Placebo
+  - Group C: D-2570 [EXPERIMENTAL]: 
+    interventions: Drug: D-2570
+  - Placebo Control Group [PLACEBO_COMPARATOR]: 
+    interventions: Drug: D-2570 Placebo
+Interventions:
+  - DRUG: D-2570: Participants will be assigned to one of the following groups: Group A, Group B, Group C, or the placebo control group.
+  - DRUG: D-2570 Placebo: D-2570 Placebo
+Primary outcomes:
+  - Proportion of subjects achieving the Systemic Lupus Erythematosus Responder Index-4 (SRI-4) at Week 32 (time frame: Week 32)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+* The patient voluntarily participates in this study after full informed consent.
+* The age is 18 years ≤ age ≤ 70 years, regardless of gender.
+* Diagnosed with Systemic Lupus Erythematosus (SLE) at least ≥ 24 weeks prior to screening.
+* SLEDAI-2K total score ≥ 8.
+* On stable treatment for systemic lupus erythematosus at least 4 weeks prior to randomization, and should remain at a stable dose throughout the trial period.
+
+Exclusion Criteria:
+
+* History of infection as defined in the protocol.
+* Any of the medical diseases or disorders listed in the protocol.
+* Significant, uncontrolled or unstable disease in any organ.

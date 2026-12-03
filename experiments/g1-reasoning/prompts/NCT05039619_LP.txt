@@ -1,0 +1,61 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT05039619
+Brief title: A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of Obinutuzumab in Adolescents With Active Class III or IV Lupus Nephritis and the Safety and PK of Obinutuzumab in Pediatric Participants
+Official title: A Phase II, Randomized, Double-Blind, Placebo-Controlled, Multicenter Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of Obinutuzumab in Adolescent Patients With Active Class III or IV Lupus Nephritis, Including an Evaluation of Open Label Safety and PK in a Cohort of Pediatric Patients (Aged 5 to < 12)
+Sponsor: Hoffmann-La Roche
+Conditions: Lupus Nephritis
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: DOUBLE
+Start date: 2022-05-12
+Enrollment: 40 (ESTIMATED)
+Arms:
+  - Blinded Obinutuzumab [EXPERIMENTAL]: Participants will receive obinutuzumab 1000 milligrams (mg) intravenous (IV) infusions on Day 1, Day 14, Week 24, Week 26 and Week 52. Participants with a body weight of 45 kg or more will receive the 1000 mg dose. Participants with a body weight below 45 kg will receive a weight adjusted dose of 20 mg/kilogram (kg).
+    interventions: Drug: Obinutuzumab; Drug: Mycophenolate Mofetil; Drug: Acetaminophen/paracetamol; Drug: Diphenhydramine hydrochloride (HCl); Drug: Methylprednisolone; Drug: Prednisone
+  - Placebo [PLACEBO_COMPARATOR]: Placebo participants will receive obinutuzumab matched placebo on Day 1, Day 14, Week 24, Week 26 and Week 52.
+    interventions: Drug: Placebo; Drug: Mycophenolate Mofetil; Drug: Acetaminophen/paracetamol; Drug: Diphenhydramine hydrochloride (HCl); Drug: Methylprednisolone; Drug: Prednisone
+  - Open-Label Obinutuzumab [EXPERIMENTAL]: Younger participants aged 5 to \<12 will receive obinutuzumab 1000 mg IV infusions on Days 1, 14, Week 24, Week 26 and Week 52.
+    interventions: Drug: Obinutuzumab; Drug: Mycophenolate Mofetil; Drug: Acetaminophen/paracetamol; Drug: Diphenhydramine hydrochloride (HCl); Drug: Methylprednisolone; Drug: Prednisone
+Interventions:
+  - DRUG: Obinutuzumab: Obinutuzumab will be administered by IV infusion at a dose of 1000 mg on Day 1, Day 14, Week 24, Week 26 and Week 52.
+  - DRUG: Placebo: Placebo matching obinutuzumab will be administered by IV on Day 1, Day 14, Week 24, Week 26 and Week 52.
+  - DRUG: Mycophenolate Mofetil: Mycophenolate Mofetil (MMF) will be taken by home administration orally at a target dose of 1200 mg/m\^2/day to a maximum of 2.5g/day from baseline (Day 1) onwards.
+  - DRUG: Acetaminophen/paracetamol: Acetaminophen 1000 mg will be administered as pre-medication prior to infusions.
+  - DRUG: Diphenhydramine hydrochloride (HCl): Diphenhydramine HCl 50 mg will be administered as pre-medication prior to infusions.
+  - DRUG: Methylprednisolone: Methylprednisolone 80 mg IV will be administered as pre-medication prior to infusions.
+  - DRUG: Prednisone: Oral prednisone or equivalent corticosteroid will be taken by home administration daily to a maximum dose of 60mg/day followed by a guided taper to 5mg/day or less by Week 24.
+Primary outcomes:
+  - Percentage of Participants who Achieve a Complete Renal Response (CRR) (AP) (time frame: Week 76)
+  - Percentage of Participants with Adverse Events (PP) (time frame: Baseline to Week 76)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+* Participants who are age 12 to \<18 years at the time of randomization
+* Participants who are age 5 to \<12 years (younger participant cohort) at the time of randomization once recruitment is open. (Investigators will be notified by the Sponsor when recruitment is open to this younger population)
+* International Society of Nephrology and the Renal Pathology Society (ISN/RPS) 2003 Class III or IV active LN demonstrated on renal biopsy performed in the 12 months prior to or during screening
+* Class V disease may be present in addition to Class III or IV LN, but participants with isolated Class V disease are not eligible
+* Diagnosis of SLE according to the Systemic Lupus International Collaborating Clinics (SLICC) 2012 criteria
+* Significant proteinuria defined by a UPCR above \> 0.5 based on a first-morning void (FMV) collection at screening
+* During the 12 months prior to or during screening, all participants must have received at least one dose of pulse-range IV methylprednisolone (typically 30 mg/kg, maximum of 1000 mg per dose) or equivalent for the treatment of the current episode of active LN.
+
+Exclusion Criteria:
+
+* Severe, active central nervous system (CNS) SLE, including retinitis, poorly controlled seizure disorder, acute confusional state, myelitis, stroke, cerebellar ataxia, or dementia
+* Sclerosis in \>50% of glomeruli on renal biopsy
+* Purely chronic Class III(c) or Class IV(c) disease on renal biopsy, defined as the absence of any active l
+
+LUMEN's pooled prior for this endpoint's table (ln): log OR mean 0.319, sd 0.307 (95% interval -0.28 to 0.92); share of past active arms with observed log OR > 0 in this table: 0.62; nominal control-arm rate p0 0.31; anticipated per-arm n 13.
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "Blinded Obinutuzumab" vs control arm "Placebo", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

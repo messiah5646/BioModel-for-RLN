@@ -1,0 +1,52 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT07363460
+Brief title: Study to Assess Efficacy and Safety of HSK39297 Tablets in Patients With LN
+Official title: A Randomized, Double-blind, Placebo-controlled Phase II Clinical Trial to Evaluate the Efficacy and Safety of HSK39297 Tablets in Patients With Lupus Nephritis
+Sponsor: Haisco Pharmaceutical Group Co., Ltd.
+Conditions: Lupus Nephritis (LN)
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: DOUBLE
+Start date: 2025-11-18
+Enrollment: 105 (ESTIMATED)
+Arms:
+  - 200mg QD [ACTIVE_COMPARATOR]: Patients take double-blind HSK39297 tablets 200mg for 52 weeks
+    interventions: Drug: HSK39297 200mgQD
+  - 300mg QD [ACTIVE_COMPARATOR]: Patients take double-blind HSK39297 tablets 300mg for 52 weeks
+    interventions: Drug: HSK39297 300mgQD
+  - Placebo [PLACEBO_COMPARATOR]: Patients take double-blind placebo for 52 weeks
+    interventions: Drug: Placebo
+Interventions:
+  - DRUG: HSK39297 200mgQD: once daily, oral administration of HSK39297 tablets 200mg from Day 1 to Week 52.
+  - DRUG: HSK39297 300mgQD: once daily, oral administration of HSK39297 tablets 300mg from Day 1 to Week 52.
+  - DRUG: Placebo: once daily, oral administration of placebo from Day 1 to Week 52.
+Primary outcomes:
+  - Ratio of 24h-UPCR compared to Baseline (time frame: 24 weeks)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+1. Understand and comply with the research requirements, voluntarily participate in the research and sign the informed consent form before starting the relevant procedures;
+2. Age ≥ 18 and \< 75 years old at screening, gender not limited;
+3. Positive anti-ANA antibody and/or anti-dsDNA antibody (research center);
+4. Pathological type of active III or IV lupus nephritis confirmed by renal biopsy within 12 months before screening, with or without type V (adopting the 2003 International Society of Nephrology/Renal Pathology Working Group's lupus nephritis pathological classification criteria, see Appendix 2; for recurrent subjects, the investigator assesses whether a repeat renal biopsy is necessary; renal biopsy is conducted after confirming that the subject meets all other inclusion criterias and does not meet the exclusion criterias);
+5. Evidence of active lupus nephritis exists, and the investigator assesses that it is necessary to receive glucocorticoid combined with MMF treatment. Active lupus nephritis must meet the following two criterias:
+
+   a) Proteinuria:
+
+   a) At screening: 24h-UPCR ≥ 1g/g or FMV-UPCR ≥ 1g/g or FMV-UACR ≥ 0.5g/g; b) Before randomization: 24h-UPCR ≥ 1g/g (central laboratory); b) At screening: SLEDAI-2000 ≥ 8;
+6. First onset or recurrence of lupus nephritis (for subjects who have received MMF treatment previously and have experienced recurrence, the investigator and the sponsor jointly assess the benefit based on the study's medi
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "200mg QD" vs control arm "Placebo", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint
+[1] arm "300mg QD" vs control arm "Placebo", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

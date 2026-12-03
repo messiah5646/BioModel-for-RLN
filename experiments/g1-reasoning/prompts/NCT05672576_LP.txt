@@ -1,0 +1,58 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT05672576
+Brief title: A Research Study to Evaluate the Efficacy and Safety of Cenerimod in Subjects Suffering From Systemic Lupus Erythematosus
+Official title: A Phase 3, Multicenter, Randomized, Double-blind, Placebo-controlled, Parallel-group Study to Evaluate the Efficacy, Safety, and Tolerability of Cenerimod in Adult Subjects With Moderate-to-severe Systemic Lupus Erythematosus (SLE) on Top of Background Therapy
+Sponsor: Viatris Innovation GmbH
+Conditions: Lupus Erythematosus, Systemic
+Phase: PHASE3
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2023-06-26
+Enrollment: 451 (ACTUAL)
+Arms:
+  - Cenerimod 4 mg [EXPERIMENTAL]: Participants will receive cenerimod once daily in addition to background SLE therapy.
+    interventions: Drug: Cenerimod
+  - Placebo [PLACEBO_COMPARATOR]: Participants will receive matching placebo once daily in addition to background SLE therapy.
+    interventions: Drug: Placebo
+Interventions:
+  - DRUG: Cenerimod: Cenerimod will be supplied as film-coated tablets at the dose of 4 mg.
+  - DRUG: Placebo: Matching placebo will be supplied as identical film-coated tablets formulated with the same excipients but without the active ingredient, cenerimod.
+Primary outcomes:
+  - Response on Systemic Lupus Erythematosus Responder Index 4 (SRI-4) at Month 12 compared to baseline (time frame: At Month 12 compared to Day 1 (pre-dose baseline))
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+Inclusion criteria at screening:
+
+* Signed Informed Consent Form (ICF) prior to any study-mandated procedure.
+* Diagnosis of Systemic Lupus Erythematosus (SLE) made at least 6 months prior to Screening, according to 2019 European League Against Rheumatism / American College of Rheumatology Criteria.
+* A modified Systemic Lupus Erythematosus Disease Activity Index-2000 (mSLEDAI-2K) score ≥ 6 and clinical mSLEDAI-2K score ≥ 4 with at least 2 points for musculoskeletal or mucocutaneous manifestations (i.e., myositis, arthritis, rash, alopecia, mucosal ulcers). The mSLEDAI-2K score does not include "leukopenia".
+* British Isles Lupus Assessment Group-2004 (BILAG) Grade B in ≥ 2 organ systems or a BILAG Grade A in ≥ 1 organ system.
+* Physician's Global Assessment (PGA) score ≥ 1.0 on a 0 to 3 visual analog scale.
+* Currently treated with one or more of the following SLE background medications:
+
+  * Anti-malarials (≤ 400 mg/day hydroxychloroquine, ≤ 500 mg/day chloroquine, ≤ 100 mg/day quinacrine).
+  * Mycophenolate mofetil (≤ 2 g/day) / mycophenolic acid (≤1.44 g/day).
+  * Azathioprine (≤ 2 mg/kg/day).
+  * Methotrexate (≤ 25 mg/week).
+  * Oral Corticosteroids (OCS):
+
+    * if OCS is the only SLE background medication: ≥ 7.5 mg/day and ≤ 30 mg/day prednisone or equivalent.
+    * if OCS is not the only SLE background medication: ≤ 30 mg/day prednisone or equivalent.
+  * Belimumab (≤10 mg/kg every 4 weeks intravenously \[i.v.\], or 200 mg/week subcutaneously \[s.
+
+LUMEN's pooled prior for this endpoint's table (sri4): log OR mean 0.313, sd 0.170 (95% interval -0.02 to 0.65); share of past active arms with observed log OR > 0 in this table: 0.74; nominal control-arm rate p0 0.42; anticipated per-arm n 226.
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "Cenerimod 4 mg" vs control arm "Placebo", endpoint SRI-4 at week 52
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

@@ -1,0 +1,37 @@
+Trial: NCT03673748
+Brief title: Treatment of Lupus Nephritis With Allogeneic Mesenchymal Stem Cells
+Official title: Phase II, Double-Blind, Placebo-Controlled Clinical Trial to Evaluate Safety and Efficacy of Mesenchymal Stem Cells (MSV-allo) in the Treatment of Lupus Nephritis
+Sponsor: Red de Terapia Celular
+Conditions: Lupus Nephritis; Lupus Erythematosus
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: TRIPLE
+Start date: 2022-12-27
+Enrollment: 20 (ESTIMATED)
+Arms:
+  - Mesenchymal stem cells (MSC) [EXPERIMENTAL]: Participants will receive a single Intravenous infusion of Mesenchymal Stem Cells (MSV) 2 million cells per kg wt suspended in 100 ml of physiological saline solution. All participants will receive the infusion at the Baseline (Day 0) visit. All participants will continue on their standard-of-care therapy during the trial. GMP-compliant MSV will be prepared by IBGM-University of Valladolid-Citospin.
+    interventions: Drug: Mesenchymal stem cells (MSC)
+  - Placebo [PLACEBO_COMPARATOR]: Participants will receive a placebo infusion (100 ml of physiological saline solution) that does not contain any mesenchymal stem cells.
+    interventions: Drug: Placebo
+Interventions:
+  - DRUG: Mesenchymal stem cells (MSC): Endovenous injection of MSV in saline solution
+  - DRUG: Placebo: Endovenous injection of saline solution without cells
+Primary outcomes:
+  - Proportion of patients who have achieved complete response (time frame: 0-24 weeks)
+  - Proportion of patients who have achieved partial response (time frame: 0-24 weeks)
+Eligibility (first 1500 characters):
+INCLUSION CRITERIA:
+
+1. Females or males ≥18 years old who provide written informed consent at the selection visit.
+2. Diagnosis of systemic lupus erythematosus (SLE) by meeting at least 4 of the 11 criteria included in the American College of Rheumatology (ACR) classification and/or the Systemic Lupus International Collaborating Clinics (SLICC) criteria, at the selection visit.
+3. Diagnosis of lupus nephritis (LN) using the 2003 classification of the International Society of Nephrology and the Society of Renal Pathology, by biopsy performed no more than 6 months before the selection visit if they enter from the induction period, and no more than one year if they enter with a moderate/severe recurrence.
+4. No response or partial response to standard treatment, or moderate/severe recurrence of lupus nephritis.
+5. SLEDAI-2K ≥ 10 during the selection period.
+6. Women of childbearing potential should use effective methods of contraception to prevent pregnancy.
+7. Have been vaccinated against pneumococcus and influenza at the time the vaccination campaign is carried out.
+
+EXCLUSION CRITERIA:
+
+A - Related to previous treatments:
+
+1. Use of corticosteroids or mycophenolate above the doses allowed for induction, according to the Consensus Document of the Systemic Autoimmune Diseases Group of the Spanish Society of Internal Medicine and the Spanish Society of Nephrology.
+2. Use of rituximab, belimumab, ocrelizumab or other biologic therapies against B cells in the 6 months prior to se

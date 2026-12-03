@@ -1,0 +1,34 @@
+Trial: NCT07438496
+Brief title: A Study of Nipocalimab in Adults With Moderate to Severe Systemic Lupus Erythematosus
+Official title: A Phase 3, Randomized, Double-blind, Placebo-controlled, Multicenter Study of Nipocalimab in Adults With Moderate to Severe Systemic Lupus Erythematosus
+Sponsor: Janssen Research & Development, LLC
+Conditions: Lupus Erythematosus, Systemic
+Phase: PHASE3
+Allocation: RANDOMIZED; masking: DOUBLE
+Start date: 2026-03-05
+Enrollment: 600 (ESTIMATED)
+Arms:
+  - Nipocalimab [EXPERIMENTAL]: Participants will receive nipocalimab up to Week 52 in the double blind treatment period along with standard of care treatments. At Week 52, eligible participants from both studies will have the option to enter an open-label long-term extension (OLE) period, where they will continue to receive nipocalimab until Week 156 or until the study intervention is discontinued.
+    interventions: Drug: Nipocalimab; Drug: Standard of care treatment
+  - Placebo [PLACEBO_COMPARATOR]: Participants will receive placebo up to Week 52 in the double blind treatment period along with standard of care treatment. At Week 52, eligible participants from both studies will have the option to enter an OLE period, where they will continue to receive nipocalimab until Week 156 or until the study intervention is discontinued.
+    interventions: Drug: Nipocalimab; Drug: Placebo; Drug: Standard of care treatment
+Interventions:
+  - DRUG: Nipocalimab: Nipocalimab will be administered.
+  - DRUG: Placebo: Placebo will be administered.
+  - DRUG: Standard of care treatment: Protocol-defined topical and systemic standard of care background treatments.
+Primary outcomes:
+  - Percentage of Participants Achieving Systemic Lupus Erythematosus (SLE) Responder Index (SRI)-4 Composite Response at Week 52 (time frame: Week 52)
+Eligibility (first 1500 characters):
+Inclusion Criteria:-
+
+* Medically stable on the basis of physical examination, medical history, vital signs and 12-lead electrocardiogram (ECG) performed at screening
+* Clinical diagnosis of systemic lupus erythematosus (SLE) for more than or equal to (\>=) 24 weeks prior to screening and meeting european league against rheumatism/american college of rheumatology (EULAR/ACR) classification criteria
+* Must have a systemic lupus erythematosus disease activity index 2000 (SLEDAI-2K) score \>= 6 and a clinical SLEDAI-2K \>= 4 at screening, AND a clinical SLEDAI-2K score \>= 4 points at Week 0. For eligibility, points attributed to "lupus headache," "alopecia," and "organic brain syndrome" are excluded
+* Participants of childbearing potential must have a negative serum beta human chorionic gonadotropin (β-hCG) test at screening and a negative urine (β- hCG) test at Week 0 prior to randomization
+* Has at least 1 BILAG-2004 A score or 2 BILAG-2004 B scores observed at screening
+
+Exclusion Criteria:
+
+* History of severe, progressive and/or uncontrolled hepatic, gastrointestinal, renal, pulmonary, cardiovascular, psychiatric, neurological or musculoskeletal disorder, hypertension, and/or any other medical or uncontrolled autoimmune disorder (s) or clinically significant abnormalities in screening laboratory
+* Any unstable or progressive manifestation of SLE that is likely to warrant escalation in therapy beyond permitted background medications
+* Confirmed or suspected clinical immunod

@@ -1,0 +1,54 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT05810948
+Brief title: A Study to Assess Effectiveness and Safety of Efgartigimod in Chinese Patients With Lupus Nephritis (ZL-1103-013)
+Official title: A Multicenter, Randomized, Double-Blinded, Placebo-Controlled, Proof-of-Concept Study to Evaluate the Efficacy and Safety of Efgartigimod in Chinese Patients With Lupus Nephritis
+Sponsor: argenx
+Conditions: Lupus Nephritis
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2023-02-21
+Enrollment: 73 (ACTUAL)
+Arms:
+  - efgartigimod IV [EXPERIMENTAL]: Patients receiving intravenous (IV) infusions of efgartigimod
+    interventions: Biological: efgartigimod IV
+  - Placebo [PLACEBO_COMPARATOR]: Patients receiving intravenous (IV) infusions of placebo
+    interventions: Other: Placebo
+Interventions:
+  - BIOLOGICAL: efgartigimod IV: Intravenous (IV) infusion of efgartigimod
+  - OTHER: Placebo: Intravenous (IV) infusion of placebo
+Primary outcomes:
+  - Change from baseline to week 24 in urine protein creatinine ratio (UPCR) (time frame: up to 24 weeks)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+* Aged ≥18 years when signing the informed consent form (ICF)
+* Capable of providing signed informed consent, and complying with protocol requirements
+* Diagnosis of SLE according to the Systemic Lupus Erythematosus International Collaborating Clinic (SLICC) 2012 classification criteria
+* Active, proliferative LN Class III or IV \[excluding Class III (C), IV-S (C), and IV-G (C)\], either with or without the presence of Class V using the 2003 International Society of Nephrology (ISN)/Renal Pathology Society (RPS) criteria, proven by kidney biopsy within 6 months before randomization and confirmed by the central biopsy reading group
+* Require LN induction therapy (glucocorticoids and MMF/MPA) based on investigator's clinical judgment. Induction therapy may begin before screening but should be initiated within 60 days before randomization
+* Agree to use contraceptives consistent with local regulations. Full inclusion criteria can be found in the protocol
+
+Exclusion Criteria:
+
+* Active or chronic infection requiring treatment
+* Any evidence of central nervous system lupus (including but not limited to seizures, psychosis, organic brain syndrome, cerebrovascular accident, cerebritis, or CNS vasculitis)
+* Currently on renal dialysis or expected to require dialysis during study period
+* Previous kidney transplantation or planned transplantation during study period
+* History of malignancy unless deemed cured by adequate treatment with no evidence of recurrence fo
+
+LUMEN's pooled prior for this endpoint's table (ln): log OR mean 0.319, sd 0.307 (95% interval -0.28 to 0.92); share of past active arms with observed log OR > 0 in this table: 0.62; nominal control-arm rate p0 0.31; anticipated per-arm n 36.
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "efgartigimod IV" vs control arm "Placebo", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

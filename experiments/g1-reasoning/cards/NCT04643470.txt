@@ -1,0 +1,41 @@
+Trial: NCT04643470
+Brief title: Zanubrutinib in Participants With Active Proliferative Lupus Nephritis
+Official title: A Phase 2, Multicenter, Randomized, Double Blind, Placebo Controlled Study to Evaluate the Safety and Efficacy of Zanubrutinib in Patients With Active Proliferative Lupus Nephritis
+Sponsor: BeiGene
+Conditions: Lupus Nephritis
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: DOUBLE
+Start date: 2020-12-22
+Enrollment: 177 (ACTUAL)
+Arms:
+  - Zanubrutinib Low Dose [EXPERIMENTAL]: Participants will receive zanubrutinib 40 mg twice daily (BID) for 72 weeks
+    interventions: Drug: Zanubrutinib
+  - Zanubrutinib High Dose [EXPERIMENTAL]: Participants will receive zanubrutinib 160 mg twice daily (BID) for 72 weeks
+    interventions: Drug: Zanubrutinib
+  - Zanubrutinib Medium Dose [EXPERIMENTAL]: Participants will receive zanubrutinib 160 mg once daily (QD) for 72 weeks
+    interventions: Drug: Zanubrutinib
+  - Placebo [EXPERIMENTAL]: Participants will receive placebo to match zanubrutinib for 72 weeks
+    interventions: Drug: Placebo
+Interventions:
+  - DRUG: Zanubrutinib: Administered as specified in the treatment arm
+  - DRUG: Placebo: Placebo to match zanubrutinib
+Primary outcomes:
+  - Proportion of participants with complete renal response (time frame: Week 49 Day 1)
+Eligibility (first 1500 characters):
+Key Inclusion Criteria:
+
+1. Clinical diagnosis of SLE according to the Systemic Lupus International Collaborating Clinics 2012 criteria.
+2. ISN/RPS 2003 Class III/IV lupus nephritis \[Type III(A), III (A+C), IV (A), and IV (A+C)\], with or without Class V, as confirmed by a renal biopsy.
+3. Positive antinuclear antibodies, positive anti-dsDNA autoantibody, and/or positive anti Smith autoantibody at screening
+4. Has 24-hour urine protein excretion \> 1.0 g at screening.
+
+Key Exclusion Criteria:
+
+Exclusion criteria related to systemic lupus erythematous and other diseases:
+
+1. Glomerulonephritis caused by reasons other than systemic lupus erythematous.
+2. Sclerosis in \>50% of glomeruli on renal biopsy.
+3. Any other inflammatory diseases that might confound the assessments of efficacy, including but not limited to rheumatoid arthritis, myositis, vasculitis, or overlapping syndrome.
+4. Severe extrarenal SLE, including but not limited to severe pulmonary arterial hypertension, severe myocarditis, severe central nervous system lupus (such as neuropsychiatric SLE, seizures, psychosis, transverse myelitis, central nervous system vasculitis and optic neuritis), etc.
+
+NOTE: Other protocol defined Inclusion/Exclusion criteria may apply.

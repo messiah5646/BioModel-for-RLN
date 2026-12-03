@@ -1,0 +1,58 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT07405970
+Brief title: A Phase 3 Clinical Study of MIL62 in Systemic Lupus Erythematosus
+Official title: A Phase 3 Clinical Study to Evaluate the Safety and Efficacy of Recombinant Humanized Monoclonal Antibody MIL62 Injection in the Treatment of Systemic Lupus Erythematosus.
+Sponsor: Beijing Mabworks Biotech Co., Ltd.
+Conditions: Systemic Lupus Erythematosus
+Phase: PHASE3
+Allocation: RANDOMIZED; masking: DOUBLE
+Start date: 2026-04-10
+Enrollment: 316 (ESTIMATED)
+Arms:
+  - MIL62 [EXPERIMENTAL]: 
+    interventions: Drug: MIL62
+  - Placebo [PLACEBO_COMPARATOR]: 
+    interventions: Drug: Placebo
+Interventions:
+  - DRUG: MIL62: MIL62 will be administered by intravenous (IV) infusion at a dose of 1000 mg on Week (W) 1 Day (D) 1, W3D1, W25D1, W27D1.
+  - DRUG: Placebo: Placebo will be administered by intravenous (IV) infusion at a dose of 1000 mg on W1D1, W3D1, W25D1, W27D1.
+Primary outcomes:
+  - Percentage of participants achieving SRI-4 at Week 52 (time frame: at Week 52)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+1. Age 18-80 ;
+2. Diagnosis of systemic lupus erythematosus according to European League Against Rheumatism/American College of Rheumatology (EULAR/ACR) SLE classification criteria ;
+3. Positive antinuclear antibodies (ANA) ≥ 1:80 at screening or positive anti- dsDNA ;
+4. High disease activity at screening ,SLEDAI-2000 score ≥8 (excluding alopecia score);
+5. On a stable dose of one or more standard treatments for SLE prior to the first administration；
+6. Able and willing to provide written informed consent and to comply with the study protocol.
+
+Exclusion Criteria:
+
+1. Unsufficient organ function;
+2. Received rituximab or any B-cell depleting drug within 9 months prior to the first dose;
+3. Subjects with CD4+ T lymphocyte count \< 200 cells/μL;
+4. Received cyclophosphamide within 8 weeks prior to the first dose; received calcineurin inhibitors (cyclosporine, tacrolimus, etc., except for topical use) or plasma exchange therapy within 4 weeks prior to the first dose;
+5. Received a B-cell stimulating factor inhibitor such as Belimumab, and Telitacicept within 8 weeks prior to the first administration;
+6. TNF inhibitor, interleukin monoclonal antibody, JAK inhibitor, BTK inhibitor, TYK2 inhibitor, or thalidomide within 4 weeks prior to the first administration;
+7. Received live or attenuated vaccination within 28 days prior to the first administration;
+8. Participated in other clinical trials within 28 days prior to the first administration;
+9. Concomitant wi
+
+LUMEN's pooled prior for this endpoint's table (sri4): log OR mean 0.313, sd 0.170 (95% interval -0.02 to 0.65); share of past active arms with observed log OR > 0 in this table: 0.74; nominal control-arm rate p0 0.42; anticipated per-arm n 158.
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "MIL62" vs control arm "Placebo", endpoint SRI-4 at week 52
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

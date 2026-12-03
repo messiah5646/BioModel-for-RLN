@@ -1,0 +1,55 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT07509892
+Brief title: A Clinical Trial on the Efficacy and Safety of TQH3906 in the Treatment of Systemic Lupus Erythematosus
+Official title: A Randomized, Double-blind, Placebo-controlled, Multi-center Phase II Clinical Trial Evaluating the Efficacy and Safety of TQH3906 in the Treatment of Systemic Lupus Erythematosus
+Sponsor: Chia Tai Tianqing Pharmaceutical Group Co., Ltd.
+Conditions: Systemic Lupus Erythematosus
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2026-06-22
+Enrollment: 198 (ESTIMATED)
+Arms:
+  - 16 mg TQH3906 capsule [EXPERIMENTAL]: 16 mg TQH3906 capsule, oral administration, once daily, for a duration of 48 weeks.
+    interventions: Drug: TQH3906 capsule
+  - 24 mg TQH3906 capsules [EXPERIMENTAL]: 24 mg TQH3906 capsule, oral administration, once daily, for a duration of 48 weeks.
+    interventions: Drug: TQH3906 capsule
+  - TQH3906 placebo [PLACEBO_COMPARATOR]: Placebo, oral administration, once daily, for a duration of 48 weeks.
+    interventions: Drug: TQH3906 placebo
+Interventions:
+  - DRUG: TQH3906 capsule: The TQH3906 capsule is a Tyrosine Kinase 2 (TYK2) inhibitor.
+  - DRUG: TQH3906 placebo: Placebo without drug.
+Primary outcomes:
+  - The percentage of participants who achieved Systemic Lupus Erythematosus Responder Index 4 (SRI-4) (time frame: Baseline to week 32.)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+* Sign a written informed consent form, which must meet the following requirements:
+
+  * Willingness to participate in the study and ability to sign an informed consent form.
+  * Willingness and ability to complete all research-related procedures and site visits.
+* Characteristics of participants in the Systemic Lupus Erythematosus (SLE) trial:
+
+  * Screen for patients with a confirmed diagnosis of SLE dating back to at least 24 weeks prior to the visit.
+  * Diagnosed with systemic lupus erythematosus according to the 2019 classification criteria of the European League Against Rheumatism (EULAR) and the American College of Rheumatology (ACR).
+  * Meet one of the following criteria: elevated levels of antinuclear antibodies (ANA) ≥ 1:80, positive results for anti-double-stranded DNA (anti-dsDNA) (positive results include indeterminate results), or positive results for anti-Smith (anti-Sm) antibodies.
+  * Systemic Lupus Erythematosus Disease Activity Index 2000 (SLEDAI-2k) score ≥ 8 and clinical SLEDAI-2K score ≥ 4, with involvement of joints and/or skin vasculitis and/or rash manifestations (Note: Clinical SLEDAI-2K manifestations do not include complement deficiency and positivity for anti-ds-DNA antibodies).
+* Age between 18 and 75 years old (based on the date of signing the informed consent form).
+* Medications for SLE treatment:
+
+  * Prior to the screening visit, there must be a period of background therapy of at least 12 weeks. The therapy must have b
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "16 mg TQH3906 capsule" vs control arm "TQH3906 placebo", endpoint SRI-4 at week 32
+[1] arm "24 mg TQH3906 capsules" vs control arm "TQH3906 placebo", endpoint SRI-4 at week 32
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.
