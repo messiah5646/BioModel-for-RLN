@@ -1,0 +1,24 @@
+nct,molecule,arm,date,method,lor,se,note
+NCT00793585,allopurinol,,2011-07-01,drop,,,"end-of-treatment UPCR level per arm (no change, no baseline in record): not in (a)-(d)"
+NCT00318474,mycophenolate,,2014-10-01,drop,,,"UPCR level after 6 months per arm (no change, no baseline in record): not in (a)-(d)"
+NCT00498368,rituximab,,2016-11-18,drop,,,counts of >50% reduction only: no continuous effect
+NCT02112838,fostamatinib,,2019-06-27,drop,,,mean change mg/g with SE but no baseline proteinuria in record: (d) not computable
+NCT03373461,iptacopan,10mg,2022-10-07,a (80),-0.01005,0.05884,"ratio to placebo, 80% CI, MCP-Mod"
+NCT03373461,iptacopan,50mg,2022-10-07,a (80),-0.06188,0.09919,"ratio to placebo, 80% CI, MCP-Mod"
+NCT03373461,iptacopan,100mg,2022-10-07,a (80),-0.13926,0.11224,"ratio to placebo, 80% CI, MCP-Mod"
+NCT03373461,iptacopan,200mg,2022-10-07,a (80),-0.26136,0.12958,"ratio to placebo, 80% CI, MCP-Mod"
+NCT03841448,cemdisiran,600mg,2023-12-08,a (90),-0.46788,0.28724,"placebo-adjusted GM % change, 90% CI"
+NCT03762850,sparsentan,sparsentan,2024-07-03,a (95),-0.52763,0.07711,"GM ratio vs irbesartan, 95% CI"
+NCT04287985,sibeprenlimab,2mg/kg,2024-11-21,b (SE),-0.42,0.28284,"LS mean change in ln uPCR month 12, SE per arm"
+NCT04287985,sibeprenlimab,4mg/kg,2024-11-21,b (SE),-0.67,0.22361,"LS mean change in ln uPCR month 12, SE per arm"
+NCT04287985,sibeprenlimab,8mg/kg,2024-11-21,b (SE),-0.75,0.28284,"LS mean change in ln uPCR month 12, SE per arm"
+NCT03643965,budesonide-TRF,16mg,2024-12-03,a (96),-0.31471,0.08922,"ratio of geometric LS means, 96% CI, 9 months"
+NCT05097989,vemircopan,120mg,2025-10-15,b (95),-0.23803,0.22838,IgAN cohort; 180 mg vs placebo analysis 90% CI (a); 120 mg per-arm 95% CI (b)
+NCT05097989,vemircopan,180mg,2025-10-15,a (90),-0.1948,0.16711,IgAN cohort; 180 mg vs placebo analysis 90% CI (a); 120 mg per-arm 95% CI (b)
+NCT03608033,narsoplimab,narsoplimab,2025-12-09,b (SE),-0.05801,0.0956,"LS mean % change of log-transformed UPE, SE on log scale, week 36"
+NCT04564339,ravulizumab,ravulizumab,2026-01-22,a (90),-0.3581,0.12876,"IgAN cohort; percentage difference 90% CI, week 26"
+NCT05065970,felzartamab,M1,2026-04-28,a (95),0.10436,0.25772,"GM LS mean ratio, 95% CI, month 9"
+NCT05065970,felzartamab,M2,2026-04-28,a (95),-0.08338,0.27227,"GM LS mean ratio, 95% CI, month 9"
+NCT05065970,felzartamab,M3,2026-04-28,a (95),-0.19845,0.25854,"GM LS mean ratio, 95% CI, month 9"
+NCT04716231,atacicept,150mg,2026-10-01,b (95),-0.54362,0.10188,"per-arm GM % change 95% CI, week 36"
+NCT04578834,iptacopan,200mg,2026-11-04,a (95),-0.48289,0.09297,"GM ratio, 95% CI, 9-month interim (primary)"
