@@ -1,0 +1,2 @@
+fetch_utc	url	outfile	bytes	md5	http_last_modified
+2026-12-04T07:26:04Z	https://clinicaltrials.gov/api/v2/studies?query.cond=diabetic+kidney+disease+OR+diabetic+nephropathy&filter.advanced=AREA%5BDesignAllocation%5DRANDOMIZED+AND+AREA%5BStudyType%5DINTERVENTIONAL&fields=protocolSection.identificationModule%2CprotocolSection.statusModule%2CprotocolSection.designModule%2CprotocolSection.armsInterventionsModule%2CprotocolSection.outcomesModule.primaryOutcomes%2ChasResults&pageSize=1000&format=json&countTotal=true	DKD_p1.json	1482595	a3cdbdca2aa2c8d61f47c11de051bcd2	NA
