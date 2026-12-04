@@ -39,7 +39,7 @@ non-drug (exercise NCT01036490, diet, education, transport); non-DKD population 
 | 21 | 2024-07-10 | NCT04170543 | MEDI3506 (+dapagliflozin) | 609 |  |
 | 22 | 2024-07-23 | NCT04750577 | BI 685509 (avenciguat) | 243 |  |
 | 23 | 2024-08-29 | NCT05182840 | BI 690517 (vicadrostat) +/- empagliflozin | 714 | treatment-period arms vs their own placebo |
-| 24 | 2024-09-04 | NCT04736628 | avenciguat | 261 | same molecule as NCT04750577 (C0 exists) |
+| 24 | 2024-09-04 | NCT04736628 | avenciguat | 261 | same molecule as NCT04750577 (C0 exists). ERRATUM round 198: record excludes diabetic kidney disease (non-diabetic CKD); kept in the primary as pre-registered, removed in sensitivity D1-S (DEVIATIONS-G4.md) |
 | 25 | 2024-11-19 | NCT04595370 | AZD9977 + dapagliflozin | 153 | manual add: dapagliflozin-only arm = background control |
 | 26 | 2025-01-17 | NCT04515849 | cotadutide | 248 | semaglutide active arm not used |
 | 27 | 2025-02-28 | NCT02010242 | setanaxib (GKT137831) | 136 |  |

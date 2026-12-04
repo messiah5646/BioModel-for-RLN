@@ -99,7 +99,8 @@ SLOTS = [
          "Supported, n 50 trials time-forward (LN 15, SLE 35): pooled prior beats null (round 127); no refinement beats it "
          "(O1/O2/O3, n 50 trials each, rounds 151-154); no early rule validated (RT-1 Emerging, n 7 trials); printed "
          "probability not calibrated (CAL1 Supported, n 50 trials); transfer to IgAN untested: too few open trials "
-         "(Count: 11 of 15 results-posted IgAN RCTs extractable, 6 scored after burn-in < 8; G2 round 194)",
+         "(Count: 11 of 15 results-posted IgAN RCTs extractable, 6 scored after burn-in < 8; G2 round 194); transfer to "
+         "DKD not shown (INCONCLUSIVE, n 14 trials: IV-MSE 0.53x null, bootstrap CI vs strongest baseline includes 0; G4 round 198)",
          ("drug_effect.pooled_prior", "drug_effect.anchor_molecule_target", "drug_effect.early_update"),
          "pooled-prior log OR with 95% interval (no --early); with --early: NONE",
          "W1 prospective scoring (>= 5 scored frozen trials; gross errors only, POW1); O1/O3 via W3 at n >= 50"),
