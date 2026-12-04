@@ -111,3 +111,31 @@ def test_spec_covers_offline_decision_results():
         assert "urlopen" not in src and "requests." not in src, e["id"]   # offline only
     must = {"rt1", "rt2", "cal1", "o1", "o2", "o3", "pow1", "g2", "g3_power", "g4", "g1_power"}
     assert must <= set(ids)
+
+
+def test_float_noise_is_reported_not_failed(tmp_path):
+    """Added in round 202 after the first live run (rt2 differed only in the 16th-17th digit, max rel 6.5e-16,
+    from a newer numpy/BLAS): last-digit float noise (rel <= 1e-9) is OK_FLOAT; a real change is still DIFF.
+    Committed before the tolerance code."""
+    r = tmp_path / "f"; r.mkdir(); _git(r, "init", "-q")
+    _git(r, "config", "user.email", "t@t"); _git(r, "config", "user.name", "t")
+    (r / "o.json").write_text(json.dumps({"x": 0.20976031838290138, "s": "a"}))
+    (r / "p.csv").write_text("id,v\nA,1.7504180213797298\n")
+    (r / "noise.py").write_text("import json; json.dump({'x': 0.20976031838290135, 's': 'a'}, open('o.json','w'))\n"
+                                "open('p.csv','w').write('id,v\\nA,1.7504180213797302\\n')\n")
+    (r / "real.py").write_text("import json; json.dump({'x': 0.2097604, 's': 'a'}, open('o.json','w'))\n")
+    (r / "csvreal.py").write_text("open('p.csv','w').write('id,v\\nA,1.75042\\n')\n")
+    _git(r, "add", "-A"); _git(r, "commit", "-qm", "f")
+    spec = [_entry("noise.py", "o.json"), _entry("real.py", "o.json"), _entry("csvreal.py", "o.json")]
+    rep = repro.report(spec, repo=r, ref="HEAD")
+    st = {e["id"]: e["status"] for e in rep["entries"]}
+    assert st == {"noise.py": "OK_FLOAT", "real.py": "DIFF", "csvreal.py": "TRACKED_MODIFIED"}
+    noise = rep["entries"][0]
+    assert noise["float_noise"] == ["o.json", "p.csv"] and noise["max_rel_diff"] < 1e-9
+    assert rep["n_ok"] == 1
+
+
+def test_numeric_compare():
+    assert repro.numeric_close("a,1.0000000000000002,b", "a,1.0,b")
+    assert not repro.numeric_close("a,1.0,b", "a,1.001,b")
+    assert not repro.numeric_close("a,1.0,b", "a,1.0,c")
