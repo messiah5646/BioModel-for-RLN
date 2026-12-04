@@ -9,6 +9,9 @@ P = provenance.BENCH / "prospective"
 def test_every_freeze_listed_and_unchanged():
     want = provenance.frozen_md5_table()
     found = {str(p.relative_to(provenance.REPO)) for p in P.rglob("*frozen*.json")}
+    # freezes kept beside their experiment (G1, round 193; audit r195): experiments/**/frozen_*.json
+    found |= {str(p.relative_to(provenance.REPO)) for p in (provenance.REPO / "experiments").rglob("frozen_*.json")
+              if ".reruns" not in p.parts}
     assert found == set(want), f"unlisted or missing freezes: {found ^ set(want)} (append new ones to FROZEN-MD5.tsv)"
     for rel, h in want.items():
         assert provenance.md5(provenance.REPO / rel) == h, rel
