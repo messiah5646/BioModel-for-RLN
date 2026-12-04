@@ -9,10 +9,11 @@ every load-bearing file in `docs/V4-CODE-MD5.tsv` (45 files). Evidence labels fo
 
 LUMEN is a **gated trial forecaster for lupus nephritis and SLE**. It has eight L3 slots. **One ships**: the
 drug-effect pooled prior, which gives a relative effect (log odds ratio) with a 95% interval for a planned trial
-(Supported, n 50 trials time-forward). **Three are gated** and print only labelled, non-headline output: the trial
-simulator (`lumen simulate`), the reset-therapy design check (`lumen reset-check`) and the patient IFN set point.
-**Four failed** their held-out tests and print nothing: control rates, a learned cell state (the JEPA / virtual-cell
-slot), flare, and the mechanistic core as a predictor. Each slot names the one result that would re-open it. The
+(Supported, n 50 trials time-forward). **Two are gated** and print only labelled, non-headline output: the trial
+simulator (`lumen simulate`) and the reset-therapy design check (`lumen reset-check`). **Five failed** their held-out
+tests or a power pre-check and print nothing: control rates, a learned cell state (the JEPA / virtual-cell slot), flare,
+the mechanistic core as a predictor, and (since round 196, G3) the patient IFN set point, which has no open data to
+give it a consumer. Each slot names the one result that would re-open it. The
 system's main value is that it says plainly what open lupus data can and cannot forecast, and keeps a write-once
 prospective record (38 unreported trials) that will score it out of time.
 
