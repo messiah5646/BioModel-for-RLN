@@ -54,3 +54,6 @@ experiments/kidney-compartments/data/
 
 # write-once re-run scratch (round 158)
 .reruns/
+# Generated-item (G-series) inputs/extractions are load-bearing: strata_g3.csv and extraction_g4.csv were
+# git-ignored and lost from the commits that named them (audit round 200). Keep them tracked.
+!experiments/g[0-9]*/*.csv

@@ -42,11 +42,11 @@ C1-C18 of v3 stand. New in v4:
 ## 2. Layers
 
 ```
-  L5  PROSPECTIVE RECORD   8 write-once freezes (r90, W1 LN x13, W1-SLE x8 + O1/O2/O3, REC1 x21, W3 batch 1 x17)
+  L5  PROSPECTIVE RECORD   9 write-once freezes (r90, W1 LN x13, W1-SLE x8 + O1/O2/O3, REC1 x21, W3 batch 1 x17, G1 x36 reasoning-model, r193)
        ^
   L4  REGISTRY + SLOT MAP  modules (status, label + n) grouped into 8 L3 slots; final_form_ok(); only 'shipped' headlines
        ^
-  L3  SLOTS                drug_effect SHIPPED | simulate, reset_therapy, patient_state GATED |
+  L3  SLOTS                drug_effect SHIPPED | simulate, reset_therapy GATED |
        ^                   control_rate, cell_state, flare, mechanistic FAILED
   L2  BASELINES + GATE     M0 null, M1 pooled, C0 carry-forward; IV-MSE, log score, coverage; rule-2b verdict
        ^
@@ -63,7 +63,7 @@ C1-C18 of v3 stand. New in v4:
 | L3 | `lumen/layers/drug_effect.py` (wraps `experiments/lumen-bench/lumen_forecast.py`, md5 2c11b9a5), `lumen/layers/simulate.py`, `lumen/layers/reset_therapy.py` (reads `experiments/cure/cure4_result.json`); unshipped candidates `lumen/candidates.py` |
 | L4 | `lumen/registry.py` (`REGISTRY`, `SLOTS`, `status_of`, `final_form_ok`) |
 | L5 | `experiments/lumen-bench/prospective/` (+ `FROZEN-MD5.tsv`), freeze scripts in `experiments/lumen-v3/` and `prospective/*/` |
-| API | `lumen forecast | simulate | reset-check | status | verify` (`lumen/cli.py`) |
+| API | `lumen forecast | simulate | reset-check | status | verify | gates` (`lumen/cli.py`; `gates` added v4.6, round 199) |
 
 ## 3. The slot map (copied from `lumen status`, round 182)
 
@@ -72,13 +72,15 @@ C1-C18 of v3 stand. New in v4:
 | drug_effect | SHIPPED | pooled-prior log OR + 95% interval (none with `--early`) | Supported, n 50 trials time-forward; no refinement beats it (n 50 each); no early rule validated (RT-1 Emerging, n 7); printed probability not calibrated (CAL1, n 50) | W1 (≥ 5 scored; gross errors only); O1/O3 via W3 at n ≥ 50 |
 | reset_therapy | GATED | none | Hypothetical (CURE4 simulation); open data cannot identify cure (Count: 23 patients) | CURE5 frailty-robust criterion, or open per-patient relapse times ≥ 10 y |
 | simulate | GATED | none | Procedural: 10 synthetic checks pass; assurance not validated (CAL1(b) INCONCLUSIVE, n 50) | AMENDMENT-W3-assurance look at 50 (then 100) scored trials |
-| patient_state | GATED | none | Supported, n 135 placebo patients: IFN set point, 6-11% better than carry-forward; no consumer | a consuming module, pre-registered against carry-forward |
+| patient_state | FAILED (v4.4, round 196) | none | Supported, n 135 placebo patients: IFN set point, 6-11% better than carry-forward; no consumer; Count: 5 open trials/pools give response by IFN stratum (455 IFN-low patients), power 0.74 < 0.80 for an interaction ratio 2 (G3, Hypothetical simulation) | a consuming module, pre-registered against carry-forward |
 | control_rate | FAILED | none | Supported, n 50 trials (O2 FAIL); covariates INCONCLUSIVE (n 60), LN FAIL (n 20) | W3 scoring of frozen O2 predictive at n ≥ 20 |
-| cell_state | FAILED | none | Emerging, n 11 patients: VC-1 1.32x worse than population average | open longitudinal sc set ≥ 30 patients |
+| cell_state | FAILED | none | Emerging, n 11 patients: VC-1 1.32x worse than population average; MS-to-lupus transfer FAIL (VC-T, Emerging, n 23 lupus, 12b-timed, round 187) | open longitudinal sc set ≥ 30 patients |
 | flare | FAILED | none | Supported, n 39 patients (34 flares, one cohort) | a new data type |
 | mechanistic | FAILED | none | Count: lost to a 0-1 parameter rule on six observables | beats persistence out-of-sample, pre-registered |
 
-Count: 1 shipped, 3 gated, 4 failed. `final_form_ok()` returns no problems.
+Count: 1 shipped, 2 gated, 5 failed (since round 196; was 1/3/4 at round 182). `final_form_ok()` returns no problems.
+
+*Sync note (audit round 200): drug_effect evidence also carries two scope lines (registry v4.2/v4.5): transfer to IgAN untested (Count: 6 scored < 8, G2 round 194); transfer to DKD not shown (INCONCLUSIVE, n 14 trials, G4 round 198). Tests: 71 (round 199). Display sync only; no new claim.*
 
 ## 4. Module lifecycle (unchanged from v3, plus two gates)
 
