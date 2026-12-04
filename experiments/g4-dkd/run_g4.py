@@ -81,6 +81,8 @@ def main():
     out['S5_posted_2019_on'] = summarise(score(R5, 'tf'), 'time-forward, training and test results-posted >= 2019')
     S6X = ['NCT04492722', 'NCT04170543', 'NCT05182840', 'NCT04595370']
     out['S6_without_SGLT2i_addon'] = summarise(score(R[~R.nct.isin(S6X)], 'tf'), 'time-forward, add-on-to-SGLT2i trials removed')
+    out['D1S_without_NCT04736628'] = summarise(score(R[R.nct != 'NCT04736628'], 'tf'),
+        'time-forward, catalogue error NCT04736628 (non-diabetic CKD) removed (DEVIATIONS-G4 D1)', decide=True)
     tf.to_csv(os.path.join(ROOT, 'experiments', 'g4-dkd', 'g4_predictions.csv'), index=False)
     out = stamp(out, prereg='experiments/g4-dkd/PREREG-G4.md')
     json.dump(out, open(OUT, 'w'), indent=1, default=str); print(json.dumps(out, indent=1, default=str))
