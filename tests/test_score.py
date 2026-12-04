@@ -114,14 +114,15 @@ def _mix(k):
 
 def test_rec1_switch_at_10_trials_to_lowest_brier():
     ncts, arms = _mix(10)
-    r = S.score_rec1(arms, forecasts=_rec1_fc(ncts, a=0.7, b=0.7, c=_good(ncts, arms)))
+    # B = 0.6 (|g(B)| 0.1): with B exactly calibrated (0.7 = mean e) the s9 condition |g(X)| < |g(B)| is unreachable
+    r = S.score_rec1(arms, forecasts=_rec1_fc(ncts, a=0.6, b=0.6, c=_good(ncts, arms), B=0.6))
     assert r["verdict"]["c"] == "SWITCH-eligible" and r["decision"] == "SWITCH" and r["switch_to"] == "c"
     assert r["look"] == "decision look" and "three competitors" in r["multiplicity"]
 
 
 def test_rec1_interim_lead_at_5_to_9_trials():
     ncts, arms = _mix(6)
-    r = S.score_rec1(arms, forecasts=_rec1_fc(ncts, a=0.7, b=0.7, c=_good(ncts, arms)))
+    r = S.score_rec1(arms, forecasts=_rec1_fc(ncts, a=0.6, b=0.6, c=_good(ncts, arms), B=0.5))
     assert r["verdict"]["c"] == "SWITCH-eligible" and r["decision"] == "KEEP-OPEN"
     assert r["interim_lead"] == "c"
 
