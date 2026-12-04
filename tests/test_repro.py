@@ -139,3 +139,22 @@ def test_numeric_compare():
     assert repro.numeric_close("a,1.0000000000000002,b", "a,1.0,b")
     assert not repro.numeric_close("a,1.0,b", "a,1.001,b")
     assert not repro.numeric_close("a,1.0,b", "a,1.0,c")
+
+
+def test_aside_mode_for_scripts_that_refuse_to_overwrite(tmp_path):
+    """Added round 202 after the first live run: run_g2.py / run_g4.py stop with 'write-once: <out> exists'
+    (audit r200 moved g4_result.json aside by hand). With aside=yes the harness moves the committed output out of
+    the worktree before the run and compares the regenerated file with the commit. Committed before the code."""
+    r = tmp_path / "a"; r.mkdir(); _git(r, "init", "-q")
+    _git(r, "config", "user.email", "t@t"); _git(r, "config", "user.name", "t")
+    (r / "g.json").write_text(json.dumps({"v": 1, "run_utc": "old"}))
+    (r / "guard.py").write_text("import os, sys, json\n"
+                                "if os.path.exists('g.json'): sys.exit('write-once: g.json exists')\n"
+                                "json.dump({'v': 1, 'run_utc': 'new'}, open('g.json', 'w'))\n")
+    (r / "silent.py").write_text("pass\n")
+    _git(r, "add", "-A"); _git(r, "commit", "-qm", "a")
+    plain = _entry("guard.py", "g.json")
+    aside = dict(_entry("guard.py", "g.json"), id="guard-aside", aside="yes")
+    none = dict(_entry("silent.py", "g.json"), aside="yes")
+    st = {e["id"]: e["status"] for e in repro.report([plain, aside, none], repo=r, ref="HEAD")["entries"]}
+    assert st == {"guard.py": "ERROR", "guard-aside": "OK_OVERWRITE", "silent.py": "ERROR"}
