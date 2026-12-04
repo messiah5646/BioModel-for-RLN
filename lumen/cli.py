@@ -11,12 +11,14 @@
                       completion->results lag, status fields only; optimistic). --raw reads committed fetch.sh pages
   lumen score rec1|g1 --arms CSV [--json] [--save OUT_JSON]  pre-committed prospective scorer (PREREG-REC1 s6-s9,
                       PREREG-G1 s7-s8) on an extracted arm-count table; --save writes a write-once stamped result
+  lumen score w1ln|w1sle --arms CSV [--json] [--save OUT_JSON]  pre-committed IV-MSE scorer (PREREG-W1-2026-11-21
+                      scoring rule, PREREG-W1-SLE s5-s10); arm CSV adds endpoint, week [, visit_role, results_first_posted]
 Research and simulation only. Not clinical guidance.
 """
 from __future__ import annotations
 import argparse, json, sys
 from .layers import drug_effect, reset_therapy, simulate
-from . import registry, provenance, gates, repro, gate_eta, score
+from . import registry, provenance, gates, repro, gate_eta, score, score_w1
 
 
 def main(argv=None):
@@ -43,7 +45,7 @@ def main(argv=None):
     g.add_argument("--eta", action="store_true"); g.add_argument("--raw")
     rp = sub.add_parser("repro"); rp.add_argument("--json", action="store_true"); rp.add_argument("--save", action="store_true")
     rp.add_argument("--ref", default="HEAD"); rp.add_argument("--only", nargs="*")
-    sc = sub.add_parser("score"); sc.add_argument("which", choices=("rec1", "g1"))
+    sc = sub.add_parser("score"); sc.add_argument("which", choices=("rec1", "g1", "w1ln", "w1sle"))
     sc.add_argument("--arms", required=True); sc.add_argument("--json", action="store_true")
     sc.add_argument("--save", metavar="OUT_JSON")
     x = ap.parse_args(argv)
@@ -73,6 +75,15 @@ def main(argv=None):
             provenance.write_once(d / f"gates_{rep['checked_utc'][:10]}.json", provenance.stamp(rep))
         if not x.json:
             print(gates.text(rep)); return 0
+        out = rep
+    elif x.cmd == "score" and x.which in ("w1ln", "w1sle"):
+        arms = score_w1.read_arms(x.arms)
+        rep = score_w1.score_w1ln(arms) if x.which == "w1ln" else score_w1.score_w1sle(arms)
+        rep["arms_csv"] = x.arms; rep["arms_md5"] = provenance.md5(x.arms)
+        if x.save:
+            provenance.write_once(x.save, provenance.stamp(rep, prereg=rep["prereg"].split(" ")[0]))
+        if not x.json:
+            print(score_w1.text(rep)); return 0
         out = rep
     elif x.cmd == "score":
         arms = score.read_arms(x.arms)
