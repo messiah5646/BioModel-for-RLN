@@ -8,6 +8,8 @@ commit (one worktree per entry, removed afterwards), so a file that was never co
 Status per entry:
   OK                exit 0, output unchanged in git (byte-identical, or write_once wrote a matching .rerun copy)
   OK_OVERWRITE      exit 0, the script overwrote its committed output but the content equals it minus stamps
+  OK_FLOAT          as OK/OK_OVERWRITE, but some tracked output differs only by float noise (every number within
+                    relative 1e-9; added round 202 after rt2 differed at max rel 6.5e-16 under a newer numpy/BLAS)
   DIFF              output differs minus stamps, or write_once raised ProvenanceError
   MISSING_INPUT     a file the script needs is not in the commit (FileNotFoundError)
   TRACKED_MODIFIED  exit 0 but the script changed a tracked file other than its output
@@ -20,7 +22,33 @@ from . import provenance
 
 REPO = provenance.REPO
 SPEC = REPO / "docs" / "REPRO.tsv"
-OK_STATUSES = {"OK", "OK_OVERWRITE"}
+OK_STATUSES = {"OK", "OK_OVERWRITE", "OK_FLOAT"}
+REL_TOL = 1e-9
+_NUM = re.compile(r"(-?\d+(?:\.\d*)?(?:[eE][-+]?\d+)?)")
+
+
+def _rel(a: float, b: float) -> float:
+    return 0.0 if a == b else abs(a - b) / max(abs(a), abs(b), 1e-300)
+
+
+def numeric_diff(old: str, new: str):
+    """Max relative difference over number tokens if the texts are equal apart from numbers, else None."""
+    a, b = _NUM.split(old), _NUM.split(new)
+    if len(a) != len(b):
+        return None
+    worst = 0.0
+    for i, (x, y) in enumerate(zip(a, b)):
+        if i % 2 == 0:
+            if x != y:
+                return None
+        elif x != y:
+            worst = max(worst, _rel(float(x), float(y)))
+    return worst
+
+
+def numeric_close(old: str, new: str, tol: float = REL_TOL) -> bool:
+    d = numeric_diff(old, new)
+    return d is not None and d <= tol
 
 
 def load_spec(path=SPEC) -> list:
@@ -51,15 +79,21 @@ def _git(cwd, *a, check=True) -> str:
     return subprocess.run(["git", *a], cwd=cwd, text=True, capture_output=True, check=check).stdout
 
 
-def _same_minus_stamps(old: str, new: str, name: str) -> bool:
+def compare(old: str, new: str, name: str):
+    """'same' (minus stamps), ('float', max_rel) or 'diff'."""
     if old == new:
-        return True
+        return "same"
     if name.endswith(".json"):
         try:
-            return provenance._strip_stamps(json.loads(old)) == provenance._strip_stamps(json.loads(new))
+            a, b = provenance._strip_stamps(json.loads(old)), provenance._strip_stamps(json.loads(new))
         except ValueError:
-            return False
-    return False
+            a = b = None
+        if a is not None:
+            if a == b:
+                return "same"
+            old, new = json.dumps(a, sort_keys=True), json.dumps(b, sort_keys=True)
+    d = numeric_diff(old, new)
+    return ("float", d) if d is not None and d <= REL_TOL else "diff"
 
 
 def run_entry(repo, sha: str, e: dict) -> dict:
@@ -87,13 +121,23 @@ def run_entry(repo, sha: str, e: dict) -> dict:
             return out
         changed = [l[3:] for l in _git(wt, "status", "--porcelain", "--untracked-files=no").splitlines()]
         rel_out = str(pathlib.PurePosixPath(e["cwd"]) / e["output"]) if e["cwd"] != "." else e["output"]
-        other = sorted(c for c in changed if c != rel_out)
-        if rel_out in changed:
-            old = _git(wt, "show", f"{sha}:{rel_out}")
-            new = (wt / rel_out).read_text()
-            status = "OK_OVERWRITE" if _same_minus_stamps(old, new, rel_out) else "DIFF"
+        noise, worst, other = [], 0.0, []
+        for c in sorted(changed):
+            res = compare(_git(wt, "show", f"{sha}:{c}"), (wt / c).read_text(), c)
+            if res == "same":          # overwritten, equal minus stamps (output or a tracked side file)
+                status = "OK_OVERWRITE" if status == "OK" else status
+            elif isinstance(res, tuple):
+                noise.append(c); worst = max(worst, res[1])
+            elif c == rel_out:
+                status = "DIFF"
+            else:
+                other.append(c)
+        if noise and status in OK_STATUSES:
+            status = "OK_FLOAT"
         if other and status in OK_STATUSES:
             status = "TRACKED_MODIFIED"
+        if noise:
+            out.update(float_noise=noise, max_rel_diff=worst)
         out["status"] = status
         if other:
             out["tracked_modified"] = other
