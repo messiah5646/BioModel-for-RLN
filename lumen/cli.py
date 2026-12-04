@@ -12,7 +12,7 @@ Research and simulation only. Not clinical guidance.
 from __future__ import annotations
 import argparse, json, sys
 from .layers import drug_effect, reset_therapy, simulate
-from . import registry, provenance, gates
+from . import registry, provenance, gates, repro
 
 
 def main(argv=None):
@@ -36,6 +36,8 @@ def main(argv=None):
     st = sub.add_parser("status"); st.add_argument("--json", action="store_true")
     sub.add_parser("verify")
     g = sub.add_parser("gates"); g.add_argument("--json", action="store_true"); g.add_argument("--save", action="store_true")
+    rp = sub.add_parser("repro"); rp.add_argument("--json", action="store_true"); rp.add_argument("--save", action="store_true")
+    rp.add_argument("--ref", default="HEAD"); rp.add_argument("--only", nargs="*")
     x = ap.parse_args(argv)
     if x.cmd == "forecast":
         out = drug_effect.forecast(x.molecule, x.target, x.table, x.early, x.holdout, x.anchor, x.use_early_update)
@@ -55,6 +57,14 @@ def main(argv=None):
             provenance.write_once(d / f"gates_{rep['checked_utc'][:10]}.json", provenance.stamp(rep))
         if not x.json:
             print(gates.text(rep)); return 0
+        out = rep
+    elif x.cmd == "repro":
+        rep = repro.report(ref=x.ref, only=x.only)
+        if x.save:
+            d = provenance.REPO / "experiments" / "repro"; d.mkdir(exist_ok=True)
+            provenance.write_once(d / f"repro_{rep['checked_utc'][:10]}.json", provenance.stamp(rep))
+        if not x.json:
+            print(repro.text(rep)); return 0 if rep["n_fail"] == 0 else 1
         out = rep
     else:
         out = provenance.verify_all()

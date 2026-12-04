@@ -1,0 +1,22 @@
+# docs/REPRO.tsv - offline decision results re-run by `lumen repro` (C3, round 202) in a fresh git worktree.
+# cwd and output are repo-relative; script and args are relative to cwd. Network/large-download results (VC-1, VC-T, Q30) are excluded.
+# Add a row whenever a new offline decision result is committed.
+id	round	cwd	script	args	output	timeout
+rt1	127	experiments/lumen-bench/timeforward	run_rt1.py		rt1_result.json	900
+rt2	129	experiments/lumen-bench/control-arm	run_rt2.py		rt2_result.json	900
+p3	116	experiments/lumen-bench/sle	run_p3.py	sri4_table.csv bicla_table.csv	p3_result.json	900
+rt3	136	experiments/lumen-bench/newtrials	run_rt3.py		rt3_result.json	900
+rt4	141	experiments/lumen-bench/regdocs	run_rt4.py		rt4_result.json	900
+o1	151	experiments/lumen-v3	run_o1.py		o1_result.json	900
+o3	152	experiments/lumen-v3	run_o3.py		o3_result.json	900
+o2	154	experiments/lumen-v3	run_o2.py		o2_result.json	900
+cal1	161	experiments/lumen-v3	run_cal1.py		cal1_result.json	900
+pow1	167	experiments/lumen-v3	pow1_sim.py		pow1_result.json	900
+cure_ident	173	experiments/cure	cure_ident_sim.py		cure_ident_result.json	1200
+cure4	174	experiments/cure	cure4_design_sim.py		cure4_result.json	1200
+g2_extract	194	.	experiments/g2-igan/extract_g2.py		experiments/g2-igan/extraction_g2.csv	300
+g2	194	experiments/g2-igan	run_g2.py		g2_result.json	900
+g3_power	196	.	experiments/g3-ifn/power_g3.py	experiments/g3-ifn/strata_g3.csv	experiments/g3-ifn/power_g3_result.json	900
+g4_extract	198	.	experiments/g4-dkd/extract_g4.py		experiments/g4-dkd/extraction_g4.csv	300
+g4	198	experiments/g4-dkd	run_g4.py		g4_result.json	900
+g1_power	201	experiments/g1-reasoning	power_g1.py		power_g1_result.json	1800
