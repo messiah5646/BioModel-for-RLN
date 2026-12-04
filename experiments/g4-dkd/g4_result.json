@@ -1,0 +1,324 @@
+{
+ "prereg": "experiments/g4-dkd/PREREG-G4.md",
+ "count_extractable_trials": 19,
+ "count_dropped": 8,
+ "dropped": [
+  {
+   "nct": "NCT00324675",
+   "molecule": "rosiglitazone",
+   "note": "per-arm proteinuria levels at baseline/6/12 mo with SE of levels; no change SE: not in (a)-(d)"
+  },
+  {
+   "nct": "NCT00108485",
+   "molecule": "niacin-ER",
+   "note": "NUMBER without dispersion"
+  },
+  {
+   "nct": "NCT01265563",
+   "molecule": "NAC/silibin",
+   "note": "mean change mg/g with SD but no baseline albuminuria in record: (d) not computable"
+  },
+  {
+   "nct": "NCT01774981",
+   "molecule": "LY3016859",
+   "note": "Part B mean change g/12h with SD but no baseline proteinuria in record: (d) not computable"
+  },
+  {
+   "nct": "NCT00130208",
+   "molecule": "sulodexide",
+   "note": "counts of conversion / >50% reduction only"
+  },
+  {
+   "nct": "NCT01214356",
+   "molecule": "cholecalciferol",
+   "note": "mean change in ACR with SD but no baseline ACR in record: (d) not computable"
+  },
+  {
+   "nct": "NCT00672451",
+   "molecule": "rhubarb",
+   "note": "end level per arm with SD 0; no change, no baseline"
+  },
+  {
+   "nct": "NCT02251431",
+   "molecule": "exenatide-ER",
+   "note": "ACR levels at baseline / week 38 with SD; no change SE: not in (a)-(d)"
+  }
+ ],
+ "primary": {
+  "label": "time-forward, results-first-posted order, burn-in 5",
+  "n_trials": 14,
+  "n_arms": 42,
+  "trials": [
+   "NCT01752985",
+   "NCT01874431",
+   "NCT02010242",
+   "NCT03217591",
+   "NCT03449199",
+   "NCT03804879",
+   "NCT04170543",
+   "NCT04419467",
+   "NCT04492722",
+   "NCT04515849",
+   "NCT04595370",
+   "NCT04736628",
+   "NCT04750577",
+   "NCT05182840"
+  ],
+  "ivmse_M1": 0.0332,
+  "ivmse_M0": 0.063,
+  "ivmse_Bstar": 0.0586,
+  "C0_subset_trials": 1,
+  "C0_subset": {
+   "ivmse_C0": 0.0072,
+   "ivmse_M1": 0.002
+  },
+  "ratio_M1_M0": 0.527,
+  "ratio_M1_Bstar": 0.567,
+  "boot95_M1_minus_M0": [
+   -0.051,
+   -0.0005
+  ],
+  "boot95_M1_minus_Bstar": [
+   -0.0478,
+   0.0049
+  ],
+  "coverage95_M1": 0.857,
+  "verdict": "INCONCLUSIVE"
+ },
+ "primary_descriptive_note": "numbers below n 8 are descriptive only (PREREG s7)",
+ "S1_loto": {
+  "label": "leave-one-trial-out",
+  "n_trials": 19,
+  "n_arms": 51,
+  "trials": [
+   "NCT00421733",
+   "NCT00552409",
+   "NCT01200394",
+   "NCT01683409",
+   "NCT01712061",
+   "NCT01752985",
+   "NCT01874431",
+   "NCT02010242",
+   "NCT03217591",
+   "NCT03449199",
+   "NCT03804879",
+   "NCT04170543",
+   "NCT04419467",
+   "NCT04492722",
+   "NCT04515849",
+   "NCT04595370",
+   "NCT04736628",
+   "NCT04750577",
+   "NCT05182840"
+  ],
+  "ivmse_M1": 0.0286,
+  "ivmse_M0": 0.0587,
+  "ivmse_Bstar": 0.0541,
+  "C0_subset_trials": 2,
+  "C0_subset": {
+   "ivmse_C0": 0.0101,
+   "ivmse_M1": 0.0051
+  },
+  "ratio_M1_M0": 0.487,
+  "ratio_M1_Bstar": 0.529,
+  "boot95_M1_minus_M0": [
+   -0.0495,
+   -0.0034
+  ],
+  "boot95_M1_minus_Bstar": [
+   -0.0459,
+   0.0018
+  ],
+  "coverage95_M1": 0.902
+ },
+ "S3_one_row_per_trial": {
+  "label": "time-forward, IV mean of arms per trial",
+  "n_trials": 14,
+  "n_arms": 14,
+  "trials": [
+   "NCT01752985",
+   "NCT01874431",
+   "NCT02010242",
+   "NCT03217591",
+   "NCT03449199",
+   "NCT03804879",
+   "NCT04170543",
+   "NCT04419467",
+   "NCT04492722",
+   "NCT04515849",
+   "NCT04595370",
+   "NCT04736628",
+   "NCT04750577",
+   "NCT05182840"
+  ],
+  "ivmse_M1": 0.0204,
+  "ivmse_M0": 0.0502,
+  "ivmse_Bstar": 0.0458,
+  "C0_subset_trials": 1,
+  "C0_subset": {
+   "ivmse_C0": 0.0071,
+   "ivmse_M1": 0.0019
+  },
+  "ratio_M1_M0": 0.406,
+  "ratio_M1_Bstar": 0.445,
+  "boot95_M1_minus_M0": [
+   -0.0515,
+   0.002
+  ],
+  "boot95_M1_minus_Bstar": [
+   -0.048,
+   0.0078
+  ],
+  "coverage95_M1": 0.786
+ },
+ "S2_first_primary_albuminuria": {
+  "label": "time-forward, test trials whose FIRST primary is albuminuria",
+  "n_trials": 13,
+  "n_arms": 40,
+  "trials": [
+   "NCT01752985",
+   "NCT01874431",
+   "NCT02010242",
+   "NCT03449199",
+   "NCT03804879",
+   "NCT04170543",
+   "NCT04419467",
+   "NCT04492722",
+   "NCT04515849",
+   "NCT04595370",
+   "NCT04736628",
+   "NCT04750577",
+   "NCT05182840"
+  ],
+  "ivmse_M1": 0.0343,
+  "ivmse_M0": 0.0642,
+  "ivmse_Bstar": 0.0596,
+  "C0_subset_trials": 1,
+  "C0_subset": {
+   "ivmse_C0": 0.0072,
+   "ivmse_M1": 0.002
+  },
+  "ratio_M1_M0": 0.534,
+  "ratio_M1_Bstar": 0.576,
+  "boot95_M1_minus_M0": [
+   -0.0517,
+   0.0026
+  ],
+  "boot95_M1_minus_Bstar": [
+   -0.0476,
+   0.0083
+  ],
+  "coverage95_M1": 0.85
+ },
+ "S5_posted_2019_on": {
+  "label": "time-forward, training and test results-posted >= 2019",
+  "n_trials": 10,
+  "n_arms": 30,
+  "trials": [
+   "NCT02010242",
+   "NCT03217591",
+   "NCT04170543",
+   "NCT04419467",
+   "NCT04492722",
+   "NCT04515849",
+   "NCT04595370",
+   "NCT04736628",
+   "NCT04750577",
+   "NCT05182840"
+  ],
+  "ivmse_M1": 0.0319,
+  "ivmse_M0": 0.0571,
+  "ivmse_Bstar": 0.0504,
+  "C0_subset_trials": 1,
+  "C0_subset": {
+   "ivmse_C0": 0.0072,
+   "ivmse_M1": 0.0019
+  },
+  "ratio_M1_M0": 0.559,
+  "ratio_M1_Bstar": 0.633,
+  "boot95_M1_minus_M0": [
+   -0.0571,
+   0.0109
+  ],
+  "boot95_M1_minus_Bstar": [
+   -0.0515,
+   0.0153
+  ],
+  "coverage95_M1": 0.933
+ },
+ "S6_without_SGLT2i_addon": {
+  "label": "time-forward, add-on-to-SGLT2i trials removed",
+  "n_trials": 10,
+  "n_arms": 26,
+  "trials": [
+   "NCT01752985",
+   "NCT01874431",
+   "NCT02010242",
+   "NCT03217591",
+   "NCT03449199",
+   "NCT03804879",
+   "NCT04419467",
+   "NCT04515849",
+   "NCT04736628",
+   "NCT04750577"
+  ],
+  "ivmse_M1": 0.0342,
+  "ivmse_M0": 0.0608,
+  "ivmse_Bstar": 0.0544,
+  "C0_subset_trials": 1,
+  "C0_subset": {
+   "ivmse_C0": 0.0072,
+   "ivmse_M1": 0.0027
+  },
+  "ratio_M1_M0": 0.562,
+  "ratio_M1_Bstar": 0.629,
+  "boot95_M1_minus_M0": [
+   -0.0494,
+   0.0148
+  ],
+  "boot95_M1_minus_Bstar": [
+   -0.0433,
+   0.0188
+  ],
+  "coverage95_M1": 0.769
+ },
+ "D1S_without_NCT04736628": {
+  "label": "time-forward, catalogue error NCT04736628 (non-diabetic CKD) removed (DEVIATIONS-G4 D1)",
+  "n_trials": 13,
+  "n_arms": 39,
+  "trials": [
+   "NCT01752985",
+   "NCT01874431",
+   "NCT02010242",
+   "NCT03217591",
+   "NCT03449199",
+   "NCT03804879",
+   "NCT04170543",
+   "NCT04419467",
+   "NCT04492722",
+   "NCT04515849",
+   "NCT04595370",
+   "NCT04750577",
+   "NCT05182840"
+  ],
+  "ivmse_M1": 0.0368,
+  "ivmse_M0": 0.0645,
+  "ivmse_Bstar": 0.0645,
+  "C0_subset_trials": 0,
+  "ratio_M1_M0": 0.571,
+  "ratio_M1_Bstar": 0.571,
+  "boot95_M1_minus_M0": [
+   -0.0513,
+   0.006
+  ],
+  "boot95_M1_minus_Bstar": [
+   -0.0513,
+   0.006
+  ],
+  "coverage95_M1": 0.872,
+  "verdict": "INCONCLUSIVE"
+ },
+ "run_utc": "2026-12-04T08:47:59Z",
+ "git_head": "b2ef2df",
+ "prereg_commit": "034aa77 2026-12-04T07:27:26+00:00"
+}
