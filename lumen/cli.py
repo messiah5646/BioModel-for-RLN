@@ -7,12 +7,14 @@
   lumen verify        md5 of every frozen input
   lumen gates [--json] [--save]  re-open gate watcher: which CT.gov-countable re-open conditions are crossed
                       (registry status/design fields only; no outcome values). --save writes experiments/gates/gates_DATE.json
+  lumen gates --eta [--raw DIR] [--json] [--save]  when each frozen-set gate can plausibly cross (KM of lupus
+                      completion->results lag, status fields only; optimistic). --raw reads committed fetch.sh pages
 Research and simulation only. Not clinical guidance.
 """
 from __future__ import annotations
 import argparse, json, sys
 from .layers import drug_effect, reset_therapy, simulate
-from . import registry, provenance, gates, repro
+from . import registry, provenance, gates, repro, gate_eta
 
 
 def main(argv=None):
@@ -36,6 +38,7 @@ def main(argv=None):
     st = sub.add_parser("status"); st.add_argument("--json", action="store_true")
     sub.add_parser("verify")
     g = sub.add_parser("gates"); g.add_argument("--json", action="store_true"); g.add_argument("--save", action="store_true")
+    g.add_argument("--eta", action="store_true"); g.add_argument("--raw")
     rp = sub.add_parser("repro"); rp.add_argument("--json", action="store_true"); rp.add_argument("--save", action="store_true")
     rp.add_argument("--ref", default="HEAD"); rp.add_argument("--only", nargs="*")
     x = ap.parse_args(argv)
@@ -50,6 +53,14 @@ def main(argv=None):
             print(registry.status_map())
             return 0 if not registry.final_form_ok() else 1
         out = registry.as_json()
+    elif x.cmd == "gates" and x.eta:
+        rep = gate_eta.run(x.raw)
+        if x.save:
+            d = provenance.REPO / "experiments" / "gates"; d.mkdir(exist_ok=True)
+            provenance.write_once(d / f"eta_{rep['today']}.json", provenance.stamp(rep))
+        if not x.json:
+            print(gate_eta.text(rep)); return 0
+        out = rep
     elif x.cmd == "gates":
         rep = gates.report()
         if x.save:
