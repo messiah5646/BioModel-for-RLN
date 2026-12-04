@@ -9,12 +9,14 @@
                       (registry status/design fields only; no outcome values). --save writes experiments/gates/gates_DATE.json
   lumen gates --eta [--raw DIR] [--json] [--save]  when each frozen-set gate can plausibly cross (KM of lupus
                       completion->results lag, status fields only; optimistic). --raw reads committed fetch.sh pages
+  lumen score rec1|g1 --arms CSV [--json] [--save OUT_JSON]  pre-committed prospective scorer (PREREG-REC1 s6-s9,
+                      PREREG-G1 s7-s8) on an extracted arm-count table; --save writes a write-once stamped result
 Research and simulation only. Not clinical guidance.
 """
 from __future__ import annotations
 import argparse, json, sys
 from .layers import drug_effect, reset_therapy, simulate
-from . import registry, provenance, gates, repro, gate_eta
+from . import registry, provenance, gates, repro, gate_eta, score
 
 
 def main(argv=None):
@@ -41,6 +43,9 @@ def main(argv=None):
     g.add_argument("--eta", action="store_true"); g.add_argument("--raw")
     rp = sub.add_parser("repro"); rp.add_argument("--json", action="store_true"); rp.add_argument("--save", action="store_true")
     rp.add_argument("--ref", default="HEAD"); rp.add_argument("--only", nargs="*")
+    sc = sub.add_parser("score"); sc.add_argument("which", choices=("rec1", "g1"))
+    sc.add_argument("--arms", required=True); sc.add_argument("--json", action="store_true")
+    sc.add_argument("--save", metavar="OUT_JSON")
     x = ap.parse_args(argv)
     if x.cmd == "forecast":
         out = drug_effect.forecast(x.molecule, x.target, x.table, x.early, x.holdout, x.anchor, x.use_early_update)
@@ -68,6 +73,16 @@ def main(argv=None):
             provenance.write_once(d / f"gates_{rep['checked_utc'][:10]}.json", provenance.stamp(rep))
         if not x.json:
             print(gates.text(rep)); return 0
+        out = rep
+    elif x.cmd == "score":
+        arms = score.read_arms(x.arms)
+        rep = score.score_rec1(arms) if x.which == "rec1" else score.score_g1(arms)
+        rep["arms_csv"] = x.arms; rep["arms_md5"] = provenance.md5(x.arms)
+        if x.save:
+            pre = "experiments/lumen-v3/PREREG-REC1.md" if x.which == "rec1" else "experiments/g1-reasoning/PREREG-G1.md"
+            provenance.write_once(x.save, provenance.stamp(rep, prereg=pre))
+        if not x.json:
+            print(score.text(rep, x.which)); return 0
         out = rep
     elif x.cmd == "repro":
         rep = repro.report(ref=x.ref, only=x.only)
