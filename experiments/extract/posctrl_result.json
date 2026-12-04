@@ -1,0 +1,21 @@
+{
+ "what": "C7 positive control: prospective extract_trial vs committed P3 tables (Count only)",
+ "tables": {
+  "sri4_table.csv": {
+   "committed_rows": 119,
+   "same_counts": 119,
+   "same_counts_flagged": 119,
+   "different_counts": [],
+   "not_produced": []
+  },
+  "bicla_table.csv": {
+   "committed_rows": 83,
+   "same_counts": 83,
+   "same_counts_flagged": 83,
+   "different_counts": [],
+   "not_produced": []
+  }
+ },
+ "run_utc": "2026-12-04T19:30:08Z",
+ "git_head": "39c023f"
+}

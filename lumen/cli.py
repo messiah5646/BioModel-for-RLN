@@ -13,12 +13,15 @@
                       PREREG-G1 s7-s8) on an extracted arm-count table; --save writes a write-once stamped result
   lumen score w1ln|w1sle --arms CSV [--json] [--save OUT_JSON]  pre-committed IV-MSE scorer (PREREG-W1-2026-11-21
                       scoring rule, PREREG-W1-SLE s5-s10); arm CSV adds endpoint, week [, visit_role, results_first_posted]
+  lumen extract w1ln|w1sle|rec1|w3|g1 --raw CTGOV_JSON [--json] [--save OUT_CSV]  pre-committed CT.gov results ->
+                      arm CSV for `lumen score` (committed rules; flagged rows in column review); --save writes the CSV
+                      and OUT.report.json write-once. No network: --raw is a local fetch.sh download
 Research and simulation only. Not clinical guidance.
 """
 from __future__ import annotations
 import argparse, json, sys
 from .layers import drug_effect, reset_therapy, simulate
-from . import registry, provenance, gates, repro, gate_eta, score, score_w1
+from . import registry, provenance, gates, repro, gate_eta, score, score_w1, extract
 
 
 def main(argv=None):
@@ -48,6 +51,9 @@ def main(argv=None):
     sc = sub.add_parser("score"); sc.add_argument("which", choices=("rec1", "g1", "w1ln", "w1sle"))
     sc.add_argument("--arms", required=True); sc.add_argument("--json", action="store_true")
     sc.add_argument("--save", metavar="OUT_JSON")
+    ex = sub.add_parser("extract"); ex.add_argument("which", choices=extract.SETS)
+    ex.add_argument("--raw", required=True); ex.add_argument("--json", action="store_true")
+    ex.add_argument("--save", metavar="OUT_CSV")
     x = ap.parse_args(argv)
     if x.cmd == "forecast":
         out = drug_effect.forecast(x.molecule, x.target, x.table, x.early, x.holdout, x.anchor, x.use_early_update)
@@ -94,6 +100,16 @@ def main(argv=None):
             provenance.write_once(x.save, provenance.stamp(rep, prereg=pre))
         if not x.json:
             print(score.text(rep, x.which)); return 0
+        out = rep
+    elif x.cmd == "extract":
+        rep = extract.extract_set(x.which, x.raw)
+        if x.save:
+            import pathlib
+            outp = pathlib.Path(x.save)
+            provenance.write_once_text(outp, extract.rows_csv(rep["rows"]))
+            provenance.write_once(outp.with_name(outp.stem + ".report.json"), provenance.stamp(rep))
+        if not x.json:
+            print(extract.text(rep)); return 0
         out = rep
     elif x.cmd == "repro":
         rep = repro.report(ref=x.ref, only=x.only)

@@ -22,3 +22,4 @@ g3_power	196	.	experiments/g3-ifn/power_g3.py	experiments/g3-ifn/strata_g3.csv	e
 g4_extract	198	.	experiments/g4-dkd/extract_g4.py		experiments/g4-dkd/extraction_g4.csv	300	
 g4	198	experiments/g4-dkd	run_g4.py		g4_result.json	900	yes
 g1_power	201	experiments/g1-reasoning	power_g1.py		power_g1_result.json	1800	
+extract_posctrl	207	.	experiments/extract/posctrl_prospective_path.py		experiments/extract/posctrl_result.json	300	

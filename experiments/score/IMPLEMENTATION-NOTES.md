@@ -57,3 +57,31 @@ Arm table for W1: the C5 columns plus `endpoint, week` and optional `visit_role`
 `python -m lumen.cli score w1ln|w1sle --arms CSV --save OUT_JSON`.
 
 Still not built: IV-MSE scorers for the W3/O1-O3 settlements, and a CT.gov results extractor.
+
+## C7 (round 207, 2026-12-04): `lumen extract w1ln|w1sle|rec1|w3|g1 --raw CTGOV_JSON` (lumen/extract.py)
+
+Turns a local CT.gov API v2 results JSON (downloaded with fetch.sh, committed first) into the arm CSV the scorers read,
+before any of the 38 frozen trials has posted results. Measure rules are the committed ones, ported unchanged
+(SRI-4/BICLA: build_sle_table.py, P3; CRR: build_resp_table.py, Q17); tests rebuild the committed sri4_table.csv (119
+rows), bicla_table.csv (83) and resp_table.csv (43) exactly. New choices for the prospective path (no PREREG edited;
+Thomas can change any of them by an amendment made before the first scoring):
+
+| # | Open point | Choice fixed in code |
+|---|---|---|
+| 26 | Measure choice per arm and visit | committed rules; per (group, week) largest denominator, then PRIMARY, then first measure |
+| 27 | Percent results | count = half-up of pct x N / 100 (both committed scripts); row flag `from_percent` = 1 |
+| 28 | CRR measure not titled complete response/remission/CRR/CR | no prospective ALIAS: NO_MATCH, extracted by hand (as Q17 did for AURORA); known case NCT07678203 (KDIGO renal remission) |
+| 29 | Control arm | results group equal (NFKC, case/whitespace-normalised) to the frozen control label; else the single P3 placebo-rule group, flagged; >= 2 candidates -> unscorable 'ambiguous control' |
+| 30 | Active arm and arm_index | normalised equality with the frozen active label (G1 comparison labels; W3 active_arms), arm_index = the G1 index; one unmatched frozen arm + one unmatched group -> paired, flagged 'label differs'; else unscorable; no frozen arm list -> results order, flagged |
+| 31 | Visit when the freeze stores none (W1-LN, REC1 LN: 'registered primary visit') | the single week of a registered primary outcome matching the endpoint; else the single PRIMARY-type week; else the only week; several -> latest, flagged |
+| 32 | Incomplete follow-up | a visit where an arm's denominator < 50% of its largest is dropped (both committed scripts' rule), listed unscorable |
+| 33 | W1-SLE C0 early rows | week-36 'early' rows for NCT05639114 / NCT05624749 |
+| 34 | Paper / press counts | not extracted; added by hand with source = paper / press |
+
+Every flagged row (`review` column non-empty) is checked by hand against the registry page before the CSV is committed.
+Positive control of the prospective path (experiments/extract/posctrl_prospective_path.py, write-once
+posctrl_result.json): with the committed P3 arm titles as frozen labels and the control label withheld, extract_trial
+gives the committed counts for 119/119 SRI-4 and 83/83 BICLA rows (all flagged 'control picked by placebo rule', as
+designed). Procedural only.
+
+Still not built: IV-MSE scorers for the W3/O1-O3 settlements (C4: those gates need n 50, median not by 2030).
