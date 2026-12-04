@@ -53,8 +53,10 @@ REGISTRY = [
            "129, 154", "control arms", "none (pooled, not modelled)",
            "W3 prospective scoring of the frozen O2 predictive at n >= 20 (rule 8, POW1), or a new covariate pre-registered against the pooled rate"),
     Module("patient_state.ifn_setpoint", "patient-state", "standalone",
-           "IFN set point Supported n 135 placebo patients; only 6-11% better than carry-forward; no consumer",
-           "96, 117, 121, 123", "baseline IFN score", "IFN(t)", "a LUMEN module that consumes f(t) before day 90"),
+           "IFN set point Supported n 135 placebo patients; only 6-11% better than carry-forward; no consumer; "
+           "the only candidate consumer (IFN-stratified drug effect) cannot be tested on open data: power 0.74 < 0.80 "
+           "(G3, round 196)",
+           "96, 117, 121, 123, 196", "baseline IFN score", "IFN(t)", "a LUMEN module that consumes f(t) before day 90"),
     Module("cell_state.vc1_learned", "cell-state", "failed",
            "LUMEN-JEPA (PCA+MLP) 1.32x worse than population average, 0/11 wins, Emerging n 11",
            "142, 143", "baseline pseudobulk", "month-3 pseudobulk",
@@ -116,9 +118,11 @@ SLOTS = [
          "do not beat pooled (RT-2 INCONCLUSIVE 1.06x, Supported n 60 trials; LN FAIL 1.17x, n 20, round 129)",
          ("control_rate",), "none",
          "W3 prospective scoring of the frozen O2 predictive at n >= 20 (rule 8, POW1)"),
-    Slot("patient_state", "gated",
+    Slot("patient_state", "failed",
          "Supported, n 135 placebo patients (2 trials): blood IFN is a patient set point, only 6-11% better than own-baseline "
-         "carry-forward (rounds 117, 120); no LUMEN module consumes it (round 123)",
+         "carry-forward (rounds 117, 120); no LUMEN module consumes it (round 123); no open stratified data to give the "
+         "set point a consumer: Count: 5 open trials/pools with response counts by IFN stratum (455 IFN-low patients), "
+         "power 0.74 < 0.80 for an interaction ratio of 2 even pooling all doses (G3, round 196)",
          ("patient_state.ifn_setpoint",), "none",
          "a LUMEN module that consumes the set point, pre-registered against carry-forward"),
     Slot("cell_state", "failed",

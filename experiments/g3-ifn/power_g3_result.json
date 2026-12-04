@@ -1,0 +1,48 @@
+{
+ "primary (5 printed/derived rows, ROSE excluded as approx)": {
+  "k": 5,
+  "low_total": 455,
+  "high_total": 1924,
+  "power_ratio2_tau0.2": 0.7352,
+  "power_ratio2_tau0": 0.7798,
+  "power_ratio3_tau0.2": 0.9768
+ },
+ "plus ROSE (approx)": {
+  "k": 6,
+  "low_total": 513,
+  "high_total": 2104,
+  "power_ratio2_tau0.2": 0.7932,
+  "power_ratio2_tau0": 0.8234,
+  "power_ratio3_tau0.2": 0.9856
+ },
+ "IFN-pathway drugs only (no belimumab, no ROSE)": {
+  "k": 4,
+  "low_total": 363,
+  "high_total": 1462,
+  "power_ratio2_tau0.2": 0.6064,
+  "power_ratio2_tau0": 0.6536,
+  "power_ratio3_tau0.2": 0.9224
+ },
+ "POST_HOC": {
+  "single-dose 5 rows": {
+   "k": 5,
+   "power_ratio2_tau0.2": 0.6504
+  },
+  "single-dose + ROSE + iberdomide 0.45 mg (IFN-high 50%, best case)": {
+   "k": 7,
+   "power_ratio2_tau0.2": 0.7786
+  },
+  "single-dose + ROSE + iberdomide 0.45 mg (IFN-high 70%)": {
+   "k": 7,
+   "power_ratio2_tau0.2": 0.7718
+  },
+  "all-arms + ROSE + iberdomide all arms (IFN-high 50%, best case upper bound)": {
+   "k": 7,
+   "power_ratio2_tau0.2": 0.8384
+  }
+ },
+ "note": "iberdomide (NCT03161483) stratum sizes are in PMC9279852 supp004.pdf, unreachable (transfer cut at ~1.2 MB); bracketed at 50/70% IFN-high",
+ "run_utc": "2026-12-04T05:41:52Z",
+ "git_head": "899820b",
+ "prereg_commit": "c45973d 2026-12-04T05:24:24+00:00"
+}
