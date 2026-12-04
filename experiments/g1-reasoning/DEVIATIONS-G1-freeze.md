@@ -36,3 +36,13 @@ Descriptive/procedural only: forecasters, prompt text, trials, metrics and decis
    **Outcome of 9:** the coordinators had no Agent tool (subagents cannot spawn subagents) and launched nothing (0 calls; they
    read no prompt or reply). Dispatch continues directly from the run session, as for replies 1-18; prompt copies moved to a
    shorter folder holding only byte copies of the prompts (`/home/claude/g1p`), replies to `/home/claude/g1r`.
+
+## Third resume (2026-12-04 ~00:25 UTC; descriptive/procedural only, does not restart the 1-h clock)
+
+10. **Third stall / resume.** The 19:25 UTC run stopped after 108 of 216 replies (raw/ committed through 0402a5c, trials 1-18 in
+    NCT order complete). This run resumes at reply 109 (trial 19, NCT06617325, L r1) with the same BOOTSTRAP.txt, the same
+    direct dispatch (fresh general-purpose subagents, no model override), byte copies of the committed prompts in
+    `/home/claude/g1p`, replies in `/home/claude/g1r`. Replies 1-108 are not re-requested.
+11. **Re-check before calls.** CT.gov hasResults re-checked at ~00:25 UTC: 36/36 false, statuses unchanged
+    (`recheck_hasResults_2026-12-04T0025Z.txt`). PubMed NCT screen repeated (`pubmed_screen_2026-12-04T0030Z.txt`): same
+    PMIDs as the 12:30 UTC screen (no new paper on any of the 36). Press-release web search not repeated.
