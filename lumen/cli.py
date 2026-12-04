@@ -62,7 +62,7 @@ def main(argv=None):
         rep = repro.report(ref=x.ref, only=x.only)
         if x.save:
             d = provenance.REPO / "experiments" / "repro"; d.mkdir(exist_ok=True)
-            provenance.write_once(d / f"repro_{rep['checked_utc'][:10]}.json", provenance.stamp(rep))
+            provenance.write_once(d / f"repro_{rep['checked_utc'][:10]}_{rep['ref'][:7]}.json", provenance.stamp(rep))
         if not x.json:
             print(repro.text(rep)); return 0 if rep["n_fail"] == 0 else 1
         out = rep

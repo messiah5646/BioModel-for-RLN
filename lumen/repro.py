@@ -17,7 +17,7 @@ Status per entry:
 Procedural tool only: no evidence labels, no slot status change, never writes to the source checkout.
 """
 from __future__ import annotations
-import csv, datetime, json, os, pathlib, re, shlex, subprocess, sys, tempfile
+import csv, datetime, json, os, pathlib, re, shlex, shutil, subprocess, sys, tempfile
 from . import provenance
 
 REPO = provenance.REPO
@@ -57,6 +57,7 @@ def load_spec(path=SPEC) -> list:
         for r in csv.DictReader((l for l in fh if not l.startswith("#")), delimiter="\t"):
             r["timeout"] = int(r.get("timeout") or 900)
             r["args"] = r.get("args") or ""
+            r["aside"] = (r.get("aside") or "").strip().lower() == "yes"
             rows.append(r)
     return rows
 
@@ -97,12 +98,18 @@ def compare(old: str, new: str, name: str):
 
 
 def run_entry(repo, sha: str, e: dict) -> dict:
-    out = {"id": e["id"], "script": f'{e["cwd"]}/{e["script"]}', "output": f'{e["cwd"]}/{e["output"]}'}
+    j = lambda a, b: str(pathlib.PurePosixPath(a) / b)
+    rel_out = j(e["cwd"], e["output"])
+    out = {"id": e["id"], "script": j(e["cwd"], e["script"]), "output": rel_out}
     tmp = pathlib.Path(tempfile.mkdtemp(prefix="lumen-repro-"))
     wt = tmp / "wt"
     _git(repo, "worktree", "add", "--detach", "-q", str(wt), sha)
     try:
         cwd = wt / e["cwd"]
+        if e.get("aside") in (True, "yes") and (wt / rel_out).exists():
+            # the script refuses to overwrite its committed output (run_g2/run_g4): move it out of the worktree
+            shutil.move(str(wt / rel_out), str(tmp / "aside_committed_output"))
+            out["aside"] = True
         env = dict(os.environ, PYTHONPATH=str(wt), PYTHONDONTWRITEBYTECODE="1", MPLBACKEND="Agg")
         t0 = datetime.datetime.now(datetime.timezone.utc)
         try:
@@ -120,9 +127,13 @@ def run_entry(repo, sha: str, e: dict) -> dict:
                 out["missing"] = missing_files(err)
             return out
         changed = [l[3:] for l in _git(wt, "status", "--porcelain", "--untracked-files=no").splitlines()]
-        rel_out = str(pathlib.PurePosixPath(e["cwd"]) / e["output"]) if e["cwd"] != "." else e["output"]
         noise, worst, other = [], 0.0, []
+        if not (wt / rel_out).exists():
+            out.update(status="ERROR", stderr_tail=["output not produced"])
+            return out
         for c in sorted(changed):
+            if not (wt / c).exists():
+                other.append(c); continue
             res = compare(_git(wt, "show", f"{sha}:{c}"), (wt / c).read_text(), c)
             if res == "same":          # overwritten, equal minus stamps (output or a tracked side file)
                 status = "OK_OVERWRITE" if status == "OK" else status
@@ -145,10 +156,7 @@ def run_entry(repo, sha: str, e: dict) -> dict:
     finally:
         _git(repo, "worktree", "remove", "--force", str(wt), check=False)
         _git(repo, "worktree", "prune", check=False)
-        try:
-            tmp.rmdir()
-        except OSError:
-            pass
+        shutil.rmtree(tmp, ignore_errors=True)   # this run's own temp dir only
 
 
 def report(spec=None, repo=REPO, ref="HEAD", only=None) -> dict:
