@@ -35,36 +35,48 @@ def calibrate(p, d_target):
     return None
 
 
+def one_set(args):
+    """All forms for one set. Per-set logic unchanged from the PREREG commit (f62f06d); only moved into a function."""
+    i, p, v = args
+    row = {"set": i, "params": v, "forms": {}}
+    base = iv.untreated(params=p)
+    d0, floor = base["damage_104w"], base["activity_end"]
+    for name, mult in FORMS:
+        try:
+            if name == "linear":
+                q = dict(p)
+            else:
+                q = dict(p, dmg_form="threshold" if mult else "convex")
+                if mult:
+                    q["dmg_Ac"] = mult * floor
+                sc = calibrate(q, d0)
+                if sc is None:
+                    row["forms"][name] = {"calibrated": False}
+                    print(i, name, "uncalibratable", flush=True)
+                    continue
+                q["dmg_scale"] = sc
+            e = g5.evaluate(q)
+            e.update(ok=True, calibrated=True, dmg_scale=q.get("dmg_scale", 1.0), dmg_Ac=q.get("dmg_Ac"))
+        except Exception as ex:     # counts as "R4 does not hold" (PREREG s6)
+            e = {"ok": False, "calibrated": True, "error": str(ex)[:200], "R1_holds": False, "R3_holds": False,
+                 "R4_holds": False}
+        row["forms"][name] = e
+        print(i, name, e.get("R4_holds"), e.get("R4_best_excess"), flush=True)
+    return row
+
+
 def main():
+    # Execution-only change after PREREG, before any run: draw all sets serially first (same rng stream as G5),
+    # then evaluate sets in a process pool (G6_WORKERS, default 4). Results are sorted by set index.
     rng = np.random.default_rng(g5.SEED)
-    sets = []
+    jobs = []
     for i in range(g5.NSETS):
         p, v = g5.draw(rng, ref=(i == 0))
-        row = {"set": i, "params": v, "forms": {}}
-        base = iv.untreated(params=p)
-        d0, floor = base["damage_104w"], base["activity_end"]
-        for name, mult in FORMS:
-            try:
-                if name == "linear":
-                    q = dict(p)
-                else:
-                    q = dict(p, dmg_form="threshold" if mult else "convex")
-                    if mult:
-                        q["dmg_Ac"] = mult * floor
-                    sc = calibrate(q, d0)
-                    if sc is None:
-                        row["forms"][name] = {"calibrated": False}
-                        print(i, name, "uncalibratable", flush=True)
-                        continue
-                    q["dmg_scale"] = sc
-                e = g5.evaluate(q)
-                e.update(ok=True, calibrated=True, dmg_scale=q.get("dmg_scale", 1.0), dmg_Ac=q.get("dmg_Ac"))
-            except Exception as ex:     # counts as "R4 does not hold" (PREREG s6)
-                e = {"ok": False, "calibrated": True, "error": str(ex)[:200], "R1_holds": False, "R3_holds": False,
-                     "R4_holds": False}
-            row["forms"][name] = e
-            print(i, name, e.get("R4_holds"), e.get("R4_best_excess"), flush=True)
-        sets.append(row)
+        jobs.append((i, p, v))
+    import os
+    from concurrent.futures import ProcessPoolExecutor
+    with ProcessPoolExecutor(int(os.environ.get("G6_WORKERS", "4"))) as ex:
+        sets = sorted(ex.map(one_set, jobs), key=lambda r: r["set"])
 
     ctrl = [s["forms"]["linear"] for s in sets]
     valid = all(c.get("ok") and c["R4_holds"] for c in ctrl)        # PREREG s5: linear must reproduce G5 (64/64)
