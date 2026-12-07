@@ -144,11 +144,20 @@ def test_gating_never_spends_more_exposure_than_continuous():
         assert g["exposure"] <= c["exposure"] + 1e-9
 
 
-def test_gate_delay_cannot_improve_on_no_delay():
+def test_gate_delay_acts_as_hysteresis_not_as_lost_control():
+    """CORRECTED after the first run (round 208, declared in the round doc).
+
+    The version committed before the code asserted `slow["activity_auc"] >= fast["activity_auc"]`, i.e. that an
+    actuation delay can only cost control. That is wrong for a threshold-crossing gate, and the simulation says so
+    (delay 0 -> 60 d: exposure 11.2 -> 22.4, activity AUC 155.0 -> 140.8). A delay makes the controller act on
+    stale high readings, so the effector stays on past the crossing: it is hysteresis. The cost is exposure, not
+    activity. Asserted here in the direction the mechanism actually has.
+    """
     tg = np.arange(0, 730.0, 7.0)
     fast = iv.run("cd19_depletion", strength=0.2, tgrid=tg, gate={"threshold": 0.5, "delay": 0.0})
     slow = iv.run("cd19_depletion", strength=0.2, tgrid=tg, gate={"threshold": 0.5, "delay": 60.0})
-    assert slow["activity_auc"] >= fast["activity_auc"] - 1e-9
+    assert slow["exposure"] >= fast["exposure"] - 1e-9          # a delay can only keep the effector on longer
+    assert slow["activity_auc"] <= fast["activity_auc"] + 1e-9  # and that extra exposure buys suppression
 
 
 # ---------------------------------------------------------------- report / labels

@@ -75,12 +75,21 @@ REGISTRY = [
     Module("mechanistic_core", "mechanistic", "supporting",
            "lost to a 0-1 parameter rule on six observables and harnesses (rounds 50, 53, 61, 78, 82, 83, 85); used for exchangeability and horizons only",
            "50, 53, 61, 78, 82, 83, 85", "parameters", "identifiability verdicts", "beats persistence out-of-sample on levels"),
+    Module("intervention.reachability", "intervention", "supporting",
+           "Hypothetical (simulation, C8 round 208): reachability and timing of effector classes on the six-state "
+           "core; no patient data, one operating point",
+           "208", "effector class + strength + delivery gate",
+           "which activity targets an effector class can hold, the strength needed, and the monotone-damage cost of "
+           "starting later; never a patient forecast",
+           "an open data type that measures the targeted compartment under a stated intervention (e.g. paired "
+           "pre/post long-lived-plasma-cell or autoantibody kinetics, n >= 10 patients), pre-registered against "
+           "carry-forward"),
 ]
 
 
 SLOT_STATUSES = ("shipped", "failed", "gated")
 L3_SLOTS = ("drug_effect", "reset_therapy", "simulate", "control_rate", "patient_state", "cell_state", "flare",
-            "mechanistic")
+            "mechanistic", "intervention")
 LABEL_PREFIXES = ("Established", "Supported", "Emerging", "Hypothetical", "Count:", "Procedural:")
 
 
@@ -136,6 +145,13 @@ SLOTS = [
          "Supported, n 39 patients (34 flares, one cohort): baseline BCMA, IFN6 and SLEDAI do not order time to flare "
          "(round 122); flare stays clinical-only",
          ("flare",), "none", "a new data type (e.g. open longitudinal urine or kidney data)"),
+    Slot("intervention", "gated",
+         "Hypothetical (simulation, C8 round 208, no patient data): structural reachability of effector classes on "
+         "the six-state core - which activity targets an effector class can hold at any strength, and the "
+         "monotone-damage cost of starting later",
+         ("intervention.reachability",), "none",
+         "an open data type measuring the targeted compartment under a stated intervention (n >= 10 patients), "
+         "pre-registered against carry-forward; until then the layer is structural only and may not headline"),
     Slot("mechanistic", "failed",
          "Count: lost to a 0-1 parameter rule on six observables and harnesses (rounds 50, 53, 61, 78, 82, 83, 85); "
          "kept only to choose exchangeable evidence and read-out horizons, no numeric output",

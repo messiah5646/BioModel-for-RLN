@@ -12,7 +12,8 @@ import json, subprocess, sys
 import pytest
 from lumen import registry
 
-L3 = ("drug_effect", "reset_therapy", "simulate", "control_rate", "patient_state", "cell_state", "flare", "mechanistic")
+L3 = ("drug_effect", "reset_therapy", "simulate", "control_rate", "patient_state", "cell_state", "flare",
+      "mechanistic", "intervention")   # `intervention` added in round 208 (C8)
 LABELS = ("Established", "Supported", "Emerging", "Hypothetical", "Count:", "Procedural:")
 
 

@@ -3,6 +3,9 @@
   lumen reset-check N YEARS [--data exact|current-status]   can a single-arm reset study tell cure from long remission (simulation)
   lumen simulate MOLECULE TARGET --n-per-arm N [--table ln|sri4|bicla] [--effects E ...] [--sims S] [--seed K]
                       fast-forward a planned two-arm trial: observed-OR spread, assurance (not validated), power
+  lumen control [--modality M ...] [--targets T ...] [--json]   structural reachability of effector classes on the
+                      six-state core (simulation, Hypothetical, never a headline): which activity targets an
+                      effector class can hold at any strength, and the damage cost of starting later
   lumen status [--json]  the L3 map: each slot shipped / failed / gated, evidence label + n, re-open condition
   lumen verify        md5 of every frozen input
   lumen gates [--json] [--save]  re-open gate watcher: which CT.gov-countable re-open conditions are crossed
@@ -20,7 +23,7 @@ Research and simulation only. Not clinical guidance.
 """
 from __future__ import annotations
 import argparse, json, sys
-from .layers import drug_effect, reset_therapy, simulate
+from .layers import drug_effect, reset_therapy, simulate, intervention
 from . import registry, provenance, gates, repro, gate_eta, score, score_w1, extract
 
 
@@ -42,6 +45,10 @@ def main(argv=None):
     s.add_argument("--table", default="ln", choices=sorted(drug_effect.TABLES))
     s.add_argument("--effects", nargs="+", type=float)
     s.add_argument("--sims", type=int, default=20000); s.add_argument("--seed", type=int, default=20261128)
+    ct = sub.add_parser("control")
+    ct.add_argument("--modality", nargs="+", default=list(intervention.MODALITIES))
+    ct.add_argument("--targets", nargs="+", type=float, default=[0.5, 0.3, 0.1])
+    ct.add_argument("--json", action="store_true")
     st = sub.add_parser("status"); st.add_argument("--json", action="store_true")
     sub.add_parser("verify")
     g = sub.add_parser("gates"); g.add_argument("--json", action="store_true"); g.add_argument("--save", action="store_true")
@@ -61,6 +68,11 @@ def main(argv=None):
         out = reset_therapy.check(x.n, x.years, x.data)
     elif x.cmd == "simulate":
         out = simulate.run(x.molecule, x.target, x.n_per_arm, x.table, x.effects, x.sims, x.seed)
+    elif x.cmd == "control":
+        rep = intervention.report(modalities=tuple(x.modality), targets=tuple(x.targets))
+        if not x.json:
+            print(intervention.text(rep)); return 0
+        out = rep
     elif x.cmd == "status":
         if not x.json:
             print(registry.status_map())

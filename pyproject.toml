@@ -7,7 +7,7 @@ name = "lumen"
 version = "3.0.0"
 description = "LUMEN v3: a self-auditing lupus nephritis trial forecaster with a baselines-first module gate. Research and simulation only."
 requires-python = ">=3.10"
-dependencies = ["numpy", "pandas"]
+dependencies = ["numpy", "pandas", "scipy"]
 
 [project.scripts]
 lumen = "lumen.cli:main"
