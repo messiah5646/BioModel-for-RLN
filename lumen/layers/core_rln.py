@@ -82,6 +82,14 @@ def _eff(t, y, p):
     return u(t, y, p)
 
 
+# Declared damage forms for the G6 sensitivity study (Hypothetical; not fitted). Each maps activity A to the
+# damage driver g(A) >= 0; 'dmg_scale' multiplies only the activity terms, so k_prog is untouched.
+_DMG_G = {
+    'threshold': lambda A, p: max(A - p['dmg_Ac'], 0.0),
+    'convex': lambda A, p: A * A,
+}
+
+
 def rhs(t, y, p):
     B, Ps, Pl, Ab, A, D = y
     kill_b, kill_pl, block, clear = _eff(t, y, p)
@@ -91,14 +99,22 @@ def rhs(t, y, p):
     fb = 1.0 + p['phi'] * Dc           # damage -> antigen -> B-cell activation
     # CD19-directed depletion reaches B and Ps only. Pl is CD19-negative.
     k = p['dep_kill'] if p['dep_on'] <= t <= p['dep_off'] else 0.0
+    # Damage form (G6, round 217). Off (no 'dmg_form' key, or 'linear') keeps the original expression exactly.
+    form = p.get('dmg_form')
+    if form is None or form == 'linear':
+        dD = (p['k_dam'] * A + p['k_tox'] * p['p0'] * A * N * _leak(t, p)
+              + p['k_prog']) * N  # monotone
+    else:
+        gA = _DMG_G[form](A, p)
+        dD = (p.get('dmg_scale', 1.0) * (p['k_dam'] * gA + p['k_tox'] * p['p0'] * gA * N * _leak(t, p))
+              + p['k_prog']) * N
     return [
         p['s_B'] * s * fb * block - p['d_B'] * B - k * B - kill_b * B,
         p['f_s'] * s * B - p['d_Ps'] * Ps - k * Ps - kill_b * Ps,
         p['f_l'] * s * B - p['d_Pl'] * Pl - kill_pl * Pl,
         p['g_s'] * Ps + p['g_l'] * Pl - (p['d_Ab'] + clear) * Ab,
         p['k_a'] * Ab - p['k_clear'] * A,
-        (p['k_dam'] * A + p['k_tox'] * p['p0'] * A * N * _leak(t, p)
-         + p['k_prog']) * N,  # monotone
+        dD,
     ]
 
 
