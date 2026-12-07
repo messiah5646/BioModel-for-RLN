@@ -28,3 +28,6 @@ Activation blocking fails R4 under **linear** damage in 64/64 sets: the best gat
 
 ## Next
 G9: activation-block gating under linear damage across 4 strengths and 2 damage cutoffs (PREREG first).
+
+> **Update (round 224, G9):** the activation-block linear-damage result is strength-specific: gating pays under linear damage
+> at 20% of max (64/64) and 40% (64/64; 15/64 with a 1.10x cutoff), less at 60% (42/64), not at 80% (0/64).
