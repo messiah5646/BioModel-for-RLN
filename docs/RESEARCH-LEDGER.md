@@ -1,0 +1,59 @@
+# Research ledger — SLE / refractory lupus nephritis (LUMEN)
+
+Started round 208 (2026-12-07) at Thomas's request, so a new session can see in one page what is finished, what
+is only proposed, and what the next most valuable task is, without re-reading 207 rounds.
+
+**Rule:** this file records status only. It copies claims from the round docs and `lumen status`; it never makes
+a new one. Statuses are COMPLETED / PARTIAL / NOT STARTED / NEEDS VALIDATION. Update it at the end of any round
+that changes a slot, a label or a re-open condition.
+
+Canonical sources, in order: `lumen status` (the L3 slot map, machine-checked), `claude/where-this-stands.md`
+(narrative, in the project), `docs/rounds/round-NN-*.md` (one per round), `AUTONOMOUS-QUEUE.md` (rules + queue).
+
+## A. Trial-forecasting track (what LUMEN ships)
+
+| Objective | Status | Existing work | Evidence / validation | Remaining gap | Next action |
+|---|---|---|---|---|---|
+| Forecast a drug's relative effect in LN/SLE | **COMPLETED (shipped)** | `drug_effect.pooled_prior` | Supported, n 50 trials time-forward: pooled prior beats null (r127); no refinement beats it (O1/O2/O3, n 50 each, r151–154) | printed probability not calibrated (CAL1 FAIL, r161) | nothing until W1 scores ≥ 5 frozen trials |
+| Use an early read-out to update a forecast | **COMPLETED — settled FAIL** | RT-1/RT-3/RT-4 | Underpowered on open data: 0/36 candidates (r136), 3/10 regulatory documents (r141) | — | do not re-test (rule 8) |
+| Predict control-arm response rates | **COMPLETED — settled FAIL** | O2 | Supported, n 50 trials (r154) | — | LUMEN stays relative-effects-only |
+| Transfer the prior to another disease | **PARTIAL** | G2 IgAN (r194), G4 DKD (r198) | IgAN untested (6 scorable < 8); DKD INCONCLUSIVE, n 14 | more results-posted trials | `lumen gates` counts them; ≥ 10 new DKD trials re-opens G4 |
+| Reasoning-model forecaster beside the prior | **NEEDS VALIDATION** | G1: 120 write-once forecasts, 36 trials, frozen 2026-12-04 | none yet — prospective by construction | no trial has reported | W1 scoring at n ≥ 20; C2 says the ceiling is ~7% over the base rate |
+| Fast-forward a planned two-arm trial | **NEEDS VALIDATION** | `lumen simulate` (r178) | Procedural: 10 synthetic checks; assurance not validated | prospective calibration | AMENDMENT-W3-assurance at n 50 |
+| Score frozen trials when results appear | **COMPLETED (tooling)** | `lumen score`, `lumen extract`, `lumen repro`, `lumen gates` (C1–C7, r199–207) | Procedural: positive controls reproduce committed tables | no outcome exists yet (0/38 posted) | wait on the gates; C4: W1-LN median ETA 2027-08 |
+
+## B. Biology / mechanism track (what the model can and cannot say)
+
+| Objective | Status | Existing work | Evidence / validation | Remaining gap | Next action |
+|---|---|---|---|---|---|
+| Six-state RLN core (B / Ps / CD19⁻ Pl / Ab / activity / damage) | **COMPLETED as a structural tool** | `experiments/rln-identifiability/model.py`, now also `lumen/layers/core_rln.py` | slot `mechanistic` **FAILED** for prediction (loses to a 0–1 parameter rule, r50/53/61/78/82/83/85) | it is not a patient predictor and should not be presented as one | use it only for identifiability and controllability questions |
+| What measurement can identify | **COMPLETED** | r40–r61: structural zero, feedback cannot rescue it, severity worth 437×, chronicity falsified (r56) | reproduced in-repo; audited | — | the project's strongest results; keep them |
+| What an intervention can reach (controllability) | **PARTIAL (new, r208)** | `lumen/layers/intervention.py`, `lumen control`, `experiments/control/c8_result.json` | Hypothetical, simulation, one operating point; 17 synthetic checks | no patient data on the targeted compartments | see slot re-open condition below |
+| Conditional / gated (e.g. logic- or light-gated) delivery | **PARKED with a reason (r208)** | gate study in `c8_result.json` | Hypothetical: best threshold spends 80% of continuous exposure and pays 2.1× the damage | the case for gating would have to be toxicity per unit exposure, which this core does not represent | do not build a gated module until a toxicity axis exists |
+| Immune-reset / cure fraction | **COMPLETED — gated** | CURE1–CURE4, `lumen reset-check` (r173, r174) | Hypothetical (simulation); open data cannot identify cure (n 23, current-status) | per-patient relapse times, ≥ 10 y | CURE5 frailty-robust criterion, or new open data |
+| Blood interferon as a usable state | **COMPLETED — settled FAIL** | r117, r120, r123, G3 r196 | Supported, n 135 placebo patients: a patient set point, 6–11% over carry-forward; no module consumes it | a consumer | none; re-opens only with a pre-registered consumer |
+| Learned cell-state / virtual-cell layer | **COMPLETED — settled FAIL** | VC-1 (r142), VC-T (r187) | Emerging, n 11 and n 23 patients: 1.3× worse than the population average | an open longitudinal lupus set ≥ 30 patients | W2 watches monthly |
+| Flare prediction | **COMPLETED — settled FAIL** | r122 | Supported, n 39 patients | a new data type (urine, kidney) | none |
+
+## C. Standing gaps in the biology (named, not yet addressed)
+
+These are model gaps that no round has closed. Listed so they are not rediscovered.
+
+- **No T-cell compartment and no regulatory-T-cell compartment.** Flagged as the highest-priority structural gap
+  since round 50; their omission previously changed the dynamical class.
+- **No germinal centre and no T-cell help**; autoreactive B-cell activation is a single lumped term.
+- **No interferon axis inside the core**, although interferon was measured and settled as a patient set point.
+- **Refractoriness is not a state.** The core has no variable that distinguishes a refractory patient from a
+  severe one — directly relevant to RLN and the reason "refractory" is currently an inclusion label, not a mechanism.
+- **No kidney compartment structure** beyond a single monotone damage variable (kidney data looked at in r103, r200306).
+- **No toxicity or exposure–harm axis**, which is exactly what round 208 found a gated design would need.
+
+## D. Next highest-value tasks, in order (as of round 208)
+
+1. **A refractoriness state** (closes the biggest gap that is specific to RLN, and the core already fails
+   predictively, so a structural addition cannot make that worse). Must come with a rule-7 decision line.
+2. **A toxicity / exposure axis**, without which neither gated delivery nor dose-sparing can be judged (r208 R4).
+3. **Audit round 210** (rule 10) over rounds 206–209.
+4. Keep the weekly watchers running: W1 (frozen-trial results), W2 (new open single-cell lupus data), `lumen gates`.
+
+*Research and simulation only. Not clinical or drug-development guidance.*

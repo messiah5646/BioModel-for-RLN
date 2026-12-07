@@ -1,0 +1,746 @@
+{
+ "layer": {
+  "name": "intervention",
+  "status": "supporting",
+  "evidence": "Procedural: synthetic checks in tests/test_intervention.py; no patient data"
+ },
+ "label": "Hypothetical (simulation, C8 round 208; six-state core, one operating point, no patient data; the core's predictive slot is FAILED - these are reachability and timing statements, not forecasts)",
+ "caveat": "Structural statements only: they follow from where an effector acts in the core, and from the core's two load-bearing commitments (the CD19-negative pool is not depletable; damage is monotone). A statement changes if those commitments are wrong, not if a parameter moves a little. Strengths are rates in the model, never doses; simulation at one operating point.",
+ "horizon_days": 728.0,
+ "hold_window_days": [
+  364.0,
+  728.0
+ ],
+ "activity_scale": "targets are fractions of the UNTREATED arm's activity in the hold window (that arm already carries background immunosuppression); A* = 1.0 is the drug-free steady state",
+ "modalities": {
+  "cd19_depletion": {
+   "acts_on": "B, Ps (CD19+)",
+   "note": "cannot reach the CD19-negative long-lived pool (structural)",
+   "max_strength": 0.5,
+   "unit": "per day",
+   "at_max_strength": {
+    "activity_min": 0.0041,
+    "activity_end": 0.0041,
+    "autoantibody_104w": 0.0041,
+    "damage_104w": 0.0626
+   },
+   "reach": [
+    {
+     "modality": "cd19_depletion",
+     "target": 0.5,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.06322,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.02701,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0632,
+     "damage_104w": 0.28651,
+     "exposure": 19.663,
+     "max_strength": 0.5,
+     "unit": "per day"
+    },
+    {
+     "modality": "cd19_depletion",
+     "target": 0.3,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.03793,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.06101,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0379,
+     "damage_104w": 0.19679,
+     "exposure": 44.415,
+     "max_strength": 0.5,
+     "unit": "per day"
+    },
+    {
+     "modality": "cd19_depletion",
+     "target": 0.1,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.01264,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.21977,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0126,
+     "damage_104w": 0.09296,
+     "exposure": 159.992,
+     "max_strength": 0.5,
+     "unit": "per day"
+    }
+   ]
+  },
+  "plasma_targeting": {
+   "acts_on": "B, Ps, Pl",
+   "note": "reaches the long-lived pool as well",
+   "max_strength": 0.5,
+   "unit": "per day",
+   "at_max_strength": {
+    "activity_min": 0.0004,
+    "activity_end": 0.0004,
+    "autoantibody_104w": 0.0004,
+    "damage_104w": 0.00735
+   },
+   "reach": [
+    {
+     "modality": "plasma_targeting",
+     "target": 0.5,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.06322,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.00268,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0632,
+     "damage_104w": 0.31312,
+     "exposure": 1.951,
+     "max_strength": 0.5,
+     "unit": "per day"
+    },
+    {
+     "modality": "plasma_targeting",
+     "target": 0.3,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.03793,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.00756,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0379,
+     "damage_104w": 0.22793,
+     "exposure": 5.503,
+     "max_strength": 0.5,
+     "unit": "per day"
+    },
+    {
+     "modality": "plasma_targeting",
+     "target": 0.1,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.01264,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.03838,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0126,
+     "damage_104w": 0.09415,
+     "exposure": 27.938,
+     "max_strength": 0.5,
+     "unit": "per day"
+    }
+   ]
+  },
+  "activation_block": {
+   "acts_on": "B-cell activation (s_B)",
+   "note": "production-side block; leaves existing plasma cells and antibody in place",
+   "max_strength": 1.0,
+   "unit": "fraction blocked",
+   "at_max_strength": {
+    "activity_min": -0.0,
+    "activity_end": -0.0,
+    "autoantibody_104w": -0.0,
+    "damage_104w": 0.04157
+   },
+   "reach": [
+    {
+     "modality": "activation_block",
+     "target": 0.5,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.06322,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.5,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0632,
+     "damage_104w": 0.2905,
+     "exposure": 364.0,
+     "max_strength": 1.0,
+     "unit": "fraction blocked"
+    },
+    {
+     "modality": "activation_block",
+     "target": 0.3,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.03793,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.7,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0379,
+     "damage_104w": 0.20328,
+     "exposure": 509.6,
+     "max_strength": 1.0,
+     "unit": "fraction blocked"
+    },
+    {
+     "modality": "activation_block",
+     "target": 0.1,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.01264,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.9,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0126,
+     "damage_104w": 0.10029,
+     "exposure": 655.2,
+     "max_strength": 1.0,
+     "unit": "fraction blocked"
+    }
+   ]
+  },
+  "antibody_clearance": {
+   "acts_on": "autoantibody removal (d_Ab)",
+   "note": "removes the product, not the producer",
+   "max_strength": 0.5,
+   "unit": "per day",
+   "at_max_strength": {
+    "activity_min": 0.0063,
+    "activity_end": 0.0063,
+    "autoantibody_104w": 0.0062,
+    "damage_104w": 0.04279
+   },
+   "reach": [
+    {
+     "modality": "antibody_clearance",
+     "target": 0.5,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.06322,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.03233,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0632,
+     "damage_104w": 0.27977,
+     "exposure": 23.538,
+     "max_strength": 0.5,
+     "unit": "per day"
+    },
+    {
+     "modality": "antibody_clearance",
+     "target": 0.3,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.03793,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.07549,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0379,
+     "damage_104w": 0.18397,
+     "exposure": 54.959,
+     "max_strength": 0.5,
+     "unit": "per day"
+    },
+    {
+     "modality": "antibody_clearance",
+     "target": 0.1,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.01264,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.29134,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0126,
+     "damage_104w": 0.06828,
+     "exposure": 212.099,
+     "max_strength": 0.5,
+     "unit": "per day"
+    }
+   ]
+  }
+ },
+ "baselines": {
+  "untreated": {
+   "activity_end": 0.1017,
+   "damage_104w": 0.45855,
+   "exposure": 0.0
+  },
+  "continuous_max": {
+   "cd19_depletion": {
+    "damage_104w": 0.0626
+   },
+   "plasma_targeting": {
+    "damage_104w": 0.00735
+   },
+   "activation_block": {
+    "damage_104w": 0.04157
+   },
+   "antibody_clearance": {
+    "damage_104w": 0.04279
+   }
+  }
+ },
+ "disclaimer": "Research and simulation only. Not clinical or drug-development guidance.",
+ "timing_cost": {
+  "cd19_depletion": [
+   {
+    "start_day": 0.0,
+    "damage_104w": 0.0626,
+    "share_of_untreated_damage": 0.1365,
+    "exposure": 364.0
+   },
+   {
+    "start_day": 91.0,
+    "damage_104w": 0.09296,
+    "share_of_untreated_damage": 0.2027,
+    "exposure": 318.5
+   },
+   {
+    "start_day": 182.0,
+    "damage_104w": 0.13698,
+    "share_of_untreated_damage": 0.2987,
+    "exposure": 273.0
+   },
+   {
+    "start_day": 364.0,
+    "damage_104w": 0.23905,
+    "share_of_untreated_damage": 0.5213,
+    "exposure": 182.0
+   }
+  ],
+  "plasma_targeting": [
+   {
+    "start_day": 0.0,
+    "damage_104w": 0.00735,
+    "share_of_untreated_damage": 0.016,
+    "exposure": 364.0
+   },
+   {
+    "start_day": 91.0,
+    "damage_104w": 0.05373,
+    "share_of_untreated_damage": 0.1172,
+    "exposure": 318.5
+   },
+   {
+    "start_day": 182.0,
+    "damage_104w": 0.11308,
+    "share_of_untreated_damage": 0.2466,
+    "exposure": 273.0
+   },
+   {
+    "start_day": 364.0,
+    "damage_104w": 0.22524,
+    "share_of_untreated_damage": 0.4912,
+    "exposure": 182.0
+   }
+  ],
+  "activation_block": [
+   {
+    "start_day": 0.0,
+    "damage_104w": 0.04157,
+    "share_of_untreated_damage": 0.0907,
+    "exposure": 728.0
+   },
+   {
+    "start_day": 91.0,
+    "damage_104w": 0.07216,
+    "share_of_untreated_damage": 0.1574,
+    "exposure": 637.0
+   },
+   {
+    "start_day": 182.0,
+    "damage_104w": 0.11907,
+    "share_of_untreated_damage": 0.2597,
+    "exposure": 546.0
+   },
+   {
+    "start_day": 364.0,
+    "damage_104w": 0.22806,
+    "share_of_untreated_damage": 0.4974,
+    "exposure": 364.0
+   }
+  ],
+  "antibody_clearance": [
+   {
+    "start_day": 0.0,
+    "damage_104w": 0.04279,
+    "share_of_untreated_damage": 0.0933,
+    "exposure": 364.0
+   },
+   {
+    "start_day": 91.0,
+    "damage_104w": 0.08573,
+    "share_of_untreated_damage": 0.187,
+    "exposure": 318.5
+   },
+   {
+    "start_day": 182.0,
+    "damage_104w": 0.13991,
+    "share_of_untreated_damage": 0.3051,
+    "exposure": 273.0
+   },
+   {
+    "start_day": 364.0,
+    "damage_104w": 0.24191,
+    "share_of_untreated_damage": 0.5276,
+    "exposure": 182.0
+   }
+  ]
+ },
+ "gate_study": {
+  "continuous": {
+   "exposure": 145.6,
+   "damage_104w": 0.09805,
+   "activity_end": 0.0103
+  },
+  "gated": [
+   {
+    "threshold": 0.3,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.125,
+    "damage_104w": 0.44365,
+    "excess_damage_vs_continuous": 0.3456,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 14.0,
+    "exposure_vs_continuous": 0.1346,
+    "damage_104w": 0.44265,
+    "excess_damage_vs_continuous": 0.3446,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.1538,
+    "damage_104w": 0.43955,
+    "excess_damage_vs_continuous": 0.3415,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 56.0,
+    "exposure_vs_continuous": 0.1923,
+    "damage_104w": 0.43294,
+    "excess_damage_vs_continuous": 0.33489,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.5,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.0769,
+    "damage_104w": 0.45032,
+    "excess_damage_vs_continuous": 0.35227,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.5,
+    "delay_days": 14.0,
+    "exposure_vs_continuous": 0.0865,
+    "damage_104w": 0.44966,
+    "excess_damage_vs_continuous": 0.35161,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.5,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.1058,
+    "damage_104w": 0.44699,
+    "excess_damage_vs_continuous": 0.34894,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.5,
+    "delay_days": 56.0,
+    "exposure_vs_continuous": 0.1442,
+    "damage_104w": 0.44112,
+    "excess_damage_vs_continuous": 0.34307,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.7,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.0385,
+    "damage_104w": 0.45516,
+    "excess_damage_vs_continuous": 0.35711,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.7,
+    "delay_days": 14.0,
+    "exposure_vs_continuous": 0.0577,
+    "damage_104w": 0.45321,
+    "excess_damage_vs_continuous": 0.35516,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.7,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.0769,
+    "damage_104w": 0.45091,
+    "excess_damage_vs_continuous": 0.35286,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.7,
+    "delay_days": 56.0,
+    "exposure_vs_continuous": 0.1154,
+    "damage_104w": 0.44559,
+    "excess_damage_vs_continuous": 0.34753,
+    "activity_end": 0.1017
+   }
+  ]
+ },
+ "gate_study_plasma": {
+  "continuous": {
+   "exposure": 145.6,
+   "damage_104w": 0.01734,
+   "activity_end": 0.0016
+  },
+  "gated": [
+   {
+    "threshold": 0.3,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.0481,
+    "damage_104w": 0.43353,
+    "excess_damage_vs_continuous": 0.41619,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 14.0,
+    "exposure_vs_continuous": 0.0577,
+    "damage_104w": 0.43751,
+    "excess_damage_vs_continuous": 0.42017,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.0769,
+    "damage_104w": 0.43491,
+    "excess_damage_vs_continuous": 0.41757,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 56.0,
+    "exposure_vs_continuous": 0.1154,
+    "damage_104w": 0.42888,
+    "excess_damage_vs_continuous": 0.41153,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.5,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.0288,
+    "damage_104w": 0.44062,
+    "excess_damage_vs_continuous": 0.42328,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.5,
+    "delay_days": 14.0,
+    "exposure_vs_continuous": 0.0481,
+    "damage_104w": 0.43867,
+    "excess_damage_vs_continuous": 0.42133,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.5,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.0673,
+    "damage_104w": 0.43625,
+    "excess_damage_vs_continuous": 0.41891,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.5,
+    "delay_days": 56.0,
+    "exposure_vs_continuous": 0.1058,
+    "damage_104w": 0.43047,
+    "excess_damage_vs_continuous": 0.41313,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.7,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.0288,
+    "damage_104w": 0.44062,
+    "excess_damage_vs_continuous": 0.42328,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.7,
+    "delay_days": 14.0,
+    "exposure_vs_continuous": 0.0481,
+    "damage_104w": 0.43867,
+    "excess_damage_vs_continuous": 0.42133,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.7,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.0673,
+    "damage_104w": 0.43625,
+    "excess_damage_vs_continuous": 0.41891,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.7,
+    "delay_days": 56.0,
+    "exposure_vs_continuous": 0.1058,
+    "damage_104w": 0.43047,
+    "excess_damage_vs_continuous": 0.41313,
+    "activity_end": 0.1017
+   }
+  ]
+ },
+ "gate_threshold_sweep": {
+  "continuous": {
+   "exposure": 145.6,
+   "damage_104w": 0.09805,
+   "activity_end": 0.0103
+  },
+  "gated": [
+   {
+    "threshold": 0.02,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.7981,
+    "damage_104w": 0.20197,
+    "excess_damage_vs_continuous": 0.10392,
+    "activity_end": 0.0852
+   },
+   {
+    "threshold": 0.02,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.7115,
+    "damage_104w": 0.25188,
+    "excess_damage_vs_continuous": 0.15383,
+    "activity_end": 0.0143
+   },
+   {
+    "threshold": 0.05,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.625,
+    "damage_104w": 0.26904,
+    "excess_damage_vs_continuous": 0.17099,
+    "activity_end": 0.0223
+   },
+   {
+    "threshold": 0.05,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.625,
+    "damage_104w": 0.28155,
+    "excess_damage_vs_continuous": 0.1835,
+    "activity_end": 0.1014
+   },
+   {
+    "threshold": 0.08,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.5962,
+    "damage_104w": 0.27566,
+    "excess_damage_vs_continuous": 0.17761,
+    "activity_end": 0.0223
+   },
+   {
+    "threshold": 0.08,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.6154,
+    "damage_104w": 0.28289,
+    "excess_damage_vs_continuous": 0.18484,
+    "activity_end": 0.0106
+   },
+   {
+    "threshold": 0.1,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.4808,
+    "damage_104w": 0.32922,
+    "excess_damage_vs_continuous": 0.23117,
+    "activity_end": 0.0257
+   },
+   {
+    "threshold": 0.1,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.5481,
+    "damage_104w": 0.30919,
+    "excess_damage_vs_continuous": 0.21114,
+    "activity_end": 0.1014
+   },
+   {
+    "threshold": 0.15,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.2115,
+    "damage_104w": 0.42662,
+    "excess_damage_vs_continuous": 0.32857,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.15,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.2404,
+    "damage_104w": 0.4227,
+    "excess_damage_vs_continuous": 0.32465,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.125,
+    "damage_104w": 0.44365,
+    "excess_damage_vs_continuous": 0.3456,
+    "activity_end": 0.1017
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.1538,
+    "damage_104w": 0.43955,
+    "excess_damage_vs_continuous": 0.3415,
+    "activity_end": 0.1017
+   }
+  ]
+ },
+ "run_utc": "2026-12-07T05:10:41Z",
+ "git_head": "251fa50"
+}
