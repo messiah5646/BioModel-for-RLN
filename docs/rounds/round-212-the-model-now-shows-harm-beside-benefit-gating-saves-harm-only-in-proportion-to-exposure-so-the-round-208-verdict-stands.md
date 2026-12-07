@@ -32,8 +32,9 @@ and `lumen control` reports exposure and harm side by side. No empirical claim b
   - Either way, damage at 104 weeks doubles (0.202 vs 0.098).
   - The plasma-cell-directed class shows the same pattern: 0.54 of exposure and 0.54 to 0.55 of harm, for damage
     0.166 vs 0.017.
-- So within this model, gating is worth it only if harm per unit exposure is several times more costly than
-  monotone kidney damage. The model cannot weigh the two. **Round 208's parking of gated delivery stands**, and the
+- So within this model, gating is worth it only if the harm it saves (17-20% of continuous at the best gate) is
+  valued above the extra kidney damage it causes (2.1x). The model has no common scale for the two, so it cannot weigh
+  them. *(Corrected in audit 215: the earlier wording "several times more costly" was not computed.)* **Round 208's parking of gated delivery stands**, and the
   reason is now explicit and visible in the output.
 - At a matched 10% activity target, under the equal-k assumption, normalised harm is lowest for the
   plasma-cell-directed class: 56, against 320 for CD19-directed, 424 for antibody clearance and 655 for activation
