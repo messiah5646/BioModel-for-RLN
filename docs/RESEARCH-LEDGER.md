@@ -50,12 +50,15 @@ These are model gaps that no round has closed. Listed so they are not rediscover
   existing cohort); reservoir and damage readings stay expressible as parameter regimes; no state added.
 - **No kidney compartment structure** beyond a single monotone damage variable (kidney data looked at in r103, r200306).
 - **No toxicity or exposure–harm axis**, which is exactly what round 208 found a gated design would need.
+  Round 212 (C10): ADDED as a readout (`lumen control --harm`, lumen/layers/harm.py), declared assumption, not
+  fitted, no feedback into the core. Hypothetical: gating saves harm only in proportion to exposure (0.80 exposure ->
+  0.80-0.85 harm for 2.1x damage), so gated delivery stays parked; the trade is now visible, not weighed.
 
 ## D. Next highest-value tasks, in order (as of round 208)
 
 1. ~~A refractoriness state~~ parked in round 211 (underpowered on open data). (Was: closes the biggest gap that is specific to RLN, and the core already fails
    predictively, so a structural addition cannot make that worse). Must come with a rule-7 decision line.
-2. **A toxicity / exposure axis**, without which neither gated delivery nor dose-sparing can be judged (r208 R4).
+2. ~~A toxicity / exposure axis~~ added as a readout in round 212. (Was: without which neither gated delivery nor dose-sparing can be judged (r208 R4).
 3. **Audit round 210** (rule 10) over rounds 206–209.
 4. Keep the weekly watchers running: W1 (frozen-trial results), W2 (new open single-cell lupus data), `lumen gates`.
 
