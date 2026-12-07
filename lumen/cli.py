@@ -3,7 +3,7 @@
   lumen reset-check N YEARS [--data exact|current-status]   can a single-arm reset study tell cure from long remission (simulation)
   lumen simulate MOLECULE TARGET --n-per-arm N [--table ln|sri4|bicla] [--effects E ...] [--sims S] [--seed K]
                       fast-forward a planned two-arm trial: observed-OR spread, assurance (not validated), power
-  lumen control [--modality M ...] [--targets T ...] [--json]   structural reachability of effector classes on the
+  lumen control [--modality M ...] [--targets T ...] [--harm off|cumulative|reversible] [--json]   structural reachability of effector classes on the
                       six-state core (simulation, Hypothetical, never a headline): which activity targets an
                       effector class can hold at any strength, and the damage cost of starting later
   lumen status [--json]  the L3 map: each slot shipped / failed / gated, evidence label + n, re-open condition
@@ -49,6 +49,7 @@ def main(argv=None):
     ct.add_argument("--modality", nargs="+", default=list(intervention.MODALITIES))
     ct.add_argument("--targets", nargs="+", type=float, default=[0.5, 0.3, 0.1])
     ct.add_argument("--json", action="store_true")
+    ct.add_argument("--harm", default="off", choices=("off", "cumulative", "reversible"))
     st = sub.add_parser("status"); st.add_argument("--json", action="store_true")
     sub.add_parser("verify")
     g = sub.add_parser("gates"); g.add_argument("--json", action="store_true"); g.add_argument("--save", action="store_true")
@@ -70,8 +71,14 @@ def main(argv=None):
         out = simulate.run(x.molecule, x.target, x.n_per_arm, x.table, x.effects, x.sims, x.seed)
     elif x.cmd == "control":
         rep = intervention.report(modalities=tuple(x.modality), targets=tuple(x.targets))
+        if x.harm != "off":
+            from .layers import harm
+            rep = harm.annotate(rep, x.harm)
         if not x.json:
-            print(intervention.text(rep)); return 0
+            txt = intervention.text(rep)
+            if x.harm != "off":
+                txt += "\n" + "\n".join(harm.text_lines(rep))
+            print(txt); return 0
         out = rep
     elif x.cmd == "status":
         if not x.json:
