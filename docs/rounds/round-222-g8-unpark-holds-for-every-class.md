@@ -1,4 +1,6 @@
-# Round 222: the G6 un-park holds for every effector class, and activation blocking gates well even under linear damage
+# Round 222: the G6 un-park holds for every effector class, and activation blocking at 40% of max gates well even under linear damage (strength-specific, see G9)
+
+> **Correction (audit 225):** the title first said activation blocking "gates well even under linear damage" without the strength; G9 (round 224) shows it holds only at weak strength (20-40% of max).
 
 2026-12-07, scheduled run 19:24 UTC; G8 run 19:27-19:3x UTC (PREREG-G8 4557381 at 18:25:15, rule 12b: 1 h 02 m).
 Result `experiments/g8-modality-scope/g8_result.json` (md5 3bcc7c2d...); commit d665414.
