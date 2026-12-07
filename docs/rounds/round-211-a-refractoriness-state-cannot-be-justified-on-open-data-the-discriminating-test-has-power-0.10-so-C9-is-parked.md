@@ -1,4 +1,4 @@
-# Round 211: a refractoriness state cannot be justified on open data - the one discriminating test has power 0.24 with the cohorts that exist, so C9 is parked
+# Round 211: a refractoriness state cannot be justified on open data - the one discriminating test has power 0.10 with the one plasma-cell cohort that exists, so C9 is parked
 
 Scheduled run 2026-12-07 07:24 UTC. Item: C9 (rule 9b capability item from round 208): a refractoriness state in the
 six-state core.
