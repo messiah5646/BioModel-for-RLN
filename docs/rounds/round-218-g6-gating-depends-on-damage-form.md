@@ -24,7 +24,10 @@ R1 and R3 (secondary) hold 64/64 under every form, so the strength ranking and t
 ## What this means, plainly
 If kidney damage only builds while disease activity is above roughly the level it settles at untreated, then
 treating through the long quiet tail buys nothing. A gate that treats only during flares can then cut drug exposure
-by a third to three quarters at almost no extra damage. If damage builds at any activity level (the current core's
+by about a third (A_c = 1x floor: median 0.63x exposure for 1.12x damage) to three quarters (A_c = 2x: 0.26x for 1.03x).
+
+> **Correction (audit 220):** this line first said "at almost no extra damage", and the round-218 message said "for about
+> the same damage". At A_c = 1x the median damage cost is 12% (1.12x), not negligible; at 2x it is 3%. If damage builds at any activity level (the current core's
 assumption), gating does not pay.
 
 ## Caveat (read before citing)
