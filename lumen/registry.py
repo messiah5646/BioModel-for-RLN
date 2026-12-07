@@ -83,8 +83,10 @@ REGISTRY = [
            "(G6, round 218: holds 64/64 linear, 63/64 threshold A_c=0.5x floor, 47/64 convex, 22/64 and 6/64 "
            "threshold A_c=1x/2x floor), so it holds only if damage accrues at low activity; all of this is for "
            "CD19-directed delivery at 0.2/day - G8 (round 222, 40% of max per class): plasma targeting and antibody "
-           "clearance behave like CD19 under linear damage (64/64), but activation blocking passes no gate test even "
-           "under linear damage (R4 0/64; best gate 0.60x exposure for 1.20x damage); magnitudes are "
+           "clearance behave like CD19 under linear damage (64/64), and activation blocking at 40% of max passes gating "
+           "even under linear damage (R4 0/64), but G9 (round 223-224) shows this is strength-specific: under linear "
+           "damage gating pays in 64/64 sets at 20% of max, 64/64 at 40% (15/64 with a 1.10x cutoff), 42/64 at 60%, "
+           "0/64 at 80%; magnitudes are "
            "reference-point values",
            "208", "effector class + strength + delivery gate",
            "which activity targets an effector class can hold, the strength needed, and the monotone-damage cost of "
@@ -161,8 +163,8 @@ SLOTS = [
          "G6 (round 218) un-parks gated delivery as worth it only if LN damage accrues above an activity threshold "
          "near or above the untreated floor (R4 holds 22/64 at A_c=1x, 6/64 at 2x; 64/64 linear); G8 (round 222) "
          "finds the same for every effector class at 40% of max (R4 < 90% under a threshold form for plasma, "
-         "activation-block and antibody-clearance), and activation blocking passes gating even under linear damage "
-         "(R4 0/64); which damage form is true for human LN is untested",
+         "activation-block and antibody-clearance), and activation blocking at weak strength (20-40% of max) passes gating even "
+         "under linear damage, not at 60-80% (G9, round 224); which damage form is true for human LN is untested",
          ("intervention.reachability",), "none",
          "an open data type measuring the targeted compartment under a stated intervention (n >= 10 patients), "
          "pre-registered against carry-forward; until then the layer is structural only and may not headline"),
