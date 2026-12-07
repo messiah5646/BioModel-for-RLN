@@ -1,4 +1,7 @@
-# Round 212: the model now shows harm beside benefit - gating saves harm only in proportion to exposure, so round 208's verdict on gated delivery stands
+# Round 212: the model now shows harm beside benefit - with harm declared linear in exposure, harm saved equals exposure saved (by construction); the gating verdict is conditional on the damage form
+
+> **Correction (round 216, reviewer R-20261207-1).** With harm declared linear in exposure, harm saved equals exposure saved *by construction*; this round could not have found otherwise. The parking of gated delivery also rests on the core's untested assumption that kidney damage accrues linearly in activity with no threshold. Status: PARKED - conditional on damage form (untested); re-open condition = the RT-20261207-1 (G6) damage-form test.
+
 
 Scheduled run 2026-12-07 08:23 UTC. Item: C10 (rule 9b capability item from round 208): a toxicity / exposure-harm
 axis.
@@ -24,7 +27,7 @@ and `lumen control` reports exposure and harm side by side. No empirical claim b
 - 10 new tests; 180 pass.
 
 ## What it shows (Hypothetical; simulation on the six-state core, one operating point, harm assumed)
-- **Gating saves harm only in proportion to exposure.** At the best round-208 gate threshold (CD19-directed, 0.2/day),
+- **With harm declared linear in exposure, harm saved equals exposure saved (by construction).** At the best round-208 gate threshold (CD19-directed, 0.2/day),
   gating spends 0.80 of continuous exposure.
   - Cumulative form: it pays 0.80 of the harm.
   - Reversible form: it pays 0.83 of the harm (0.81 to 0.85 across tau_rec 30 to 365 days). The peak load falls more,

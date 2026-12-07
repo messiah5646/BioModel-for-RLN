@@ -1,5 +1,7 @@
 # Round 208 — C8: a controllability layer, and why an activity-gated effector buys little
 
+> **Process note (round 216, reviewer R-20261207-2).** R1-R5 and the parking decision are a C-item outcome, not pre-registered; G5 (r214) is the pre-registered check, with reference values known when its cut-offs were set.
+
 **Run:** live, 2026-12-07, at Thomas's request ("build a better bio model to test ways to control SLE, especially
 RLN or other methods like optogenetics on the immunity, and body").
 **Item:** C8 (rule 9b capability item), opened and finished this round.

@@ -22,7 +22,7 @@ and the parking of gated delivery (rounds 208 and 212).
 ## Decision changed
 - The registry evidence for `intervention` (module and slot) now says the three statements hold in 64/64 sampled
   parameter sets (G5). The magnitudes stay reference-point values. The slot stays **gated** with headline none.
-- **Gated delivery stays parked** (R4 >= 50%). Rounds 208 and 212 now rest on a robust structural reason, not one
+- **Gated delivery stays parked** (R4 >= 50%). *(Corrected in round 216, reviewer R-20261207-1:)* the R4 verdict is robust to the sampled rates (x0.5-x2), conditional on the untested assumption that damage accrues linearly in activity with no threshold; G5 did not vary the damage form. (Earlier wording, withdrawn: "rest on a robust structural reason".) Not one
   parameter set.
 - Caveat: robustness covers the sampled ranges (x0.5 to x2 on eight rates; long-lived share 0.3 to 0.9; background
   suppression 0.15 to 0.5) and the core's two commitments: a non-depletable CD19-negative pool, and monotone damage.
