@@ -45,12 +45,15 @@ These are model gaps that no round has closed. Listed so they are not rediscover
 - **No interferon axis inside the core**, although interferon was measured and settled as a patient set point.
 - **Refractoriness is not a state.** The core has no variable that distinguishes a refractory patient from a
   severe one — directly relevant to RLN and the reason "refractory" is currently an inclusion label, not a mechanism.
+  Round 211 (C9): PARKED. Five readings enumerated (experiments/c9-refractory/STRUCTURES-C9.md); the only open
+  discriminating test (plasma-cell-directed vs anti-CD20 CR in refractory cohorts) is underpowered (0.10 with the 1
+  existing cohort); reservoir and damage readings stay expressible as parameter regimes; no state added.
 - **No kidney compartment structure** beyond a single monotone damage variable (kidney data looked at in r103, r200306).
 - **No toxicity or exposure–harm axis**, which is exactly what round 208 found a gated design would need.
 
 ## D. Next highest-value tasks, in order (as of round 208)
 
-1. **A refractoriness state** (closes the biggest gap that is specific to RLN, and the core already fails
+1. ~~A refractoriness state~~ parked in round 211 (underpowered on open data). (Was: closes the biggest gap that is specific to RLN, and the core already fails
    predictively, so a structural addition cannot make that worse). Must come with a rule-7 decision line.
 2. **A toxicity / exposure axis**, without which neither gated delivery nor dose-sparing can be judged (r208 R4).
 3. **Audit round 210** (rule 10) over rounds 206–209.
