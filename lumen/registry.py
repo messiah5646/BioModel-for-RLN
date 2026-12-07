@@ -77,7 +77,9 @@ REGISTRY = [
            "50, 53, 61, 78, 82, 83, 85", "parameters", "identifiability verdicts", "beats persistence out-of-sample on levels"),
     Module("intervention.reachability", "intervention", "supporting",
            "Hypothetical (simulation, C8 round 208): reachability and timing of effector classes on the six-state "
-           "core; no patient data, one operating point",
+           "core; no patient data; the three load-bearing statements (plasma-cell class needs less strength than "
+           "CD19, a 1-year-later start loses >= 1/3 of benefit, no activity gate saves >= 10% exposure within 1.25x "
+           "damage) hold in 64/64 sampled parameter sets (G5, round 214); magnitudes are reference-point values",
            "208", "effector class + strength + delivery gate",
            "which activity targets an effector class can hold, the strength needed, and the monotone-damage cost of "
            "starting later; never a patient forecast",
@@ -148,7 +150,8 @@ SLOTS = [
     Slot("intervention", "gated",
          "Hypothetical (simulation, C8 round 208, no patient data): structural reachability of effector classes on "
          "the six-state core - which activity targets an effector class can hold at any strength, and the "
-         "monotone-damage cost of starting later",
+         "monotone-damage cost of starting later; robust across 64 sampled parameter sets (G5, round 214: R1, R3, "
+         "R4 hold in 64/64; Count: sets, not patients)",
          ("intervention.reachability",), "none",
          "an open data type measuring the targeted compartment under a stated intervention (n >= 10 patients), "
          "pre-registered against carry-forward; until then the layer is structural only and may not headline"),
