@@ -1,0 +1,3993 @@
+{
+ "what": "G5: parameter robustness of round-208 statements (simulation only)",
+ "prereg": "PREREG-G5.md",
+ "positive_control_valid": true,
+ "n_sets": 64,
+ "share_holding": {
+  "R1_holds": 1.0,
+  "R1_several_fold": 0.984375,
+  "R3_holds": 1.0,
+  "R4_holds": 1.0
+ },
+ "verdicts": {
+  "R1_holds": "robust",
+  "R1_several_fold": "robust",
+  "R3_holds": "robust",
+  "R4_holds": "robust"
+ },
+ "separation_spearman": {},
+ "sets": [
+  {
+   "set": 0,
+   "params": {
+    "d_B": 0.03,
+    "d_Ps": 0.1,
+    "d_Pl": 0.0019,
+    "d_Ab": 0.033,
+    "k_clear": 0.1,
+    "k_dam": 6e-05,
+    "k_tox": 1.2e-05,
+    "tau_s": 45.0,
+    "long_lived_share": 0.6,
+    "s_inf": 0.3
+   },
+   "R1_ratio": 5.726159458051068,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.44562991451688383,
+    "plasma_targeting": 0.48290271958174735,
+    "activation_block": 0.447239326488187,
+    "antibody_clearance": 0.4789422119947161
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7980769230769232,
+     "damage_ratio": 2.0691603415251394
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.625,
+     "damage_ratio": 2.7439277313529162
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5865384615384616,
+     "damage_ratio": 2.8335296002809134
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4615384615384617,
+     "damage_ratio": 3.436163721732938
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.21153846153846156,
+     "damage_ratio": 4.351076676478877
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.12500000000000003,
+     "damage_ratio": 4.51939951635168
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.0691603415251394,
+   "untreated_damage": 0.4585530087021725,
+   "untreated_activity_end": 0.10172318132417041,
+   "ok": true
+  },
+  {
+   "set": 1,
+   "params": {
+    "d_B": 0.05050297086897025,
+    "d_Ps": 0.10695206424599164,
+    "d_Pl": 0.001550145514030771,
+    "d_Ab": 0.023874647768146958,
+    "k_clear": 0.09485766124748019,
+    "k_dam": 5.173523277737696e-05,
+    "k_tox": 1.072765505185028e-05,
+    "tau_s": 45.58549632899057,
+    "long_lived_share": 0.8596974107869053,
+    "s_inf": 0.19983778463066879
+   },
+   "R1_ratio": 42.88154269972452,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.45663422264258335,
+    "plasma_targeting": 0.5341942956703682,
+    "activation_block": 0.46035052886688455,
+    "antibody_clearance": 0.5355995694178683
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.9903846153846153,
+     "damage_ratio": 1.0253776417192029
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.7500000000000001,
+     "damage_ratio": 1.553917118050774
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6538461538461539,
+     "damage_ratio": 1.7172134584980951
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5576923076923077,
+     "damage_ratio": 1.9250310134060136
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.326923076923077,
+     "damage_ratio": 2.3603921269629837
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.19230769230769232,
+     "damage_ratio": 2.5486607625931
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.553917118050774,
+   "untreated_damage": 0.33441257639545874,
+   "untreated_activity_end": 0.058590489624219685,
+   "ok": true
+  },
+  {
+   "set": 2,
+   "params": {
+    "d_B": 0.040686956135890455,
+    "d_Ps": 0.0777679414760238,
+    "d_Pl": 0.0020033636383820974,
+    "d_Ab": 0.04137555654968697,
+    "k_clear": 0.15888494614250323,
+    "k_dam": 6.967197653850578e-05,
+    "k_tox": 2.2299811499047153e-05,
+    "tau_s": 33.182392351003436,
+    "long_lived_share": 0.3041601417490881,
+    "s_inf": 0.20945563838068595
+   },
+   "R1_ratio": 2.8419035029742234,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4650127540868436,
+    "plasma_targeting": 0.49670462499709855,
+    "activation_block": 0.46346712510552024,
+    "antibody_clearance": 0.4936550502743602
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7211538461538461,
+     "damage_ratio": 2.6013080278802945
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6057692307692307,
+     "damage_ratio": 3.0244692640377555
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5865384615384616,
+     "damage_ratio": 3.0842534681021854
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4903846153846154,
+     "damage_ratio": 3.6198175612901418
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.20192307692307693,
+     "damage_ratio": 4.833063857068982
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.14423076923076925,
+     "damage_ratio": 4.970334217124201
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.6013080278802945,
+   "untreated_damage": 0.40061853411524573,
+   "untreated_activity_end": 0.047512390378781674,
+   "ok": true
+  },
+  {
+   "set": 3,
+   "params": {
+    "d_B": 0.01847947442741492,
+    "d_Ps": 0.1081661328295151,
+    "d_Pl": 0.0011978673232319974,
+    "d_Ab": 0.025408849987167748,
+    "k_clear": 0.06881842155848993,
+    "k_dam": 0.00010566889780835855,
+    "k_tox": 1.888146624135501e-05,
+    "tau_s": 51.481199284859606,
+    "long_lived_share": 0.47900285150917843,
+    "s_inf": 0.18931227563314415
+   },
+   "R1_ratio": 5.732703213610585,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.518610837015522,
+    "plasma_targeting": 0.5791984621340602,
+    "activation_block": 0.5137532868713938,
+    "antibody_clearance": 0.5786145317517543
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.8173076923076924,
+     "damage_ratio": 1.7835377783499193
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6538461538461539,
+     "damage_ratio": 2.340139150450732
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 2.444912385408492
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5096153846153848,
+     "damage_ratio": 2.8974672141963187
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.3076923076923077,
+     "damage_ratio": 3.5998046541696636
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.20192307692307696,
+     "damage_ratio": 3.857930565104765
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.7835377783499193,
+   "untreated_damage": 0.5030586807734607,
+   "untreated_activity_end": 0.047510375988716304,
+   "ok": true
+  },
+  {
+   "set": 4,
+   "params": {
+    "d_B": 0.016812449611701075,
+    "d_Ps": 0.0580320104017129,
+    "d_Pl": 0.003648135010398258,
+    "d_Ab": 0.03377090900529591,
+    "k_clear": 0.08993846265486599,
+    "k_dam": 8.577643083193014e-05,
+    "k_tox": 2.335865053847281e-05,
+    "tau_s": 85.83792510652727,
+    "long_lived_share": 0.3322302018644939,
+    "s_inf": 0.40485486131448556
+   },
+   "R1_ratio": 2.190837824595786,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.5798467872910533,
+    "plasma_targeting": 0.5903199280876205,
+    "activation_block": 0.5804737080335789,
+    "antibody_clearance": 0.5707348716739769
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 5.242836982397621
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.5576923076923076,
+     "damage_ratio": 5.411070367291481
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.548076923076923,
+     "damage_ratio": 5.424073879415622
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4903846153846154,
+     "damage_ratio": 5.961350899048076
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.20192307692307696,
+     "damage_ratio": 7.6561020611446295
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.057692307692307696,
+     "damage_ratio": 8.017245275199324
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 5.242836982397621,
+   "untreated_damage": 0.7760710170661337,
+   "untreated_activity_end": 0.17281550448891142,
+   "ok": true
+  },
+  {
+   "set": 5,
+   "params": {
+    "d_B": 0.025544179318989894,
+    "d_Ps": 0.19496272050644772,
+    "d_Pl": 0.003281788950308098,
+    "d_Ab": 0.02232741014314385,
+    "k_clear": 0.13451200340492128,
+    "k_dam": 0.00011579146532770042,
+    "k_tox": 9.799057230622894e-06,
+    "tau_s": 65.52691848479888,
+    "long_lived_share": 0.3843747657515483,
+    "s_inf": 0.34155130059070926
+   },
+   "R1_ratio": 2.4454636663322344,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.5099412677711987,
+    "plasma_targeting": 0.5235779085760038,
+    "activation_block": 0.5127034473261297,
+    "antibody_clearance": 0.5208217052966725
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.6826923076923077,
+     "damage_ratio": 3.269120163811425
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.5865384615384616,
+     "damage_ratio": 3.61334069807939
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5673076923076923,
+     "damage_ratio": 3.645842527640814
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4903846153846154,
+     "damage_ratio": 4.12298699492061
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.21153846153846156,
+     "damage_ratio": 5.313933075962596
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.08653846153846155,
+     "damage_ratio": 5.57461881442728
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 3.269120163811425,
+   "untreated_damage": 0.6900606130140065,
+   "untreated_activity_end": 0.1245291466400641,
+   "ok": true
+  },
+  {
+   "set": 6,
+   "params": {
+    "d_B": 0.025444191442132835,
+    "d_Ps": 0.05430873452221168,
+    "d_Pl": 0.0025910603447123347,
+    "d_Ab": 0.05451775553616776,
+    "k_clear": 0.06013056151224181,
+    "k_dam": 9.136433247503234e-05,
+    "k_tox": 1.8804201305392282e-05,
+    "tau_s": 23.520542649238067,
+    "long_lived_share": 0.5117836334151215,
+    "s_inf": 0.37706052888816577
+   },
+   "R1_ratio": 3.373889268626111,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4432614361120216,
+    "plasma_targeting": 0.4718473088640712,
+    "activation_block": 0.44463982983496675,
+    "antibody_clearance": 0.4546586292459164
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.6634615384615385,
+     "damage_ratio": 3.3054871287600993
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.576923076923077,
+     "damage_ratio": 3.5499823008100724
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5673076923076923,
+     "damage_ratio": 3.562560387060518
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.37500000000000006,
+     "damage_ratio": 4.593902839983206
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.12500000000000003,
+     "damage_ratio": 5.46833599814495
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.06730769230769232,
+     "damage_ratio": 5.5269427596040135
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 3.3054871287600993,
+   "untreated_damage": 0.6234725122756309,
+   "untreated_activity_end": 0.14589882967747148,
+   "ok": true
+  },
+  {
+   "set": 7,
+   "params": {
+    "d_B": 0.04147624190934455,
+    "d_Ps": 0.059476465505056635,
+    "d_Pl": 0.0021787199452845698,
+    "d_Ab": 0.04832687852496369,
+    "k_clear": 0.053604124447200543,
+    "k_dam": 6.117515371773428e-05,
+    "k_tox": 1.8843839200166456e-05,
+    "tau_s": 38.03321564646692,
+    "long_lived_share": 0.7758017008414628,
+    "s_inf": 0.25022057818412313
+   },
+   "R1_ratio": 16.00186741363212,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.45543124844437577,
+    "plasma_targeting": 0.5131975083800344,
+    "activation_block": 0.4601152160167157,
+    "antibody_clearance": 0.5049794539333152
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.8846153846153847,
+     "damage_ratio": 1.4322192300183552
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6634615384615384,
+     "damage_ratio": 2.014655077919526
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 2.1054597415867127
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5000000000000001,
+     "damage_ratio": 2.4317754784754664
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.25000000000000006,
+     "damage_ratio": 3.0211165377231226
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.14423076923076925,
+     "damage_ratio": 3.170051179471312
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.4322192300183552,
+   "untreated_damage": 0.44358074932880776,
+   "untreated_activity_end": 0.07361038868528091,
+   "ok": true
+  },
+  {
+   "set": 8,
+   "params": {
+    "d_B": 0.017847092661980778,
+    "d_Ps": 0.09839990045845581,
+    "d_Pl": 0.0030115672894070362,
+    "d_Ab": 0.035886210376173774,
+    "k_clear": 0.13245427408354715,
+    "k_dam": 3.114374312395294e-05,
+    "k_tox": 2.0384306958606147e-05,
+    "tau_s": 75.04353080961776,
+    "long_lived_share": 0.7930056757297512,
+    "s_inf": 0.2392878744510077
+   },
+   "R1_ratio": 11.264367816091953,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.5159936768928484,
+    "plasma_targeting": 0.5459466999107315,
+    "activation_block": 0.5156969817439803,
+    "antibody_clearance": 0.5384282589880334
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.778846153846154,
+     "damage_ratio": 2.3697627258854776
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6538461538461539,
+     "damage_ratio": 2.924614636060485
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6057692307692308,
+     "damage_ratio": 3.0844536048079076
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5480769230769231,
+     "damage_ratio": 3.4249195385175444
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.31730769230769235,
+     "damage_ratio": 4.529822968840576
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.16346153846153846,
+     "damage_ratio": 5.065251109236399
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.3697627258854776,
+   "untreated_damage": 0.45429961317147266,
+   "untreated_activity_end": 0.07555153502609158,
+   "ok": true
+  },
+  {
+   "set": 9,
+   "params": {
+    "d_B": 0.030007596087604928,
+    "d_Ps": 0.0725282861851194,
+    "d_Pl": 0.0012595441920233764,
+    "d_Ab": 0.027909152950801396,
+    "k_clear": 0.07807874586053376,
+    "k_dam": 7.618107618926537e-05,
+    "k_tox": 6.5060446895911535e-06,
+    "tau_s": 50.69805449572078,
+    "long_lived_share": 0.6933427333787487,
+    "s_inf": 0.34274631591595184
+   },
+   "R1_ratio": 9.21179302045728,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4409732856275508,
+    "plasma_targeting": 0.48918419236141397,
+    "activation_block": 0.44357377378547325,
+    "antibody_clearance": 0.48558627968002543
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.8365384615384617,
+     "damage_ratio": 1.7736863185610403
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6442307692307694,
+     "damage_ratio": 2.449327557880494
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5769230769230771,
+     "damage_ratio": 2.6635915183454673
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.44230769230769235,
+     "damage_ratio": 3.1739879103577384
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.22115384615384617,
+     "damage_ratio": 3.817381307071095
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.12500000000000003,
+     "damage_ratio": 3.966334262989856
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.7736863185610403,
+   "untreated_damage": 0.5308979905180157,
+   "untreated_activity_end": 0.13744605093653225,
+   "ok": true
+  },
+  {
+   "set": 10,
+   "params": {
+    "d_B": 0.01939361303312437,
+    "d_Ps": 0.06879943720801542,
+    "d_Pl": 0.003722876693708603,
+    "d_Ab": 0.02943434288071602,
+    "k_clear": 0.1052085265787946,
+    "k_dam": 4.838668902305416e-05,
+    "k_tox": 1.8201862332640113e-05,
+    "tau_s": 42.25100057793027,
+    "long_lived_share": 0.6151793823305446,
+    "s_inf": 0.4294068216617061
+   },
+   "R1_ratio": 3.8923303834808265,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.467103093688665,
+    "plasma_targeting": 0.4856238813165046,
+    "activation_block": 0.46949603668771944,
+    "antibody_clearance": 0.47597924545456116
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.653846153846154,
+     "damage_ratio": 3.7470848963836247
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.5673076923076923,
+     "damage_ratio": 4.0122663952174795
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5576923076923076,
+     "damage_ratio": 4.025094207130773
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4134615384615385,
+     "damage_ratio": 4.941707027956215
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.12500000000000003,
+     "damage_ratio": 6.238355285101008
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.04807692307692309,
+     "damage_ratio": 6.358480370923127
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 3.7470848963836247,
+   "untreated_damage": 0.6043824450767006,
+   "untreated_activity_end": 0.19044028896043455,
+   "ok": true
+  },
+  {
+   "set": 11,
+   "params": {
+    "d_B": 0.029588203114599324,
+    "d_Ps": 0.11261677296009841,
+    "d_Pl": 0.002353404739042038,
+    "d_Ab": 0.019191211994104056,
+    "k_clear": 0.05091513914518403,
+    "k_dam": 0.00010162766180872645,
+    "k_tox": 2.361146786956716e-05,
+    "tau_s": 50.162471108162826,
+    "long_lived_share": 0.5000037239275197,
+    "s_inf": 0.3786025347605083
+   },
+   "R1_ratio": 3.44914798206278,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.5273204580822548,
+    "plasma_targeting": 0.5560217743813834,
+    "activation_block": 0.5344680740624873,
+    "antibody_clearance": 0.5514818686709371
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7403846153846155,
+     "damage_ratio": 2.4179406759802635
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.5961538461538461,
+     "damage_ratio": 2.8328444748214063
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.576923076923077,
+     "damage_ratio": 2.8596759824136355
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.45192307692307704,
+     "damage_ratio": 3.305548834988779
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.1826923076923077,
+     "damage_ratio": 3.9358320978045023
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.08653846153846155,
+     "damage_ratio": 4.026398976149517
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.4179406759802635,
+   "untreated_damage": 0.7355628655620776,
+   "untreated_activity_end": 0.15402441938250724,
+   "ok": true
+  },
+  {
+   "set": 12,
+   "params": {
+    "d_B": 0.047859796334243615,
+    "d_Ps": 0.10835081701589407,
+    "d_Pl": 0.0014148386406506095,
+    "d_Ab": 0.04480631392329445,
+    "k_clear": 0.06248088944447399,
+    "k_dam": 3.696182999337723e-05,
+    "k_tox": 8.566301501669184e-06,
+    "tau_s": 27.785580729891336,
+    "long_lived_share": 0.38276118419798033,
+    "s_inf": 0.20385949893130878
+   },
+   "R1_ratio": 3.5117890131259113,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.407708726974353,
+    "plasma_targeting": 0.4597995270954838,
+    "activation_block": 0.40594621371744855,
+    "antibody_clearance": 0.46038937913243116
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.826923076923077,
+     "damage_ratio": 1.7191441973707204
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.625,
+     "damage_ratio": 2.3819264288654947
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 2.398477168475867
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4807692307692308,
+     "damage_ratio": 2.972670613101927
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.22115384615384617,
+     "damage_ratio": 3.852922205640674
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.1634615384615385,
+     "damage_ratio": 3.9746364009945188
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.7191441973707204,
+   "untreated_damage": 0.20569325320273069,
+   "untreated_activity_end": 0.046284595656362525,
+   "ok": true
+  },
+  {
+   "set": 13,
+   "params": {
+    "d_B": 0.03119292544800077,
+    "d_Ps": 0.13481110543571337,
+    "d_Pl": 0.0010254543299698798,
+    "d_Ab": 0.031912893056289963,
+    "k_clear": 0.18039329774360077,
+    "k_dam": 4.388366275840963e-05,
+    "k_tox": 6.641279713691448e-06,
+    "tau_s": 33.10282909962699,
+    "long_lived_share": 0.8840832051326306,
+    "s_inf": 0.179156777941252
+   },
+   "R1_ratio": 42.13466666666667,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.43105358416384776,
+    "plasma_targeting": 0.5682470176671788,
+    "activation_block": 0.4284678019017333,
+    "antibody_clearance": 0.5694659187619
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.9134615384615385,
+     "damage_ratio": 1.1669903670751984
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.7307692307692308,
+     "damage_ratio": 1.4821555227125789
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.605769230769231,
+     "damage_ratio": 1.6890649456944369
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5096153846153847,
+     "damage_ratio": 1.8740117712048323
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.31730769230769235,
+     "damage_ratio": 2.2122383361447024
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.23076923076923078,
+     "damage_ratio": 2.325577284451091
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.4821555227125789,
+   "untreated_damage": 0.22350524827894355,
+   "untreated_activity_end": 0.04594963424547663,
+   "ok": true
+  },
+  {
+   "set": 14,
+   "params": {
+    "d_B": 0.022847421181045997,
+    "d_Ps": 0.08981929305139554,
+    "d_Pl": 0.0028119830569682874,
+    "d_Ab": 0.033264720066473866,
+    "k_clear": 0.13833961777235365,
+    "k_dam": 6.503752959166326e-05,
+    "k_tox": 7.707869282443083e-06,
+    "tau_s": 66.76926973571359,
+    "long_lived_share": 0.3053839744042277,
+    "s_inf": 0.46391834775955365
+   },
+   "R1_ratio": 1.9497527516350297,
+   "R1_holds": true,
+   "R1_several_fold": false,
+   "R3_losses": {
+    "cd19_depletion": 0.4642692015092569,
+    "plasma_targeting": 0.47245656362811594,
+    "activation_block": 0.4656100820129503,
+    "antibody_clearance": 0.463428212463336
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 5.117847724045739
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.5576923076923076,
+     "damage_ratio": 5.314205816374143
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5384615384615384,
+     "damage_ratio": 5.378404610166907
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4326923076923077,
+     "damage_ratio": 6.458023513598739
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.13461538461538464,
+     "damage_ratio": 8.371470034408073
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.038461538461538464,
+     "damage_ratio": 8.616743070137952
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 5.117847724045739,
+   "untreated_damage": 0.6428747900176097,
+   "untreated_activity_end": 0.22246415325175337,
+   "ok": true
+  },
+  {
+   "set": 15,
+   "params": {
+    "d_B": 0.04025211772556677,
+    "d_Ps": 0.07422003310895313,
+    "d_Pl": 0.001514133179827264,
+    "d_Ab": 0.02832619493877892,
+    "k_clear": 0.09488858179291128,
+    "k_dam": 7.784600026736355e-05,
+    "k_tox": 1.3287981613591563e-05,
+    "tau_s": 48.49323371724655,
+    "long_lived_share": 0.3275651815626801,
+    "s_inf": 0.18911551830531576
+   },
+   "R1_ratio": 4.2198158253751705,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4862407869408296,
+    "plasma_targeting": 0.5202145339552088,
+    "activation_block": 0.4850092787113701,
+    "antibody_clearance": 0.5208848495404559
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.8173076923076925,
+     "damage_ratio": 2.0011932291267236
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6442307692307694,
+     "damage_ratio": 2.7445966065812493
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 2.838448841663924
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5192307692307693,
+     "damage_ratio": 3.320772093776153
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.2788461538461539,
+     "damage_ratio": 4.33971963940853
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.1826923076923077,
+     "damage_ratio": 4.6214389742426265
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.0011932291267236,
+   "untreated_damage": 0.3992195847070089,
+   "untreated_activity_end": 0.0431294699306358,
+   "ok": true
+  },
+  {
+   "set": 16,
+   "params": {
+    "d_B": 0.02862187533245735,
+    "d_Ps": 0.05761356242038415,
+    "d_Pl": 0.0015534186993620097,
+    "d_Ab": 0.035810584469469255,
+    "k_clear": 0.06291955993309832,
+    "k_dam": 5.60753443694429e-05,
+    "k_tox": 6.8232806467301744e-06,
+    "tau_s": 64.31125301657688,
+    "long_lived_share": 0.3339736908311007,
+    "s_inf": 0.1785040052126829
+   },
+   "R1_ratio": 4.995763833730474,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4828824249383107,
+    "plasma_targeting": 0.5083945292938371,
+    "activation_block": 0.4794462831581481,
+    "antibody_clearance": 0.5075864078733234
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7980769230769232,
+     "damage_ratio": 2.4440508817221755
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6442307692307694,
+     "damage_ratio": 3.3615155970047126
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 3.496721321399015
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.528846153846154,
+     "damage_ratio": 4.120218928871165
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.31730769230769235,
+     "damage_ratio": 5.504498182709964
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.20192307692307696,
+     "damage_ratio": 6.080891870740556
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.4440508817221755,
+   "untreated_damage": 0.3181454741225314,
+   "untreated_activity_end": 0.04172945742949126,
+   "ok": true
+  },
+  {
+   "set": 17,
+   "params": {
+    "d_B": 0.02372266663128749,
+    "d_Ps": 0.09741439429159802,
+    "d_Pl": 0.0019977088237595683,
+    "d_Ab": 0.05148245276507761,
+    "k_clear": 0.07436407979174606,
+    "k_dam": 7.357523061467567e-05,
+    "k_tox": 1.2292779224059213e-05,
+    "tau_s": 25.380394756918466,
+    "long_lived_share": 0.4868963027961687,
+    "s_inf": 0.15246974063755228
+   },
+   "R1_ratio": 4.762378764675855,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.44079249419559396,
+    "plasma_targeting": 0.509255786873295,
+    "activation_block": 0.43186219198748477,
+    "antibody_clearance": 0.5099544794886055
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7692307692307693,
+     "damage_ratio": 1.8865652027476838
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.625,
+     "damage_ratio": 2.314214821681306
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6057692307692307,
+     "damage_ratio": 2.3554076627032257
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5000000000000001,
+     "damage_ratio": 2.841735311927447
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.2403846153846154,
+     "damage_ratio": 3.8207458853787797
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.1730769230769231,
+     "damage_ratio": 3.9936180717143146
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.8865652027476838,
+   "untreated_damage": 0.2338298226572563,
+   "untreated_activity_end": 0.026707054825063803,
+   "ok": true
+  },
+  {
+   "set": 18,
+   "params": {
+    "d_B": 0.036138083712743435,
+    "d_Ps": 0.13845676161256715,
+    "d_Pl": 0.0018019218764892895,
+    "d_Ab": 0.01656265314595512,
+    "k_clear": 0.1139912001834048,
+    "k_dam": 8.190151766343392e-05,
+    "k_tox": 1.680482017208292e-05,
+    "tau_s": 67.33500175944616,
+    "long_lived_share": 0.8504218299212809,
+    "s_inf": 0.2158145668859118
+   },
+   "R1_ratio": 27.167076167076168,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.5157377670635546,
+    "plasma_targeting": 0.5740598707229365,
+    "activation_block": 0.5220527786175656,
+    "antibody_clearance": 0.5752911509812367
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.9230769230769231,
+     "damage_ratio": 1.2477055680769462
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.7307692307692308,
+     "damage_ratio": 1.7623271326783856
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6538461538461539,
+     "damage_ratio": 1.9156086829997272
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5673076923076924,
+     "damage_ratio": 2.13927196501519
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.3461538461538462,
+     "damage_ratio": 2.6012974065143277
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.1826923076923077,
+     "damage_ratio": 2.8503205735621395
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.7623271326783856,
+   "untreated_damage": 0.5412175950369591,
+   "untreated_activity_end": 0.07433076485498825,
+   "ok": true
+  },
+  {
+   "set": 19,
+   "params": {
+    "d_B": 0.01863151799822204,
+    "d_Ps": 0.0507299609198144,
+    "d_Pl": 0.0023267952853487915,
+    "d_Ab": 0.042190525506260596,
+    "k_clear": 0.18228095731253577,
+    "k_dam": 4.481280941086473e-05,
+    "k_tox": 6.793196486865639e-06,
+    "tau_s": 45.675550573019095,
+    "long_lived_share": 0.6804862733882779,
+    "s_inf": 0.21750407191704652
+   },
+   "R1_ratio": 9.032088681446908,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4413308318042316,
+    "plasma_targeting": 0.4811085879785736,
+    "activation_block": 0.4362014766049189,
+    "antibody_clearance": 0.4800372368736998
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7692307692307693,
+     "damage_ratio": 2.320422585682046
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6346153846153847,
+     "damage_ratio": 2.9339465963717655
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5961538461538461,
+     "damage_ratio": 3.0578903698104636
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5000000000000001,
+     "damage_ratio": 3.693871038677866
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.2596153846153846,
+     "damage_ratio": 5.115387900406303
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.15384615384615385,
+     "damage_ratio": 5.56124472010882
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.320422585682046,
+   "untreated_damage": 0.2635873242678245,
+   "untreated_activity_end": 0.05723201947989979,
+   "ok": true
+  },
+  {
+   "set": 20,
+   "params": {
+    "d_B": 0.03695019929725066,
+    "d_Ps": 0.11309083120138808,
+    "d_Pl": 0.0013007163694184467,
+    "d_Ab": 0.030212562941731254,
+    "k_clear": 0.05729405713676597,
+    "k_dam": 3.832974752658739e-05,
+    "k_tox": 6.92989942922289e-06,
+    "tau_s": 39.04954954492599,
+    "long_lived_share": 0.4798927047045217,
+    "s_inf": 0.2919545036355278
+   },
+   "R1_ratio": 3.989171452009844,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4046974309196797,
+    "plasma_targeting": 0.44544455159355734,
+    "activation_block": 0.4049127416701095,
+    "antibody_clearance": 0.4453184759687271
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.8173076923076923,
+     "damage_ratio": 1.9134206491689514
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.625,
+     "damage_ratio": 2.6605510407555477
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6057692307692307,
+     "damage_ratio": 2.7038255293930176
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.45192307692307704,
+     "damage_ratio": 3.4533471339356265
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.21153846153846156,
+     "damage_ratio": 4.358363112817423
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.13461538461538464,
+     "damage_ratio": 4.51610106395647
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.9134206491689514,
+   "untreated_damage": 0.3070339899667821,
+   "untreated_activity_end": 0.09522296307417338,
+   "ok": true
+  },
+  {
+   "set": 21,
+   "params": {
+    "d_B": 0.05417291995180338,
+    "d_Ps": 0.17112098427468536,
+    "d_Pl": 0.0020506216638241813,
+    "d_Ab": 0.04253426828779316,
+    "k_clear": 0.14098811278808207,
+    "k_dam": 5.7147755057461135e-05,
+    "k_tox": 9.081815957754913e-06,
+    "tau_s": 39.68187096824472,
+    "long_lived_share": 0.8282342805679923,
+    "s_inf": 0.18491748514515355
+   },
+   "R1_ratio": 33.450808625336926,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.44828570262869993,
+    "plasma_targeting": 0.515779717539224,
+    "activation_block": 0.45118290522162297,
+    "antibody_clearance": 0.5143962158337851
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 1.0,
+     "damage_ratio": 1.0
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.7307692307692308,
+     "damage_ratio": 1.6175374294798968
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.653846153846154,
+     "damage_ratio": 1.754979987927314
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5673076923076924,
+     "damage_ratio": 1.9503597252142468
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.326923076923077,
+     "damage_ratio": 2.4472975314317993
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.1826923076923077,
+     "damage_ratio": 2.6699670194229332
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.6175374294798968,
+   "untreated_damage": 0.2913024192555007,
+   "untreated_activity_end": 0.04628294062056131,
+   "ok": true
+  },
+  {
+   "set": 22,
+   "params": {
+    "d_B": 0.01739776152475776,
+    "d_Ps": 0.0903615177505709,
+    "d_Pl": 0.0033875912243672987,
+    "d_Ab": 0.04697498689745654,
+    "k_clear": 0.1351294401537972,
+    "k_dam": 0.0001151179408804815,
+    "k_tox": 1.960778388640833e-05,
+    "tau_s": 33.38912156982462,
+    "long_lived_share": 0.44873354861300085,
+    "s_inf": 0.28677020353900995
+   },
+   "R1_ratio": 2.664003759398496,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4721354001356668,
+    "plasma_targeting": 0.4950468245864257,
+    "activation_block": 0.46819441314916144,
+    "antibody_clearance": 0.48446519604576743
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.6346153846153847,
+     "damage_ratio": 3.9773106423021365
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.5673076923076923,
+     "damage_ratio": 4.2151174106793
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5673076923076923,
+     "damage_ratio": 4.195348860050047
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.44230769230769235,
+     "damage_ratio": 5.229558997419813
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.16346153846153846,
+     "damage_ratio": 6.878747691225239
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.09615384615384616,
+     "damage_ratio": 7.068184881164799
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 3.9773106423021365,
+   "untreated_damage": 0.5753491208691414,
+   "untreated_activity_end": 0.08549305057314233,
+   "ok": true
+  },
+  {
+   "set": 23,
+   "params": {
+    "d_B": 0.048358697528057895,
+    "d_Ps": 0.14485405103428173,
+    "d_Pl": 0.0010377464149199935,
+    "d_Ab": 0.03637771735846863,
+    "k_clear": 0.10637931129844809,
+    "k_dam": 0.00010940623847777532,
+    "k_tox": 6.7480012216259486e-06,
+    "tau_s": 33.11711015702777,
+    "long_lived_share": 0.5415479111451711,
+    "s_inf": 0.2314728880986746
+   },
+   "R1_ratio": 5.7979665464086585,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4348324196244586,
+    "plasma_targeting": 0.5161769232301326,
+    "activation_block": 0.4369313903572538,
+    "antibody_clearance": 0.5142515405761081
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.9038461538461541,
+     "damage_ratio": 1.291685862504548
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6634615384615385,
+     "damage_ratio": 1.8748413691414803
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6346153846153847,
+     "damage_ratio": 1.9211714229672374
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4903846153846154,
+     "damage_ratio": 2.3042564286558638
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.25000000000000006,
+     "damage_ratio": 2.796138483182552
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.1826923076923077,
+     "damage_ratio": 2.8789917669242486
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.8748413691414803,
+   "untreated_damage": 0.4375092248872947,
+   "untreated_activity_end": 0.06329960824784552,
+   "ok": true
+  },
+  {
+   "set": 24,
+   "params": {
+    "d_B": 0.031274590542332004,
+    "d_Ps": 0.133335601765281,
+    "d_Pl": 0.003672609504082019,
+    "d_Ab": 0.021037529895564875,
+    "k_clear": 0.08060556509773414,
+    "k_dam": 6.212071417074432e-05,
+    "k_tox": 1.226841333208287e-05,
+    "tau_s": 37.012892145621954,
+    "long_lived_share": 0.6322198567007471,
+    "s_inf": 0.22437675838329885
+   },
+   "R1_ratio": 6.001228199459592,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4414288600808759,
+    "plasma_targeting": 0.47232147565933447,
+    "activation_block": 0.44094882846152605,
+    "antibody_clearance": 0.4768833113058403
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.778846153846154,
+     "damage_ratio": 2.1153430562433777
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.625,
+     "damage_ratio": 2.6431489499688925
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5961538461538461,
+     "damage_ratio": 2.713394890753248
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5192307692307693,
+     "damage_ratio": 3.0736611083777206
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.25000000000000006,
+     "damage_ratio": 4.2030043329414974
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.13461538461538464,
+     "damage_ratio": 4.506939836486811
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.1153430562433777,
+   "untreated_damage": 0.3460511864306274,
+   "untreated_activity_end": 0.05532288493786125,
+   "ok": true
+  },
+  {
+   "set": 25,
+   "params": {
+    "d_B": 0.021756741534400267,
+    "d_Ps": 0.06148407400233914,
+    "d_Pl": 0.0033247950319886172,
+    "d_Ab": 0.04423682207878295,
+    "k_clear": 0.05805148813198614,
+    "k_dam": 7.578516048226156e-05,
+    "k_tox": 7.071126705131702e-06,
+    "tau_s": 70.72583844173306,
+    "long_lived_share": 0.4616361353111682,
+    "s_inf": 0.25537502693003533
+   },
+   "R1_ratio": 4.277014925373134,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.48215707757787807,
+    "plasma_targeting": 0.49701251665731294,
+    "activation_block": 0.4803134953966146,
+    "antibody_clearance": 0.49086645713789256
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7115384615384617,
+     "damage_ratio": 3.6445230350124573
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 4.212565673291489
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.576923076923077,
+     "damage_ratio": 4.39448898190071
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5288461538461539,
+     "damage_ratio": 4.829289314730632
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.27884615384615385,
+     "damage_ratio": 6.843141610180283
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.14423076923076925,
+     "damage_ratio": 7.546318035999161
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 3.6445230350124573,
+   "untreated_damage": 0.4714289941589105,
+   "untreated_activity_end": 0.07439944099247185,
+   "ok": true
+  },
+  {
+   "set": 26,
+   "params": {
+    "d_B": 0.05336870029082013,
+    "d_Ps": 0.1311370958596798,
+    "d_Pl": 0.0016914693066017695,
+    "d_Ab": 0.0410098870836906,
+    "k_clear": 0.14072981445792243,
+    "k_dam": 4.567429416169642e-05,
+    "k_tox": 1.6619814200254826e-05,
+    "tau_s": 33.14098308007605,
+    "long_lived_share": 0.6479042343714612,
+    "s_inf": 0.22407903588828026
+   },
+   "R1_ratio": 9.087919315939487,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4367587503924002,
+    "plasma_targeting": 0.50340895771713,
+    "activation_block": 0.4405136083426906,
+    "antibody_clearance": 0.5004665152372627
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.9423076923076923,
+     "damage_ratio": 1.195040626453158
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6730769230769231,
+     "damage_ratio": 1.8590817570653624
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 1.9563428268581857
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5000000000000001,
+     "damage_ratio": 2.262642292359732
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.2403846153846154,
+     "damage_ratio": 2.8123145748248253
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.1634615384615385,
+     "damage_ratio": 2.913188401583403
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.8590817570653624,
+   "untreated_damage": 0.3443548856343005,
+   "untreated_activity_end": 0.059385180904096314,
+   "ok": true
+  },
+  {
+   "set": 27,
+   "params": {
+    "d_B": 0.059449996921494795,
+    "d_Ps": 0.07351649932457117,
+    "d_Pl": 0.001635088377008202,
+    "d_Ab": 0.022898742635197193,
+    "k_clear": 0.05100899884616309,
+    "k_dam": 4.030506874634769e-05,
+    "k_tox": 6.803051926478758e-06,
+    "tau_s": 34.44116298356073,
+    "long_lived_share": 0.4452025784041843,
+    "s_inf": 0.2166504743838098
+   },
+   "R1_ratio": 5.489992475545524,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4164993072419203,
+    "plasma_targeting": 0.45982056584469655,
+    "activation_block": 0.41623228375759014,
+    "antibody_clearance": 0.46434029821820066
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.8846153846153847,
+     "damage_ratio": 1.4849842298586666
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.653846153846154,
+     "damage_ratio": 2.240990152667176
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 2.3299492005530333
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5096153846153847,
+     "damage_ratio": 2.737685816644092
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.25,
+     "damage_ratio": 3.597646143387323
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.16346153846153846,
+     "damage_ratio": 3.780621487742511
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.4849842298586666,
+   "untreated_damage": 0.23159961002019394,
+   "untreated_activity_end": 0.054070778880614276,
+   "ok": true
+  },
+  {
+   "set": 28,
+   "params": {
+    "d_B": 0.018119174320336537,
+    "d_Ps": 0.08998466243360169,
+    "d_Pl": 0.0009720881765934529,
+    "d_Ab": 0.01716420095940051,
+    "k_clear": 0.11718389006497446,
+    "k_dam": 3.019528456227924e-05,
+    "k_tox": 7.317525134587909e-06,
+    "tau_s": 51.575336568231904,
+    "long_lived_share": 0.5929454144102788,
+    "s_inf": 0.3849611920870112
+   },
+   "R1_ratio": 4.705442902881537,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4113147478872683,
+    "plasma_targeting": 0.45164590049081066,
+    "activation_block": 0.410489169802847,
+    "antibody_clearance": 0.4521102870753533
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7884615384615385,
+     "damage_ratio": 2.3043399755173
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.625,
+     "damage_ratio": 3.08292731917398
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5480769230769231,
+     "damage_ratio": 3.524920911837341
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4134615384615385,
+     "damage_ratio": 4.328955646404376
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.20192307692307693,
+     "damage_ratio": 5.277765107095528
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.10576923076923078,
+     "damage_ratio": 5.482976021857638
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.3043399755173,
+   "untreated_damage": 0.3908941921780246,
+   "untreated_activity_end": 0.16727043152785234,
+   "ok": true
+  },
+  {
+   "set": 29,
+   "params": {
+    "d_B": 0.023541394142922317,
+    "d_Ps": 0.12551112713948037,
+    "d_Pl": 0.0028840612657923493,
+    "d_Ab": 0.04217983634536859,
+    "k_clear": 0.17602938013923464,
+    "k_dam": 7.204237719071007e-05,
+    "k_tox": 1.7074098557802947e-05,
+    "tau_s": 69.12377389359317,
+    "long_lived_share": 0.5170204987567518,
+    "s_inf": 0.4222490276151918
+   },
+   "R1_ratio": 3.342231491136601,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.5182500019633225,
+    "plasma_targeting": 0.5368993185432174,
+    "activation_block": 0.5235896780587929,
+    "antibody_clearance": 0.5183589506211445
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.6923076923076924,
+     "damage_ratio": 3.1879126406799276
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.576923076923077,
+     "damage_ratio": 3.556724333332641
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5576923076923076,
+     "damage_ratio": 3.5969498571568694
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.45192307692307704,
+     "damage_ratio": 4.14364108275531
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.1730769230769231,
+     "damage_ratio": 5.113506699170551
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.057692307692307696,
+     "damage_ratio": 5.268916081020443
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 3.1879126406799276,
+   "untreated_damage": 0.7056260267284522,
+   "untreated_activity_end": 0.19053868003369095,
+   "ok": true
+  },
+  {
+   "set": 30,
+   "params": {
+    "d_B": 0.024547436216208435,
+    "d_Ps": 0.07901706563864513,
+    "d_Pl": 0.0010046196753274682,
+    "d_Ab": 0.017611619916962,
+    "k_clear": 0.12806385859723893,
+    "k_dam": 9.765311270849921e-05,
+    "k_tox": 1.4681697130855945e-05,
+    "tau_s": 72.00805551175398,
+    "long_lived_share": 0.6785594105801721,
+    "s_inf": 0.3879578467824458
+   },
+   "R1_ratio": 7.953498293515359,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.5249963121308737,
+    "plasma_targeting": 0.5777017764989829,
+    "activation_block": 0.5309778732363869,
+    "antibody_clearance": 0.5727758383995158
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.8365384615384617,
+     "damage_ratio": 1.7648774240496004
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6442307692307693,
+     "damage_ratio": 2.35104793005858
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5576923076923077,
+     "damage_ratio": 2.585420599365089
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.44230769230769235,
+     "damage_ratio": 2.900065506409953
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.23076923076923078,
+     "damage_ratio": 3.308449949017722
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.11538461538461539,
+     "damage_ratio": 3.4144844449864897
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.7648774240496004,
+   "untreated_damage": 0.7450935085130436,
+   "untreated_activity_end": 0.1826321895753038,
+   "ok": true
+  },
+  {
+   "set": 31,
+   "params": {
+    "d_B": 0.019552839865064786,
+    "d_Ps": 0.14732335582027506,
+    "d_Pl": 0.003151105107917554,
+    "d_Ab": 0.04673560153911961,
+    "k_clear": 0.14662679911664792,
+    "k_dam": 3.409931581645493e-05,
+    "k_tox": 1.7321112869474806e-05,
+    "tau_s": 43.98013821821374,
+    "long_lived_share": 0.8080994532390473,
+    "s_inf": 0.3948244125408188
+   },
+   "R1_ratio": 7.316478555304741,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.45049337289593105,
+    "plasma_targeting": 0.47745619880330514,
+    "activation_block": 0.45332389074858315,
+    "antibody_clearance": 0.4636979301483606
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7211538461538463,
+     "damage_ratio": 2.826272329312358
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.5865384615384616,
+     "damage_ratio": 3.323046647294453
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5673076923076923,
+     "damage_ratio": 3.351903857373271
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.42307692307692313,
+     "damage_ratio": 4.1248070083771555
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.15384615384615385,
+     "damage_ratio": 5.221973091320617
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.07692307692307693,
+     "damage_ratio": 5.3582620876304325
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.826272329312358,
+   "untreated_damage": 0.5191491991903686,
+   "untreated_activity_end": 0.16563781054717472,
+   "ok": true
+  },
+  {
+   "set": 32,
+   "params": {
+    "d_B": 0.0574899868375259,
+    "d_Ps": 0.11403357814002818,
+    "d_Pl": 0.0012032438951219081,
+    "d_Ab": 0.03329405239305111,
+    "k_clear": 0.099572278701885,
+    "k_dam": 7.670981719604495e-05,
+    "k_tox": 1.3019353665577921e-05,
+    "tau_s": 31.98167287321859,
+    "long_lived_share": 0.7516389761611851,
+    "s_inf": 0.37148768586388614
+   },
+   "R1_ratio": 11.536617492096944,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.42697838249459663,
+    "plasma_targeting": 0.49764811548859667,
+    "activation_block": 0.4384846869052077,
+    "antibody_clearance": 0.4902036982070368
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.971153846153846,
+     "damage_ratio": 1.1029527931680208
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6634615384615385,
+     "damage_ratio": 1.79298352541408
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 1.8489444570531968
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4134615384615385,
+     "damage_ratio": 2.233279670303981
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.19230769230769232,
+     "damage_ratio": 2.5239153508384544
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.12500000000000003,
+     "damage_ratio": 2.562441285485141
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.79298352541408,
+   "untreated_damage": 0.5820172932297633,
+   "untreated_activity_end": 0.15165515723119868,
+   "ok": true
+  },
+  {
+   "set": 33,
+   "params": {
+    "d_B": 0.02409972801217781,
+    "d_Ps": 0.06686992208025835,
+    "d_Pl": 0.0012298270835849503,
+    "d_Ab": 0.027386691779336638,
+    "k_clear": 0.08543611348664105,
+    "k_dam": 5.880165164733487e-05,
+    "k_tox": 6.787607887571061e-06,
+    "tau_s": 24.093544854860728,
+    "long_lived_share": 0.4237709737467992,
+    "s_inf": 0.19623328624214303
+   },
+   "R1_ratio": 3.647590361445783,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.40307358613038313,
+    "plasma_targeting": 0.4770859228751504,
+    "activation_block": 0.39554519378706876,
+    "antibody_clearance": 0.4820975343073406
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7596153846153847,
+     "damage_ratio": 1.9839983453740493
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6346153846153847,
+     "damage_ratio": 2.390878437494705
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.625,
+     "damage_ratio": 2.41068184362271
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.45192307692307704,
+     "damage_ratio": 3.226556921737217
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.2403846153846154,
+     "damage_ratio": 4.064202254509612
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.1826923076923077,
+     "damage_ratio": 4.201441237670335
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.9839983453740493,
+   "untreated_damage": 0.22096289365268373,
+   "untreated_activity_end": 0.04275703225428084,
+   "ok": true
+  },
+  {
+   "set": 34,
+   "params": {
+    "d_B": 0.023924648224371427,
+    "d_Ps": 0.05030080216338806,
+    "d_Pl": 0.00118182421192696,
+    "d_Ab": 0.018814429959017828,
+    "k_clear": 0.0717648980392242,
+    "k_dam": 6.375273017242869e-05,
+    "k_tox": 6.237387591486608e-06,
+    "tau_s": 26.059911402597912,
+    "long_lived_share": 0.49676367640471797,
+    "s_inf": 0.3211947246706488
+   },
+   "R1_ratio": 3.80428458079873,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.3848335406383797,
+    "plasma_targeting": 0.4348838093781948,
+    "activation_block": 0.38218263872608205,
+    "antibody_clearance": 0.4379953604735155
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7692307692307694,
+     "damage_ratio": 2.3026582223692027
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 2.9738342201037593
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6057692307692307,
+     "damage_ratio": 2.987987858594739
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.3942307692307693,
+     "damage_ratio": 4.190372663470148
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.20192307692307696,
+     "damage_ratio": 5.030102667453302
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.12500000000000003,
+     "damage_ratio": 5.174159375892574
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.3026582223692027,
+   "untreated_damage": 0.3873579382151591,
+   "untreated_activity_end": 0.10997259394635532,
+   "ok": true
+  },
+  {
+   "set": 35,
+   "params": {
+    "d_B": 0.0490133614380671,
+    "d_Ps": 0.05756562134081078,
+    "d_Pl": 0.0015384134645040626,
+    "d_Ab": 0.051136194870385204,
+    "k_clear": 0.11690454405798399,
+    "k_dam": 4.749697377061063e-05,
+    "k_tox": 1.112969918888437e-05,
+    "tau_s": 27.593532742002406,
+    "long_lived_share": 0.7407226736325383,
+    "s_inf": 0.3060429723797009
+   },
+   "R1_ratio": 12.40543259557344,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.395478332223695,
+    "plasma_targeting": 0.45937787461682655,
+    "activation_block": 0.39943004935100845,
+    "antibody_clearance": 0.4529959587146044
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.8942307692307692,
+     "damage_ratio": 1.3839923223930455
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6442307692307694,
+     "damage_ratio": 2.0451260653975285
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6057692307692307,
+     "damage_ratio": 2.101102199248264
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.43269230769230776,
+     "damage_ratio": 2.599663274343667
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.19230769230769232,
+     "damage_ratio": 3.119547970565911
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.13461538461538464,
+     "damage_ratio": 3.178708003435314
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.3839923223930455,
+   "untreated_damage": 0.37786095115131213,
+   "untreated_activity_end": 0.10320161856851894,
+   "ok": true
+  },
+  {
+   "set": 36,
+   "params": {
+    "d_B": 0.02485027597710416,
+    "d_Ps": 0.07227459018733166,
+    "d_Pl": 0.0015967275874004558,
+    "d_Ab": 0.058706344748921446,
+    "k_clear": 0.08068710804198809,
+    "k_dam": 0.00010492469663781857,
+    "k_tox": 1.8411276145372994e-05,
+    "tau_s": 58.813760912209304,
+    "long_lived_share": 0.714014433196802,
+    "s_inf": 0.4074597933589319
+   },
+   "R1_ratio": 8.092774690038478,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.5293853182298749,
+    "plasma_targeting": 0.5734647064140982,
+    "activation_block": 0.5370927531226994,
+    "antibody_clearance": 0.5440068208739708
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7980769230769232,
+     "damage_ratio": 2.019616774605043
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 2.570472843749468
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5865384615384616,
+     "damage_ratio": 2.6100925217039577
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.42307692307692313,
+     "damage_ratio": 3.114358795685101
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.1826923076923077,
+     "damage_ratio": 3.573849191699371
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.08653846153846155,
+     "damage_ratio": 3.649786629325806
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.019616774605043,
+   "untreated_damage": 0.7671793582648734,
+   "untreated_activity_end": 0.1874634888639602,
+   "ok": true
+  },
+  {
+   "set": 37,
+   "params": {
+    "d_B": 0.05654938017131767,
+    "d_Ps": 0.08266718569880667,
+    "d_Pl": 0.001210240051514317,
+    "d_Ab": 0.03286650697468065,
+    "k_clear": 0.19440658106860814,
+    "k_dam": 3.311035075977268e-05,
+    "k_tox": 8.923361044296941e-06,
+    "tau_s": 30.020823236363587,
+    "long_lived_share": 0.493914343846923,
+    "s_inf": 0.27343274022262987
+   },
+   "R1_ratio": 4.983058210251955,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.3939682029179158,
+    "plasma_targeting": 0.44917518685730384,
+    "activation_block": 0.39534297911269356,
+    "antibody_clearance": 0.4491472094521527
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.8750000000000001,
+     "damage_ratio": 1.4890366744762997
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6346153846153847,
+     "damage_ratio": 2.2256107046126483
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 2.2575041504674007
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4519230769230769,
+     "damage_ratio": 2.841129537480184
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.21153846153846156,
+     "damage_ratio": 3.490227560549101
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.15384615384615385,
+     "damage_ratio": 3.573496130657831
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.4890366744762997,
+   "untreated_damage": 0.27674663036362207,
+   "untreated_activity_end": 0.08265163139658288,
+   "ok": true
+  },
+  {
+   "set": 38,
+   "params": {
+    "d_B": 0.05533069341899061,
+    "d_Ps": 0.15500675291366683,
+    "d_Pl": 0.0013076554992396856,
+    "d_Ab": 0.020690716271072662,
+    "k_clear": 0.14643255169252362,
+    "k_dam": 5.2178795775278254e-05,
+    "k_tox": 2.0618676756273473e-05,
+    "tau_s": 47.46370788057932,
+    "long_lived_share": 0.5059363699903591,
+    "s_inf": 0.3691513881375841
+   },
+   "R1_ratio": 4.0869213898187695,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.47459887242914145,
+    "plasma_targeting": 0.5193914095937451,
+    "activation_block": 0.48658775092934436,
+    "antibody_clearance": 0.5170265923250501
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.8942307692307692,
+     "damage_ratio": 1.4128638792531432
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.625,
+     "damage_ratio": 2.080134488299643
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5961538461538461,
+     "damage_ratio": 2.115822113040541
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.44230769230769235,
+     "damage_ratio": 2.485929688151428
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.19230769230769232,
+     "damage_ratio": 2.8797690493514896
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.10576923076923078,
+     "damage_ratio": 2.9397472117856727
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.4128638792531432,
+   "untreated_damage": 0.5953295470035347,
+   "untreated_activity_end": 0.15031147712264956,
+   "ok": true
+  },
+  {
+   "set": 39,
+   "params": {
+    "d_B": 0.020596417631598363,
+    "d_Ps": 0.1994208593380192,
+    "d_Pl": 0.0011193286624561856,
+    "d_Ab": 0.049249378589043116,
+    "k_clear": 0.19749200997208682,
+    "k_dam": 7.834433094931447e-05,
+    "k_tox": 9.501839331946164e-06,
+    "tau_s": 50.496116997513674,
+    "long_lived_share": 0.31418472636264766,
+    "s_inf": 0.2051790046159586
+   },
+   "R1_ratio": 2.8378378378378377,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.47615260811896687,
+    "plasma_targeting": 0.514699509257369,
+    "activation_block": 0.4721405444562482,
+    "antibody_clearance": 0.5103283088364322
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7596153846153847,
+     "damage_ratio": 2.4089228359871013
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6346153846153847,
+     "damage_ratio": 2.9649996983290663
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 3.033118408169617
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4903846153846154,
+     "damage_ratio": 3.8081136191335263
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.25,
+     "damage_ratio": 5.021162063936171
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.17307692307692307,
+     "damage_ratio": 5.284802499750437
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.4089228359871013,
+   "untreated_damage": 0.3863863265648902,
+   "untreated_activity_end": 0.04982547042672237,
+   "ok": true
+  },
+  {
+   "set": 40,
+   "params": {
+    "d_B": 0.02021970688803979,
+    "d_Ps": 0.10922769353684658,
+    "d_Pl": 0.0010332508183200936,
+    "d_Ab": 0.025976178133706423,
+    "k_clear": 0.1547461943112461,
+    "k_dam": 4.3776971381632055e-05,
+    "k_tox": 1.9867214690566182e-05,
+    "tau_s": 36.329837484277114,
+    "long_lived_share": 0.5646138699371226,
+    "s_inf": 0.44893301384166096
+   },
+   "R1_ratio": 3.643152454780362,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4619024404724754,
+    "plasma_targeting": 0.5080734308176476,
+    "activation_block": 0.4648894719836073,
+    "antibody_clearance": 0.4989420078795521
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7692307692307694,
+     "damage_ratio": 2.329865595252844
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6057692307692307,
+     "damage_ratio": 2.92056643911655
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5384615384615385,
+     "damage_ratio": 3.2121299478581853
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.35576923076923084,
+     "damage_ratio": 3.878499940797177
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.16346153846153846,
+     "damage_ratio": 4.341306521257084
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.057692307692307696,
+     "damage_ratio": 4.4273159688888954
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.329865595252844,
+   "untreated_damage": 0.6208694990940778,
+   "untreated_activity_end": 0.21347672623043734,
+   "ok": true
+  },
+  {
+   "set": 41,
+   "params": {
+    "d_B": 0.03922783983731057,
+    "d_Ps": 0.1532267540932314,
+    "d_Pl": 0.001099861657408854,
+    "d_Ab": 0.029029643062838093,
+    "k_clear": 0.13185217186939474,
+    "k_dam": 6.994511002831546e-05,
+    "k_tox": 1.2105238492621351e-05,
+    "tau_s": 56.089579218630035,
+    "long_lived_share": 0.6394341069374399,
+    "s_inf": 0.15816425098288456
+   },
+   "R1_ratio": 23.277022653721684,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.49864703341251904,
+    "plasma_targeting": 0.5767141095620345,
+    "activation_block": 0.49973467318733067,
+    "antibody_clearance": 0.5760281431651342
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.9423076923076923,
+     "damage_ratio": 1.1531274471812263
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.7403846153846155,
+     "damage_ratio": 1.6403009272464206
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6634615384615385,
+     "damage_ratio": 1.8073746362938332
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5576923076923077,
+     "damage_ratio": 2.0511417231820115
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.35576923076923084,
+     "damage_ratio": 2.4885711466541127
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.23076923076923078,
+     "damage_ratio": 2.705128565255994
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.6403009272464206,
+   "untreated_damage": 0.3862871291571174,
+   "untreated_activity_end": 0.043570745175713535,
+   "ok": true
+  },
+  {
+   "set": 42,
+   "params": {
+    "d_B": 0.05689698434629852,
+    "d_Ps": 0.05446685491027528,
+    "d_Pl": 0.001107282782734182,
+    "d_Ab": 0.05071417893786767,
+    "k_clear": 0.06394551007702454,
+    "k_dam": 3.139583009860956e-05,
+    "k_tox": 8.281638597670838e-06,
+    "tau_s": 84.98220041574221,
+    "long_lived_share": 0.7717041105907789,
+    "s_inf": 0.2840695947273113
+   },
+   "R1_ratio": 34.265306122448976,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4580908533591659,
+    "plasma_targeting": 0.5078026916522556,
+    "activation_block": 0.46487041614527636,
+    "antibody_clearance": 0.49935800915845985
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.9903846153846153,
+     "damage_ratio": 1.0186637135782457
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.75,
+     "damage_ratio": 1.699081924514274
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6442307692307694,
+     "damage_ratio": 1.9299847797092269
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5384615384615385,
+     "damage_ratio": 2.191892738712635
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.31730769230769235,
+     "damage_ratio": 2.6677730465733913
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.1730769230769231,
+     "damage_ratio": 2.8819944963589377
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.699081924514274,
+   "untreated_damage": 0.39927673156337234,
+   "untreated_activity_end": 0.12266114258062194,
+   "ok": true
+  },
+  {
+   "set": 43,
+   "params": {
+    "d_B": 0.04959937162838687,
+    "d_Ps": 0.18460075559504915,
+    "d_Pl": 0.001784409828298139,
+    "d_Ab": 0.016925025038542863,
+    "k_clear": 0.13354275460226858,
+    "k_dam": 8.200176920694513e-05,
+    "k_tox": 7.603262528736821e-06,
+    "tau_s": 29.069099615724983,
+    "long_lived_share": 0.6005079337613289,
+    "s_inf": 0.15922424465910429
+   },
+   "R1_ratio": 8.702069830650219,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4401228556219766,
+    "plasma_targeting": 0.5171374741362031,
+    "activation_block": 0.43957398415479443,
+    "antibody_clearance": 0.5270015011543288
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.9519230769230769,
+     "damage_ratio": 1.1337602923293073
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.701923076923077,
+     "damage_ratio": 1.6941239546476132
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6346153846153847,
+     "damage_ratio": 1.8085939563492732
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5384615384615385,
+     "damage_ratio": 2.046319688875163
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.29807692307692313,
+     "damage_ratio": 2.5752845999605904
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.19230769230769232,
+     "damage_ratio": 2.7422936754542078
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.6941239546476132,
+   "untreated_damage": 0.2639336059306236,
+   "untreated_activity_end": 0.032103951759293134,
+   "ok": true
+  },
+  {
+   "set": 44,
+   "params": {
+    "d_B": 0.026075443019276907,
+    "d_Ps": 0.06088547649426579,
+    "d_Pl": 0.002637476918539076,
+    "d_Ab": 0.02339104901012639,
+    "k_clear": 0.09019080926025469,
+    "k_dam": 0.00010508441342273161,
+    "k_tox": 1.1519271173831819e-05,
+    "tau_s": 26.196043574364083,
+    "long_lived_share": 0.5151012065366317,
+    "s_inf": 0.19019964719551424
+   },
+   "R1_ratio": 4.78609062170706,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.43351989110724454,
+    "plasma_targeting": 0.48101210981968556,
+    "activation_block": 0.4273049231075463,
+    "antibody_clearance": 0.48763446433547875
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7307692307692308,
+     "damage_ratio": 2.2890000945102202
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6057692307692307,
+     "damage_ratio": 2.702533920817998
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5865384615384616,
+     "damage_ratio": 2.7451835479891358
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4807692307692308,
+     "damage_ratio": 3.3132292031476336
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.23076923076923078,
+     "damage_ratio": 4.421289114920457
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.14423076923076925,
+     "damage_ratio": 4.6558716792085395
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.2890000945102202,
+   "untreated_damage": 0.3385207031686715,
+   "untreated_activity_end": 0.03969039490219945,
+   "ok": true
+  },
+  {
+   "set": 45,
+   "params": {
+    "d_B": 0.019889249111804817,
+    "d_Ps": 0.08484583013973741,
+    "d_Pl": 0.0009762366493365379,
+    "d_Ab": 0.030695828227292752,
+    "k_clear": 0.05462088527282613,
+    "k_dam": 4.1558475398249986e-05,
+    "k_tox": 1.8078067153676573e-05,
+    "tau_s": 44.97737309996488,
+    "long_lived_share": 0.8763574593044967,
+    "s_inf": 0.26291407132493244
+   },
+   "R1_ratio": 23.964194373401533,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4616221354775142,
+    "plasma_targeting": 0.564063703362305,
+    "activation_block": 0.4607334625277968,
+    "antibody_clearance": 0.5594751058149021
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.8557692307692308,
+     "damage_ratio": 1.4030305051945622
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6826923076923077,
+     "damage_ratio": 1.827123822310418
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5576923076923077,
+     "damage_ratio": 2.12651711772406
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.46153846153846156,
+     "damage_ratio": 2.364658170071326
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.2692307692307693,
+     "damage_ratio": 2.776692835980047
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.19230769230769232,
+     "damage_ratio": 2.879357177748837
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.4030305051945622,
+   "untreated_damage": 0.4393224922939811,
+   "untreated_activity_end": 0.0909151571939112,
+   "ok": true
+  },
+  {
+   "set": 46,
+   "params": {
+    "d_B": 0.029106297756206472,
+    "d_Ps": 0.12597081716316638,
+    "d_Pl": 0.000990819480057117,
+    "d_Ab": 0.044761935172538805,
+    "k_clear": 0.1832502736040886,
+    "k_dam": 5.7252281427686914e-05,
+    "k_tox": 7.180539327288116e-06,
+    "tau_s": 66.1551214611698,
+    "long_lived_share": 0.6240437345390467,
+    "s_inf": 0.4852389628753365
+   },
+   "R1_ratio": 5.24494886505363,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.44961922625484263,
+    "plasma_targeting": 0.48320019309339046,
+    "activation_block": 0.45514687747832416,
+    "antibody_clearance": 0.4697669416763547
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.8173076923076923,
+     "damage_ratio": 2.005885830868817
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 2.754288691904011
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5576923076923078,
+     "damage_ratio": 2.964918249693082
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.3846153846153847,
+     "damage_ratio": 3.592107952181077
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.16346153846153846,
+     "damage_ratio": 4.12006984822038
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.038461538461538464,
+     "damage_ratio": 4.223032703932422
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.005885830868817,
+   "untreated_damage": 0.633675232158058,
+   "untreated_activity_end": 0.26111533125268804,
+   "ok": true
+  },
+  {
+   "set": 47,
+   "params": {
+    "d_B": 0.015244881875871457,
+    "d_Ps": 0.12362453948108283,
+    "d_Pl": 0.002482985366282407,
+    "d_Ab": 0.02571241587857403,
+    "k_clear": 0.07118925718606954,
+    "k_dam": 4.252833049146555e-05,
+    "k_tox": 1.290513797898535e-05,
+    "tau_s": 52.940131254003134,
+    "long_lived_share": 0.3889780066804102,
+    "s_inf": 0.20352478928632944
+   },
+   "R1_ratio": 3.29570049722141,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.47875147250912387,
+    "plasma_targeting": 0.5008829543518234,
+    "activation_block": 0.4722351351474272,
+    "antibody_clearance": 0.502658082151448
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7019230769230771,
+     "damage_ratio": 3.3467918567675143
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6057692307692308,
+     "damage_ratio": 3.870010780005581
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5865384615384616,
+     "damage_ratio": 3.9486270670652415
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5096153846153848,
+     "damage_ratio": 4.682123876967811
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.2692307692307693,
+     "damage_ratio": 6.629837656152491
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.1634615384615385,
+     "damage_ratio": 7.259656845517094
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 3.3467918567675143,
+   "untreated_damage": 0.3176463756561391,
+   "untreated_activity_end": 0.048063303007054664,
+   "ok": true
+  },
+  {
+   "set": 48,
+   "params": {
+    "d_B": 0.026686357498468764,
+    "d_Ps": 0.08970648940821575,
+    "d_Pl": 0.0030513721536930554,
+    "d_Ab": 0.02762422403227098,
+    "k_clear": 0.10860945900893389,
+    "k_dam": 5.95187510242513e-05,
+    "k_tox": 7.944777420126002e-06,
+    "tau_s": 49.32063676155263,
+    "long_lived_share": 0.7765816798360181,
+    "s_inf": 0.23484309415698973
+   },
+   "R1_ratio": 11.95419052576783,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4492007991502309,
+    "plasma_targeting": 0.48311502291948005,
+    "activation_block": 0.44864513557653873,
+    "antibody_clearance": 0.48354098888963204
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.8076923076923079,
+     "damage_ratio": 1.9807496995625602
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6442307692307694,
+     "damage_ratio": 2.6185642560898463
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6057692307692308,
+     "damage_ratio": 2.7303698940677763
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5288461538461539,
+     "damage_ratio": 3.118061152266375
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.27884615384615385,
+     "damage_ratio": 4.215215989651237
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.15384615384615385,
+     "damage_ratio": 4.595997900690653
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.9807496995625602,
+   "untreated_damage": 0.35286881486622224,
+   "untreated_activity_end": 0.06575295347964491,
+   "ok": true
+  },
+  {
+   "set": 49,
+   "params": {
+    "d_B": 0.01528544701724011,
+    "d_Ps": 0.11087494237645767,
+    "d_Pl": 0.0017646979403055573,
+    "d_Ab": 0.02052592945619503,
+    "k_clear": 0.13158715680885877,
+    "k_dam": 7.974809061385745e-05,
+    "k_tox": 1.8220679499561546e-05,
+    "tau_s": 32.845227368928434,
+    "long_lived_share": 0.38158125546634203,
+    "s_inf": 0.4715052255235376
+   },
+   "R1_ratio": 2.022870331514897,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.48503713919412383,
+    "plasma_targeting": 0.5051498632525507,
+    "activation_block": 0.48517642777325565,
+    "antibody_clearance": 0.49853713407430467
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.6153846153846154,
+     "damage_ratio": 4.379735033655986
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.5673076923076923,
+     "damage_ratio": 4.489398904422934
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5576923076923076,
+     "damage_ratio": 4.481176822412367
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.3365384615384616,
+     "damage_ratio": 5.953572005222274
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.09615384615384616,
+     "damage_ratio": 6.839531976379553
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.038461538461538464,
+     "damage_ratio": 6.906429047086916
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 4.379735033655986,
+   "untreated_damage": 0.720808318144437,
+   "untreated_activity_end": 0.2281243583885835,
+   "ok": true
+  },
+  {
+   "set": 50,
+   "params": {
+    "d_B": 0.047218424423860685,
+    "d_Ps": 0.07862682498505734,
+    "d_Pl": 0.0009610262666134038,
+    "d_Ab": 0.05458400984337616,
+    "k_clear": 0.08448075634304902,
+    "k_dam": 6.5378635213274e-05,
+    "k_tox": 1.8465782747865453e-05,
+    "tau_s": 51.378258144084086,
+    "long_lived_share": 0.8802444565714325,
+    "s_inf": 0.2240259023152149
+   },
+   "R1_ratio": 60.449175824175825,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.48595626167802497,
+    "plasma_targeting": 0.5971257965967864,
+    "activation_block": 0.4934400942619174,
+    "antibody_clearance": 0.5847904291538374
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.9807692307692308,
+     "damage_ratio": 1.042615347940761
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.7596153846153847,
+     "damage_ratio": 1.4344614762513133
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6346153846153847,
+     "damage_ratio": 1.617195312089127
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5288461538461539,
+     "damage_ratio": 1.7783771626767106
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.31730769230769235,
+     "damage_ratio": 2.0588676545106
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.21153846153846156,
+     "damage_ratio": 2.1582871799532812
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.4344614762513133,
+   "untreated_damage": 0.4953963885465163,
+   "untreated_activity_end": 0.07667065869281299,
+   "ok": true
+  },
+  {
+   "set": 51,
+   "params": {
+    "d_B": 0.023918654149562586,
+    "d_Ps": 0.08222727527224877,
+    "d_Pl": 0.0012908667056018544,
+    "d_Ab": 0.03332037782604685,
+    "k_clear": 0.1224765758133438,
+    "k_dam": 3.044745848748824e-05,
+    "k_tox": 9.825391382405272e-06,
+    "tau_s": 25.70783484607858,
+    "long_lived_share": 0.6922773948263174,
+    "s_inf": 0.43218989620994674
+   },
+   "R1_ratio": 5.830093833780162,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.38161547187107914,
+    "plasma_targeting": 0.42433008678128226,
+    "activation_block": 0.38308420263156384,
+    "antibody_clearance": 0.4191406019503615
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.778846153846154,
+     "damage_ratio": 2.2635525094109004
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6057692307692307,
+     "damage_ratio": 2.9599818712262262
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5096153846153847,
+     "damage_ratio": 3.3954513337945005
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.3461538461538462,
+     "damage_ratio": 4.156065013198205
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.15384615384615385,
+     "damage_ratio": 4.801607698742812
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.07692307692307693,
+     "damage_ratio": 4.883231695483259
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.2635525094109004,
+   "untreated_damage": 0.42748641722027414,
+   "untreated_activity_end": 0.1959522590731268,
+   "ok": true
+  },
+  {
+   "set": 52,
+   "params": {
+    "d_B": 0.01694719602586123,
+    "d_Ps": 0.18890618412409224,
+    "d_Pl": 0.001482871823530137,
+    "d_Ab": 0.035211613349059194,
+    "k_clear": 0.10599905084087109,
+    "k_dam": 7.70261951946986e-05,
+    "k_tox": 6.531701173937579e-06,
+    "tau_s": 26.87648137972497,
+    "long_lived_share": 0.5103069642871729,
+    "s_inf": 0.3147839455962528
+   },
+   "R1_ratio": 2.975552968568102,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.39441338679514026,
+    "plasma_targeting": 0.4379276553254595,
+    "activation_block": 0.3909194988628769,
+    "antibody_clearance": 0.43590313726374474
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7211538461538461,
+     "damage_ratio": 2.748654761807216
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6057692307692307,
+     "damage_ratio": 3.240617340432686
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5961538461538461,
+     "damage_ratio": 3.259604167360619
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.38461538461538464,
+     "damage_ratio": 4.636312409424986
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.1730769230769231,
+     "damage_ratio": 5.677636649632272
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.11538461538461539,
+     "damage_ratio": 5.797591332812114
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.748654761807216,
+   "untreated_damage": 0.42047064249424204,
+   "untreated_activity_end": 0.10521175303667984,
+   "ok": true
+  },
+  {
+   "set": 53,
+   "params": {
+    "d_B": 0.037777699871704616,
+    "d_Ps": 0.09662731003528942,
+    "d_Pl": 0.002704120145068308,
+    "d_Ab": 0.024613421669788967,
+    "k_clear": 0.1500252971296289,
+    "k_dam": 3.524026188138237e-05,
+    "k_tox": 7.211103576375465e-06,
+    "tau_s": 32.21398361284891,
+    "long_lived_share": 0.5243935152518875,
+    "s_inf": 0.2716197645484105
+   },
+   "R1_ratio": 4.245577880817448,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.3932660408348093,
+    "plasma_targeting": 0.42086548879761276,
+    "activation_block": 0.3927706624162801,
+    "antibody_clearance": 0.4238659392227957
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7596153846153847,
+     "damage_ratio": 2.334890021292091
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6057692307692308,
+     "damage_ratio": 2.9352695655415277
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.576923076923077,
+     "damage_ratio": 3.0091683872015453
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.47115384615384615,
+     "damage_ratio": 3.6157455685411213
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.19230769230769232,
+     "damage_ratio": 4.910672332000562
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.11538461538461539,
+     "damage_ratio": 5.106660075370372
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.334890021292091,
+   "untreated_damage": 0.25654839318612177,
+   "untreated_activity_end": 0.07895905421575002,
+   "ok": true
+  },
+  {
+   "set": 54,
+   "params": {
+    "d_B": 0.028845327917209663,
+    "d_Ps": 0.05234064759579282,
+    "d_Pl": 0.0023914188690164974,
+    "d_Ab": 0.027299163001311546,
+    "k_clear": 0.09961958663871923,
+    "k_dam": 6.877162860689937e-05,
+    "k_tox": 1.813638489944566e-05,
+    "tau_s": 29.889575197789483,
+    "long_lived_share": 0.8928981025796863,
+    "s_inf": 0.2845610629192452
+   },
+   "R1_ratio": 16.743234323432343,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4320757596020396,
+    "plasma_targeting": 0.4919580405177024,
+    "activation_block": 0.43474588853204676,
+    "antibody_clearance": 0.49002821210951353
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.8076923076923079,
+     "damage_ratio": 1.7371809032954675
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6346153846153847,
+     "damage_ratio": 2.229154708077511
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5961538461538461,
+     "damage_ratio": 2.2969757718785044
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4519230769230769,
+     "damage_ratio": 2.7757866133783846
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.20192307692307693,
+     "damage_ratio": 3.4160195754386757
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.12500000000000003,
+     "damage_ratio": 3.5197314202153485
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.7371809032954675,
+   "untreated_damage": 0.46960698103262605,
+   "untreated_activity_end": 0.08994709397762558,
+   "ok": true
+  },
+  {
+   "set": 55,
+   "params": {
+    "d_B": 0.04052616914800956,
+    "d_Ps": 0.09029480821865184,
+    "d_Pl": 0.0024999782465754627,
+    "d_Ab": 0.028871158480737315,
+    "k_clear": 0.08954598621815416,
+    "k_dam": 3.128820355609672e-05,
+    "k_tox": 1.4487886937757939e-05,
+    "tau_s": 71.44023188523276,
+    "long_lived_share": 0.382796076584943,
+    "s_inf": 0.279553907550503
+   },
+   "R1_ratio": 3.6757543268494413,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4807852590447047,
+    "plasma_targeting": 0.49771451167029124,
+    "activation_block": 0.48350455209107523,
+    "antibody_clearance": 0.4944457134453114
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.778846153846154,
+     "damage_ratio": 2.4857187431249783
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.625,
+     "damage_ratio": 3.177988061624121
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5865384615384616,
+     "damage_ratio": 3.2988865765686293
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5288461538461539,
+     "damage_ratio": 3.64009814175163
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.2596153846153846,
+     "damage_ratio": 4.868143816644252
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.14423076923076925,
+     "damage_ratio": 5.198674510399026
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.4857187431249783,
+   "untreated_damage": 0.43063016376549007,
+   "untreated_activity_end": 0.08906938554906793,
+   "ok": true
+  },
+  {
+   "set": 56,
+   "params": {
+    "d_B": 0.028694159448878556,
+    "d_Ps": 0.051982499691327566,
+    "d_Pl": 0.0032091648471221338,
+    "d_Ab": 0.047857295456502295,
+    "k_clear": 0.15896490595708399,
+    "k_dam": 6.174096139344795e-05,
+    "k_tox": 9.691076106531058e-06,
+    "tau_s": 29.674427608658583,
+    "long_lived_share": 0.47829647982691104,
+    "s_inf": 0.3659263739406148
+   },
+   "R1_ratio": 3.2679012345679013,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4054954733490749,
+    "plasma_targeting": 0.42368622839899606,
+    "activation_block": 0.40558502548521247,
+    "antibody_clearance": 0.4160167416329732
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.6442307692307694,
+     "damage_ratio": 3.811322800265238
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.5673076923076923,
+     "damage_ratio": 4.07650071975506
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5576923076923076,
+     "damage_ratio": 4.094168191460324
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.42307692307692313,
+     "damage_ratio": 5.10733309654334
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.125,
+     "damage_ratio": 6.765532615280299
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.06730769230769232,
+     "damage_ratio": 6.867404678241561
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 3.811322800265238,
+   "untreated_damage": 0.47148154742670517,
+   "untreated_activity_end": 0.1373649778241477,
+   "ok": true
+  },
+  {
+   "set": 57,
+   "params": {
+    "d_B": 0.05121740968552141,
+    "d_Ps": 0.15342990197953266,
+    "d_Pl": 0.0012695029504895352,
+    "d_Ab": 0.054198829655132515,
+    "k_clear": 0.1204440477784879,
+    "k_dam": 6.02677084012038e-05,
+    "k_tox": 1.199295967623986e-05,
+    "tau_s": 64.06309432818188,
+    "long_lived_share": 0.7586628953855206,
+    "s_inf": 0.46937112447626206
+   },
+   "R1_ratio": 11.34284084426697,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.46980140248057334,
+    "plasma_targeting": 0.5166337141302301,
+    "activation_block": 0.4859997727397197,
+    "antibody_clearance": 0.4954894596985332
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.9423076923076923,
+     "damage_ratio": 1.2273521028152654
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6538461538461539,
+     "damage_ratio": 1.919421258384086
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5961538461538461,
+     "damage_ratio": 1.989724402653855
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.42307692307692313,
+     "damage_ratio": 2.335325558939126
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.1730769230769231,
+     "damage_ratio": 2.652495346882181
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.06730769230769232,
+     "damage_ratio": 2.70070026469443
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.919421258384086,
+   "untreated_damage": 0.6767038825512107,
+   "untreated_activity_end": 0.24847801376016457,
+   "ok": true
+  },
+  {
+   "set": 58,
+   "params": {
+    "d_B": 0.016798370612404846,
+    "d_Ps": 0.06968928883042347,
+    "d_Pl": 0.003679328030236757,
+    "d_Ab": 0.03110715323969317,
+    "k_clear": 0.11170722540925906,
+    "k_dam": 5.378242253072908e-05,
+    "k_tox": 1.1054319996694181e-05,
+    "tau_s": 23.287191385244668,
+    "long_lived_share": 0.3264434960676151,
+    "s_inf": 0.23756853331026007
+   },
+   "R1_ratio": 2.010642826734781,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.3965113801967567,
+    "plasma_targeting": 0.4148842402901337,
+    "activation_block": 0.3877292041633744,
+    "antibody_clearance": 0.4181725152692577
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.6057692307692307,
+     "damage_ratio": 4.76928255273452
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.5673076923076923,
+     "damage_ratio": 4.939803475743634
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5576923076923076,
+     "damage_ratio": 4.9655639612429505
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.44230769230769235,
+     "damage_ratio": 6.462840695002611
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.15384615384615385,
+     "damage_ratio": 9.431022406383098
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.09615384615384616,
+     "damage_ratio": 9.72720794104539
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 4.76928255273452,
+   "untreated_damage": 0.27227487146658413,
+   "untreated_activity_end": 0.05775527814251987,
+   "ok": true
+  },
+  {
+   "set": 59,
+   "params": {
+    "d_B": 0.05956044885277655,
+    "d_Ps": 0.09945347119621739,
+    "d_Pl": 0.0010509229654176722,
+    "d_Ab": 0.038532202206590795,
+    "k_clear": 0.0570194272884828,
+    "k_dam": 0.00011205920752499973,
+    "k_tox": 1.3932597470096162e-05,
+    "tau_s": 49.44563285364634,
+    "long_lived_share": 0.777118040316076,
+    "s_inf": 0.16676209089624222
+   },
+   "R1_ratio": Infinity,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.5024309543295875,
+    "plasma_targeting": 0.6107158627391912,
+    "activation_block": 0.5092021842542236,
+    "antibody_clearance": 0.6055208850225378
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 1.0,
+     "damage_ratio": 1.0
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.7884615384615385,
+     "damage_ratio": 1.343623518844499
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6826923076923077,
+     "damage_ratio": 1.4905817762153544
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5865384615384616,
+     "damage_ratio": 1.6313185414565021
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.3653846153846154,
+     "damage_ratio": 1.9170464736572348
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.23076923076923078,
+     "damage_ratio": 2.0522733581598795
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.343623518844499,
+   "untreated_damage": 0.4983792512157424,
+   "untreated_activity_end": 0.04887782205466051,
+   "ok": true
+  },
+  {
+   "set": 60,
+   "params": {
+    "d_B": 0.02676453926571238,
+    "d_Ps": 0.08467267704889768,
+    "d_Pl": 0.0010998099567345013,
+    "d_Ab": 0.05765443210021536,
+    "k_clear": 0.08448170539674293,
+    "k_dam": 6.348286401909718e-05,
+    "k_tox": 1.6540944821328807e-05,
+    "tau_s": 52.29535345621433,
+    "long_lived_share": 0.420954344638878,
+    "s_inf": 0.3749910085497608
+   },
+   "R1_ratio": 3.0948654323344154,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4807490248632179,
+    "plasma_targeting": 0.5161185832154809,
+    "activation_block": 0.48319407087943755,
+    "antibody_clearance": 0.4968431271398501
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7596153846153847,
+     "damage_ratio": 2.531527013047478
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.6057692307692307,
+     "damage_ratio": 3.160425072317461
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5961538461538461,
+     "damage_ratio": 3.171900140904496
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4134615384615385,
+     "damage_ratio": 4.051403499769475
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.1826923076923077,
+     "damage_ratio": 4.770164516920392
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.08653846153846155,
+     "damage_ratio": 4.884023135881739
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.531527013047478,
+   "untreated_damage": 0.6087149500490322,
+   "untreated_activity_end": 0.15357420851707101,
+   "ok": true
+  },
+  {
+   "set": 61,
+   "params": {
+    "d_B": 0.020297408770295865,
+    "d_Ps": 0.1976652612954034,
+    "d_Pl": 0.00215739826362217,
+    "d_Ab": 0.06437766026181464,
+    "k_clear": 0.05813211614367743,
+    "k_dam": 7.090740081561086e-05,
+    "k_tox": 2.257773837997488e-05,
+    "tau_s": 46.87846391074139,
+    "long_lived_share": 0.5973526205864679,
+    "s_inf": 0.4936328499361855
+   },
+   "R1_ratio": 3.535764050162564,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.5223454999418384,
+    "plasma_targeting": 0.5499075228075164,
+    "activation_block": 0.5297909590963583,
+    "antibody_clearance": 0.5120542249115538
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.7115384615384617,
+     "damage_ratio": 2.770367854677066
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.576923076923077,
+     "damage_ratio": 3.1487592979264405
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.5576923076923076,
+     "damage_ratio": 3.173386527147572
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.3653846153846154,
+     "damage_ratio": 3.872297762724356
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.11538461538461539,
+     "damage_ratio": 4.388603945057939
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.028846153846153848,
+     "damage_ratio": 4.436457483306641
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 2.770367854677066,
+   "untreated_damage": 0.7618363952515848,
+   "untreated_activity_end": 0.2549563036112765,
+   "ok": true
+  },
+  {
+   "set": 62,
+   "params": {
+    "d_B": 0.03875349989065876,
+    "d_Ps": 0.16656101194449582,
+    "d_Pl": 0.00104156224718895,
+    "d_Ab": 0.05533344138625362,
+    "k_clear": 0.07457803184534738,
+    "k_dam": 3.0551807655513926e-05,
+    "k_tox": 6.521327409245369e-06,
+    "tau_s": 54.79580468545531,
+    "long_lived_share": 0.8352065100628365,
+    "s_inf": 0.19319163909495496
+   },
+   "R1_ratio": 46.640605296343004,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.4528741054646629,
+    "plasma_targeting": 0.5388843525838849,
+    "activation_block": 0.45329465090831556,
+    "antibody_clearance": 0.5352564392293312
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.9519230769230769,
+     "damage_ratio": 1.124574339070424
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.75,
+     "damage_ratio": 1.5811049401942285
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.6442307692307694,
+     "damage_ratio": 1.7986693709765544
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.5480769230769231,
+     "damage_ratio": 2.028169658565863
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.33653846153846156,
+     "damage_ratio": 2.4764338453181316
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.21153846153846156,
+     "damage_ratio": 2.6898844069924808
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 1.5811049401942285,
+   "untreated_damage": 0.24400824245943872,
+   "untreated_activity_end": 0.06226486824691275,
+   "ok": true
+  },
+  {
+   "set": 63,
+   "params": {
+    "d_B": 0.015943446632126112,
+    "d_Ps": 0.0962233028771333,
+    "d_Pl": 0.00242768619918221,
+    "d_Ab": 0.023802351954616583,
+    "k_clear": 0.09811597986130391,
+    "k_dam": 6.931941122739748e-05,
+    "k_tox": 8.421313126020697e-06,
+    "tau_s": 28.50595315527583,
+    "long_lived_share": 0.5022083325720197,
+    "s_inf": 0.27179994930931656
+   },
+   "R1_ratio": 3.134696163539625,
+   "R1_holds": true,
+   "R1_several_fold": true,
+   "R3_losses": {
+    "cd19_depletion": 0.40492002368823743,
+    "plasma_targeting": 0.4369303324506413,
+    "activation_block": 0.39906941644123384,
+    "antibody_clearance": 0.439885516187148
+   },
+   "R3_holds": true,
+   "R4_gates": [
+    {
+     "f": 0.2,
+     "exposure_ratio": 0.6826923076923077,
+     "damage_ratio": 3.3234176482070557
+    },
+    {
+     "f": 0.5,
+     "exposure_ratio": 0.5865384615384616,
+     "damage_ratio": 3.722869803510802
+    },
+    {
+     "f": 0.8,
+     "exposure_ratio": 0.576923076923077,
+     "damage_ratio": 3.7446219833896395
+    },
+    {
+     "f": 1.0,
+     "exposure_ratio": 0.4326923076923077,
+     "damage_ratio": 4.993712300877294
+    },
+    {
+     "f": 1.5,
+     "exposure_ratio": 0.1730769230769231,
+     "damage_ratio": 6.741864048339175
+    },
+    {
+     "f": 3.0,
+     "exposure_ratio": 0.11538461538461539,
+     "damage_ratio": 6.940205746760032
+    }
+   ],
+   "R4_holds": true,
+   "R4_best_excess": 3.3234176482070557,
+   "untreated_damage": 0.3572195786388074,
+   "untreated_activity_end": 0.07842201647091682,
+   "ok": true
+  }
+ ],
+ "label": "Hypothetical (simulation); Count: sets",
+ "run_utc": "2026-12-07T10:44:39Z",
+ "git_head": "fa7b219",
+ "prereg_commit": "fee8833 2026-12-07T09:25:02+00:00"
+}
