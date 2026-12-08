@@ -22,3 +22,5 @@ obinutuzumab arm still rises (35% -> 41%). Under H-11 that pattern is more consi
 plateaued by week 52) than with tau ~90 days; it is one trial, two arms.
 Data that would make BQ5 runnable: CRR at weeks 24/52/76/104 per arm from trial posted results (BLISS-LN NCT01639339,
 NOBILITY NCT02550652, AURORA NCT03021499, TULIP-LN NCT02547922) - shell blocked from CT.gov; connector returns no result values.
+
+Route check (r254, 14:25 UTC): ClinicalTrials connector get_trial_details for NCT02550652 lists outcome definitions (CRR at weeks 24 and 52) and has_results=true but returns no result values; posted-results route stays blocked until CT.gov is reachable from a shell or the PC.
