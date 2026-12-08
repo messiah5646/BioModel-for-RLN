@@ -19,3 +19,4 @@ Detail and n for each line: docs/RESEARCH-LEDGER.md and the round doc named.
 - Effector-class combinations: always better than either alone, never synergistic in the core (G12 r236, 64 sets).
 - Audit 240 PASS (G12, C13 bit-reproducible; G12 sequencing wording corrected). BQ3 part A: 0/38 frozen trials have posted results (r240).
 - Does H-04's discordance signature appear in patients? Seen in 3 patients after deep B-lineage therapy, all attributed to chronic damage; not specific to S4 (G13 r241).
+- Which regimen for refractory LN types? None robust across S1/S4/S5 and damage forms; S4 needs a kidney-local arm; trial must stratify (BQ2 r242, simulation).

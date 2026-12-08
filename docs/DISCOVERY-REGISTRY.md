@@ -112,5 +112,7 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
   all-or-none dose response. **Competing:** S1, S2, S5; a monostable local state (then a local agent alone would work, gradedly).
 - **Falsify:** a kidney-directed agent alone giving graded durable remission in refractory LN, or the pairing failing at full dose.
 - **Evidence:** Hypothetical (declared, assumed bistability). **Class:** C. **Status:** GENERATED; depends on H-04 replicating first.
+- **BQ2 (r242, Hypothetical, 64 sets x 2 damage forms):** switch holds on every set: local hit alone 0/64, best systemic regimen
+  alone 0/64, both 64/64 responders. Structural (loop declared). Trial consequence: S4 share caps power of any systemic-only trial.
 - **Testability (r239 count):** 0 of 8 registered LN trials of complement / macrophage / TGF-beta agents pair them with a deep
   B-lineage therapy; all are add-ons to standard care. Watch NCT07760480 (repeat biopsy for residual macrophages, completion 2028-04).

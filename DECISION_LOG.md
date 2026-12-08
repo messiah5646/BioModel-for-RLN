@@ -2,6 +2,7 @@
 
 | Date | Decision | Source |
 |---|---|---|
+| 2026-12-08 | BQ2 verdict "stratify first": no robust regimen across refractory types (simulation design guidance) | BQ2 r242 |
 | 2026-12-08 | Flagship for outside review = trial forecaster (pooled prior + frozen prospective record incl. G1); preprint narrowed to v0.4.0, other results to a supplement. H-04 not flagship (n 31, one cohort, no replication set) | Thomas (decision card, flagship thread) |
 | 2026-12-08 | Bigger rounds: work on 3 big questions (BQ1 refractoriness, BQ3 prospective scoring, BQ2 regimen + trial design), one umbrella PREREG each | Thomas live; docs/BIG-QUESTIONS.md, rule 9f |
 | 2026-12-08 | intervention slot gains a combination statement (no synergy); registry v4.24 | G12 r236 |
