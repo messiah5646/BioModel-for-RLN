@@ -138,3 +138,4 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 
 
 - BQ6 (r258, H-04/H-10): S4 share from repeat biopsies is UNDERPOWERED (3 studies, n 36). Descriptive: 64% (33-86%) of non-responders still active, so S2 is not the majority. The S4 proxy (activity despite serological quiescence) is unreported in open data. Emerging at most.
+- BQ7 (r261, H-05 damage): UNTESTABLE on open data so far. Rescue cohorts in refractory LN do not report baseline chronicity (0/15 open full texts; 2026 SR 42806593 has no histology field). Two old abstracts point toward damage (3391988, 21794337), with no numbers.

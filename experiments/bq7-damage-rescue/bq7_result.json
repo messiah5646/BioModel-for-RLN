@@ -1,0 +1,8 @@
+{
+ "partA": null,
+ "partB": null,
+ "verdict": "UNDERPOWERED",
+ "run_utc": "2026-12-08T17:58:30Z",
+ "git_head": "8140eb1",
+ "prereg_commit": "61b1012 2026-12-08T16:54:09+00:00"
+}
