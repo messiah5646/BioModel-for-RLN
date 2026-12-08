@@ -47,5 +47,7 @@ for reg in cand:
         for pop, types in (("mixed_thirds", ("S1", "S4", "S5")), ("S1", ("S1",)), ("S4_enriched", ("S4",)), ("S5", ("S5",))):
             p0, n = frac(form, "SOC", types); p1, _ = frac(form, reg, types)
             out["trial"][f"{reg}|{form}|{pop}"] = {"soc": round(p0, 3), "arm": round(p1, 3), "n_per_arm": n_arm(p1, p0), "units": n}
+from lumen import provenance  # T-r255: stamp output (run_utc, git_head, PREREG time)
+out = provenance.stamp(out, prereg="experiments/bq2-regimen/PREREG-BQ2.md")
 pathlib.Path(__file__).with_name("bq2_analysis.json").write_text(json.dumps(out, indent=1))
 print(json.dumps({k: out[k] for k in ("dropped_uncalibrated", "top3", "robust")}, indent=0))

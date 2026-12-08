@@ -284,4 +284,5 @@ When a P item points at a main-queue item ("P2 = Q53"), mark both done with the 
 - [done] (round 239: Count 0 of 8 registered kidney-directed LN trials combine with deep B-lineage therapy -> H-10 untestable on trials; watch NCT07760480; experiments/h10-trial-count) H-10 testability count.
 - [weekly] W-H04: check NCT07760480 (residual macrophages on 3-month repeat biopsy) for posted results or publication; it measures the H-04 tissue state directly. First check due 2026-12-15.
 
-- [todo] T-r255 provenance: route analyse_bq2.py output through scripts/provenance/stamp.py (R-20261208-4 remainder).
+- [done: r256, re-run identical minus stamps] T-r255 provenance: route analyse_bq2.py output through scripts/provenance/stamp.py (R-20261208-4 remainder).
+- [doing: PREREG-BQ6 pushed round 256; harvest + analysis due >= 1 h later (rule 12b)] BQ6 S4 share from repeat-biopsy literature (docs/BIG-QUESTIONS.md). Decision: whether BQ2 'stratify first' and BQ4-C stand.

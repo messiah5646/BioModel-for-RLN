@@ -43,3 +43,6 @@ accuracy -> trial size on BQ2 outputs; (D) synthesis. Decision: marker candidate
 Parts: (A) extract renal response at >= 2 time points per arm from open LN RCT reports; (B) fit a response time constant tau
 (pooled, vs a constant baseline); (C) BQ2 trial n at the estimated tau; (D) synthesis. Decision: lag established / none / underpowered.
 Opened r252 because BQ1-BQ4 are parked on 2027-2028 data (watch list r251) while tau can be estimated from published data now.
+
+## BQ6 (r256): how common is the kidney-locked (S4) type among non-responders?
+Why: audit r255 showed BQ2/BQ4-C trial-size gains need S4 share >= 0.25-0.3. Data: repeat-biopsy literature (activity vs chronicity in persistent proteinuria). PREREG experiments/bq6-s4-share/PREREG-BQ6.md. Status: PREREG pushed; harvest >= 1 h later.
