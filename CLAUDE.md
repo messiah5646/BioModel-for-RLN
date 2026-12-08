@@ -6,4 +6,8 @@ Standing rules for any Claude session working in this repo. The full rule set is
   computational value it adds compared with the existing project (check docs/RESEARCH-LEDGER.md, AUTONOMOUS-QUEUE.md and
   docs/rounds first). Write it as a `New value:` line in the item/PREREG and round doc. If no meaningful new value can be named,
   skip the task and record `[skipped: no new value - <reason>]`.
+- **Part 0 directive (Thomas, 2026-12-08): docs/OPERATING-PART0.md.** Audit before work; classify objectives with the five
+  statuses; skip completed work; no duplicate findings. Startup: read PROJECT_STATE.md, CURRENT_PRIORITIES.md,
+  docs/RESEARCH-LEDGER.md, `git log`. Completion: round doc, ledger row, COMPLETED_WORK / DECISION_LOG line, re-rank
+  CURRENT_PRIORITIES. The five root files are short views of the ledger, not a second ledger.
 - Open data only. Pre-register before analysis (rule 12b). Never push or merge to main.

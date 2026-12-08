@@ -1,0 +1,16 @@
+# COMPLETED_WORK (Part 0, s0.8) - do not redo (status 1 unless a re-open condition is met)
+
+Detail and n for each line: docs/RESEARCH-LEDGER.md and the round doc named.
+
+- Pooled-prior trial forecaster, shipped (r127; refinements O1-O3 do not beat it, r151-154). Calibration fails (CAL1, r161).
+- Settled FAIL, not to be re-tested (rule 8): early read-out update (RT-1..4, r136/141), control-arm rates (O2, r154), blood IFN as a
+  usable state (r117-123, G3 r196), learned virtual cell (VC-1 r142, VC-T r187), flare prediction (r122), mechanistic prediction
+  (r50-85).
+- Identifiability of the six-state core: structural zero, feedback cannot rescue it, severity worth 437x, chronicity falsified (r40-61).
+- Transfer: IgAN underpowered (G2 r194), DKD inconclusive (G4 r198).
+- Cure / immune reset: gated, open data cannot identify cure (CURE1-4, r173-174).
+- Tooling: gates, gate ETA, score, score_w1, extract, repro (C1-C7, r199-207); power calculators (C11 r228); gate-check CLI (C12 r229).
+- Controllability layer + harm readout (C8 r208, C10 r212); robustness G5 (r214).
+- Gated delivery, fully mapped: depends on damage form (G6 r218), holds for all classes (G8 r222), strength-specific for activation
+  blocking (G9 r224), tolerates quarterly lag only above floor (G10 r227); open data cannot tell damage form (r219, C11 r228).
+- Refractoriness as a state: parked, underpowered (C9 r211).

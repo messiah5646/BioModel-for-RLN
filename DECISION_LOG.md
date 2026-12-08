@@ -1,0 +1,16 @@
+# DECISION_LOG (Part 0, s0.8) - standing decisions, newest first
+
+| Date | Decision | Source |
+|---|---|---|
+| 2026-12-08 | Part 0 directive adopted: audit before work, five statuses, skip completed work, no duplicate findings, these five files | Thomas live; docs/OPERATING-PART0.md |
+| 2026-12-08 | Rule 9c: state new value before every major task, else skip | Thomas live; AUTONOMOUS-QUEUE.md |
+| 2026-12-08 | Keep researching until credits reset; G11 pre-registered | Thomas live; r231 |
+| 2026-12-07 | Gated delivery un-parked (damage-form dependent) but untestable on open data | G6 r218, r219, C11 r228 |
+| 2026-12-07 | Six-state core extended, not rebuilt; `intervention` slot gated | C8 r208 |
+| 2026-12-07 | Memory as relationship map; round docs to repo and project | Thomas |
+| 2026-12-04 | Rule 9b: if no research item, build capability | Thomas live |
+| 2026-12-03 | Rule 9: generate items with a decision line when the queue is empty | Thomas live |
+| 2026-11-28 | Final-form roadmap (rule 14) | Thomas live |
+| 2026-11-23 | Decision gate (rule 7) and daily reviewer (rule 13) | Thomas |
+| 2026-11-22 | Open data only, no controlled-access agreements | Thomas |
+| standing | Never push/merge to main; pre-register before analysis (12b); audit every 5th round (10) | AUTONOMOUS-QUEUE.md |
