@@ -23,5 +23,5 @@
 | 2026-12-08 | Audit r255: BQ2/BQ4-C trial-size gains conditional on S4 share (halving needs >= 0.25-0.3) | audit r255 |
 | 2026-12-08 | BQ6 UNDERPOWERED (n 36); descriptive 64% of non-responders active; BQ2/BQ4-C stay conditional | BQ6 r258 |
 | 2026-12-08 | BQ7 UNDERPOWERED: open refractory-LN rescue literature does not record baseline chronicity (0/15) | BQ7 r261 |
-| 2026-12-08 | BQ2 design guidance -> 'enrich for activity first' at BQ6 damage-only share 0.36 (descriptive; activity marker halves n, S4 marker <= 1/3) | r263 |
+| 2026-12-08 | BQ2 design guidance -> 'enrich for activity first' at BQ6 damage-only share 0.36 (descriptive; activity marker halves n with no S4, -37% at S4 1/4 [audit r265]; S4 marker <= 1/3) | r263 |
 | 2026-12-08 | r263 trial sizes flagged as upper bound: model rescue response 0.43 vs observed RTX ORR 0.70 (0.51-0.86, n 445; post hoc) | r264 |

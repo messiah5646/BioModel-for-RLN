@@ -57,7 +57,7 @@ BQ6 (r258, n 36) found 36% (14-67%) of non-responders without histological activ
 | 0.67 | 0.25 | 183 / 203 | 169 / 184 | 86 / 96 |
 
 **Reading:** at the BQ6 central estimate, the damage-only share sets trial size more than the S4 share does.
-- An activity marker (D3: keeps 80% of active patients and 30% of damage-only) about halves n whenever S4 is 0-25% of the active patients.
+- An activity marker (D3: keeps 80% of active patients and 30% of damage-only) about halves n when there are no S4 patients, and cuts it by about 37% when S4 is 25% of the active (audit r265 correction).
 - An S4-specific marker (D2) saves at most a third.
 - So the useful enrolment filter is "active vs chronic", which is exactly BQ4's pre-registered marker criterion. It is not "S4 vs other".
 **Label:** Hypothetical.

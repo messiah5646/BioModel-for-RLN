@@ -2,7 +2,7 @@
 
 **New value:** shows that the cheapest possible test of "damage explains refractoriness" (baseline chronicity vs rescue response) cannot be run on open literature, and names the missing field.
 
-**Result:** UNDERPOWERED (part A 0 of 8 cohorts, part B 0 of 30 patients). Searches found 81 PMIDs; 15 open full texts of rescue cohorts were opened, and none reports the chronicity index of the pre-rescue biopsy. The 2026 rituximab-rescue systematic review (PubMed 42806593, 445 patients) has no histology field. Two old abstracts (3391988, 21794337) point toward damage, but give no numbers. Details: experiments/bq7-damage-rescue/RESULT-BQ7.md.
+**Result:** UNDERPOWERED (part A 0 of 8 cohorts, part B 0 of 30 patients). Searches found 81 PMIDs; 15 open full texts were requested (13 returned text; one is the 2026 systematic review), and none reports the chronicity index of the pre-rescue biopsy. The 2026 rituximab-rescue systematic review (PubMed 42806593, 445 patients) has no histology field. Two old abstracts (3391988, 21794337) point toward damage, but give no numbers. Details: experiments/bq7-damage-rescue/RESULT-BQ7.md.
 
 **Decision changed:** none. H-05 (damage) is marked untestable on open data. A rescue registry or trial recording baseline CI would answer it.
 

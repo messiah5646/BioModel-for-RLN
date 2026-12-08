@@ -26,3 +26,4 @@ Detail and n for each line: docs/RESEARCH-LEDGER.md and the round doc named.
 - Does a proteinuria repair lag change trial size? Yes: tau 90 d -> 38-43 to 15 per arm (H-11 r250, simulation). Audit 250 PASS.
 - r255 audit PASS + S4-share correction (experiments/audit-r255/AUDIT-r255.md)
 - r260 audit PASS (rounds 256-259)
+- r265 audit PASS (rounds 261-264; r263 overstatement corrected)
