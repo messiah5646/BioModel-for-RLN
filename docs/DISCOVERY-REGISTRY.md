@@ -136,3 +136,5 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
   rule-9 pre-check (does it change any BQ2 ranking or only the responder level?). Needs a PREREG before any build.
 - **Evidence:** Hypothetical in LN (T2: plausible in lupus, evidence from another glomerular disease). **Class:** C. **Status:** GENERATED.
 
+
+- BQ6 (r258, H-04/H-10): S4 share from repeat biopsies is UNDERPOWERED (3 studies, n 36). Descriptive: 64% (33-86%) of non-responders still active, so S2 is not the majority. The S4 proxy (activity despite serological quiescence) is unreported in open data. Emerging at most.

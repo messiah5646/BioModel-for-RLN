@@ -285,4 +285,4 @@ When a P item points at a main-queue item ("P2 = Q53"), mark both done with the 
 - [weekly] W-H04: check NCT07760480 (residual macrophages on 3-month repeat biopsy) for posted results or publication; it measures the H-04 tissue state directly. First check due 2026-12-15.
 
 - [done: r256, re-run identical minus stamps] T-r255 provenance: route analyse_bq2.py output through scripts/provenance/stamp.py (R-20261208-4 remainder).
-- [doing: PREREG-BQ6 pushed round 256; harvest + analysis due >= 1 h later (rule 12b)] BQ6 S4 share from repeat-biopsy literature (docs/BIG-QUESTIONS.md). Decision: whether BQ2 'stratify first' and BQ4-C stand.
+- [done: r258 UNDERPOWERED (n 36 < 40; p_act 0.64, 0.33-0.86 descriptive)] BQ6 S4 share from repeat-biopsy literature (docs/BIG-QUESTIONS.md). Decision: whether BQ2 'stratify first' and BQ4-C stand.

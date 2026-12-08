@@ -21,3 +21,4 @@
 | 2026-11-22 | Open data only, no controlled-access agreements | Thomas |
 | standing | Never push/merge to main; pre-register before analysis (12b); audit every 5th round (10) | AUTONOMOUS-QUEUE.md |
 | 2026-12-08 | Audit r255: BQ2/BQ4-C trial-size gains conditional on S4 share (halving needs >= 0.25-0.3) | audit r255 |
+| 2026-12-08 | BQ6 UNDERPOWERED (n 36); descriptive 64% of non-responders active; BQ2/BQ4-C stay conditional | BQ6 r258 |

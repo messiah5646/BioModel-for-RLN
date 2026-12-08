@@ -45,4 +45,4 @@ Parts: (A) extract renal response at >= 2 time points per arm from open LN RCT r
 Opened r252 because BQ1-BQ4 are parked on 2027-2028 data (watch list r251) while tau can be estimated from published data now.
 
 ## BQ6 (r256): how common is the kidney-locked (S4) type among non-responders?
-Why: audit r255 showed BQ2/BQ4-C trial-size gains need S4 share >= 0.25-0.3. Data: repeat-biopsy literature (activity vs chronicity in persistent proteinuria). PREREG experiments/bq6-s4-share/PREREG-BQ6.md. Status: PREREG pushed; harvest >= 1 h later.
+Why: audit r255 showed BQ2/BQ4-C trial-size gains need S4 share >= 0.25-0.3. Data: repeat-biopsy literature (activity vs chronicity in persistent proteinuria). PREREG experiments/bq6-s4-share/PREREG-BQ6.md. Status: r258 UNDERPOWERED (3 studies, 36 non-responders < 40). Descriptive p_act 0.64 (0.33-0.86): about 2/3 of non-responders still have histological activity, so damage-only is not the majority and the S4 share cannot be bounded below 0.25. The serology-quiescent subset (the S4 proxy) is unreported. BQ2/BQ4-C stay conditional.

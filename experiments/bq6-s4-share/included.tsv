@@ -1,0 +1,4 @@
+pmid	study	population	n_nonresp	n_active	activity_def	source
+42044932	multicentre re-biopsy after induction (2026)	adults, not reaching Target Renal Response	6	2	AI>0 (histological response = AI 0)	PMC13141085 full text
+40131447	paediatric post-induction rebiopsy (2025)	CARRA incomplete renal response	12	11	persistent proliferative class (median AI 5)	PMC12296845 full text
+35568438	multicentre second biopsy (2022)	Group 3 lack of complete response	18	11	AI>=2 (61.8% reported; 11/18 = 61.1%, denominator rounding)	PMC9109114 full text, suppl fig S1B
