@@ -22,3 +22,4 @@ Detail and n for each line: docs/RESEARCH-LEDGER.md and the round doc named.
 - Which regimen for refractory LN types? None robust across S1/S4/S5 and damage forms; S4 needs a kidney-local arm; trial must stratify (BQ2 r242, simulation).
 - What makes LN refractory (per-patient, after deep B-lineage therapy)? UNDERPOWERED: 6 eligible patients (5 concordant, 1 S2) (BQ1 r243).
 - Audit 245 PASS (241-244; BQ2 bit-reproducible; G13 count rule-dependence clarified).
+- Is there a type marker for S4 vs damage? Candidate usCD163 / uTWEAK, not validated; never measured after deep B-lineage therapy (BQ4 r247-249).

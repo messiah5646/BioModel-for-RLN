@@ -68,6 +68,9 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
   deep B-lineage therapy) is seen at the pre-registered threshold (borderline), but every case is attributed to chronic damage (S2)
   and none has a post-therapy biopsy with activity. The signature does not separate S4 from S2; the discriminating test is activity
   (repeat biopsy or urine activity markers) in serologically cleared patients with residual proteinuria.
+- **BQ4 (r247-249):** urine sCD163 (myeloid; consistent with this entry's CD163-family signal) and TWEAK are candidate activity-not-
+  chronicity markers (1 study each meets the rule); none has been measured after deep B-lineage therapy (0 studies). Marker-negative
+  enrolment at Se >= 0.8 halves the modelled trial. MARKER CANDIDATE, NOT VALIDATED.
 - **Mathematical representation (C13, r237, Procedural):** bistable local state L beside the core. Signature: serology clears under
   B-lineage therapy while proteinuria stays high (52-week ratios 0.00 vs 0.67 under plasma-directed therapy; S1 and S5 stay
   concordant). A replication dataset therefore needs per-patient serology AND proteinuria after deep B-lineage therapy.
