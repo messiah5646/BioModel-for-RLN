@@ -1,0 +1,78 @@
+# Novelty and discovery registry (Part 0.13 s10)
+
+Started round 231 (2026-12-08), seeded from earlier rounds. One registry for the project. Rows are never deleted; rejected
+hypotheses stay as negative results. **Class** (s10): A established, B new relationship supported by existing evidence,
+C new computational hypothesis, D unexplored biological possibility, E experimentally validated new finding.
+**Transfer tier** (s6, cross-field items only): T1 other context, T2 plausible in lupus, T3 lupus evidence, T4 validated in lupus,
+T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed discovery unless class E.
+
+## Ranking (s11; RLN treatment resistance first, s8)
+
+| Rank | ID | One line | Class | Status |
+|---|---|---|---|---|
+| 1 | H-04 | Non-responders keep a kidney-local myeloid / TGF-beta programme after treatment | B (Emerging) | OPEN - replication needed |
+| 2 | H-01 | Refractory = long-lived CD19-negative plasma-cell reservoir | D | OPEN - untestable on open data so far |
+| 3 | H-03 | Kidney damage needs activity above a threshold (not linear) | C | TESTING (G11) |
+| 4 | H-05 | Refractory proteinuria is mostly chronic damage, not activity | D | BLOCKED (no open data) |
+| 5 | H-07 | Missing T-cell help axis changes what B-lineage drugs can reach | C | PROPOSED |
+| - | H-02 | Blood IFN is a stable patient set point | B (Supported) | CLOSED - true but no use found |
+| - | H-06 | A mechanistic ODE core predicts LN outcomes | - | REJECTED |
+| - | H-08 | A learned virtual cell predicts patient trajectories | - | REJECTED |
+
+## Entries
+
+### H-01 Plasma-cell reservoir (C9 S1)
+- **Hypothesis:** in refractory LN, autoantibody comes mainly from long-lived CD19/CD20-negative plasma cells, so B-cell depletion
+  leaves the driver intact. **Mechanism:** survival-niche plasma cells with slow turnover.
+- **Novel because:** not that the cells exist (A), but that refractoriness is *this* regime rather than the severe tail (S5).
+- **Related research:** CD19 CAR-T and BCMA/CD19 series (round 118 table); C9 STRUCTURES (S1-S5).
+- **Support:** persistence of some autoantibodies after CD19/CD20 depletion (literature). **Competing:** S2 damage, S3 drug escape,
+  S4 non-B driver, S5 severity tail.
+- **Math prediction:** in the core, high Pl source / long Pl life makes antibody insensitive to the CD19 class and sensitive to the
+  plasma class (intervention G5/G8). **Datasets:** none open with >= 8 per-patient titre curves (P6 r118: 0 found).
+- **Falsify:** plasma-cell-directed vs anti-CD20 CR no different in refractory cohorts. Power 0.10 with the one open cohort (C9 r211).
+- **Evidence:** Hypothetical. **Status:** OPEN, parked for data. **RLN relevance:** direct.
+
+### H-02 Blood IFN as a patient set point
+- **Hypothesis / finding:** the IFN signature is a stable per-patient level. **Evidence:** Supported, n 135 placebo patients (r117, r120).
+- **Status:** CLOSED - true, but no module uses it and stratified trial data cannot give it a use (G3 r196, power 0.74). Kept as a
+  negative-use result. **Class:** B.
+
+### H-03 Threshold damage (G6-G11)
+- **Hypothesis:** LN kidney damage accrues only above an activity threshold. **Novel because:** it decides whether activity-gated
+  (logic- or light-gated) delivery is worth anything; the project showed the gating verdict flips on it (G6 r218).
+- **Math prediction:** under threshold 1x-2x floor, gating saves >= 10% exposure in many sets; under linear it does not (except weak
+  activation blocking, G9). **Competing:** linear, convex. **Datasets:** published cohorts with low-range proteinuria vs long-term eGFR.
+- **Falsify:** graded kidney risk below 0.8 g/day (G11 rule). A direct test needs ~2,000-4,000 patients (C11 r228).
+- **Evidence:** Hypothetical. **Status:** TESTING (PREREG-G11, b798c76). **RLN relevance:** treatment design.
+
+### H-04 Kidney-local myeloid / TGF-beta persistence in non-responders
+- **Observation:** after treatment, non-responders' tubulointerstitium is higher in CSF1R, TGFB1, HLA-DRA, LILRB1/2, IFI16 and C1S
+  than complete responders (r91 H3, GSE200306 NanoString, NR n 8 vs CR n 23; descriptive, exploratory, not multiplicity-controlled).
+- **Hypothesis:** part of refractoriness is a tissue-resident inflammatory state that has become partly independent of systemic
+  B-cell activity (s8: local signalling independent of systemic activity). This is C9 S4.
+- **Novel because:** RLN escalation is B-lineage focused; this predicts those drugs miss a subset.
+- **Competing:** severity tail (S5), chronic damage (S2), biopsy sampling site, a treatment effect on myeloid cells.
+- **Math prediction (to build):** a kidney-local compartment with self-sustaining feedback has two stable states; B-depletion lowers
+  serology but leaves proteinuria high when the local loop sits above its switch point.
+- **Datasets:** GSE200306 (committed, r91); replication needs an independent open repeat-biopsy or kidney single-cell set (AMP LN
+  phase 2 is open but the download is blocked by the network policy).
+- **Falsify:** the signal is absent in an independent cohort, or is explained by baseline chronicity.
+- **Evidence:** Emerging (n 31 biopsies, one cohort). **Class:** B. **Status:** OPEN - replication. **RLN relevance:** direct, high.
+
+### H-05 Damage-dominant refractoriness (C9 S2)
+- Proteinuria in "refractory" patients is chronic damage that no immunosuppression will move. **Falsify:** response curves by
+  baseline chronicity index. **Status:** BLOCKED - no open data (r106, r108). **Class:** D.
+
+### H-06 Mechanistic prediction (negative result)
+- The six-state ODE core does not predict LN outcomes better than 0-1-parameter rules (r50, 53, 61, 78, 82, 83, 85; slot FAILED).
+  Kept: the core is used for identifiability and controllability only. **Status:** REJECTED.
+
+### H-07 T-cell help axis (structural gap since r50)
+- **Hypothesis:** adding T-cell help (the target of calcineurin inhibitors and abatacept) changes which controllability statements
+  (R1-R4) hold for B-lineage drugs, through combination synergy or compensation (s9). **Class:** C. **Status:** PROPOSED; the first
+  step is a cheap virtual-perturbation pre-check on the 64 G5 parameter sets; park it if no R statement changes.
+
+### H-08 Learned virtual cell (negative result)
+- VC-1 (r142, n 11) and VC-T (r187, n 23): 1.3x worse than the population average. **Status:** REJECTED until an open longitudinal
+  single-cell lupus set with >= 30 patients exists (W2 watches).

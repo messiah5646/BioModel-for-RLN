@@ -10,4 +10,7 @@ Standing rules for any Claude session working in this repo. The full rule set is
   statuses; skip completed work; no duplicate findings. Startup: read PROJECT_STATE.md, CURRENT_PRIORITIES.md,
   docs/RESEARCH-LEDGER.md, `git log`. Completion: round doc, ledger row, COMPLETED_WORK / DECISION_LOG line, re-rank
   CURRENT_PRIORITIES. The five root files are short views of the ledger, not a second ledger.
+- **Part 0.13 discovery directive (Thomas, 2026-12-08): docs/OPERATING-PART0-13.md.** Pursue unexplained biology, with
+  unexplained RLN treatment resistance first; keep docs/DISCOVERY-REGISTRY.md current (classes A-E, transfer tiers T1-T5,
+  negative results kept); never call a generated hypothesis a discovery.
 - Open data only. Pre-register before analysis (rule 12b). Never push or merge to main.

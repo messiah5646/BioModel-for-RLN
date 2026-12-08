@@ -6,6 +6,8 @@
 | Slot map, evidence labels, re-open conditions | `lumen status`; lumen/registry.py |
 | Rules + queue | AUTONOMOUS-QUEUE.md (rules 1-14, 9b capability, 9c new value, 12b prereg timing) |
 | Operating directive (audit, skip, no duplicates) | docs/OPERATING-PART0.md |
+| Discovery directive (frontier research, challenge assumptions) | docs/OPERATING-PART0-13.md |
+| Hypotheses and potential discoveries (classes A-E) | docs/DISCOVERY-REGISTRY.md |
 | One doc per round | docs/rounds/round-NN-*.md (mirrored in the project's knowledge/claude/) |
 | Narrative overview | project file knowledge/claude/where-this-stands.md |
 | Trial forecaster | lumen/layers/drug_effect.py; `lumen score`, `lumen extract`, `lumen gates`, `lumen repro` |
