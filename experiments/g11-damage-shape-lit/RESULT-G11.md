@@ -23,6 +23,7 @@ baseline (not landmark) proteinuria (39447055, 41312658); reviews, trials of dru
 ## Reading (descriptive, not scored)
 Both classifiable sources point the same way (graded: lower is better even inside the "complete response" range), which is
 the direction G11 would call LEANS-LINEAR, but 2 < 3 sources, so by the rule this stays UNINFORMATIVE. Several excluded
-cohorts (35512816, 41611465, 26250434, 42047336) report eGFR loss in patients who reached complete proteinuria response, i.e.
+cohorts report eGFR loss in patients who reached complete or low proteinuria (35512816, 41611465, 42047336) or chronic
+histologic damage accruing despite complete clinical response (26250434) [wording corrected in audit 235], i.e.
 proteinuria is an imperfect proxy for kidney damage drive; that limits any proteinuria-based test of the damage form.
 Label: Emerging at most (observational, abstract-level).

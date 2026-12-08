@@ -12,7 +12,8 @@ response range: UPCR < 0.15 vs 0.15-0.5, CKD HR 0.19, n 87; AMP n 172 "no single
 That is the linear-leaning direction, but too few sources to move a label. Most cohorts use one cut-off (0.5-0.9 g/day),
 which cannot see shape.
 
-**Also seen (descriptive):** four cohorts report eGFR loss in complete proteinuria responders, so proteinuria is an imperfect
+**Also seen (descriptive):** three cohorts report eGFR loss in complete or low-proteinuria responders and a fourth reports
+chronic histologic damage accruing despite complete response [corrected in audit 235: this said four cohorts with eGFR loss], so proteinuria is an imperfect
 proxy for the damage drive; any future shape test needs eGFR slope or chronicity, not proteinuria alone.
 
 **Decision changed:** none (registry H-03 stays TESTING -> OPEN; ledger records the count). Evidence: Emerging at most.

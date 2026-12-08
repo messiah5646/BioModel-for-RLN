@@ -46,7 +46,7 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 - **Falsify:** graded kidney risk below 0.8 g/day (G11 rule). A direct test needs ~2,000-4,000 patients (C11 r228).
 - **Evidence:** Hypothetical. **Status:** OPEN. G11 (r233): UNINFORMATIVE - only 2 published sources (n 259) resolve the low range;
   both graded (lower is better inside the CR range), i.e. linear-leaning but below the 3-source rule. Proteinuria is an imperfect proxy
-  (eGFR loss in complete responders in 4 cohorts). **RLN relevance:** treatment design.
+  (eGFR loss in complete or low-proteinuria responders in 3 cohorts; chronic histologic damage despite complete response in a 4th; corrected audit 235). **RLN relevance:** treatment design.
 
 ### H-04 Kidney-local myeloid / TGF-beta persistence in non-responders
 - **Observation:** after treatment, non-responders' tubulointerstitium is higher in CSF1R, TGFB1, HLA-DRA, LILRB1/2, IFI16 and C1S
