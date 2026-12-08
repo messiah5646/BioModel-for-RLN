@@ -15,3 +15,4 @@ Detail and n for each line: docs/RESEARCH-LEDGER.md and the round doc named.
   blocking (G9 r224), tolerates quarterly lag only above floor (G10 r227); open data cannot tell damage form (r219, C11 r228).
 - Refractoriness as a state: parked, underpowered (C9 r211).
 - Published low-range proteinuria vs kidney outcome: too thin to tell damage shape (G11 r233, 2 sources, n 259).
+- Flagship preprint v0.4.0 (2026-12-08): narrowed to the trial-forecasting claim; supplement + changelog split out; reviewer pack v0.4. No new analysis.

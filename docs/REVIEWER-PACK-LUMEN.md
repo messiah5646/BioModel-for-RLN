@@ -1,25 +1,24 @@
-# LUMEN — one-page pack for an outside reader (draft v0.3.1, 2026-11-29; audit 180 wording fixes)
+# LUMEN: one-page pack for an outside reader (v0.4, 2026-12-08)
 
-*For one nephrologist and one trial statistician / pharmacometrician. Thomas Raju sends it; the autonomous loop never contacts anyone. Research only; not clinical or drug-development guidance.*
+*For one nephrologist and one trial statistician or pharmacometrician. Thomas Raju sends it; the autonomous loop never contacts anyone. Research only; not clinical or drug-development guidance.*
 
-**What it is.** An open, scripted forecaster of lupus nephritis (LN) and SLE trial results from ClinicalTrials.gov arm data (20 LN trials, 40 SLE trials). It is a model-based meta-analysis (MBMA) with pre-registered, mostly negative tests, plus an atlas of what open patient-level data can and cannot answer. Full draft: `claude/PREPRINT-draft-LN-forecasting.md` (repo copy `docs/PREPRINT-draft-LN-forecasting.md`, branch `rounds-70-72`).
+**The one claim.** On 60 randomised lupus trials rebuilt by script from ClinicalTrials.gov (20 lupus nephritis, 40 SLE), the pooled relative effect of earlier trials is the forecaster to beat, and nothing we tried beat it. We found no published held-out error for any lupus trial forecaster, so we report one, and we have frozen blind forecasts, including a reasoning model's, for 38 trials that have not reported yet. Full draft: `docs/PREPRINT-draft-LN-forecasting.md` (branch `rounds-70-72`); patient-level and reset-therapy results are in the supplement beside it.
 
-**Five results we would like checked**
+**Four results we would like checked**
 
-1. **The pooled relative effect is the forecaster.** Anchoring on the same molecule or target did not beat the pooled mean of other trials (SLE: 31% worse, n 23 trials; LN: missed its margin, n 20). Time-forward, pooled beats "no effect" (n 50 trials). Random-effects/t intervals, a phase covariate and a robust MAP control prior did not improve it (n 50 each). *Fig. 1.*
-2. **No calibrated probability.** P(observed log OR > 0) averaged 0.80 against 0.69 observed time-forward, and so did the historical base rate (n 50 trials). LUMEN prints no "probability the drug works".
-3. **No absolute response rates.** Control-arm rates (LN complete renal response 6–48% at about week 52; pooled 27%, consistent with the published ~27%, which likely shares trials) are not predicted by posting year or definition stringency (n 60 trials).
-4. **Early read-outs: no validated rule** (n 7 trials time-forward; the shrunk update's error was 1.77× carry-forward's, and in LN (4 trials) null did best).
-5. **"Cure" after CAR-T cannot be shown from open data** (23 patients, current status only). By simulation, a cure fraction can be told apart only from a *named* long-remission model, and from a frailty-type long remission only with about 100 patients followed 15 years or 200–400 followed 10 years (50 × 15 y only if ≥ 70% are cured; post hoc, Hypothetical).
+1. **Pooled beats null, time-forward.** Each trial forecast only from trials posted before it: IV-weighted MSE on the log OR, LN 0.327 vs null 0.427 (15 trials), SLE 0.132 vs 0.190 (35 trials). *Fig. 1.*
+2. **Nothing beat pooled.** Same-molecule or same-target anchoring (SLE 31% worse, 23 trials; LN missed its margin, 20), mechanism class, a random-effects/t interval, a phase covariate and two control-rate models all failed pre-registered margins (50–60 trials each).
+3. **No calibrated probability.** Predicted P(drug arm beats control) averaged 0.80 against 0.69 observed time-forward (gap +0.11, CI 0.002 to 0.229; 50 trials); the historical base rate erred the same way. LUMEN prints no "probability the drug works".
+4. **A blind prospective record.** 38 unreported trials frozen write-once (md5s in `experiments/lumen-bench/prospective/FROZEN-MD5.tsv`), including blind reasoning-model forecasts for 36. A power simulation says even a perfectly right version of those forecasts would beat the base rate by only ~7%, and most decision looks are unlikely before 2030 at current reporting rates.
 
-**What we ask you** (15–30 minutes; any subset is useful)
+**What we ask you** (15–30 minutes; any subset helps)
 
-- *Statistician:* Is inverse-variance-weighted MSE on the log OR, leave-one-trial-out and time-forward, a fair scoring rule? Is anything wrong in the calibration test (§3.1, CAL1) or the cure simulation design (§2.6, §3.7)?
-- *Nephrologist:* Are the LN trials and complete-renal-response definitions pooled sensibly (§2.1, `resp_table.csv`)? Is the refractory-LN bar (about 91% CR for a 35-patient single-arm trial) clinically meaningful (§3.6)?
-- *Both:* Which claim would you not believe, and what one dataset or analysis would change your mind?
+- *Statistician:* Is IV-weighted MSE on the log OR, leave-one-trial-out and time-forward, a fair scoring rule? Is the calibration test (§3.1, CAL1) sound? Is the reasoning-model freeze (§2.4) designed so that a positive result would be believable?
+- *Nephrologist:* Are the LN trials and complete-renal-response definitions pooled sensibly (§2.1, `resp_table.csv`)? Is the refractory-LN bar (about 91% CR for a 35-patient single-arm trial, §3.5) clinically meaningful?
+- *Both:* Which claim would you not believe, and what one dataset or analysis would change your mind? Do you know of trials (company or registry data) we could score our frozen forecasts against sooner?
 
-**How to check us.** Every number is regenerated by committed scripts; audits every fifth round re-run them in a clean copy (15 audits through round 180; code reproduced in every one). 38 forecasts for unreported trials are frozen write-once (md5 in `FROZEN-MD5.tsv`) and will be scored as results post. Pre-registration is timing-checked (≥ 1 h between PREREG and analysis) but on data the analyst could have seen earlier; no scored test meets "verifiably pre-registered".
+**How to check us.** Every number is regenerated by committed scripts. Audits every fifth round since round 111 (latest, round 230) re-run them in a clean copy, and code has reproduced in every one. Analyses ran at least one hour after their pre-registration, but on data the analyst could have seen earlier, so no scored test counts as "verifiably pre-registered". The frozen forecasts are the only fully blind test.
 
-**Known weak points.** Arm-level data only; small n for LN; the analyst knew some trial headlines; no outside review yet; the prospective record can catch only gross errors for a long time (power simulation, round 167).
+**Known weak points.** Arm-level data only; small n for LN; the analyst knew some trial headlines; no outside review yet; the prospective record can catch only gross errors for years; frozen files are not yet DOI-stamped (pending).
 
-*Contact and replies go to Thomas. Reply in any form; we will record each point and whether it changed a result.*
+*Replies go to Thomas, in any form. We record each point and whether it changed a result.*

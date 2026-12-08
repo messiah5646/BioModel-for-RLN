@@ -2,6 +2,7 @@
 
 | Date | Decision | Source |
 |---|---|---|
+| 2026-12-08 | Flagship for outside review = trial forecaster (pooled prior + frozen prospective record incl. G1); preprint narrowed to v0.4.0, other results to a supplement. H-04 not flagship (n 31, one cohort, no replication set) | Thomas (decision card, flagship thread) |
 | 2026-12-08 | Part 0.13 discovery directive adopted: pursue unexplained biology, RLN resistance first, keep a novelty registry | Thomas live; docs/OPERATING-PART0-13.md, docs/DISCOVERY-REGISTRY.md |
 | 2026-12-08 | Part 0 directive adopted: audit before work, five statuses, skip completed work, no duplicate findings, these five files | Thomas live; docs/OPERATING-PART0.md |
 | 2026-12-08 | Rule 9c: state new value before every major task, else skip | Thomas live; AUTONOMOUS-QUEUE.md |

@@ -20,5 +20,7 @@ Ranked by s0.4 criteria (RLN relevance, expected model improvement, testability 
 
 Discovery registry: docs/DISCOVERY-REGISTRY.md (Part 0.13 s10/s11). Items 4 and 5 above are registry H-07 and H-04.
 
+Flagship (Thomas, 2026-12-08; not a loop item): preprint v0.4.0 is ready for outside reading. Time-critical Thomas steps: Zenodo/OSF DOI for the frozen files, CT Open entry, send REVIEWER-PACK-LUMEN.md. The next audit should check v0.4.0 numbers against the committed files.
+
 Blocked (not ranked): W2 single-cell scans, W3 batch-K, G1 batches - need fetch.sh hosts allowed by the network policy.
 Skipped as no new value (s0.3 / rule 9c): further gating variants (damage form, class, strength, lag, power, CLI are all done).
