@@ -1,0 +1,29 @@
+# Big questions (Thomas, live 2026-12-08 08:43 UTC: "why are the rounds so small, make the questions bigger")
+
+From round 240 on, the loop works on a few large questions instead of single checks. Each question is a multi-part programme
+under ONE umbrella PREREG (all parts, decision rules and the final synthesis fixed up front; rule 12b: analysis >= 1 h after the
+push). Parts run across consecutive half-hour slots; each slot finishes one part and commits it; the question ends with one
+synthesis round that states the answer and the decision it changes. Small checks that belong to a question are folded into it.
+Rules 7-12, 9c, Part 0 and Part 0.13 still apply. Audits (rounds ending 0/5) continue.
+
+## BQ1 - What makes lupus nephritis refractory? (registry H-01, H-04, H-05, H-10; C9 S1-S5)
+Parts: (A) G13 discordance count (already pre-registered, a5f5540); (B) systematic per-patient extraction from every open report
+of deep B-lineage therapy in LN (serology, proteinuria, eGFR, repeat biopsy over time); (C) fit the competing explanations as
+model variants (S1 reservoir, S4 kidney-local loop, S5 severity tail, S2 damage-only) to those trajectories and compare them
+(information criteria + leave-one-patient-out); (D) synthesis.
+Decision: which explanation(s) the published refractory trajectories support. If one wins clearly -> LUMEN gets a refractoriness
+state of that kind (C9 re-opens with a new data type); if a mixture -> a patient-type classifier rule; if none separates -> parked
+with the data it would need.
+
+## BQ2 - Which treatment regimen and which trial would refractory LN need? (G12, C13, `lumen simulate`)
+Parts: (A) regimen search in the core + C13 loop: class pairs, sequencing, timing and dose, under each refractory type and each
+damage form; (B) robustness map: which regimens win across types, which only in one; (C) trial design: enrichment (e.g. the
+discordance signature), endpoint and n needed for the best regimen vs standard care, with `lumen simulate`; (D) synthesis.
+Decision: a ranked, type-specific regimen list with the trial size each needs (Hypothetical design guidance), or "stratify first"
+if no regimen is robust across types.
+
+## BQ3 - Can the shipped forecaster be scored prospectively now? (drug_effect slot, W1, G1)
+Parts: (A) status of all frozen W1/G1 trials through the ClinicalTrials connector; (B) extract posted results through the
+connector (the shell cannot reach CT.gov) into the scorers' format; (C) score W1 and G1 if >= 5 trials are scorable (POW1 says
+only gross errors are detectable); (D) synthesis.
+Decision: first prospective verdict on the only shipped slot (PASS / gross-error FAIL), or a dated count of what is still missing.

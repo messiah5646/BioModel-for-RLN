@@ -1,4 +1,8 @@
-# CURRENT_PRIORITIES (Part 0, s0.4) - re-ranked round 231, 2026-12-08
+# CURRENT_PRIORITIES (Part 0, s0.4) - re-ranked 2026-12-08 08:45 UTC (big questions, docs/BIG-QUESTIONS.md)
+
+**From round 240: BQ1 (refractoriness) > BQ3 (prospective scoring) > BQ2 (regimen + trial design).** Each is one umbrella PREREG
+with parts across slots. G13 is BQ1 part A. The list below is the earlier ranking, kept for history.
+
 
 Ranked by s0.4 criteria (RLN relevance, expected model improvement, testability on open data). Each needs a rule-9c "New value:" line.
 
