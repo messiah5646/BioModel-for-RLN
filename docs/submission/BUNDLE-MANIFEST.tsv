@@ -1,4 +1,4 @@
-# LUMEN frozen-forecast bundle manifest. Built from commit 6fb1acf. first_commit = commit that first added the file.
+# LUMEN frozen-forecast bundle manifest. The zip name carries the repo commit. first_commit = commit that first added the file.
 group	path	bytes	md5	sha256	first_commit
 frozen	experiments/lumen-bench/prospective/r90_frozen.json	1354	10ba72ab13e64290ca4cbcec9884ea27	ce911f7df3ef9ca4d91c56061e3ff514800017e6d4071fa3810824a345d57141	a9bca2a 2026-11-22T00:28:17+00:00
 frozen	experiments/lumen-bench/prospective/w1-sle/frozen_2026-11-26.json	6405	7b4f8cc79e4bc7f82407bcd84cce0ae7	c6cf3ee7cf8a867404c5d2c523256e444c020edcad868fcac0379cbb76525fa5	a803568 2026-11-26T17:27:48+00:00
@@ -301,7 +301,6 @@ raw_evidence	experiments/g1-reasoning/cards/NCT07515014.txt	2531	cf59ba60c0a7162
 raw_evidence	experiments/g1-reasoning/cards/NCT07678203.txt	3968	83140dcd5befab6ee370b1eade22a365	1a24009b04e813b6b461b809689c36968732727e9415aa1a7a24ff5f9644d0de	17dc7af 2026-12-03T12:27:12+00:00
 raw_evidence	experiments/g1-reasoning/cards/NCT07760155.txt	1543	4d9d4c7b9457c5b5fd8fcb85b3797a0f	c0e0b0ef07a37227704078ff658de9487b0aa9e56825197bc500b14eb86b600e	17dc7af 2026-12-03T12:27:12+00:00
 raw_evidence	experiments/g1-reasoning/cards/NCT07937501.txt	2775	06950f53aeb50f9ea0f5ce159c8433ec	ced2e6bc6d56d061ab72c0407cfd65da0401af6c555626d8187e6b64e46af3e9	17dc7af 2026-12-03T12:27:12+00:00
-raw_evidence	experiments/lumen-bench/prospective/w3/sources/MANIFEST.tsv	2528	f1c1e2782392e8283d1f6fbaa3162156	ddcb133d813eb6c21bd59a9526b84cc4a09fd31c2280335ed25e438e79959535	d7c15b1 2026-11-28T15:27:58+00:00
 raw_evidence	experiments/lumen-bench/prospective/w3/sources/NCT03673748.json	17433	feedc9ae0d50a19db816cc445d760dcf	d683af26e29aa86c7b3062e306dbdf9d0baebb0a5484a4972c6d1c93cac3176b	d7c15b1 2026-11-28T15:27:58+00:00
 raw_evidence	experiments/lumen-bench/prospective/w3/sources/NCT05835310.json	32594	7e0c6cd486e333e47a6b1d0dc2ba3501	4130a2b812d1fd6e0267e8eeff81482dc2224b015dc982ea89056ce4718d0b66	d7c15b1 2026-11-28T15:27:58+00:00
 raw_evidence	experiments/lumen-bench/prospective/w3/sources/NCT06535412.json	7672	c326afe5a0d52b955d6851cff68dc6c7	5a253b0179b52ecee8006c5bddfc3cf1fea0b810f9bd9227ff3fa26f0f39a9eb	d7c15b1 2026-11-28T15:27:58+00:00
@@ -319,7 +318,6 @@ raw_evidence	experiments/lumen-bench/prospective/w3/sources/NCT07515014.json	369
 raw_evidence	experiments/lumen-bench/prospective/w3/sources/NCT07678203.json	14739	4fa58bbbfad6a5a04a38b1b7502409aa	301920eb68c26bca2bb2b60a1855a53a363a25491c449b4f166d136deeb75167	d7c15b1 2026-11-28T15:27:58+00:00
 raw_evidence	experiments/lumen-bench/prospective/w3/sources/NCT07760155.json	7376	407a1de1440305f2477905b34f916286	abcf1f3ebf67ea0894d237077ef951d4837fc8be8682d5f11a218090b7eaaf47	d7c15b1 2026-11-28T15:27:58+00:00
 raw_evidence	experiments/lumen-bench/prospective/w3/sources/NCT07937501.json	17344	df6161d7758a6faeeec1ebbe229f0bd6	a5f6a5a5f4edaec36a2d0c324bf08746601a62431d47267033edc1cf4a6d423e	d7c15b1 2026-11-28T15:27:58+00:00
-raw_evidence	experiments/lumen-bench/prospective/rec1/sources/MANIFEST.tsv	3114	8637b8797652929f92da40becd176d09	2114704a865ab179a205666385eea2f62a1bea7334816ecc5cab3de3acddd2c0	788638b 2026-11-28T10:24:37+00:00
 raw_evidence	experiments/lumen-bench/prospective/rec1/sources/NCT04643470.json	14645	34c1a3b8b2ca4ae669db55f02069d98c	54bf7c287081398ca9e413ca9ade14b34fc877d3dc8fb366624c7baefff03e08	788638b 2026-11-28T10:24:37+00:00
 raw_evidence	experiments/lumen-bench/prospective/rec1/sources/NCT05039619.json	23779	a85e5e2fc042149f2e8feba04df13c23	6956837b34378d4fb2cf4eaac43ba6623463d839f8cecac67be2245a49d1d301	788638b 2026-11-28T10:24:37+00:00
 raw_evidence	experiments/lumen-bench/prospective/rec1/sources/NCT05039840.json	24622	890aaed86f7abe1f359974123223d1ce	35b7143d1e0cb33101e6209183fa990c52362005beae2f50da4b1d99e0ba74e8	788638b 2026-11-28T10:24:37+00:00

@@ -79,9 +79,11 @@ def main():
             if not os.path.exists(p):
                 sys.exit(f"missing {p}")
             files.append((g, p))
+    seen = {p for _, p in files}
     for d in DIRS:
         for p in sorted(sh("git", "ls-files", d).splitlines()):
-            files.append(("raw_evidence", p))
+            if p not in seen:
+                files.append(("raw_evidence", p)); seen.add(p)
     rows = []
     for g, p in files:
         first = sh("git", "log", "--diff-filter=A", "--format=%h %cI", "--", p).splitlines()
@@ -89,7 +91,7 @@ def main():
         rows.append((g, p, os.path.getsize(p), digest(p, "md5"), digest(p, "sha256"), first))
     man = "docs/submission/BUNDLE-MANIFEST.tsv"
     with open(man, "w") as fh:
-        fh.write(f"# LUMEN frozen-forecast bundle manifest. Built from commit {head}. first_commit = commit that first added the file.\n")
+        fh.write("# LUMEN frozen-forecast bundle manifest. The zip name carries the repo commit. first_commit = commit that first added the file.\n")
         fh.write("group\tpath\tbytes\tmd5\tsha256\tfirst_commit\n")
         for r in rows:
             fh.write("\t".join(map(str, r)) + "\n")
