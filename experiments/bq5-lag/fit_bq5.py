@@ -29,16 +29,17 @@ def main():
     prof = [(tau, ll_tau(tau)) for tau in grid]
     tbest, lbest = max(prof, key=lambda x: x[1])
     ci = [t for t, l in prof if lbest - l <= 1.92]
-    ll_const = sum(max(ll_binom(k, n, sum(kk for _, kk, _ in p) / sum(nn for _, _, nn in p)) for _ in [0]) if False else
-                   sum(ll_binom(k, n, sum(kk for _, kk, _ in p) / sum(nn for _, _, nn in p)) for _, k, n in p)
-                   for p in arms.values() for _ in [0] for (_, k, n) in [p[0]]) if False else \
-        sum(sum(ll_binom(k, n, sum(kk for _, kk, _ in p) / sum(nn for _, _, nn in p)) for _, k, n in p) for p in arms.values())
+    ll_const = 0.0
+    for p in arms.values():
+        pbar = sum(k for _, k, _ in p) / sum(n for _, _, n in p)
+        ll_const += sum(ll_binom(k, n, pbar) for _, k, n in p)
+    lbest = float(lbest)
     npts = sum(len(p) for p in arms.values()); nobs = sum(n for p in arms.values() for _, _, n in p)
     bic_curve = -2 * lbest + (len(arms) + 1) * math.log(nobs)
     bic_const = -2 * ll_const + len(arms) * math.log(nobs)
     out = {"n_arms": len(arms), "n_points": npts, "tau_weeks": tbest, "tau_ci_weeks": [min(ci), max(ci)],
            "tau_days": tbest * 7, "tau_ci_days": [min(ci) * 7, max(ci) * 7], "bic_curve": bic_curve, "bic_const": bic_const,
-           "curve_favoured": bic_curve < bic_const, "ci_at_grid_edge": max(ci) >= grid[-1]}
+           "curve_favoured": bool(bic_curve < bic_const), "ci_at_grid_edge": bool(max(ci) >= grid[-1])}
     pathlib.Path(__file__).with_name("bq5_fit.json").write_text(json.dumps(out, indent=1))
     print(json.dumps(out, indent=1))
 
