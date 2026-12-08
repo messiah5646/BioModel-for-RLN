@@ -14,7 +14,7 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 | 2 | H-01 | Refractory = long-lived CD19-negative plasma-cell reservoir | D | OPEN - untestable on open data so far |
 | 3 | H-03 | Kidney damage needs activity above a threshold (not linear) | C | OPEN (G11 UNINFORMATIVE, 2 graded sources) |
 | 4 | H-05 | Refractory proteinuria is mostly chronic damage, not activity | D | BLOCKED (no open data) |
-| 5 | H-07 | Missing T-cell help axis changes what B-lineage drugs can reach | C | PROPOSED |
+| 5 | H-07 | Missing T-cell help axis changes what B-lineage drugs can reach | C | PROPOSED (lumped form = activation_block; skipped r234) |
 | - | H-02 | Blood IFN is a stable patient set point | B (Supported) | CLOSED - true but no use found |
 | - | H-06 | A mechanistic ODE core predicts LN outcomes | - | REJECTED |
 | - | H-08 | A learned virtual cell predicts patient trajectories | - | REJECTED |

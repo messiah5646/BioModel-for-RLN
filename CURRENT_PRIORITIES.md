@@ -7,7 +7,8 @@ Ranked by s0.4 criteria (RLN relevance, expected model improvement, testability 
    (downloads refused in the cloud; RV-T5 is an outside submission). The VC-1 half of VC-R was already answered in r142 (fails on
    direction and VCC-style recovery too). Listed in AUTONOMOUS-QUEUE.md and TODO-for-Thomas.
 3. **Audit round 235 (rule 10).**
-4. **T-cell help / calcineurin-inhibitor axis in the core (Status 4; ledger C, gap flagged since round 50).** New value (proposed):
+4. **G12 combination synergy (PREREG r234, analysis >= 07:00 UTC).** Then:
+   **T-cell help (lumped pre-check SKIPPED r234: same as activation_block) / calcineurin-inhibitor axis in the core (Status 4; ledger C, gap flagged since round 50).** New value (proposed):
    the core cannot represent T-cell-directed LN standard of care (voclosporin/tacrolimus, abatacept), so the `intervention` slot
    covers only B-lineage and antibody classes. First step must be a cheap pre-check (rule 9 (iv)): does a lumped T-help term change
    any controllability statement R1-R4 on the 64 G5 sets? If not, park it. Needs a rule-7 decision line before any build.
