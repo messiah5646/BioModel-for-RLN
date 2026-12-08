@@ -52,3 +52,6 @@ Why: BQ1 to BQ6 are parked on missing post-therapy biopsies. BQ7 instead uses ba
 
 ## BQ8 (r266): is LUMEN's plasma-cell lever too strong?
 LUMEN predicts plasma-cell-targeted rescue beats anti-CD20 rescue by +0.22 (S2 0.36) to +0.34. Checked against published bortezomib/daratumumab rescue cohorts. PREREG experiments/bq8-plasma-lever/PREREG-BQ8.md. Status: r268 UNRESOLVED. Plasma-cell rescue 0.82 (0.62-0.93, n 23) vs anti-CD20 0.70; difference +0.12 (-0.11 to +0.35). Post hoc: the two classes jointly imply a damage-only share of 0.07-0.23 (0.14-0.23 with BQ6).
+
+## BQ9 (r269): does CAR-T break LUMEN's damage-only ceiling?
+If S2 >= 0.14 (r268), no therapy exceeds ~0.86 renal response in refractory LN. Tested on published CAR-T LN cohorts. PREREG experiments/bq9-car-t-ceiling/PREREG-BQ9.md. Status: PREREG pushed r269; harvest >= 1 h + 2 min later.

@@ -26,3 +26,4 @@
 | 2026-12-08 | BQ2 design guidance -> 'enrich for activity first' at BQ6 damage-only share 0.36 (descriptive; activity marker halves n with no S4, -37% at S4 1/4 [audit r265]; S4 marker <= 1/3) | r263 |
 | 2026-12-08 | r263 trial sizes flagged as upper bound: model rescue response 0.43 vs observed RTX ORR 0.70 (0.51-0.86, n 445; post hoc) | r264 |
 | 2026-12-08 | BQ8 UNRESOLVED (n 23); post hoc S2 share 0.14-0.23 -> trial sizing central ~20/arm all-comers, ~13 activity-enriched (Hypothetical) | r268 |
+| 2026-12-08 | PREREG-BQ9: CAR-T ceiling (1-S2 = 0.86) as out-of-sample test of r268 S2 band; primary nearly blind, secondary exact bound pre-registered | r269 |
