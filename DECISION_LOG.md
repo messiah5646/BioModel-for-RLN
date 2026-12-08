@@ -29,3 +29,4 @@
 | 2026-12-08 | PREREG-BQ9: CAR-T ceiling (1-S2 = 0.86) as out-of-sample test of r268 S2 band; primary nearly blind, secondary exact bound pre-registered | r269 |
 | 2026-12-08 | Audit r270: r268 S2 band 0.14-0.23 assumed 1:1 S1:S5 and no S4; corrected to S2+S4 0.14-0.38; ~20/arm trial-size central withdrawn (now optimistic end; 42-45/arm at u~0.36 still applies) | r270 |
 | 2026-12-08 | BQ9 UNDERPOWERED (n 19); CAR-T 0.78, ceiling not broken; S2 = no response kept; damage screening before enrolment now biopsy-backed (Emerging) | r271 |
+| 2026-12-08 | PREREG-BQ10: relapse status as an open proxy for damage (BQ7 gap); predicted RR <= 0.86 relapsing vs new-onset | r272 |

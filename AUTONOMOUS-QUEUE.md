@@ -292,3 +292,4 @@ When a P item points at a main-queue item ("P2 = Q53"), mark both done with the 
 - [done: r264] post-hoc consistency check of the BQ2 refractory mixture vs RTX rescue ORR (rescue_consistency.py).
 - [done: r268 UNRESOLVED (diff +0.12, -0.11 to +0.35; n 23)] BQ8 plasma-cell lever vs rescue data. Decision: whether BQ2's plasma-cell regimens keep their rank.
 - [done: r271 UNDERPOWERED n 19; 0.78 (0.55-0.91); 3/3 non-responders chronic damage per authors] BQ9 CAR-T ceiling test of the S2 share (out-of-sample check of r268)
+- [doing: PREREG-BQ10 pushed round 272; harvest due >= 1 h + 2 min later] BQ10 relapsing vs new-onset response within trials (S2 accumulation)
