@@ -4,6 +4,7 @@
   lumen simulate MOLECULE TARGET --n-per-arm N [--table ln|sri4|bicla] [--effects E ...] [--sims S] [--seed K]
                       fast-forward a planned two-arm trial: observed-OR spread, assurance (not validated), power
   lumen control [--modality M ...] [--targets T ...] [--harm off|cumulative|reversible] [--json]   structural reachability of effector classes on the
+  lumen control --gate-check --modality M [--strength S] [--damage-form linear|threshold|convex] [--ac-mult K] [--delay D] [--json]   R4 gate study on the reference set (G6-G10; Hypothetical)
                       six-state core (simulation, Hypothetical, never a headline): which activity targets an
                       effector class can hold at any strength, and the damage cost of starting later
   lumen status [--json]  the L3 map: each slot shipped / failed / gated, evidence label + n, re-open condition
@@ -50,6 +51,11 @@ def main(argv=None):
     ct.add_argument("--targets", nargs="+", type=float, default=[0.5, 0.3, 0.1])
     ct.add_argument("--json", action="store_true")
     ct.add_argument("--harm", default="off", choices=("off", "cumulative", "reversible"))
+    ct.add_argument("--gate-check", action="store_true", help="R4 gate study (G6-G10) for the first --modality")
+    ct.add_argument("--strength", type=float, default=0.2)
+    ct.add_argument("--damage-form", default="linear", choices=("linear", "threshold", "convex"))
+    ct.add_argument("--ac-mult", type=float, default=1.0)
+    ct.add_argument("--delay", type=float, default=0.0)
     st = sub.add_parser("status"); st.add_argument("--json", action="store_true")
     sub.add_parser("verify")
     g = sub.add_parser("gates"); g.add_argument("--json", action="store_true"); g.add_argument("--save", action="store_true")
@@ -70,6 +76,10 @@ def main(argv=None):
     elif x.cmd == "simulate":
         out = simulate.run(x.molecule, x.target, x.n_per_arm, x.table, x.effects, x.sims, x.seed)
     elif x.cmd == "control":
+        if x.gate_check:
+            r = intervention.gate_check(x.modality[0], x.strength, x.damage_form, x.ac_mult, x.delay)
+            print(json.dumps(r, indent=1) if x.json else intervention.gate_check_text(r))
+            return 0
         rep = intervention.report(modalities=tuple(x.modality), targets=tuple(x.targets))
         if x.harm != "off":
             from .layers import harm

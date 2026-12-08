@@ -268,3 +268,72 @@ def text(rep: dict) -> str:
                 L.append(f"  target {r['target']}: NOT reachable - {r['why']}")
     L += ["", "Caveat: " + rep["caveat"], rep["disclaimer"]]
     return "\n".join(L)
+
+
+# ---- C12 (round 229): gate check under a declared damage form and readout delay (exposes G6-G10, no new claims) ----
+GATE_FS = (0.2, 0.5, 0.8, 1.0, 1.5, 3.0)        # gate thresholds as multiples of the untreated activity floor (G5-G10)
+_CAL_TOL, _CAL_LO, _CAL_HI, _CAL_IT = 0.01, 1e-3, 1e6, 60    # as experiments/g6-damage-form/run_g6.calibrate
+
+
+def _calibrate(p: dict, d_target: float):
+    import math
+    def d(scale):
+        return untreated(params=dict(p, dmg_scale=scale))["damage_104w"]
+    lo, hi = math.log(_CAL_LO), math.log(_CAL_HI)
+    if d(math.exp(hi)) < d_target * (1 - _CAL_TOL) or d(math.exp(lo)) > d_target * (1 + _CAL_TOL):
+        return None
+    for _ in range(_CAL_IT):
+        mid = 0.5 * (lo + hi)
+        v = d(math.exp(mid))
+        if abs(v / d_target - 1) <= _CAL_TOL:
+            return math.exp(mid)
+        lo, hi = (mid, hi) if v < d_target else (lo, mid)
+    return None
+
+
+def gate_check(name: str, strength: float, damage_form: str = "linear", ac_mult: float = 1.0, delay: float = 0.0,
+               params: dict | None = None) -> dict:
+    """R4 gate study (G5-G10 definition) for one effector class on one parameter set (default: reference core).
+    Non-linear damage forms are calibrated so untreated 104-week damage matches the linear form within 1%."""
+    if damage_form not in ("linear", "threshold", "convex"):
+        raise ValueError(f"unknown damage_form {damage_form!r}; use linear, threshold or convex")
+    p = dict(params or {})
+    base = untreated(params=p or None)
+    d0, floor = base["damage_104w"], base["activity_end"]
+    scale = 1.0
+    if damage_form != "linear":
+        q = dict(p, dmg_form=damage_form)
+        if damage_form == "threshold":
+            q["dmg_Ac"] = ac_mult * floor
+        scale = _calibrate(q, d0)
+        if scale is None:
+            return {"calibrated": False, "damage_form": damage_form}
+        p = dict(q, dmg_scale=scale)
+    cont = run(name, strength, params=p or None)
+    gates = []
+    for f in GATE_FS:
+        g = run(name, strength, params=p or None, gate={"threshold": f * floor, "delay": delay})
+        gates.append({"f": f, "exposure_ratio": g["exposure"] / cont["exposure"],
+                      "damage_ratio": g["damage_104w"] / cont["damage_104w"]})
+    pays = [x for x in gates if x["damage_ratio"] <= 1.25 and x["exposure_ratio"] <= 0.90]
+    return {"calibrated": True, "modality": name, "strength": strength, "damage_form": damage_form,
+            "ac_mult": ac_mult if damage_form == "threshold" else None, "delay_days": delay, "dmg_scale": scale,
+            "floor": floor, "gates": gates, "R4_holds": not pays,
+            "label": "Hypothetical (simulation on the reference parameter set; damage form declared, not fitted)",
+            "see": "G6 (r218), G8 (r222), G9 (r224), G10 (r227): docs/RESEARCH-LEDGER.md, gated delivery row"}
+
+
+def gate_check_text(r: dict) -> str:
+    if not r.get("calibrated"):
+        return f"damage form {r['damage_form']}: could not be calibrated on this parameter set"
+    lines = [f"Gate check - {r['label']}",
+             f"{r['modality']} at {r['strength']}, damage form {r['damage_form']}"
+             + (f" (threshold {r['ac_mult']}x the untreated floor {r['floor']:.3f})" if r['ac_mult'] else "")
+             + f", readout delay {r['delay_days']:g} d",
+             "  gate threshold (x floor)  exposure vs continuous  damage vs continuous"]
+    for g in r["gates"]:
+        lines.append(f"  {g['f']:>22}  {g['exposure_ratio']:>22.2f}  {g['damage_ratio']:>20.2f}")
+    lines.append("R4 holds (no gate saves >= 10% exposure within 1.25x damage): " + str(r["R4_holds"])
+                 + ("  -> gating does not pay here" if r["R4_holds"] else "  -> gating pays here"))
+    lines.append(f"See {r['see']}. Research and simulation only. Not clinical or drug-development guidance.")
+    return "\n".join(lines)
