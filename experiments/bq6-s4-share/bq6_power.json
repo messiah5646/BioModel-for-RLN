@@ -1,0 +1,150 @@
+{
+ "what": "BQ6 rule power on synthetic data",
+ "q_frac": 0.5,
+ "q_ratio": 1.0,
+ "n_i": "U[8,30]",
+ "results": {
+  "k3_tau0.0_p0.05": {
+   "ALL-COMERS": 0.806,
+   "UNDERPOWERED": 0.065,
+   "UNRESOLVED": 0.129
+  },
+  "k3_tau0.0_p0.1": {
+   "ALL-COMERS": 0.478,
+   "UNDERPOWERED": 0.061,
+   "UNRESOLVED": 0.461
+  },
+  "k3_tau0.0_p0.2": {
+   "ALL-COMERS": 0.028,
+   "STRATIFY-STANDS": 0.003,
+   "UNDERPOWERED": 0.06,
+   "UNRESOLVED": 0.909
+  },
+  "k3_tau0.0_p0.3": {
+   "STRATIFY-STANDS": 0.11,
+   "UNDERPOWERED": 0.071,
+   "UNRESOLVED": 0.819
+  },
+  "k3_tau0.0_p0.5": {
+   "STRATIFY-STANDS": 0.706,
+   "UNDERPOWERED": 0.067,
+   "UNRESOLVED": 0.227
+  },
+  "k3_tau0.5_p0.05": {
+   "ALL-COMERS": 0.75,
+   "UNDERPOWERED": 0.066,
+   "UNRESOLVED": 0.185
+  },
+  "k3_tau0.5_p0.1": {
+   "ALL-COMERS": 0.374,
+   "UNDERPOWERED": 0.071,
+   "UNRESOLVED": 0.554
+  },
+  "k3_tau0.5_p0.2": {
+   "ALL-COMERS": 0.048,
+   "STRATIFY-STANDS": 0.013,
+   "UNDERPOWERED": 0.064,
+   "UNRESOLVED": 0.875
+  },
+  "k3_tau0.5_p0.3": {
+   "ALL-COMERS": 0.003,
+   "STRATIFY-STANDS": 0.137,
+   "UNDERPOWERED": 0.067,
+   "UNRESOLVED": 0.794
+  },
+  "k3_tau0.5_p0.5": {
+   "STRATIFY-STANDS": 0.62,
+   "UNDERPOWERED": 0.068,
+   "UNRESOLVED": 0.313
+  },
+  "k5_tau0.0_p0.05": {
+   "ALL-COMERS": 0.978,
+   "UNRESOLVED": 0.022
+  },
+  "k5_tau0.0_p0.1": {
+   "ALL-COMERS": 0.746,
+   "UNRESOLVED": 0.255
+  },
+  "k5_tau0.0_p0.2": {
+   "ALL-COMERS": 0.044,
+   "STRATIFY-STANDS": 0.006,
+   "UNRESOLVED": 0.95
+  },
+  "k5_tau0.0_p0.3": {
+   "STRATIFY-STANDS": 0.209,
+   "UNRESOLVED": 0.79
+  },
+  "k5_tau0.0_p0.5": {
+   "STRATIFY-STANDS": 0.956,
+   "UNRESOLVED": 0.044
+  },
+  "k5_tau0.5_p0.05": {
+   "ALL-COMERS": 0.941,
+   "UNRESOLVED": 0.059
+  },
+  "k5_tau0.5_p0.1": {
+   "ALL-COMERS": 0.58,
+   "STRATIFY-STANDS": 0.001,
+   "UNRESOLVED": 0.42
+  },
+  "k5_tau0.5_p0.2": {
+   "ALL-COMERS": 0.049,
+   "STRATIFY-STANDS": 0.021,
+   "UNRESOLVED": 0.931
+  },
+  "k5_tau0.5_p0.3": {
+   "ALL-COMERS": 0.002,
+   "STRATIFY-STANDS": 0.219,
+   "UNRESOLVED": 0.779
+  },
+  "k5_tau0.5_p0.5": {
+   "STRATIFY-STANDS": 0.875,
+   "UNRESOLVED": 0.124
+  },
+  "k8_tau0.0_p0.05": {
+   "ALL-COMERS": 1.0,
+   "UNRESOLVED": 0.001
+  },
+  "k8_tau0.0_p0.1": {
+   "ALL-COMERS": 0.944,
+   "UNRESOLVED": 0.057
+  },
+  "k8_tau0.0_p0.2": {
+   "ALL-COMERS": 0.057,
+   "STRATIFY-STANDS": 0.009,
+   "UNRESOLVED": 0.935
+  },
+  "k8_tau0.0_p0.3": {
+   "STRATIFY-STANDS": 0.336,
+   "UNRESOLVED": 0.664
+  },
+  "k8_tau0.0_p0.5": {
+   "STRATIFY-STANDS": 0.996,
+   "UNRESOLVED": 0.004
+  },
+  "k8_tau0.5_p0.05": {
+   "ALL-COMERS": 0.997,
+   "UNRESOLVED": 0.003
+  },
+  "k8_tau0.5_p0.1": {
+   "ALL-COMERS": 0.767,
+   "UNRESOLVED": 0.233
+  },
+  "k8_tau0.5_p0.2": {
+   "ALL-COMERS": 0.052,
+   "STRATIFY-STANDS": 0.024,
+   "UNRESOLVED": 0.923
+  },
+  "k8_tau0.5_p0.3": {
+   "STRATIFY-STANDS": 0.353,
+   "UNRESOLVED": 0.647
+  },
+  "k8_tau0.5_p0.5": {
+   "STRATIFY-STANDS": 0.979,
+   "UNRESOLVED": 0.021
+  }
+ },
+ "run_utc": "2026-12-08T15:53:50Z",
+ "git_head": "bda1121",
+ "prereg_commit": "bda1121 2026-12-08T15:24:24+00:00"
+}
