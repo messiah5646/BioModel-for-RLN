@@ -46,3 +46,6 @@ Opened r252 because BQ1-BQ4 are parked on 2027-2028 data (watch list r251) while
 
 ## BQ6 (r256): how common is the kidney-locked (S4) type among non-responders?
 Why: audit r255 showed BQ2/BQ4-C trial-size gains need S4 share >= 0.25-0.3. Data: repeat-biopsy literature (activity vs chronicity in persistent proteinuria). PREREG experiments/bq6-s4-share/PREREG-BQ6.md. Status: r258 UNDERPOWERED (3 studies, 36 non-responders < 40). Descriptive p_act 0.64 (0.33-0.86): about 2/3 of non-responders still have histological activity, so damage-only is not the majority and the S4 share cannot be bounded below 0.25. The serology-quiescent subset (the S4 proxy) is unreported. BQ2/BQ4-C stay conditional.
+
+## BQ7 (r259): does kidney damage explain why refractory LN fails rescue therapy?
+Why: BQ1 to BQ6 are parked on missing post-therapy biopsies. BQ7 instead uses baseline chronicity index and rescue response, which published refractory cohorts do report. Part A is a cohort-level meta-regression; part B is per-patient. PREREG experiments/bq7-damage-rescue/PREREG-BQ7.md. Status: PREREG pushed; harvest >= 1 h later.

@@ -286,3 +286,4 @@ When a P item points at a main-queue item ("P2 = Q53"), mark both done with the 
 
 - [done: r256, re-run identical minus stamps] T-r255 provenance: route analyse_bq2.py output through scripts/provenance/stamp.py (R-20261208-4 remainder).
 - [done: r258 UNDERPOWERED (n 36 < 40; p_act 0.64, 0.33-0.86 descriptive)] BQ6 S4 share from repeat-biopsy literature (docs/BIG-QUESTIONS.md). Decision: whether BQ2 'stratify first' and BQ4-C stand.
+- [doing: PREREG-BQ7 pushed round 259; harvest + analysis due >= 1 h later (rule 12b)] BQ7 damage vs rescue failure in refractory LN (docs/BIG-QUESTIONS.md). Decision: whether baseline CI becomes the BQ2 enrolment stratifier and LUMEN gets an empirical damage weight.
