@@ -1,0 +1,31 @@
+marker	study	pmid	doi	n_total	n_biopsied_at_sample	comparison	auc	sens	spec	r_vs_AI	r_vs_CI	notes
+sCD163	Mejia-Vilet 2020 JASN	32300067	10.1681/ASN.2019121285	NR(abstract; Mexican+2 US cohorts)	19 repeat biopsies	AI<=1 vs AI>1 on repeat biopsy (cutoff 370 ng/mmol)	NR	NR	NR	correlated (NR)	NR	kappa=1.0 on 19 repeat biopsies; 6-mo uCD163<370 predicts 12-mo CRR Se>0.87 Sp>0.87; adds to persistent proteinuria
+sCD163	Zhang (Mohan) 2020 Front Immunol	32351512	10.3389/fimmu.2020.00671	228 SLE + 56 HC (3 cohorts)	subset (NR)	active LN vs other SLE	NR	NR	NR	correlated P<0.01	NR	also fibrinoid necrosis, cellular crescents, interstitial inflammation; scRNA: M2 macrophages are source
+sCD163	Endo 2016 NDT	27242373	10.1093/ndt/gfw214	NR	LN biopsies 2008-2012	histology score	NR	NR	NR	glomerular CD163+ vs AI r=0.635; u-sCD163 vs glomerular CD163+ strong	NR	u-sCD163 vs uMCP-1 r=0.592
+sCD163	Gupta 2021 Clin Rheumatol	32809146	10.1007/s10067-020-05343-6	122 SLE (57 active LN)	0	active LN vs active non-renal	0.76	NR	NR	rSLEDAI r=0.47	NR	falls over 12 mo of treatment; no biopsy indices
+sCD163	J Transl Autoimmun 2024	39021518	10.1016/j.jtauto.2024.100244	139 LN + 98 non-renal SLE	NR	active vs inactive LN	>0.972	NR	1.00 at 320 ng/mmol	NR	NR	flare/remission prediction AUC 0.789; cannot separate LN from other GN; likely same centre as 40824081
+sCD163	Rheumatology 2025	40824081	10.1093/rheumatology/keaf446	214 SLE (129 LN)	39	histological activity at biopsy (threshold 1200 ng/mmol)	0.962	NR	NR	NR	NR	active vs inactive AUC 0.999 but PCR 0.994; 3/6-mo levels predict CR/PR/NR; possible overlap with 39021518
+sCD163	J Clin Med 2025	40943921	10.3390/jcm14176162	42	42	AI>2 / AI>3 / AI>=9	0.74 / 0.77 / 0.74	NR	NR	correlated (value NR in abstract)	not correlated with CI or any chronic lesion	did not significantly beat proteinuria (only hematuria); cutoff 296 ng/mmol
+sCD163	Lupus Sci Med 2026	42575521	10.1136/lupus-2026-002166	45 SLE + 20 HC	20	active vs inactive LN; vs extra-renal	0.97; 0.89	NR	NR	rho=0.55 (p=0.016)	not correlated	tracks glomerular CD163+ density rho=0.63-0.65; 6-mo fall 7.41->1.55 ng/mg
+sCD163	BMC Nephrol 2026 meta-analysis	43035638	10.1186/s12882-026-05232-1	1110 (8 studies)	NA	active LN (pooled)	0.93 (SROC)	0.89	0.91	NA	NA	I2=85%; small-study effects not excluded; low certainty
+sCD163	Pediatr Rheumatol 2026	41877151	10.1186/s12969-026-01201-y	60 children	NR	active LN vs non-inflammatory CKD	complete separation	NR	NR	NR	NR	paediatric; the only study in this harvest with a non-lupus chronic-kidney comparator
+sCD163 (serum)	J Int Med Res 2021	34755559	10.1177/03000605211049963	121 LN	121	serum level	NR	NR	NR	positive	positive	SERUM sCD163 tracks both AI and CI - contrast with urine
+CD163/CD206/IL-16 (proteomic)	Fava 2024 JCI Insight (AMP)	38258904	10.1172/jci.insight.172569	225 LN (573 samples)	yes	3-mo decline -> 1-yr response	CD163 0.89; CD206 0.91; proteinuria 0.80	NR	NR	correlated with histological activity	title reports chronicity signatures (values NR in abstract)	largest open-data cohort; dataset released as public resource
+IL-16/CD163/TGF-b1	Fava 2022 A&R	34783463	10.1002/art.42023	30	30	mirror intrarenal activity	NR	NR	NR	qualitative	NR	1000-protein panel, serial 0/3/6/12 mo
+CD11b	Kitagawa 2019 Kidney Int	30712924	10.1016/j.kint.2018.10.025	272 GN (118 LN)	118	proliferative LN	superior to CD163 and MCP-1 (values NR)	NR	NR	correlated with activity and glomerular leukocytes	NR	falls with steroid response
+MCP-1	Singh 2012 Arthritis Res Ther	22788914	10.1186/ar3912	74 LN + 13 HC	24	SLE vs HC	0.87	NR	NR	weaker than VCAM-1	NR	
+MCP-1	Clin Rheumatol 2021	33079302	10.1007/s10067-020-05454-0	120 SLE	37	CI>=4	NR	NR	NR	NR	higher with CI>=4 / fibrous crescents / tubular atrophy / interstitial fibrosis	MCP-1 tracks CHRONICITY here
+MCP-1 (+KIM-1+NGAL)	Ding 2018 Lupus	30020021	10.1177/0961203318788167	109 LN	109	active tubulointerstitial lesions	0.796 (panel)	NR	NR	NR	MCP-1 active-TI vs chronic-only p=0.086	
+MCP-1 + TWEAK	Dong 2018 Lupus	29451067	10.1177/0961203318758507	NR	subset	active LN (rSLEDAI>0); AI>=7	0.887; 0.778	0.867; 0.75	0.80; 0.818	evaluated (NR)	evaluated (NR)	combined model
+MCP-1 + TWEAK	Int Urol Nephrol 2021	33459955	10.1007/s11255-020-02780-9	NR (17 remitters)	yes	remission	NR	NR	NR	no association	no association	both fall in remitters only
+TWEAK	Xuejing 2012 Clin Dev Immunol	22719208	10.1155/2012/359647	46	46	AI	NR	NR	NR	0.825	not significant	single small cohort
+TWEAK	Lupus Sci Med 2026	42044932	10.1136/lupus-2025-001709	24	24 (post-induction repeat)	histological response	NR	NR	NR	no correlation	NR	12/24 clinical-histological discordances
+VCAM-1	Singh 2012 Arthritis Res Ther	22788914	10.1186/ar3912	74 LN	24	AI; class IV	NR	NR	NR	strongest of 3	negative	also high in ANCA GN, FSGS, MN
+VCAM-1	Wu 2017 Int J Rheum Dis	29076253	10.1111/1756-185X.13197	NR	yes	AI>=7	0.98	NR	NR	NR	NR	angiostatin AUC 0.97; VCAM-1 most with fibrous crescents
+VCAM-1	Mok 2018 Arthritis Res Ther	29325582	10.1186/s13075-017-1498-3	227 SLE	68	active renal vs non-renal	0.73	NR	NR	no class difference in biopsied subset	NR	
+VCAM-1 (+CysC+KIM-1)	PLoS One 2020	33108403	10.1371/journal.pone.0240942	NR (Chinese LN)	yes	proliferative vs membranous	0.80 (panel)	NR	NR	positive	positive	VCAM-1 tracks CI too
+ALCAM	Chalmers 2022 JCI	34981775	10.1172/JCI147334	1038 SLE (5 cohorts)	NR	active renal SLE	NR (validated across ethnicities)	NR	NR	AI correlation in 96-pt cohort (per review 41169181)	NR	assay analytically validated (37431809)
+EGF	Mejia-Vilet 2021 A&R	32892508	10.1002/art.41507	2 cohorts (120 with outcome)	yes	CI	NR	NR	NR	NR	-0.67	CHRONICITY marker; low at flare predicts doubling of creatinine HR 0.88; all ESKD below 5.3 ng/mg
+IP-10/CXCL10	Lupus 2019	31046570	10.1177/0961203319845487	NR	NR	SLEDAI	NR	NR	NR	NR	NR	no biopsy-index data found in this harvest
+32 markers	Kidney Int 2024 review	39370040	10.1016/j.kint.2024.09.007	NA	NA	active LN vs inactive SLE	most >=0.80 across studies	NA	NA	NA	NA	14 markers replicated in >=4 papers incl. ALCAM, MCP-1, CD163, KIM-1, TWEAK, VCAM-1
+>100 markers	Querin 2026 A&R systematic review	41169181	10.1002/art.43427	93 articles	NA	histology (AI/CI/lesions)	NA	NA	NA	NA	NA	68% weak; best: sCD163, IL-16, TGF-b1, CD11b, PTX3; MCP-1 and sTNFRII track AI AND CI
