@@ -50,3 +50,6 @@ is also reported without 42047336.
 
 ## 8. What this cannot tell
 Causality; whether proteinuria tracks the model's immune activity A or damage itself; anything about non-LN kidney disease.
+
+## New value (rule 9c, added 2026-12-08 before analysis; descriptive-only, does not restart the 1-h clock)
+G6-G10 showed gated delivery pays only under threshold damage, and C11 showed a direct test needs ~2,000-4,000 patients (not open). Round 219 only counted how many papers address damage shape. G11 is the first check of which direction published low-range (<0.8 g/day) outcome data point, so it can move the ledger's gated-delivery prior; no existing item does this.
