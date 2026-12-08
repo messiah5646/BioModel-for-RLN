@@ -18,3 +18,4 @@ Detail and n for each line: docs/RESEARCH-LEDGER.md and the round doc named.
 - Flagship preprint v0.4.0 (2026-12-08): narrowed to the trial-forecasting claim; supplement + changelog split out; reviewer pack v0.4. No new analysis.
 - Effector-class combinations: always better than either alone, never synergistic in the core (G12 r236, 64 sets).
 - Audit 240 PASS (G12, C13 bit-reproducible; G12 sequencing wording corrected). BQ3 part A: 0/38 frozen trials have posted results (r240).
+- Does H-04's discordance signature appear in patients? Seen in 3 patients after deep B-lineage therapy, all attributed to chronic damage; not specific to S4 (G13 r241).

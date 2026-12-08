@@ -63,6 +63,10 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
   phase 2 access route unconfirmed; corrected round 232: it was described here as open, which was not checked).
 - **Falsify:** the signal is absent in an independent cohort, or is explained by baseline chronicity.
 - **Evidence:** Emerging (n 31 biopsies, one cohort). **Class:** B. **Status:** OPEN - replication. **RLN relevance:** direct, high.
+- **G13 (r241, Emerging, n 3 patients / 3 sources):** the C13 signature (serology cleared, proteinuria >= 0.5 at >= 6 months after
+  deep B-lineage therapy) is seen at the pre-registered threshold (borderline), but every case is attributed to chronic damage (S2)
+  and none has a post-therapy biopsy with activity. The signature does not separate S4 from S2; the discriminating test is activity
+  (repeat biopsy or urine activity markers) in serologically cleared patients with residual proteinuria.
 - **Mathematical representation (C13, r237, Procedural):** bistable local state L beside the core. Signature: serology clears under
   B-lineage therapy while proteinuria stays high (52-week ratios 0.00 vs 0.67 under plasma-directed therapy; S1 and S5 stay
   concordant). A replication dataset therefore needs per-patient serology AND proteinuria after deep B-lineage therapy.
