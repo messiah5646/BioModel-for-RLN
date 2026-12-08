@@ -12,7 +12,7 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 |---|---|---|---|---|
 | 1 | H-04 | Non-responders keep a kidney-local myeloid / TGF-beta programme after treatment | B (Emerging) | OPEN - replication needed |
 | 2 | H-01 | Refractory = long-lived CD19-negative plasma-cell reservoir | D | OPEN - untestable on open data so far |
-| 3 | H-03 | Kidney damage needs activity above a threshold (not linear) | C | TESTING (G11) |
+| 3 | H-03 | Kidney damage needs activity above a threshold (not linear) | C | OPEN (G11 UNINFORMATIVE, 2 graded sources) |
 | 4 | H-05 | Refractory proteinuria is mostly chronic damage, not activity | D | BLOCKED (no open data) |
 | 5 | H-07 | Missing T-cell help axis changes what B-lineage drugs can reach | C | PROPOSED |
 | - | H-02 | Blood IFN is a stable patient set point | B (Supported) | CLOSED - true but no use found |
@@ -44,7 +44,9 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 - **Math prediction:** under threshold 1x-2x floor, gating saves >= 10% exposure in many sets; under linear it does not (except weak
   activation blocking, G9). **Competing:** linear, convex. **Datasets:** published cohorts with low-range proteinuria vs long-term eGFR.
 - **Falsify:** graded kidney risk below 0.8 g/day (G11 rule). A direct test needs ~2,000-4,000 patients (C11 r228).
-- **Evidence:** Hypothetical. **Status:** TESTING (PREREG-G11, b798c76). **RLN relevance:** treatment design.
+- **Evidence:** Hypothetical. **Status:** OPEN. G11 (r233): UNINFORMATIVE - only 2 published sources (n 259) resolve the low range;
+  both graded (lower is better inside the CR range), i.e. linear-leaning but below the 3-source rule. Proteinuria is an imperfect proxy
+  (eGFR loss in complete responders in 4 cohorts). **RLN relevance:** treatment design.
 
 ### H-04 Kidney-local myeloid / TGF-beta persistence in non-responders
 - **Observation:** after treatment, non-responders' tubulointerstitium is higher in CSF1R, TGFB1, HLA-DRA, LILRB1/2, IFI16 and C1S

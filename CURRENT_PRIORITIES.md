@@ -2,8 +2,7 @@
 
 Ranked by s0.4 criteria (RLN relevance, expected model improvement, testability on open data). Each needs a rule-9c "New value:" line.
 
-1. **G11 analysis (in flight, Status 3).** Literature direction of low-range proteinuria vs long-term kidney outcome. New value: first
-   evidence on which damage form holds, which decides whether gated delivery is worth anything (G6-G10). Due >= 05:28 UTC 2026-12-08.
+1. ~~G11~~ done round 233: UNINFORMATIVE (2 sources).
 2. **Open-model tests (VC-R, VC-RES, RV-T6, RV-T3, RV-T4, RV-T5; T approved 2026-12-08):** all need the PC/Colab or Thomas
    (downloads refused in the cloud; RV-T5 is an outside submission). The VC-1 half of VC-R was already answered in r142 (fails on
    direction and VCC-style recovery too). Listed in AUTONOMOUS-QUEUE.md and TODO-for-Thomas.

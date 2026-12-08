@@ -14,3 +14,4 @@ Detail and n for each line: docs/RESEARCH-LEDGER.md and the round doc named.
 - Gated delivery, fully mapped: depends on damage form (G6 r218), holds for all classes (G8 r222), strength-specific for activation
   blocking (G9 r224), tolerates quarterly lag only above floor (G10 r227); open data cannot tell damage form (r219, C11 r228).
 - Refractoriness as a state: parked, underpowered (C9 r211).
+- Published low-range proteinuria vs kidney outcome: too thin to tell damage shape (G11 r233, 2 sources, n 259).

@@ -16,6 +16,6 @@ Next audit: round 235. Tests: 200 pass (round 229).
 this Part 0 directive (docs/OPERATING-PART0.md). Shell downloads from CT.gov / NCBI / CELLxGENE / HF are refused by the network
 proxy, so fetch.sh-based items (W2, W3, G1 batches) are blocked; PubMed / ClinicalTrials connectors work.
 
-**In flight:** G11 (literature: is long-term kidney risk graded or flat at low proteinuria?) - PREREG b798c76, analysis >= 05:28 UTC.
+**In flight:** none (G11 done r233, UNINFORMATIVE). Next audit round 235.
 
 Startup (s0.9): read this file, CURRENT_PRIORITIES.md, docs/RESEARCH-LEDGER.md, `git log --oneline -15`, then AUTONOMOUS-QUEUE.md.
