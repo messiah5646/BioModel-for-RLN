@@ -1,6 +1,6 @@
 # RESULT-BQ6: how common is ongoing kidney activity in LN non-responders? (round 258)
 
-**Timing:** verifiably 12b-timed. PREREG bda1121 at 15:24:24 UTC; first search at 16:24:39 UTC. Pooling code and power check were committed before any harvest (12c3483). Data were read through the PubMed connector (abstracts plus open PMC full text), not through fetch.sh, because NCBI is blocked by the proxy. So this is "12b-timed", not "verifiably pre-registered".
+**Timing:** 12b-timed (wording corrected by audit r260; 'verifiably' is reserved for fetch.sh data). PREREG bda1121 at 15:24:24 UTC; first search at 16:24:39 UTC. Pooling code and power check were committed before any harvest (12c3483). Data were read through the PubMed connector (abstracts plus open PMC full text), not through fetch.sh, because NCBI is blocked by the proxy. So this is "12b-timed", not "verifiably pre-registered".
 
 **Screen:** 262 unique PMIDs (q1 156 + q2 137, overlap 31); per-paper decisions are in screen.tsv. Most repeat-biopsy papers study flares or responders, or report class change without counts of active non-responders.
 - 3 studies met inclusion (included.tsv): 36 non-responders in total.
@@ -11,6 +11,10 @@
 | 42044932 (adults, multicentre) | 6 | 2 | AI > 0 |
 | 40131447 (children) | 12 | 11 | persistent proliferative class |
 | 35568438 (multicentre) | 18 | 11 | AI >= 2 (reported 61.8%) |
+
+**Audit r260 notes:**
+- Q2 batches and late q1 batches were screened with a keyword filter: an abstract was read in full only if it mentioned repeat/serial biopsy AND non-response, refractory or partial response. Papers that report activity counts without those words could have been missed, so the count of 3 studies is a floor.
+- 42044932 uses AI > 0, a looser definition than the PREREG's AI >= 2; it qualifies only as the authors' own label. Without it the pool is 0.74 (0.38-0.93) on n 30.
 
 **Verdict (pre-registered rule): UNDERPOWERED** (3 studies but only 36 patients, below the 40 needed).
 
