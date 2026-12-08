@@ -25,3 +25,5 @@
 **Decision changed:**
 - BQ2's plasma-cell regimens keep their rank, but unvalidated: the point gap is +0.12, about half the predicted gap; it is not significant.
 - For trial sizing, the working S2 share moves from 0.36 to the 0.14-0.23 band. In the r263 grid, S2 = 0.14 gives all-comers 19-20/arm and activity enrichment 13-14/arm, with no S4.
+
+**Audit r270 correction:** the S2 band assumed a 1:1 mix of S1 and S5 and no S4. Across mixes that fit, the non-responsive share S2 + S4 is 0.14-0.38 (with BQ6), not 0.14-0.23. The trial-sizing change (about 20 per arm as the central figure) is withdrawn; it is now the optimistic end. See experiments/audit-r270/AUDIT-r270.md.

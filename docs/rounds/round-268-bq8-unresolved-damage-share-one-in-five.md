@@ -12,3 +12,5 @@
 - The working damage-only share for trial sizing moves to about 0.14-0.23. At 0.14, an all-comers refractory trial needs about 20 patients per arm, or about 13 with activity enrichment (no S4). This replaces r263's 42-45 as the central figure. Hypothetical.
 
 **Next:** audit r270; W1 weekly 2026-12-14.
+
+**Audit r270 correction:** the S2 band assumed a 1:1 mix of S1 and S5 and no S4. Across mixes that fit, the non-responsive share S2 + S4 is 0.14-0.38 (with BQ6), not 0.14-0.23. The trial-sizing change (about 20 per arm as the central figure) is withdrawn; it is now the optimistic end. See experiments/audit-r270/AUDIT-r270.md.

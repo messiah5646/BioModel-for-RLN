@@ -27,3 +27,4 @@
 | 2026-12-08 | r263 trial sizes flagged as upper bound: model rescue response 0.43 vs observed RTX ORR 0.70 (0.51-0.86, n 445; post hoc) | r264 |
 | 2026-12-08 | BQ8 UNRESOLVED (n 23); post hoc S2 share 0.14-0.23 -> trial sizing central ~20/arm all-comers, ~13 activity-enriched (Hypothetical) | r268 |
 | 2026-12-08 | PREREG-BQ9: CAR-T ceiling (1-S2 = 0.86) as out-of-sample test of r268 S2 band; primary nearly blind, secondary exact bound pre-registered | r269 |
+| 2026-12-08 | Audit r270: r268 S2 band 0.14-0.23 assumed 1:1 S1:S5 and no S4; corrected to S2+S4 0.14-0.38; ~20/arm trial-size central withdrawn (now optimistic end; 42-45/arm at u~0.36 still applies) | r270 |
