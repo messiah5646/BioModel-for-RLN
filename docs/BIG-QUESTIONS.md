@@ -38,3 +38,8 @@ Decision: first prospective verdict on the only shipped slot (PASS / gross-error
 ## BQ4 - Is there a marker that tells S4 (active, kidney-local) from S2 (damage) after serology clears? (experiments/bq4-type-marker)
 Parts: (A) urine-marker literature vs activity and chronicity indices; (B) use after B-lineage therapy (count); (C) marker
 accuracy -> trial size on BQ2 outputs; (D) synthesis. Decision: marker candidate / not validated / none (biopsy is the cost driver).
+
+## BQ5 - How long does proteinuria lag immunological control in LN? (experiments/bq5-lag, PREREG-BQ5)
+Parts: (A) extract renal response at >= 2 time points per arm from open LN RCT reports; (B) fit a response time constant tau
+(pooled, vs a constant baseline); (C) BQ2 trial n at the estimated tau; (D) synthesis. Decision: lag established / none / underpowered.
+Opened r252 because BQ1-BQ4 are parked on 2027-2028 data (watch list r251) while tau can be estimated from published data now.
