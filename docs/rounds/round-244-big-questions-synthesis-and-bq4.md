@@ -14,6 +14,6 @@
 **Shared gap:** a way to tell active kidney-local disease from damage without a repeat biopsy. BQ2 needs it to stratify; BQ1
 needs it to classify discordant patients; H-04's lead signal is myeloid, and urinary sCD163 (macrophage) is a candidate.
 
-**Decision:** BQ4 opened (experiments/bq4-type-marker/PREREG-BQ4.md, pushed before any search): literature on urine markers vs
+**Decision:** BQ4 opened (experiments/bq4-type-marker/PREREG-BQ4.md, pushed before any search by this loop; a parallel evidence pack began 5 min later, audit r255): literature on urine markers vs
 activity and chronicity indices, their use after B-lineage therapy, and how marker accuracy changes trial size (simulation on
 BQ2 outputs). Parts run >= 1 h after this push (from ~12:00 UTC). CURRENT_PRIORITIES re-ranked: BQ4 > W1 (BQ3) > round 245 audit.

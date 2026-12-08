@@ -31,7 +31,7 @@ Decision: first prospective verdict on the only shipped slot (PASS / gross-error
 ## Status after round 244 (synthesis)
 - **BQ1:** A (G13, r241) signature SEEN (borderline, n 3) but all attributed to chronic damage -> not S4-specific (count depends on the absolute UPCR rule: under BQ1's relative rule 41266084 is a responder, audit r245); B-C (r243)
   UNDERPOWERED (n_assess 6). Answer: open per-patient data cannot yet say what makes LN refractory; data needed listed (TODO).
-- **BQ2:** A-C (r242) no robust regimen -> **stratify first**; S4 needs a kidney-local arm (0/64 vs 64/64). Hypothetical.
+- **BQ2:** A-C (r242) no robust regimen -> **stratify first**; S4 needs a kidney-local arm (0/64 vs 64/64, by construction of the declared C13 loop). Hypothetical (conditional on an assumed S4 share; at S4 share 0 the all-comers trial needs ~10/arm and no stratification is needed; audit r255).
 - **BQ3:** A (r240) 0/38 frozen trials have posted results -> no prospective verdict yet; re-check with W1 (2026-12-14).
 - Next: **BQ4** (PREREG-BQ4): a marker separating active kidney-local disease from damage, and what its accuracy is worth in trial size.
 

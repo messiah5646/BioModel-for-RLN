@@ -1,5 +1,7 @@
 # Round 248: BQ4 part A - urine sCD163 and TWEAK are candidates, but no marker yet separates activity from chronicity twice
 
+**Timing label (audit r255, R-20261208-3):** 12b-timed (earlier look: a parallel evidence pack at PREREG + 5 min held 6/8 of the Part A records); not "verifiably pre-registered".
+
 2026-12-08, ~11:56 UTC (continuous work per T; PREREG-BQ4 10:54, >= 1 h). Emerging.
 
 **New value:** applies a fixed rule to the urine-marker literature to decide whether LUMEN's "stratify first" (BQ2) has a usable

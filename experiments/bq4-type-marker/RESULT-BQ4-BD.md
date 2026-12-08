@@ -8,7 +8,7 @@ RCT: no urine activity marker; 20506300 mouse). **Studies measuring a part-A mar
 ## Part D - BQ4 answer (pre-registered decision)
 - Part A: no marker separates activity from chronicity in >= 2 studies; usCD163 and uTWEAK are candidates (r248).
 - Part B: no study has measured either after deep B-lineage therapy, i.e. exactly where S4 must be told from S2.
-- Part C: at usCD163-like accuracy (Se ~0.75) marker-negative enrolment roughly halves the modelled trial only if Sp >= 0.9 (r247).
+- Part C: at usCD163-like accuracy (Se ~0.75) marker-negative enrolment roughly halves the modelled trial only if Sp >= 0.9 (r247) (at an assumed S4 share of 1/3; no S4 case confirmed in open data, r241/r243; halving needs S4 share >= ~0.25-0.3, audit r255).
 **Verdict: MARKER CANDIDATE, NOT VALIDATED.** What would close it: urine sCD163 (and TWEAK) measured serially after CAR-T /
 obinutuzumab / daratumumab in patients whose serology cleared but proteinuria stayed, with a repeat biopsy or follow-up slope
 (H-11 lag signature). Until then a repeat biopsy is the stratification cost driver for any S4-aware trial.

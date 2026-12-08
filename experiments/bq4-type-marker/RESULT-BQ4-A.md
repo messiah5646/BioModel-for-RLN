@@ -1,5 +1,7 @@
 # RESULT-BQ4 part A: does any urine marker separate LN activity from chronicity? (round 248)
 
+**Timing label (audit r255, R-20261208-3):** 12b-timed (earlier look: a parallel evidence pack at PREREG + 5 min held 6/8 of the Part A records); not "verifiably pre-registered".
+
 Run 2026-12-08 11:55-12:00 UTC; PREREG-BQ4 1f19f0b (10:54:12), rule evaluator eval_bq4a.py bdb7e3c (committed before records).
 Fixed queries: hits-partA.txt (81 unique PMIDs, abstracts screened; reviews excluded). Records: partA_records.tsv. Emerging ceiling.
 

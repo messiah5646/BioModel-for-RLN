@@ -70,7 +70,7 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
   (repeat biopsy or urine activity markers) in serologically cleared patients with residual proteinuria.
 - **BQ4 (r247-249):** urine sCD163 (myeloid; consistent with this entry's CD163-family signal) and TWEAK are candidate activity-not-
   chronicity markers (1 study each meets the rule); none has been measured after deep B-lineage therapy (0 studies). Marker-negative
-  enrolment at Se >= 0.8 halves the modelled trial. MARKER CANDIDATE, NOT VALIDATED.
+  enrolment at Se >= 0.8 halves the modelled trial (at an assumed S4 share of 1/3; no S4 case confirmed in open data, r241/r243; halving needs S4 share >= ~0.25-0.3, audit r255). MARKER CANDIDATE, NOT VALIDATED.
 - **Mathematical representation (C13, r237, Procedural):** bistable local state L beside the core. Signature: serology clears under
   B-lineage therapy while proteinuria stays high (52-week ratios 0.00 vs 0.67 under plasma-directed therapy; S1 and S5 stay
   concordant). A replication dataset therefore needs per-patient serology AND proteinuria after deep B-lineage therapy.

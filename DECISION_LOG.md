@@ -3,7 +3,7 @@
 | Date | Decision | Source |
 |---|---|---|
 | 2026-12-08 | BQ4 opened: marker for active kidney-local disease vs damage (shared gap of BQ1-BQ2) | r244 synthesis |
-| 2026-12-08 | BQ2 verdict "stratify first": no robust regimen across refractory types (simulation design guidance) | BQ2 r242 |
+| 2026-12-08 | BQ2 verdict "stratify first": no robust regimen across refractory types (simulation design guidance) (conditional on an assumed S4 share; at S4 share 0 the all-comers trial needs ~10/arm and no stratification is needed; audit r255) | BQ2 r242 |
 | 2026-12-08 | Flagship for outside review = trial forecaster (pooled prior + frozen prospective record incl. G1); preprint narrowed to v0.4.0, other results to a supplement. H-04 not flagship (n 31, one cohort, no replication set) | Thomas (decision card, flagship thread) |
 | 2026-12-08 | Bigger rounds: work on 3 big questions (BQ1 refractoriness, BQ3 prospective scoring, BQ2 regimen + trial design), one umbrella PREREG each | Thomas live; docs/BIG-QUESTIONS.md, rule 9f |
 | 2026-12-08 | intervention slot gains a combination statement (no synergy); registry v4.24 | G12 r236 |
@@ -20,3 +20,4 @@
 | 2026-11-23 | Decision gate (rule 7) and daily reviewer (rule 13) | Thomas |
 | 2026-11-22 | Open data only, no controlled-access agreements | Thomas |
 | standing | Never push/merge to main; pre-register before analysis (12b); audit every 5th round (10) | AUTONOMOUS-QUEUE.md |
+| 2026-12-08 | Audit r255: BQ2/BQ4-C trial-size gains conditional on S4 share (halving needs >= 0.25-0.3) | audit r255 |

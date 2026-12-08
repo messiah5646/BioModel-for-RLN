@@ -1,4 +1,4 @@
-# Round 247: BQ4 part C - a type marker with sensitivity >= 0.8 halves the trial the model says refractory LN needs
+# Round 247: BQ4 part C - a type marker with sensitivity >= 0.8 halves the trial the model says refractory LN needs (at an assumed S4 share of 1/3; no S4 case confirmed in open data, r241/r243; halving needs S4 share >= ~0.25-0.3, audit r255)
 
 2026-12-08, run 11:53 UTC (extra slot; analysis 11:54:22, >= 1 h after PREREG-BQ4 10:54:12). Hypothetical (simulation).
 
