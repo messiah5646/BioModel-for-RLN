@@ -17,7 +17,7 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 | 5 | H-07 | Missing T-cell help axis changes what B-lineage drugs can reach | C | PROPOSED (lumped form = activation_block; skipped r234) |
 | 6 | H-09 | Treatment-class combinations are no better than independent action in the core | C | TESTED (G12, simulation) |
 | 2b | H-10 | S4 local loop: systemic + kidney-local therapy needed together, above a dose threshold | C | GENERATED (C13 r237) |
-| 3b | H-11 | Proteinuria lags immunological remission by months (podocyte-repair timescale missing from the core) | C, transfer T2 | GENERATED (r246) |
+| 3b | H-11 | Proteinuria lags immunological remission by months (podocyte-repair timescale missing from the core) | C, transfer T2 | PRE-CHECKED: lag matters for trial n (r250) |
 | - | H-02 | Blood IFN is a stable patient set point | B (Supported) | CLOSED - true but no use found |
 | - | H-06 | A mechanistic ODE core predicts LN outcomes | - | REJECTED |
 | - | H-08 | A learned virtual cell predicts patient trajectories | - | REJECTED |

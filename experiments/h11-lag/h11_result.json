@@ -1,0 +1,168 @@
+{
+ "label": "Hypothetical (simulation)",
+ "control_tau0_vs_bq2": {
+  "linear|S1": [
+   64,
+   64
+  ],
+  "linear|S4": [
+   0,
+   0
+  ],
+  "linear|S5": [
+   64,
+   64
+  ],
+  "threshold1x|S1": [
+   64,
+   64
+  ],
+  "threshold1x|S4": [
+   0,
+   0
+  ],
+  "threshold1x|S5": [
+   64,
+   64
+  ]
+ },
+ "control_ok": true,
+ "summary": {
+  "linear|tau0": {
+   "mixed": {
+    "arm": 0.667,
+    "soc": 0.359,
+    "n": 38
+   },
+   "S4_hit": {
+    "arm": 1.0,
+    "soc": 0.0,
+    "n": 0
+   },
+   "per_type_arm": {
+    "S1": 1.0,
+    "S4": 0.0,
+    "S5": 1.0
+   }
+  },
+  "linear|tau30": {
+   "mixed": {
+    "arm": 0.667,
+    "soc": 0.297,
+    "n": 25
+   },
+   "S4_hit": {
+    "arm": 1.0,
+    "soc": 0.0,
+    "n": 0
+   },
+   "per_type_arm": {
+    "S1": 1.0,
+    "S4": 0.0,
+    "S5": 1.0
+   }
+  },
+  "linear|tau90": {
+   "mixed": {
+    "arm": 0.667,
+    "soc": 0.214,
+    "n": 15
+   },
+   "S4_hit": {
+    "arm": 1.0,
+    "soc": 0.0,
+    "n": 0
+   },
+   "per_type_arm": {
+    "S1": 1.0,
+    "S4": 0.0,
+    "S5": 1.0
+   }
+  },
+  "linear|tau180": {
+   "mixed": {
+    "arm": 0.667,
+    "soc": 0.062,
+    "n": 7
+   },
+   "S4_hit": {
+    "arm": 1.0,
+    "soc": 0.0,
+    "n": 0
+   },
+   "per_type_arm": {
+    "S1": 1.0,
+    "S4": 0.0,
+    "S5": 1.0
+   }
+  },
+  "threshold1x|tau0": {
+   "mixed": {
+    "arm": 0.667,
+    "soc": 0.375,
+    "n": 43
+   },
+   "S4_hit": {
+    "arm": 1.0,
+    "soc": 0.016,
+    "n": 1
+   },
+   "per_type_arm": {
+    "S1": 1.0,
+    "S4": 0.0,
+    "S5": 1.0
+   }
+  },
+  "threshold1x|tau30": {
+   "mixed": {
+    "arm": 0.667,
+    "soc": 0.302,
+    "n": 26
+   },
+   "S4_hit": {
+    "arm": 1.0,
+    "soc": 0.0,
+    "n": 0
+   },
+   "per_type_arm": {
+    "S1": 1.0,
+    "S4": 0.0,
+    "S5": 1.0
+   }
+  },
+  "threshold1x|tau90": {
+   "mixed": {
+    "arm": 0.667,
+    "soc": 0.214,
+    "n": 15
+   },
+   "S4_hit": {
+    "arm": 1.0,
+    "soc": 0.0,
+    "n": 0
+   },
+   "per_type_arm": {
+    "S1": 1.0,
+    "S4": 0.0,
+    "S5": 1.0
+   }
+  },
+  "threshold1x|tau180": {
+   "mixed": {
+    "arm": 0.667,
+    "soc": 0.078,
+    "n": 7
+   },
+   "S4_hit": {
+    "arm": 1.0,
+    "soc": 0.0,
+    "n": 0
+   },
+   "per_type_arm": {
+    "S1": 1.0,
+    "S4": 0.0,
+    "S5": 1.0
+   }
+  }
+ }
+}

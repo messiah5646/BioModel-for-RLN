@@ -23,3 +23,4 @@ Detail and n for each line: docs/RESEARCH-LEDGER.md and the round doc named.
 - What makes LN refractory (per-patient, after deep B-lineage therapy)? UNDERPOWERED: 6 eligible patients (5 concordant, 1 S2) (BQ1 r243).
 - Audit 245 PASS (241-244; BQ2 bit-reproducible; G13 count rule-dependence clarified).
 - Is there a type marker for S4 vs damage? Candidate usCD163 / uTWEAK, not validated; never measured after deep B-lineage therapy (BQ4 r247-249).
+- Does a proteinuria repair lag change trial size? Yes: tau 90 d -> 38-43 to 15 per arm (H-11 r250, simulation). Audit 250 PASS.
