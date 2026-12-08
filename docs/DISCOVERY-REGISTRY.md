@@ -16,6 +16,7 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 | 4 | H-05 | Refractory proteinuria is mostly chronic damage, not activity | D | BLOCKED (no open data) |
 | 5 | H-07 | Missing T-cell help axis changes what B-lineage drugs can reach | C | PROPOSED (lumped form = activation_block; skipped r234) |
 | 6 | H-09 | Treatment-class combinations are no better than independent action in the core | C | TESTED (G12, simulation) |
+| 2b | H-10 | S4 local loop: systemic + kidney-local therapy needed together, above a dose threshold | C | GENERATED (C13 r237) |
 | - | H-02 | Blood IFN is a stable patient set point | B (Supported) | CLOSED - true but no use found |
 | - | H-06 | A mechanistic ODE core predicts LN outcomes | - | REJECTED |
 | - | H-08 | A learned virtual cell predicts patient trajectories | - | REJECTED |
@@ -62,6 +63,9 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
   phase 2 access route unconfirmed; corrected round 232: it was described here as open, which was not checked).
 - **Falsify:** the signal is absent in an independent cohort, or is explained by baseline chronicity.
 - **Evidence:** Emerging (n 31 biopsies, one cohort). **Class:** B. **Status:** OPEN - replication. **RLN relevance:** direct, high.
+- **Mathematical representation (C13, r237, Procedural):** bistable local state L beside the core. Signature: serology clears under
+  B-lineage therapy while proteinuria stays high (52-week ratios 0.00 vs 0.67 under plasma-directed therapy; S1 and S5 stay
+  concordant). A replication dataset therefore needs per-patient serology AND proteinuria after deep B-lineage therapy.
 - **Round 232 count (experiments/h04-myeloid-count):** 0 confirmed open replication datasets, 3 possible (PMID 39875315 renal RNA-seq;
   GSE113342, overlap with GSE200306 unchecked; AMP phase 2, access unconfirmed); verification needs the PC. Abstract-level evidence:
   39875315 (NR renal tissue TLR / IFN / NF-kB up after treatment, n 16 patients) points the same way; 40024206 (247 patients) shows
@@ -95,3 +99,12 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 - **Competing:** a real synergy through mechanisms the core lacks (T-cell help, kidney-local inflammation, H-04/H-07).
 - **Falsify in data:** a combination trial whose add-on gain exceeds independent action of its components.
 - **Status:** TESTED in simulation; negative for synergy. **RLN relevance:** direct (combination regimens).
+
+### H-10 Both-or-neither switch for the kidney-local loop (C13, round 237)
+- **Hypothesis (generated):** if refractoriness is a self-sustaining kidney-local loop (H-04 / S4), neither systemic B-lineage therapy
+  nor a transient kidney-directed (e.g. myeloid / TGF-beta) therapy alone ends it; together, above a dose threshold, they switch it
+  off durably. **Math:** C13 sketch, 90-day local hit >= 2x extra clearance plus plasma-directed therapy -> L 0; either alone -> L 2.6-2.9.
+- **Novel because:** current escalation adds or switches systemic agents; this predicts a required pairing with a local agent and an
+  all-or-none dose response. **Competing:** S1, S2, S5; a monostable local state (then a local agent alone would work, gradedly).
+- **Falsify:** a kidney-directed agent alone giving graded durable remission in refractory LN, or the pairing failing at full dose.
+- **Evidence:** Hypothetical (declared, assumed bistability). **Class:** C. **Status:** GENERATED; depends on H-04 replicating first.
