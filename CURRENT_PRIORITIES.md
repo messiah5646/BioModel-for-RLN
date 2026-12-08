@@ -1,6 +1,8 @@
 # CURRENT_PRIORITIES (Part 0, s0.4) - re-ranked 2026-12-08 08:45 UTC (big questions, docs/BIG-QUESTIONS.md)
 
-**From round 240: BQ1 (refractoriness) > BQ3 (prospective scoring) > BQ2 (regimen + trial design).** Each is one umbrella PREREG
+**From round 244: BQ4 (S4 vs S2 type marker; PREREG-BQ4, parts from ~12:00 UTC) > BQ3 re-check with W1 (2026-12-14) > round 245 audit.**
+BQ1 UNDERPOWERED (r243, data listed in TODO), BQ2 'stratify first' (r242), BQ3 0/38 posted (r240).
+(Earlier: From round 240: BQ1 (refractoriness) > BQ3 (prospective scoring) > BQ2 (regimen + trial design).) Each is one umbrella PREREG
 with parts across slots. G13 is BQ1 part A. The list below is the earlier ranking, kept for history.
 
 

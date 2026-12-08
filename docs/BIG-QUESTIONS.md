@@ -27,3 +27,14 @@ Parts: (A) status of all frozen W1/G1 trials through the ClinicalTrials connecto
 connector (the shell cannot reach CT.gov) into the scorers' format; (C) score W1 and G1 if >= 5 trials are scorable (POW1 says
 only gross errors are detectable); (D) synthesis.
 Decision: first prospective verdict on the only shipped slot (PASS / gross-error FAIL), or a dated count of what is still missing.
+
+## Status after round 244 (synthesis)
+- **BQ1:** A (G13, r241) signature SEEN (borderline, n 3) but all attributed to chronic damage -> not S4-specific; B-C (r243)
+  UNDERPOWERED (n_assess 6). Answer: open per-patient data cannot yet say what makes LN refractory; data needed listed (TODO).
+- **BQ2:** A-C (r242) no robust regimen -> **stratify first**; S4 needs a kidney-local arm (0/64 vs 64/64). Hypothetical.
+- **BQ3:** A (r240) 0/38 frozen trials have posted results -> no prospective verdict yet; re-check with W1 (2026-12-14).
+- Next: **BQ4** (PREREG-BQ4): a marker separating active kidney-local disease from damage, and what its accuracy is worth in trial size.
+
+## BQ4 - Is there a marker that tells S4 (active, kidney-local) from S2 (damage) after serology clears? (experiments/bq4-type-marker)
+Parts: (A) urine-marker literature vs activity and chronicity indices; (B) use after B-lineage therapy (count); (C) marker
+accuracy -> trial size on BQ2 outputs; (D) synthesis. Decision: marker candidate / not validated / none (biopsy is the cost driver).
