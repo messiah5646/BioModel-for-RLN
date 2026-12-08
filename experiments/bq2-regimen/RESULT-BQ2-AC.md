@@ -44,3 +44,20 @@ all attributed to damage; BQ1 r243: 0 S4 in 6). n per arm, all-comers (D1) vs ma
 | threshold D1 / D2 | 10/10 | 14/11 | 17/12 | 26/15 | 32/16 | 38/18 | 43/19 |
 The marker halves the trial only at S4 share >= 0.3 (linear) / >= 0.25 (threshold). **'Stratify first' is conditional on a
 material S4 share; at S4 share 0 the all-comers trial needs ~10 per arm and stratification adds nothing.**
+
+## Amendment 2 (round 263; descriptive-only, post hoc, not pre-registered): damage-only share from BQ6
+BQ6 (r258, n 36) found 36% (14-67%) of non-responders without histological activity. Script s2_s4_grid.py (s2_s4_grid.json) adds these damage-only (S2) patients, declared to respond to nothing, on top of the r255 S4 sweep. Results are n per arm for linear / threshold damage:
+
+| S2 share | S4 fraction of active | D1 all-comers | D2 S4 marker | D3 activity marker |
+|---|---|---|---|---|
+| 0 | 0 | 10 / 10 | 10 / 10 | 10 / 10 |
+| 0.36 | 0 | 42 / 45 | 42 / 45 | 22 / 23 |
+| 0.36 | 0.25 | 71 / 79 | 58 / 63 | 45 / 49 |
+| 0.36 | 0.5 | 130 / 153 | 90 / 99 | 91 / 106 |
+| 0.67 | 0.25 | 183 / 203 | 169 / 184 | 86 / 96 |
+
+**Reading:** at the BQ6 central estimate, the damage-only share sets trial size more than the S4 share does.
+- An activity marker (D3: keeps 80% of active patients and 30% of damage-only) about halves n whenever S4 is 0-25% of the active patients.
+- An S4-specific marker (D2) saves at most a third.
+- So the useful enrolment filter is "active vs chronic", which is exactly BQ4's pre-registered marker criterion. It is not "S4 vs other".
+**Label:** Hypothetical.
