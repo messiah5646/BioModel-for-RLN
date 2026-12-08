@@ -289,3 +289,4 @@ When a P item points at a main-queue item ("P2 = Q53"), mark both done with the 
 - [done: r261 UNDERPOWERED (0 cohorts / 0 patients with baseline CI in open rescue literature)] BQ7 damage vs rescue failure in refractory LN (docs/BIG-QUESTIONS.md). Decision: whether baseline CI becomes the BQ2 enrolment stratifier and LUMEN gets an empirical damage weight.
 - [done: r262] C-DATA1 capability (rule 9b a/b/e): docs/DATA-NEEDS.md, the minimal per-patient record + n per parked question; BQ7 part B power check (n 30 -> 0.47 at OR 0.75; ~70 needed). Equips: re-open conditions of BQ1/BQ4/BQ5/BQ6/BQ7/H-11.
 - [done: r263] BQ2 amendment 2: S2 share from BQ6 into trial-size grid (s2_s4_grid.py).
+- [done: r264] post-hoc consistency check of the BQ2 refractory mixture vs RTX rescue ORR (rescue_consistency.py).

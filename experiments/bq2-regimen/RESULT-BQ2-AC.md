@@ -61,3 +61,6 @@ BQ6 (r258, n 36) found 36% (14-67%) of non-responders without histological activ
 - An S4-specific marker (D2) saves at most a third.
 - So the useful enrolment filter is "active vs chronic", which is exactly BQ4's pre-registered marker criterion. It is not "S4 vs other".
 **Label:** Hypothetical.
+
+## Amendment 3 (round 264; post-hoc, not pre-registered): consistency with observed rituximab rescue
+Model with CD19 depletion predicts responder rate 0.43 at damage-only share 0.36 (0.66 with none). Observed 12-month ORR in the 2026 SR (PMID 42806593, n 445) is 0.70 (0.51-0.86). So Amendment 2's trial sizes are an upper bound; the D3 > D2 ranking stands. See rescue_consistency.json.
