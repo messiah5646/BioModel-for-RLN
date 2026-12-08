@@ -17,6 +17,7 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 | 5 | H-07 | Missing T-cell help axis changes what B-lineage drugs can reach | C | PROPOSED (lumped form = activation_block; skipped r234) |
 | 6 | H-09 | Treatment-class combinations are no better than independent action in the core | C | TESTED (G12, simulation) |
 | 2b | H-10 | S4 local loop: systemic + kidney-local therapy needed together, above a dose threshold | C | GENERATED (C13 r237) |
+| 3b | H-11 | Proteinuria lags immunological remission by months (podocyte-repair timescale missing from the core) | C, transfer T2 | GENERATED (r246) |
 | - | H-02 | Blood IFN is a stable patient set point | B (Supported) | CLOSED - true but no use found |
 | - | H-06 | A mechanistic ODE core predicts LN outcomes | - | REJECTED |
 | - | H-08 | A learned virtual cell predicts patient trajectories | - | REJECTED |
@@ -116,3 +117,19 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
   alone 0/64, both 64/64 responders. Structural (loop declared). Trial consequence: S4 share caps power of any systemic-only trial.
 - **Testability (r239 count):** 0 of 8 registered LN trials of complement / macrophage / TGF-beta agents pair them with a deep
   B-lineage therapy; all are add-ons to standard care. Watch NCT07760480 (repeat biopsy for residual macrophages, completion 2028-04).
+
+### H-11 Proteinuria lags immunological remission (cross-field transfer from membranous nephropathy, round 246)
+- **Observation (other context, T1->T2):** in membranous nephropathy treated with rituximab, anti-PLA2R decline precedes the fall in
+  proteinuria; among immunological responders 59% reach complete/partial remission by 12 months and 88% by 24 months (Beck 2011,
+  PMID 21784898, n 35, 25 antibody-positive). The serology-to-proteinuria lag is months long.
+- **Hypothesis (generated):** part of LN "discordance" (serology cleared, proteinuria kept; G13 r241) is a slow repair lag (call it
+  S6), not damage (S2) or a kidney-local loop (S4). The core has no such timescale: proteinuria follows activity within weeks
+  (k_clear 0.1/day), so BQ2's 52-week responder fractions may be optimistic for every regimen alike.
+- **Discriminating signature:** S6 = proteinuria falling over time after serology clears; S2 = flat; S4 = flat or rising.
+  Descriptive check on the two G13 cases with serial values: 39935484 P1 flat (2.6 g/day to 2 years) and 41266084 rising
+  (2.78 -> 3.27 g/g, 6 -> 12 months) - neither looks like lag (n 2, not a test).
+- **Competing:** S2, S4; nephrotic-range baseline (slower resolution); concurrent RAAS blockade changes.
+- **Model step (if pursued):** a podocyte-repair state between activity and UPCR with a months-scale time constant; must pass a
+  rule-9 pre-check (does it change any BQ2 ranking or only the responder level?). Needs a PREREG before any build.
+- **Evidence:** Hypothetical in LN (T2: plausible in lupus, evidence from another glomerular disease). **Class:** C. **Status:** GENERATED.
+
