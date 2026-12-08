@@ -15,6 +15,7 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 | 3 | H-03 | Kidney damage needs activity above a threshold (not linear) | C | OPEN (G11 UNINFORMATIVE, 2 graded sources) |
 | 4 | H-05 | Refractory proteinuria is mostly chronic damage, not activity | D | BLOCKED (no open data) |
 | 5 | H-07 | Missing T-cell help axis changes what B-lineage drugs can reach | C | PROPOSED (lumped form = activation_block; skipped r234) |
+| 6 | H-09 | Treatment-class combinations are no better than independent action in the core | C | TESTED (G12, simulation) |
 | - | H-02 | Blood IFN is a stable patient set point | B (Supported) | CLOSED - true but no use found |
 | - | H-06 | A mechanistic ODE core predicts LN outcomes | - | REJECTED |
 | - | H-08 | A learned virtual cell predicts patient trajectories | - | REJECTED |
@@ -86,3 +87,11 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 - 2026-12-08 duplicate check (Part 0): VC-1 was also scored on direction (delta correlation, B3 0.66 > J2 0.49-0.54) and a
   VCC-style recovery score (B3 0.47 > J2 0.30), so its FAIL is not an MSE artefact. VC-T was scored on MSE only; a direction /
   residual re-test (VC-R, VC-RES, LUMEN-RV tests) is queued for the PC.
+
+### H-09 Combination of effector classes (G12, round 236)
+- **Hypothesis (generated):** pairs of treatment classes act synergistically on kidney damage in RLN. **Result in the core:** no pair
+  synergistic (Bliss, margin 0.02, >= 48/64 sets); all additive or mixed under linear damage; every pair beats its better single
+  64/64; under threshold damage CD19 depletion + activation block is sub-additive (62/64). **Class:** C. **Evidence:** Hypothetical.
+- **Competing:** a real synergy through mechanisms the core lacks (T-cell help, kidney-local inflammation, H-04/H-07).
+- **Falsify in data:** a combination trial whose add-on gain exceeds independent action of its components.
+- **Status:** TESTED in simulation; negative for synergy. **RLN relevance:** direct (combination regimens).

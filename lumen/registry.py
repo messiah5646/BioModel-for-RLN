@@ -166,7 +166,11 @@ SLOTS = [
          "activation-block and antibody-clearance), and activation blocking at weak strength (20-40% of max) passes gating even "
          "under linear damage, not at 60-80% (G9, round 224); with a lagged activity readout (G10, round 227) "
          "gating still pays at a 91-day lag when the damage threshold is 2x the floor (cd19 50/64, plasma 23/64 "
-         "sets) but mostly not at 1x (cd19 2/64, plasma 0/64); which damage form is true for human LN is untested",
+         "sets) but mostly not at 1x (cd19 2/64, plasma 0/64); which damage form is true for human LN is untested; "
+         "combinations (G12, round 236, 6 class pairs at 40% of max): every pair beats its better single class in "
+         "64/64 sets, but no pair is synergistic on 104-week damage (Bliss, margin 0.02; additive or mixed under "
+         "linear damage; under threshold damage at 1x the floor CD19 depletion + activation block is sub-additive, "
+         "62/64)",
          ("intervention.reachability",), "none",
          "an open data type measuring the targeted compartment under a stated intervention (n >= 10 patients), "
          "pre-registered against carry-forward; until then the layer is structural only and may not headline"),
