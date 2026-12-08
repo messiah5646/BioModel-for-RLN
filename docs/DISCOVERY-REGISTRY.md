@@ -56,9 +56,14 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 - **Math prediction (to build):** a kidney-local compartment with self-sustaining feedback has two stable states; B-depletion lowers
   serology but leaves proteinuria high when the local loop sits above its switch point.
 - **Datasets:** GSE200306 (committed, r91); replication needs an independent open repeat-biopsy or kidney single-cell set (AMP LN
-  phase 2 is open but the download is blocked by the network policy).
+  phase 2 access route unconfirmed; corrected round 232: it was described here as open, which was not checked).
 - **Falsify:** the signal is absent in an independent cohort, or is explained by baseline chronicity.
 - **Evidence:** Emerging (n 31 biopsies, one cohort). **Class:** B. **Status:** OPEN - replication. **RLN relevance:** direct, high.
+- **Round 232 count (experiments/h04-myeloid-count):** 0 confirmed open replication datasets, 3 possible (PMID 39875315 renal RNA-seq;
+  GSE113342, overlap with GSE200306 unchecked; AMP phase 2, access unconfirmed); verification needs the PC. Abstract-level evidence:
+  39875315 (NR renal tissue TLR / IFN / NF-kB up after treatment, n 16 patients) points the same way; 40024206 (247 patients) shows
+  high glomerular CD68 at the INITIAL biopsy predicts better response, so only post-treatment persistence can be tested; 42055919
+  (n 156) ties macrophage contraction to chronicity, which a test must adjust for.
 
 ### H-05 Damage-dominant refractoriness (C9 S2)
 - Proteinuria in "refractory" patients is chronic damage that no immunosuppression will move. **Falsify:** response curves by
