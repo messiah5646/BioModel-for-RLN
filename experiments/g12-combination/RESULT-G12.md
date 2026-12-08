@@ -27,3 +27,7 @@ strongest for CD19 depletion + activation block when damage needs above-floor ac
 depletion-then-activation-block regimen (rituximab + cyclophosphamide then belimumab, PMID 32755035, screened in G11) is a real
 trial design; this result gives a structural reason to expect its add-on gain to be smaller than independent action would
 suggest, only under the threshold damage form. Partly by construction (kill rates add on overlapping compartments; PREREG s Known limits).
+
+Erratum (audit r240, 2026-12-08): G12 gave both classes concurrently from day 0. The aside above compares it with a
+sequential (depletion THEN activation block) regimen; this run does not test sequencing, so that link is unsupported here.
+Sequencing is tested in BQ2 part B (12 sequences, PREREG-BQ2).
