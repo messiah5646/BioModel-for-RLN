@@ -1,0 +1,9 @@
+pmid	decision	reason
+38777376	exclude	overlap: superseded by 41612420 (same ICG318 trial, longer follow-up)
+40681435	exclude	BCMA CAR-T 7 LN: abstract gives DORIS 5/7 only, no renal response count; no open full text
+40866583	exclude	allogeneic CD19 5 LN: SRI-4 5/5, no renal response count; no open full text
+41037957	exclude	relma-cel 8 SLE: LN subset and renal response not reported
+43058212	exclude	NK cells + rituximab, not CAR-T
+38642568;39561867;41266084;39690781;40549291;41669912;42780369	exclude	case reports or <3 LN
+42459686	note	systematic review, not pooled (PREREG); IM19 paper's mini-review reports pooled CAR-T renal CR 72.4 pct
+other	exclude	reviews, mouse/preclinical, non-LN, off-topic

@@ -291,4 +291,4 @@ When a P item points at a main-queue item ("P2 = Q53"), mark both done with the 
 - [done: r263] BQ2 amendment 2: S2 share from BQ6 into trial-size grid (s2_s4_grid.py).
 - [done: r264] post-hoc consistency check of the BQ2 refractory mixture vs RTX rescue ORR (rescue_consistency.py).
 - [done: r268 UNRESOLVED (diff +0.12, -0.11 to +0.35; n 23)] BQ8 plasma-cell lever vs rescue data. Decision: whether BQ2's plasma-cell regimens keep their rank.
-- [doing: PREREG-BQ9 pushed round 269; harvest due >= 1 h + 2 min later] BQ9 CAR-T ceiling test of the S2 share (out-of-sample check of r268)
+- [done: r271 UNDERPOWERED n 19; 0.78 (0.55-0.91); 3/3 non-responders chronic damage per authors] BQ9 CAR-T ceiling test of the S2 share (out-of-sample check of r268)
