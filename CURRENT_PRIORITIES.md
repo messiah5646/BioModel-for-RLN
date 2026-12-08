@@ -4,7 +4,9 @@ Ranked by s0.4 criteria (RLN relevance, expected model improvement, testability 
 
 1. **G11 analysis (in flight, Status 3).** Literature direction of low-range proteinuria vs long-term kidney outcome. New value: first
    evidence on which damage form holds, which decides whether gated delivery is worth anything (G6-G10). Due >= 05:28 UTC 2026-12-08.
-2. **VC-R then VC-RES (T approved 2026-12-08):** re-score frozen VC-1/VC-T predictions with direction/pattern metrics (MSE verdict stays primary), then a residual-target model on the 23 patients. Registry H-08. Each PREREG'd, analysis >= 1 h later.
+2. **Open-model tests (VC-R, VC-RES, RV-T6, RV-T3, RV-T4, RV-T5; T approved 2026-12-08):** all need the PC/Colab or Thomas
+   (downloads refused in the cloud; RV-T5 is an outside submission). The VC-1 half of VC-R was already answered in r142 (fails on
+   direction and VCC-style recovery too). Listed in AUTONOMOUS-QUEUE.md and TODO-for-Thomas.
 3. **Audit round 235 (rule 10).**
 4. **T-cell help / calcineurin-inhibitor axis in the core (Status 4; ledger C, gap flagged since round 50).** New value (proposed):
    the core cannot represent T-cell-directed LN standard of care (voclosporin/tacrolimus, abatacept), so the `intervention` slot

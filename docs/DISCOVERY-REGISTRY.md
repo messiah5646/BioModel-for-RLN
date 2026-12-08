@@ -76,3 +76,6 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 ### H-08 Learned virtual cell (negative result)
 - VC-1 (r142, n 11) and VC-T (r187, n 23): 1.3x worse than the population average. **Status:** REJECTED until an open longitudinal
   single-cell lupus set with >= 30 patients exists (W2 watches).
+- 2026-12-08 duplicate check (Part 0): VC-1 was also scored on direction (delta correlation, B3 0.66 > J2 0.49-0.54) and a
+  VCC-style recovery score (B3 0.47 > J2 0.30), so its FAIL is not an MSE artefact. VC-T was scored on MSE only; a direction /
+  residual re-test (VC-R, VC-RES, LUMEN-RV tests) is queued for the PC.
