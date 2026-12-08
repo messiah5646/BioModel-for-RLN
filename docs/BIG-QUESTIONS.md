@@ -29,7 +29,7 @@ only gross errors are detectable); (D) synthesis.
 Decision: first prospective verdict on the only shipped slot (PASS / gross-error FAIL), or a dated count of what is still missing.
 
 ## Status after round 244 (synthesis)
-- **BQ1:** A (G13, r241) signature SEEN (borderline, n 3) but all attributed to chronic damage -> not S4-specific; B-C (r243)
+- **BQ1:** A (G13, r241) signature SEEN (borderline, n 3) but all attributed to chronic damage -> not S4-specific (count depends on the absolute UPCR rule: under BQ1's relative rule 41266084 is a responder, audit r245); B-C (r243)
   UNDERPOWERED (n_assess 6). Answer: open per-patient data cannot yet say what makes LN refractory; data needed listed (TODO).
 - **BQ2:** A-C (r242) no robust regimen -> **stratify first**; S4 needs a kidney-local arm (0/64 vs 64/64). Hypothetical.
 - **BQ3:** A (r240) 0/38 frozen trials have posted results -> no prospective verdict yet; re-check with W1 (2026-12-14).

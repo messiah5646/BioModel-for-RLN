@@ -21,3 +21,4 @@ Detail and n for each line: docs/RESEARCH-LEDGER.md and the round doc named.
 - Does H-04's discordance signature appear in patients? Seen in 3 patients after deep B-lineage therapy, all attributed to chronic damage; not specific to S4 (G13 r241).
 - Which regimen for refractory LN types? None robust across S1/S4/S5 and damage forms; S4 needs a kidney-local arm; trial must stratify (BQ2 r242, simulation).
 - What makes LN refractory (per-patient, after deep B-lineage therapy)? UNDERPOWERED: 6 eligible patients (5 concordant, 1 S2) (BQ1 r243).
+- Audit 245 PASS (241-244; BQ2 bit-reproducible; G13 count rule-dependence clarified).
