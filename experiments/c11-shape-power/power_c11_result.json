@@ -1,0 +1,67 @@
+{
+ "what": "C11: power to tell threshold from linear damage (graded proteinuria vs eGFR slope), simulation only",
+ "assumptions": {
+  "categories_g_per_day": [
+   0.25,
+   0.75,
+   2.0,
+   4.0
+  ],
+  "shares": [
+   0.45,
+   0.2,
+   0.2,
+   0.15
+  ],
+  "threshold": 0.75,
+  "slope_sd_ml_min_yr": 4.0,
+  "alpha": 0.05,
+  "effect": "top-vs-bottom category slope gap, ml/min/yr"
+ },
+ "power_threshold_truth": {
+  "2.0": {
+   "100": 0.058,
+   "200": 0.065,
+   "300": 0.079,
+   "500": 0.1075,
+   "1000": 0.154,
+   "2000": 0.23,
+   "4000": 0.412
+  },
+  "4.0": {
+   "100": 0.082,
+   "200": 0.1235,
+   "300": 0.1535,
+   "500": 0.2475,
+   "1000": 0.421,
+   "2000": 0.6935,
+   "4000": 0.942
+  },
+  "6.0": {
+   "100": 0.1415,
+   "200": 0.219,
+   "300": 0.3015,
+   "500": 0.476,
+   "1000": 0.761,
+   "2000": 0.9665,
+   "4000": 0.9985
+  }
+ },
+ "size_linear_truth": {
+  "100": 0.047,
+  "200": 0.043,
+  "300": 0.0515,
+  "500": 0.044,
+  "1000": 0.0515,
+  "2000": 0.0445,
+  "4000": 0.046
+ },
+ "n_for_80pct_power": {
+  "2.0": null,
+  "4.0": 4000,
+  "6.0": 2000
+ },
+ "label": "Procedural (declared assumptions, no data)",
+ "run_utc": "2026-12-08T01:24:43Z",
+ "git_head": "026ad3f"
+}
