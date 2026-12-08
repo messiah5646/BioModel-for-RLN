@@ -49,3 +49,6 @@ Why: audit r255 showed BQ2/BQ4-C trial-size gains need S4 share >= 0.25-0.3. Dat
 
 ## BQ7 (r259): does kidney damage explain why refractory LN fails rescue therapy?
 Why: BQ1 to BQ6 are parked on missing post-therapy biopsies. BQ7 instead uses baseline chronicity index and rescue response, which published refractory cohorts do report. Part A is a cohort-level meta-regression; part B is per-patient. PREREG experiments/bq7-damage-rescue/PREREG-BQ7.md. Status: r261 UNDERPOWERED. 0 of 15 open rescue cohorts (and the 2026 rituximab systematic review of 445 patients) record baseline chronicity, so the damage-vs-rescue question is unmeasured in open literature.
+
+## BQ8 (r266): is LUMEN's plasma-cell lever too strong?
+LUMEN predicts plasma-cell-targeted rescue beats anti-CD20 rescue by +0.22 (S2 0.36) to +0.34. Checked against published bortezomib/daratumumab rescue cohorts. PREREG experiments/bq8-plasma-lever/PREREG-BQ8.md. Status: PREREG pushed; harvest >= 1 h later.
