@@ -143,3 +143,4 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 - BQ8 (r268): plasma-cell lever UNRESOLVED (n 23). Post hoc triangulation of anti-CD20 rescue, plasma-cell rescue and BQ6: damage-only (S2) share about 0.14-0.23 among rescue-eligible refractory LN. Hypothetical; model-dependent.
 - Audit r270: the r268 band is mix-dependent; the non-responsive share S2+S4 is 0.14-0.38. New Hypothetical: LUMEN fits 70% anti-CD20 rescue only if S1 is under ~3/4 of active refractory patients.
 - BQ9 (r271): damage-only non-response after CAR-T. 3/19 refractory LN CAR-T recipients did not respond, and all 3 were attributed by their authors to chronic damage or podocytopathy, with no residual B cells (41612420, 41644365). Class: supports LUMEN S2. Label: Emerging (n 19).
+- r273 (post hoc, Hypothetical): joint fit of 3 rescue classes gives non-responsive share S2+S4 = 0.15 (0.07-0.26), robust to the S1:S5 mix; narrows audit r270's 0.14-0.38.
