@@ -38,3 +38,4 @@
 | 2026-12-09 | BQ11 UNDERPOWERED (n 9, coding ambiguous); biopsy activity alone cannot define S4 -> parked; re-open with >=15 biopsies + activity index + clinical response | r278 |
 | 2026-12-09 | r279: r278 '8/9 active responders' likely baseline-class labelling (base rate 0.21, P<0.001); claim withdrawn; D3 activity enrichment stays | r279 |
 | 2026-12-09 | Audit r280: PASS; r277 savings wording (third at u=0.15, half at u=0.26); r279 reversal sound (supplement caveat) | r280 |
+| 2026-12-09 | PREREG-BQ12: relapse after CD19-class vs BCMA-class CAR-T as 2nd test of plasma-cell lever; only large gaps detectable | r281 |

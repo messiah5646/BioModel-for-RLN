@@ -1,0 +1,66 @@
+{
+ "n_i": "U[4,15]",
+ "results": {
+  "pa0.1_pb0.1_k3": {
+   "DURABILITY LEVER SUPPORTED": 0.005,
+   "NOT SUPPORTED": 0.084,
+   "UNDERPOWERED": 0.14,
+   "UNRESOLVED": 0.772
+  },
+  "pa0.1_pb0.1_k5": {
+   "DURABILITY LEVER SUPPORTED": 0.007,
+   "NOT SUPPORTED": 0.171,
+   "UNRESOLVED": 0.823
+  },
+  "pa0.1_pb0.1_k8": {
+   "DURABILITY LEVER SUPPORTED": 0.006,
+   "NOT SUPPORTED": 0.329,
+   "UNRESOLVED": 0.665
+  },
+  "pa0.25_pb0.05_k3": {
+   "DURABILITY LEVER SUPPORTED": 0.306,
+   "UNDERPOWERED": 0.13,
+   "UNRESOLVED": 0.565
+  },
+  "pa0.25_pb0.05_k5": {
+   "DURABILITY LEVER SUPPORTED": 0.582,
+   "UNRESOLVED": 0.418
+  },
+  "pa0.25_pb0.05_k8": {
+   "DURABILITY LEVER SUPPORTED": 0.831,
+   "UNRESOLVED": 0.17
+  },
+  "pa0.2_pb0.1_k3": {
+   "DURABILITY LEVER SUPPORTED": 0.068,
+   "NOT SUPPORTED": 0.006,
+   "UNDERPOWERED": 0.146,
+   "UNRESOLVED": 0.78
+  },
+  "pa0.2_pb0.1_k5": {
+   "DURABILITY LEVER SUPPORTED": 0.123,
+   "NOT SUPPORTED": 0.012,
+   "UNRESOLVED": 0.865
+  },
+  "pa0.2_pb0.1_k8": {
+   "DURABILITY LEVER SUPPORTED": 0.199,
+   "NOT SUPPORTED": 0.015,
+   "UNRESOLVED": 0.785
+  },
+  "pa0.35_pb0.05_k3": {
+   "DURABILITY LEVER SUPPORTED": 0.581,
+   "UNDERPOWERED": 0.142,
+   "UNRESOLVED": 0.278
+  },
+  "pa0.35_pb0.05_k5": {
+   "DURABILITY LEVER SUPPORTED": 0.901,
+   "UNRESOLVED": 0.099
+  },
+  "pa0.35_pb0.05_k8": {
+   "DURABILITY LEVER SUPPORTED": 0.992,
+   "UNRESOLVED": 0.008
+  }
+ },
+ "run_utc": "2026-12-09T03:54:05Z",
+ "git_head": "bceaa28",
+ "prereg_commit": ""
+}

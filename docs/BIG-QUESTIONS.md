@@ -61,3 +61,6 @@ Within trial arms, is renal response lower in relapsing than in new-onset LN? LU
 
 ## BQ11 (r276): does a kidney-locked (S4) loop survive CAR-T?
 The decisive data type BQ6 named: repeat biopsies in B-cell-depleted LN patients after CAR-T. S4 SMALL (upper bound < 0.25) would deprioritise BQ4-C/S4-marker designs. PREREG experiments/bq11-s4-after-car-t/PREREG-BQ11.md. Status: r278 UNDERPOWERED (1 source, n 9, coding ambiguous: 8/9 or 0/9). r279: the 8/9 reading is likely a labelling artefact (responder activity base rate 0.21, P < 0.001); activity is about 3x as common in non-responders. Parked: re-open needs >= 15 post-CAR-T biopsies with activity index AND clinical response.
+
+## BQ12 (r281): does BCMA coverage make CAR-T remissions in SLE more durable?
+This is a second endpoint for LUMEN's plasma-cell lever: relapse after CD19-class vs BCMA-class CAR-T. PREREG experiments/bq12-car-t-durability/PREREG-BQ12.md. Status: PREREG pushed r281; harvest >= 1 h + 2 min later. Power: only a large gap (about 0.25 vs 0.05) is detectable.
