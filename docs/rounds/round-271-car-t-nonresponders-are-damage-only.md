@@ -8,3 +8,5 @@
 - **Decision changed:** "S2 = no response" is kept. Screening out chronic damage before enrolment, rather than escalating therapy, is now biopsy-supported.
 
 **Next:** W1 weekly on 2026-12-14. A new big question is needed: a candidate is BQ10, whether open trial data show chronicity predicting non-response to B-cell therapy.
+
+**Audit r275 correction:** only 1 non-responder (41612420, P6) is explicitly attributed to chronic damage. For IM19 (41644365), the authors associate suboptimal outcome with chronic changes and podocytopathy at group level; there is no per-patient attribution. Label: Emerging (weak). The verdict and the r273 fit are unaffected.

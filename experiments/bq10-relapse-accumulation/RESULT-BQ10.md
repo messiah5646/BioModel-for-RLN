@@ -17,7 +17,7 @@
 **Pre-declared descriptive check, which goes against pure damage accumulation:**
 - If relapsing patients respond less only because more of them are damage-only (S2), the belimumab add-on gain should shrink by the same factor: about 9.5 x 0.71 = 6.7 points.
 - Observed gains:
-  - PERR: relapsed +13.3 points, new-onset +9.5.
+  - PERR: relapsed +13.3 points, new-onset +9.4 (audit r275: was 9.5).
   - CRR: relapsed +12.0 points, new-onset +9.5.
 - So the add-on gain is, if anything, larger in relapsed patients (one trial; the interaction is not tested).
 - Reading (Hypothetical): at least part of the relapse deficit is treatable activity, such as a larger B-cell or plasma-cell reservoir (S1), not damage alone. The BLISS-LN authors' own conclusion ("consistent benefits ... newly diagnosed and relapsed") points the same way.

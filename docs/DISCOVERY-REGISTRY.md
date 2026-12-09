@@ -145,3 +145,4 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 - BQ9 (r271): damage-only non-response after CAR-T. 3/19 refractory LN CAR-T recipients did not respond, and all 3 were attributed by their authors to chronic damage or podocytopathy, with no residual B cells (41612420, 41644365). Class: supports LUMEN S2. Label: Emerging (n 19).
 - r273 (post hoc, Hypothetical): joint fit of 3 rescue classes gives non-responsive share S2+S4 = 0.15 (0.07-0.26), robust to the S1:S5 mix; narrows audit r270's 0.14-0.38.
 - BQ10 (r274): in BLISS-LN (n 446), relapsed LN has a renal response RR of 0.71 vs new-onset, but the belimumab gain is not smaller. The relapse deficit is partly treatable, not damage-only. Hypothetical (one trial).
+- Audit r275: the BQ9 entry is corrected. Only 1/3 CAR-T non-responders is explicitly attributed to chronic damage; the other cohort gives a group-level association only. Label: Emerging (weak).

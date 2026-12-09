@@ -25,3 +25,5 @@
 **Decision changed:**
 - LUMEN's declaration that S2 = no response survives its strongest available challenge. It is not revised.
 - The trial-design implication from r263 and r270 stands: screen out chronic damage (chronicity index, podocytopathy) before enrolling, rather than escalating therapy. That is now supported by direct biopsy observations, not only by the model.
+
+**Audit r275 correction:** only 1 non-responder (41612420, P6) is explicitly attributed to chronic damage. For IM19 (41644365), the authors associate suboptimal outcome with chronic changes and podocytopathy at group level; there is no per-patient attribution. Label: Emerging (weak). The verdict and the r273 fit are unaffected.

@@ -32,3 +32,4 @@
 | 2026-12-08 | PREREG-BQ10: relapse status as an open proxy for damage (BQ7 gap); predicted RR <= 0.86 relapsing vs new-onset | r272 |
 | 2026-12-08 | r273 joint fit (anti-CD20 + plasma-cell + CAR-T): S2+S4 0.15 (0.07-0.26); r270 band narrowed; 42-45/arm scenario disfavoured; sizing back to S2=0.14 grid rows (Hypothetical) | r273 |
 | 2026-12-09 | BQ10 UNDERPOWERED (BLISS-LN 2 arms n 446): relapsed RR 0.71; add-on gain not smaller -> relapse deficit not all S2; stratify trials by relapse status | r274 |
+| 2026-12-09 | Audit r275: r271 '3/3 non-responders damage-only' corrected to 1 explicit + 1 group-level association (Emerging, weak); BQ9 verdict and r273 fit unaffected | r275 |
