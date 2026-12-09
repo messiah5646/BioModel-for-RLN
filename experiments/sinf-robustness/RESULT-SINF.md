@@ -15,3 +15,4 @@
 - BQ2's regimen recommendations stand whichever way T decides on recalibration.
 - Only trial sizes, and absolute effect sizes, depend on it. If recalibrated, LUMEN's mixed-population trial sizes fall about 2.5-fold.
 - The r297 "provisional" flag now applies to sizes only, not to rankings.
+**Audit r305 caveat:** the 38-43 -> 15-17 trial sizes are for BQ2's 'mixed_thirds' population (1/3 S4), not the working u = 0.15 mix. The 2.5x ratio is mix-specific; the direction is general.
