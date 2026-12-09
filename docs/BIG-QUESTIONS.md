@@ -88,3 +88,5 @@ Model: ~100% of non-S4 patients respond. PREREG experiments/bq15-antibody-cleara
 
 ## BQ16 (r316): does the antibody-clearance top rank survive real-world delivery?
 PREREG experiments/bq16-clearance-delivery/PREREG-BQ16.md. Apheresis courses vs FcRn-type sustained lowering vs plasma-cell targeting; simulation.
+
+**BQ16 result (r319): IMPLAUSIBLE-STRENGTH.** Apheresis worse than plasma-cell targeting in 6/6 cells, FcRn 60% in 5/6, FcRn 75% ties (3/6). Antibody clearance top rank flagged (rule 8 entry). Hypothetical.
