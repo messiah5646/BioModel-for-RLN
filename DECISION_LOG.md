@@ -51,3 +51,4 @@
 | 2026-12-09 | r293: S1W lacked an untreated control; untreated S1 also resolves (0.34->0.92), so the r291 104-week read-out recommendation is withdrawn (model side). LUMEN predicts BQ13 DD <= 0 | r293 |
 | 2026-12-09 | BQ13 UNDERPOWERED (k1 n125); queue control-arm calibration of LUMEN | r294 |
 | 2026-12-09 | Audit r295 PASS; r294 control-arm wording corrected (endpoint mismatch: UPCR-halving vs CRR) | r295 |
+| 2026-12-09 | PREREG-CAC: is LUMEN's untreated course calibrated vs SOC control arms (ORR wk52)? Model none-type share 0.72 fixed pre-harvest | r296 |
