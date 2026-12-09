@@ -1,0 +1,40 @@
+{
+ "rows": [
+  {
+   "trial": "LUNAR",
+   "pmid": "22231479",
+   "x": "33",
+   "n": "72",
+   "endpoint": "ORR",
+   "week": "52",
+   "note": "placebo+MMF+steroids 45.8%"
+  },
+  {
+   "trial": "AURORA-subgroup UPCR>=3",
+   "pmid": "38110196",
+   "x": "37",
+   "n": "72",
+   "endpoint": "PRR (>=50% UPCR fall)",
+   "week": "52",
+   "note": "control 51%; subgroup of a phase 3"
+  },
+  {
+   "trial": "BELONG",
+   "pmid": "23740801",
+   "x": "41",
+   "n": "75",
+   "endpoint": "ORR",
+   "week": "48",
+   "note": "placebo 54.7%; arm n inferred (223 efficacy pts/3 arms; 41/75 and 44/75 reproduce 54.7% and 58.7% exactly)"
+  }
+ ],
+ "result": {
+  "k": 3,
+  "n": 219,
+  "verdict": "UNDERPOWERED",
+  "model": 0.719
+ },
+ "run_utc": "2026-12-09T11:56:51Z",
+ "git_head": "f59a826",
+ "prereg_commit": "f59a826 2026-12-09T11:24:21+00:00"
+}
