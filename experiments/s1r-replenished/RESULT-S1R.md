@@ -26,3 +26,10 @@ The same holds in both damage forms, with 64/64 sets each. The remaining +0.07 c
 - BQ2 sensitivity tables carry "S1 replenished" as a row (Hypothetical).
 - Refractoriness to B-cell depletion in LUMEN then rests on S2 (damage), S4 (kidney-locked) and partly S5 (severity), not on S1.
 - Follow-up, which needs its own decision line: whether the S1 type should be removed from the default typing.
+
+**Post hoc sensitivity (declared deviation, sens_fl.py):**
+- In the pre-registered run, multiplying d_Pl by m with f_l unchanged also shrinks the long-lived pool's steady state by a factor of m. The pool's lifespan and its size were therefore changed together.
+- Re-run with f_l also multiplied by m, so the pool size is unchanged and only turnover changes (checked: f_l = d_Pl = 0.0057 at m = 3).
+- The result is identical: S1 anti-CD19 response is 0.44 at m = 1 and 1.00 at m = 3, 10 and 30, in both forms, 64/64 sets.
+- So the result is driven by turnover (lifespan), not by pool size.
+- For scale: the core's d_Pl = 0.0019/day is a half-life of about 1 year; m = 3 is about 4 months.

@@ -10,3 +10,5 @@
 - **Next decision to make:** whether to drop the reservoir type from the default model.
 
 **Next:** W1 weekly on 2026-12-14; candidate: the S1 default-typing decision.
+
+**Robustness check (post hoc, declared):** the same result holds when only plasma-cell turnover changes and pool size is kept fixed. The model's plasma-cell half-life goes from about 1 year to about 4 months.
