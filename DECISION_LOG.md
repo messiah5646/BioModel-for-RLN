@@ -69,3 +69,4 @@
 | 2026-12-09 r314 | BQ15 UNDERPOWERED (k1 n11; IAS 6/11 vs model ~1.0, descriptive only); parked, BQ2 unchanged |
 | 2026-12-09 r315 | Audit 311-314 PASS; r314 BQ15 direction claim withdrawn (endpoint stricter than model's) |
 | 2026-12-09 r319 | BQ16 IMPLAUSIBLE-STRENGTH: antibody-clearance top rank needs ~92% sustained lowering; rule 8 entry (Hypothetical) |
+| 2026-12-09 r320 | Audit 316-319 PASS; @80 lowering 86-96% across sets (wording); no decision change |

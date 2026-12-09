@@ -24,3 +24,5 @@ Median damage ratio vs SOC at 104 weeks (lower is better) / week-52 responder sh
   known agents"; the top component at delivered strengths is plasma-cell targeting, with FcRn-type lowering at >= 75% close.
 - Open caveat (not tested): plasma_targeting@40 is also a constant 2-year effect; its own real-world plausibility is unchecked.
   This is the next candidate question (BQ17). The efgartigimod LN RCT watch (NCT05810948) stays: FcRn 75% is still near the top.
+
+**Audit r320 note:** @80 gives 86-96% sustained lowering across the 64 sets (92% at the reference set). On week-52 response, fcrn60 equals plasma@40 in non-S4 cells; the verdict rests on damage.
