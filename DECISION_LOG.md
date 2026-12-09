@@ -47,3 +47,4 @@
 | 2026-12-09 | PREREG-S1W: S1 week-104 response under CD19 depletion; SLOW (>=80%) -> relabel S1 + 104-week read-out recommendation | r288 |
 | 2026-12-09 | Audit r290: PASS; BQ8 CI does not discriminate old vs replenished S1 -> S1-rank decision rests on 43072371 + r287 (Hypothetical, conditional on replication) | r290 |
 | 2026-12-09 | S1W SLOW: S1 relabelled 'slow responder'; BQ2 recommends 104-week read-out (or both) for CD19-agent refractory-LN trials (Hypothetical) | r291 |
+| 2026-12-09 | PREREG-BQ13: does B-cell-depletion benefit grow 52->104 weeks in LN RCTs (real-world check of S1W)? | r292 |

@@ -67,3 +67,6 @@ This is a second endpoint for LUMEN's plasma-cell lever: relapse after CD19-clas
 Status (BQ12): r283 UNDERPOWERED (BCMA class 1 cohort, n 11). CD19-class relapse 3/35. External Cell 2026 (43072371) says lupus plasma cells are short-lived and B-cell-replenished, which challenges LUMEN's long-lived S1 reservoir (Emerging, 1 study).
 S1R (r286): RECONCILES. With a d_Pl 3x shorter (replenished plasma cells), S1 becomes fully CD19-responsive and the plasma-cell gap drops to +0.07 (S5 only). BQ2 plasma-cell regimens lose their S1 rank (Hypothetical).
 S1W (r291): SLOW. 36/36 S1 week-52 non-responders respond by week 104 under anti-CD19. S1 is relabelled 'slow responder'. BQ2 recommends 104-week read-outs for CD19-agent refractory-LN trials (Hypothetical).
+
+## BQ13 (r292): does B-cell-depletion benefit grow from week 52 to 104?
+Real-world check of r291 (S1 slow responders). PREREG experiments/bq13-late-response/PREREG-BQ13.md. Status: PREREG pushed; harvest >= 1 h + 2 min later.
