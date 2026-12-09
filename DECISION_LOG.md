@@ -43,3 +43,4 @@
 | 2026-12-09 | PREREG-S1R: shorten Pl lifespan (x1-30) in S1; RECONCILES if gap <= +0.12 at m<=10 -> plasma-cell regimens lose S1 rank | r284 |
 | 2026-12-09 | Audit r285: PASS; 43072371 wording (mouse tagging; recurrence species unstated) | r285 |
 | 2026-12-09 | S1R RECONCILES: d_Pl x3 -> S1 fully CD19-responsive; gap +0.07; BQ2 plasma-cell regimens lose S1-specific rank; S1 'replenished' row added (Hypothetical) | r286 |
+| 2026-12-09 | r287 (descriptive): S1 CD19 response 0.44->0.95 as Pl half-life 365->208 d; S1 reported as conditional; S1-dependent BQ2 results are conditional; candidate: week-104 check (slow vs refractory) | r287 |
