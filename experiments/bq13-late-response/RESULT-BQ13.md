@@ -26,3 +26,5 @@
 - r291's 104-week read-out recommendation stays withdrawn (r293).
 - New queue candidate: check LUMEN's untreated or SOC control-arm trajectory against placebo arms of LN RCTs (control-arm calibration).
 - Re-open BQ13 when a second B-cell-depletion RCT publishes CRR at both week 52 and week 104 (e.g. REGENCY full text, or a rituximab/ocrelizumab long-term report).
+
+**Audit r295 note:** LUMEN's response (a 50% or greater UPCR fall) is not CRR, so the "72% vs 23%" levels are not comparable. Only the trend direction is, and weakly. The control-arm calibration must use a matched endpoint.

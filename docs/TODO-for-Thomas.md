@@ -1,0 +1,1 @@
+- 2026-12-09 (r295): Review whether LUMEN's built-in flare decay (untreated patients improve on their own) matches what you see clinically in placebo arms. It decides how the model's drug effects should be read.
