@@ -1,0 +1,8 @@
+pmid	decision	reason
+41612420	include	9 repeat renal biopsies about 1 year after CAR-T, per-patient ISN class in Table 1 (seen in r271; declared)
+41644365	exclude	IM19: day-180 repeat biopsies described at group level (no B cells, chronic changes, podocytopathy); number biopsied and per-patient activity not in abstract; no open full text (seen in r271; declared)
+41935952	exclude	CD19 CAR-T phase 1/2 (18 SLE): abstract has no repeat kidney biopsy data; PMC returned no full text
+41661130	exclude	mouse DNASE1L3 model
+40866583;40681435	exclude	abstracts mention biopsy findings at group level only (resolution of inflammation / decreased deposition); no counts; no open full text
+41644747;42098533;43072371	exclude	abstracts: no repeat kidney biopsy data
+other	exclude	reviews, mouse, non-lupus, lymphoma or case reports without repeat kidney biopsy

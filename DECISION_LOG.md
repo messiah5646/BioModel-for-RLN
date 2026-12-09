@@ -35,3 +35,4 @@
 | 2026-12-09 | Audit r275: r271 '3/3 non-responders damage-only' corrected to 1 explicit + 1 group-level association (Emerging, weak); BQ9 verdict and r273 fit unaffected | r275 |
 | 2026-12-09 | PREREG-BQ11: S4 share from post-CAR-T repeat biopsies (BQ6's named decisive data); S4 SMALL -> deprioritise BQ4-C/S4-marker designs | r276 |
 | 2026-12-09 | r277: along u=0.15 all-comers 20-21/arm, best enrichment 13-21 (saves <=~7/arm); marker work is a refinement; r273 predicts BQ11 S4 SMALL (recorded pre-harvest) | r277 |
+| 2026-12-09 | BQ11 UNDERPOWERED (n 9, coding ambiguous); biopsy activity alone cannot define S4 -> parked; re-open with >=15 biopsies + activity index + clinical response | r278 |

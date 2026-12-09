@@ -294,4 +294,4 @@ When a P item points at a main-queue item ("P2 = Q53"), mark both done with the 
 - [done: r271 UNDERPOWERED n 19; 0.78 (0.55-0.91); 3/3 non-responders chronic damage per authors] BQ9 CAR-T ceiling test of the S2 share (out-of-sample check of r268)
 - [done: r274 UNDERPOWERED k2 n446; RR 0.71 (0.54-0.94); add-on gain not smaller in relapsed] BQ10 relapsing vs new-onset response within trials (S2 accumulation)
 - [watch] BQ10 follow-up: AURORA / NOBILITY / REGENCY post hoc papers with relapse-status response counts (would bring BQ10 to 3+ trials)
-- [doing: PREREG-BQ11 pushed round 276; harvest due >= 1 h + 2 min later] BQ11 S4 share from post-CAR-T repeat biopsies
+- [done/parked: r278 UNDERPOWERED n 9 (8/9 or 0/9 by coding); event definition does not map onto S4; re-open needs >= 15 biopsies with activity + clinical response] BQ11 S4 share from post-CAR-T repeat biopsies

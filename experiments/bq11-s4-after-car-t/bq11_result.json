@@ -1,0 +1,32 @@
+{
+ "rows": [
+  {
+   "pmid": "41612420",
+   "agent": "BCMA-CD19 cCAR",
+   "biopsied": "9",
+   "events": "8",
+   "coding": "primary: Table 1 column 'LN stage (1 year after cCAR treatment)' lists ISN/RPS class with (A) active lesions for 8/9 biopsied (P3,P5,P6,P7,P8,P10,P12 IV-G(A/C) [+V]; P13 III(A/C)); P4 class V only"
+  }
+ ],
+ "result": {
+  "primary": {
+   "x": 8,
+   "n": 9,
+   "p": 0.8888888888888888,
+   "lo": 0.517503485082663,
+   "hi": 0.9971908632534008,
+   "verdict": "UNDERPOWERED"
+  },
+  "unseen_only": {
+   "x": 0,
+   "n": 0,
+   "p": null,
+   "lo": 0.0,
+   "hi": 1.0,
+   "verdict": "UNDERPOWERED"
+  }
+ },
+ "run_utc": "2026-12-09T02:27:27Z",
+ "git_head": "38e0457",
+ "prereg_commit": "38e0457 2026-12-09T01:54:02+00:00"
+}
