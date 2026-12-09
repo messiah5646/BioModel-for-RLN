@@ -31,3 +31,18 @@
 - Control-arm late response from SOC differs between trials.
 
 **Timing:** harvest no earlier than 1 h + 2 min after this commit.
+
+## Addendum (round 293, before any BQ13 harvest): LUMEN's own prediction, fixed now
+Source: model_pred.py, model_pred.json. Setup: 64 parameter sets x 2 damage forms. "Treated" means cd19_depletion@80; "control" is untreated.
+DD here is the difference in the share of responders, using the same formula as fit_bq13.
+
+| type | treated wk52 | treated wk104 | control wk52 | control wk104 | DD |
+|---|---|---|---|---|---|
+| none | 0.88 | 1.00 | 0.72 | 1.00 | -0.16 |
+| S1 | 0.44 | 1.00 | 0.34 | 0.92 | -0.02 |
+| S4 | 0.00 | 0.22 | 0.00 | 0.14 | +0.08 |
+| S5 | 0.89 | 1.00 | 0.73-0.77 | 1.00 | -0.13 to -0.16 |
+
+- **LUMEN predicts DD <= 0** for any patient mix that is not dominated by S4. The benefit shrinks by week 104 because in the model the control arm's flare resolves anyway.
+- So if BQ13 is LATE BENEFIT SUPPORTED, that contradicts LUMEN's control-arm dynamics, not just one type label. If it is NOT SUPPORTED, that agrees with the model.
+- Caveat: the model has no standard-of-care arm. Untreated control is not the same as the SOC control in trials, so the comparison is sign-level only.

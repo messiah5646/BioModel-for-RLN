@@ -48,3 +48,4 @@
 | 2026-12-09 | Audit r290: PASS; BQ8 CI does not discriminate old vs replenished S1 -> S1-rank decision rests on 43072371 + r287 (Hypothetical, conditional on replication) | r290 |
 | 2026-12-09 | S1W SLOW: S1 relabelled 'slow responder'; BQ2 recommends 104-week read-out (or both) for CD19-agent refractory-LN trials (Hypothetical) | r291 |
 | 2026-12-09 | PREREG-BQ13: does B-cell-depletion benefit grow 52->104 weeks in LN RCTs (real-world check of S1W)? | r292 |
+| 2026-12-09 | r293: S1W lacked an untreated control; untreated S1 also resolves (0.34->0.92), so the r291 104-week read-out recommendation is withdrawn (model side). LUMEN predicts BQ13 DD <= 0 | r293 |
