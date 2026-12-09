@@ -36,3 +36,4 @@
 | 2026-12-09 | PREREG-BQ11: S4 share from post-CAR-T repeat biopsies (BQ6's named decisive data); S4 SMALL -> deprioritise BQ4-C/S4-marker designs | r276 |
 | 2026-12-09 | r277: along u=0.15 all-comers 20-21/arm, best enrichment 13-21 (saves <=~7/arm); marker work is a refinement; r273 predicts BQ11 S4 SMALL (recorded pre-harvest) | r277 |
 | 2026-12-09 | BQ11 UNDERPOWERED (n 9, coding ambiguous); biopsy activity alone cannot define S4 -> parked; re-open with >=15 biopsies + activity index + clinical response | r278 |
+| 2026-12-09 | r279: r278 '8/9 active responders' likely baseline-class labelling (base rate 0.21, P<0.001); claim withdrawn; D3 activity enrichment stays | r279 |

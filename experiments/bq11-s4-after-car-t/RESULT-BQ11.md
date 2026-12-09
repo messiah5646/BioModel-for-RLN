@@ -23,3 +23,15 @@
 - None formal.
 - BQ11 is parked. Its re-open condition is a post-CAR-T series of 15 or more biopsies with per-patient activity index AND clinical response, so that S4 = active AND non-responding.
 - r277's prediction (S4 SMALL) remains untested.
+
+**r279 sanity check (post hoc, descriptive; uses only data already screened in BQ6):**
+- BQ6's screen recorded residual activity in clinical responders after standard therapy:
+  - 32353879: 10/42 with AI > 3 at UPCR < 1
+  - 36325009: 11/56 with AI >= 2 after clinical remission
+  - Together: 21/98 = 0.21 (0.14-0.31).
+- Non-responders in BQ6 were active in 0.64. Activity therefore discriminates moderately (odds ratio about 6.7) but is not absent in responders.
+- Against that background, 8/9 active-class responders after a deeper therapy is improbable: P = 0.0006 at a responder rate of 0.31, and P = 0.02 even at 0.5.
+- **More likely reading:** the Table 1 column carries the baseline ISN class rather than the 1-year one, or (A/C) marks lesions already resolving. The text ("disappearance of cellular crescents", "marked amelioration") fits that.
+- **Correction to r278:** the claim that "biopsy activity cannot mark S4" is withdrawn as unsupported. Activity is about 3 times as common in non-responders as in responders (0.64 vs 0.21).
+- What r278 got right: an S4 event needs activity AND clinical non-response.
+- Activity-marker enrichment (D3) is not weakened by r278.
