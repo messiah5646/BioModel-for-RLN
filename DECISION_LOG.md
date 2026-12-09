@@ -41,3 +41,4 @@
 | 2026-12-09 | PREREG-BQ12: relapse after CD19-class vs BCMA-class CAR-T as 2nd test of plasma-cell lever; only large gaps detectable | r281 |
 | 2026-12-09 | BQ12 UNDERPOWERED (BCMA k1); CD19 relapse 3/35; S1 long-lived reservoir challenged (43072371, Emerging); candidate: respecify S1 as replenished pool | r283 |
 | 2026-12-09 | PREREG-S1R: shorten Pl lifespan (x1-30) in S1; RECONCILES if gap <= +0.12 at m<=10 -> plasma-cell regimens lose S1 rank | r284 |
+| 2026-12-09 | Audit r285: PASS; 43072371 wording (mouse tagging; recurrence species unstated) | r285 |

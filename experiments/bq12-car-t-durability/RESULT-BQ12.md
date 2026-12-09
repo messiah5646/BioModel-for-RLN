@@ -30,3 +30,4 @@
 - Registry flag: LUMEN's S1 long-lived plasma-cell reservoir is challenged by external mechanistic evidence (Emerging, 1 study). It is not a refutation; clinical durability data are too thin.
 - Next model step, if it is taken: make the S1 reservoir a replenished pool (B-cell-fed), not a long-lived one. That would shrink the plasma_targeting advantage towards the BQ8 point estimate.
 - Re-open BQ12 when 3 or more BCMA-class cohorts report relapse counts.
+\n**Audit r285:** 43072371's molecular tagging was done in mouse models. The abstract does not name the species for the recurrence-origin finding; perivascular plasma-cell enrichment was seen in patients. The label is unchanged.\n

@@ -10,3 +10,4 @@
 - **Decision:** none formal. A candidate model change is queued: make the reservoir a replenished, B-cell-fed pool. It needs its own PREREG.
 
 **Next:** round 284, then the r285 audit.
+\n**Audit r285:** 43072371's molecular tagging was done in mouse models. The abstract does not name the species for the recurrence-origin finding; perivascular plasma-cell enrichment was seen in patients. The label is unchanged.\n
