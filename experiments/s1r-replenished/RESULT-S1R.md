@@ -33,3 +33,4 @@ The same holds in both damage forms, with 64/64 sets each. The remaining +0.07 c
 - The result is identical: S1 anti-CD19 response is 0.44 at m = 1 and 1.00 at m = 3, 10 and 30, in both forms, 64/64 sets.
 - So the result is driven by turnover (lifespan), not by pool size.
 - For scale: the core's d_Pl = 0.0019/day is a half-life of about 1 year; m = 3 is about 4 months.
+\n**Audit r290:** BQ8's CI (-0.11 to +0.35) contains both the current (+0.19) and the replenished (+0.07) gap, so BQ8 does not discriminate between them. The S1-rank decision rests mainly on 43072371 (Emerging) and r287's fragility result. It stays Hypothetical, conditional on replication.\n

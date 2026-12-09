@@ -12,3 +12,4 @@
 **Next:** W1 weekly on 2026-12-14; candidate: the S1 default-typing decision.
 
 **Robustness check (post hoc, declared):** the same result holds when only plasma-cell turnover changes and pool size is kept fixed. The model's plasma-cell half-life goes from about 1 year to about 4 months.
+\n**Audit r290:** BQ8's CI (-0.11 to +0.35) contains both the current (+0.19) and the replenished (+0.07) gap, so BQ8 does not discriminate between them. The S1-rank decision rests mainly on 43072371 (Emerging) and r287's fragility result. It stays Hypothetical, conditional on replication.\n
