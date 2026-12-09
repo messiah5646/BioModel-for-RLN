@@ -1,0 +1,92 @@
+{
+ "S5": {
+  "linear": {
+   "cd19_depletion@80": 0.890625,
+   "plasma_targeting@80": 1.0
+  },
+  "threshold1x": {
+   "cd19_depletion@80": 0.890625,
+   "plasma_targeting@80": 1.0
+  }
+ },
+ "summary": {
+  "linear|m=1": {
+   "n": 64,
+   "S1": {
+    "cd19_depletion@80": 0.4375,
+    "plasma_targeting@80": 1.0
+   },
+   "gap": 0.193
+  },
+  "linear|m=3": {
+   "n": 64,
+   "S1": {
+    "cd19_depletion@80": 1.0,
+    "plasma_targeting@80": 1.0
+   },
+   "gap": 0.069
+  },
+  "linear|m=10": {
+   "n": 64,
+   "S1": {
+    "cd19_depletion@80": 1.0,
+    "plasma_targeting@80": 1.0
+   },
+   "gap": 0.069
+  },
+  "linear|m=30": {
+   "n": 64,
+   "S1": {
+    "cd19_depletion@80": 1.0,
+    "plasma_targeting@80": 1.0
+   },
+   "gap": 0.069
+  },
+  "threshold1x|m=1": {
+   "n": 64,
+   "S1": {
+    "cd19_depletion@80": 0.4375,
+    "plasma_targeting@80": 1.0
+   },
+   "gap": 0.193
+  },
+  "threshold1x|m=3": {
+   "n": 64,
+   "S1": {
+    "cd19_depletion@80": 1.0,
+    "plasma_targeting@80": 1.0
+   },
+   "gap": 0.069
+  },
+  "threshold1x|m=10": {
+   "n": 64,
+   "S1": {
+    "cd19_depletion@80": 1.0,
+    "plasma_targeting@80": 1.0
+   },
+   "gap": 0.069
+  },
+  "threshold1x|m=30": {
+   "n": 64,
+   "S1": {
+    "cd19_depletion@80": 1.0,
+    "plasma_targeting@80": 1.0
+   },
+   "gap": 0.069
+  }
+ },
+ "reconciling_m": {
+  "linear": [
+   3,
+   10
+  ],
+  "threshold1x": [
+   3,
+   10
+  ]
+ },
+ "verdict": "RECONCILES",
+ "run_utc": "2026-12-09T06:26:52Z",
+ "git_head": "c1c3630",
+ "prereg_commit": "0067d21 2026-12-09T05:24:38+00:00"
+}

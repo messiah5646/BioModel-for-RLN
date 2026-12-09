@@ -65,3 +65,4 @@ The decisive data type BQ6 named: repeat biopsies in B-cell-depleted LN patients
 ## BQ12 (r281): does BCMA coverage make CAR-T remissions in SLE more durable?
 This is a second endpoint for LUMEN's plasma-cell lever: relapse after CD19-class vs BCMA-class CAR-T. PREREG experiments/bq12-car-t-durability/PREREG-BQ12.md. Status: PREREG pushed r281; harvest >= 1 h + 2 min later. Power: only a large gap (about 0.25 vs 0.05) is detectable.
 Status (BQ12): r283 UNDERPOWERED (BCMA class 1 cohort, n 11). CD19-class relapse 3/35. External Cell 2026 (43072371) says lupus plasma cells are short-lived and B-cell-replenished, which challenges LUMEN's long-lived S1 reservoir (Emerging, 1 study).
+S1R (r286): RECONCILES. With a d_Pl 3x shorter (replenished plasma cells), S1 becomes fully CD19-responsive and the plasma-cell gap drops to +0.07 (S5 only). BQ2 plasma-cell regimens lose their S1 rank (Hypothetical).
