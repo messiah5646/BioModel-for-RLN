@@ -16,7 +16,7 @@
 - Under cd19_depletion@80, treated responses barely depend on s_inf. S1 median UPCR ratio is 0.519 vs 0.527, and the responders are 28/64 vs 28/64. S5 is 57/64 in both.
 - So the rescue prediction (0.425) is identical to r264's uncalibrated value. Fixing SOC strength fixes the control arm but not the treated arm.
 - The rescue gap comes from the type mix (the damage-only share 0.36 and the S1 response). That is the r264 explanation, not from SOC strength.
-- Only scenarios with a damage-only share <= 0.14 and no S4 (0.57-0.66) reach the observed CI.
+- Only scenarios with a damage-only share <= 0.23 and no S4 (0.51-0.66) reach the observed CI (corrected in audit r310; was '<= 0.14').
 
 **Decision (pre-registered):**
 - LUMEN stops printing absolute drug gaps and trial sizes. The BQ track reports **rankings only** (rule 8 entry added).
