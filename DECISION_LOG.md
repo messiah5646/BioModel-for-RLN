@@ -65,3 +65,4 @@
 | 2026-12-09 | PREREG-BQ14: does the cross-class regimen ranking survive per-class strength mis-scaling (1/3-1x)? Decides whether LUMEN reports any cross-class ranking | r309 |
 | 2026-12-09 | Audit r310 PASS; RT-1 scenario cut-off corrected 0.14 -> 0.23 | r310 |
 | 2026-12-09 | BQ14 ROBUST: cross-class ranking survives strength mis-scaling (5/6 cells; S4-threshold tie); rankings remain LUMEN's output | r311 |
+| 2026-12-09 | PREREG-BQ15: is antibody clearance (top-ranked component) borne out in patients? Model predicts ~100% response; comparative test skipped (power < 0.5, rule 9(iv)) | r312 |
