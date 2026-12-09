@@ -14,3 +14,6 @@
 **Next:** CAC-2, a broader pre-registered search to pass 300 patients.
 
 Sources: PubMed, doi:10.1002/art.34359, doi:10.2215/CJN.0000000000000297, doi:10.1002/art.38037.
+
+
+**R-20261209-2:** amendment f59a826 (verdict meanings) came 32 min before harvest. It is 12b-timed for the thresholds only; the amended meanings are not 12b-timed.

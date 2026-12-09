@@ -1,5 +1,7 @@
 # Research ledger — SLE / refractory lupus nephritis (LUMEN)
 
+**Absolute drug effects and trial sizes are PROVISIONAL:** the control arm over-responds (0.72 vs 0.51, k 3, n 219, r298; 0.47, k 4, n 287, r301) and rescue under-responds (0.43 vs 0.70, n 445, r264). Rankings only until recalibrated (R-20261209-1; rankings checked robust to SOC strength in r304).
+
 Started round 208 (2026-12-07) at Thomas's request, so a new session can see in one page what is finished, what
 is only proposed, and what the next most valuable task is, without re-reading 207 rounds.
 

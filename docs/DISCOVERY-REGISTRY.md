@@ -1,5 +1,7 @@
 # Novelty and discovery registry (Part 0.13 s10)
 
+**Absolute drug effects and trial sizes are PROVISIONAL:** the control arm over-responds (0.72 vs 0.51, k 3, n 219, r298; 0.47, k 4, n 287, r301) and rescue under-responds (0.43 vs 0.70, n 445, r264). Rankings only until recalibrated (R-20261209-1; rankings checked robust to SOC strength in r304).
+
 Started round 231 (2026-12-08), seeded from earlier rounds. One registry for the project. Rows are never deleted; rejected
 hypotheses stay as negative results. **Class** (s10): A established, B new relationship supported by existing evidence,
 C new computational hypothesis, D unexplored biological possibility, E experimentally validated new finding.

@@ -60,3 +60,4 @@
 | 2026-12-09 | PREREG-SINF: do BQ2 regimen rankings survive s_inf 0.5? (informs T's recalibration decision) | r302 |
 | 2026-12-09 | SINF ROBUST: BQ2 rankings unchanged at s_inf 0.5 (6/6, tau 1.0); trial n ~2.5x smaller; provisional flag narrowed to sizes | r304 |
 | 2026-12-09 | Audit r305 PASS; SINF trial-size ratio caveat (mixed_thirds population) | r305 |
+| 2026-12-09 | r306: reviewer items R-1..R-4 done (PROVISIONAL tags, r273/r277 wording, rule 9(iv) power amendment, headers); PREREG-RT1 calibrate-then-validate | r306 |

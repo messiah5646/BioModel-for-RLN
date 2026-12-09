@@ -1,4 +1,10 @@
-# CURRENT_PRIORITIES (Part 0, s0.4) - re-ranked 2026-12-08 08:45 UTC (big questions, docs/BIG-QUESTIONS.md)
+# CURRENT_PRIORITIES (Part 0, s0.4) - re-ranked 2026-12-09 15:55 UTC (round 306)
+
+**Now (r306):** RT-20261209-1, calibrate s_inf on the CAC arms and validate on the r264 rescue > T's recalibrate-or-wait decision (CAC-2 parked, n 287) > W1 weekly 2026-12-14. Recent: BQ13 UNDERPOWERED (r294); S1W withdrawn (r293); SINF ROBUST (r304). Audit checklist: header dates must fall inside the audit window.
+
+(Previous header, 2026-12-08 08:45:)
+
+**Absolute drug effects and trial sizes are PROVISIONAL:** the control arm over-responds (0.72 vs 0.51, k 3, n 219, r298; 0.47, k 4, n 287, r301) and rescue under-responds (0.43 vs 0.70, n 445, r264). Rankings only until recalibrated (R-20261209-1; rankings checked robust to SOC strength in r304).
 
 **From round 244: BQ4 (S4 vs S2 type marker; PREREG-BQ4, parts from ~12:00 UTC) > BQ3 re-check with W1 (2026-12-14) > round 245 audit.**
 BQ7 PREREG pushed r259 (damage vs rescue failure; harvest >= 17:56 UTC). BQ6 UNDERPOWERED r258 (n 36; 64% of non-responders active, descriptive). BQ1 UNDERPOWERED (r243, data listed in TODO), BQ2 'stratify first' (r242; conditional on S4 share, audit r255), BQ3 0/38 posted (r240).

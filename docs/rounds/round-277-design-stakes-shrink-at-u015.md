@@ -12,3 +12,6 @@
 **Next:** BQ11 harvest from 02:26 UTC.
 
 **Audit r280:** "at most about a third" holds at u = 0.15. At u = 0.26, enrichment saves up to about half (30-33 -> 15-18 per arm). Still a refinement: no scenario needs more than 33 per arm.
+
+
+**R-20261209-1 (r306):** the BQ4 demotion above is CONDITIONAL. It holds only if the calibrated model keeps u near 0.15, and it is undone until calibration (RT-20261209-1 / CAC).

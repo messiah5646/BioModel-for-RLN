@@ -1,4 +1,4 @@
-# r273 synthesis (post hoc, Hypothetical): three rescue classes pin the non-responsive share at about 0.15
+# r273 synthesis (post hoc, Hypothetical): three rescue classes give a post hoc estimate of the non-responsive share, about 0.15
 
 **New value:**
 - Audit r270 widened r268's band to 0.14-0.38. That came from intersecting confidence intervals from two classes, before the CAR-T data (r271) existed.
@@ -24,3 +24,6 @@
 - r270's "u = 0.14-0.38" is narrowed to **u = 0.07-0.26** now that CAR-T counts are in. u = 0.36 (the r263 scenario of 42-45 per arm) is disfavoured.
 - Trial sizing goes back to the S2 = 0.14 rows of the r263 grid: 19-20 per arm with no S4, rising to 27-45 if a quarter of the remainder is S4.
 - r270's main point still holds: the r268 calculation hid its assumptions. This run makes them explicit.
+
+
+**R-20261209-1 (r306):** wording changed from 'pins' and 'robust' to 'post hoc estimate, conditional on the model's uncalibrated per-type response probabilities'.

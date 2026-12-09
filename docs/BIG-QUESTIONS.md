@@ -1,4 +1,8 @@
-# Big questions (Thomas, live 2026-12-08 08:43 UTC: "why are the rounds so small, make the questions bigger")
+# Big questions (status refreshed 2026-12-09 round 306: BQ1-BQ13 parked or UNDERPOWERED; CAC/CAC-2 UNDERPOWERED; SINF ROBUST; see the end of the file)
+
+Original brief (Thomas, live 2026-12-08 08:43 UTC: "why are the rounds so small, make the questions bigger")
+
+**Absolute drug effects and trial sizes are PROVISIONAL:** the control arm over-responds (0.72 vs 0.51, k 3, n 219, r298; 0.47, k 4, n 287, r301) and rescue under-responds (0.43 vs 0.70, n 445, r264). Rankings only until recalibrated (R-20261209-1; rankings checked robust to SOC strength in r304).
 
 From round 240 on, the loop works on a few large questions instead of single checks. Each question is a multi-part programme
 under ONE umbrella PREREG (all parts, decision rules and the final synthesis fixed up front; rule 12b: analysis >= 1 h after the

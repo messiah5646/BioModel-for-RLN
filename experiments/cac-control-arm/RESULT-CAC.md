@@ -30,3 +30,6 @@ BELONG's arm n is inferred, because 41/75 and 44/75 reproduce the reported 54.7%
 **Sources:** PubMed. DOIs as listed above.
 
 **Audit r300 correction:** at s_inf of about 0.49 the week-104 gap stays positive but is **smaller** than the week-52 gap (sens_sinf: 'none' 27 -> 6 points, S1 34 -> 28). It does not grow. Growth needs s_inf >= 0.6.
+
+
+**R-20261209-2:** amendment f59a826 (verdict meanings) came 32 min before harvest. It is 12b-timed for the thresholds only; the amended meanings are not 12b-timed.
