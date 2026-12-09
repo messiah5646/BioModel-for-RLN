@@ -1,0 +1,74 @@
+{
+ "rank1_same": 6,
+ "taus": {
+  "S1|linear|base": 1.0,
+  "S1|threshold1x|base": 1.0,
+  "S4|linear|base": 1.0,
+  "S4|threshold1x|base": 1.0,
+  "S5|linear|base": 1.0,
+  "S5|threshold1x|base": 1.0
+ },
+ "median_tau": 1.0,
+ "verdict": "ROBUST",
+ "trial_mixed": {
+  "antibody_clearance@80|linear|mixed_thirds": {
+   "old": 38,
+   "new": null,
+   "soc_old": 0.359,
+   "soc_new": null
+  },
+  "antibody_clearance@80|threshold1x|mixed_thirds": {
+   "old": 43,
+   "new": null,
+   "soc_old": 0.375,
+   "soc_new": null
+  },
+  "plasma_targeting+antibody_clearance|linear|mixed_thirds": {
+   "old": 38,
+   "new": null,
+   "soc_old": 0.359,
+   "soc_new": null
+  },
+  "plasma_targeting+antibody_clearance|threshold1x|mixed_thirds": {
+   "old": 43,
+   "new": null,
+   "soc_old": 0.375,
+   "soc_new": null
+  }
+ },
+ "top3_new": {
+  "S1|linear|base": [
+   "plasma_targeting+antibody_clearance",
+   "antibody_clearance>plasma_targeting",
+   "plasma_targeting@40"
+  ],
+  "S1|threshold1x|base": [
+   "antibody_clearance@80",
+   "antibody_clearance>plasma_targeting",
+   "antibody_clearance@40"
+  ],
+  "S4|linear|base": [
+   "plasma_targeting+antibody_clearance",
+   "antibody_clearance>plasma_targeting",
+   "plasma_targeting@40"
+  ],
+  "S4|threshold1x|base": [
+   "antibody_clearance@80",
+   "antibody_clearance>plasma_targeting",
+   "antibody_clearance@40"
+  ],
+  "S5|linear|base": [
+   "plasma_targeting+antibody_clearance",
+   "antibody_clearance>plasma_targeting",
+   "plasma_targeting@40"
+  ],
+  "S5|threshold1x|base": [
+   "antibody_clearance@80",
+   "antibody_clearance>plasma_targeting",
+   "antibody_clearance@40"
+  ]
+ },
+ "run_utc": "2026-12-09T14:57:00Z",
+ "git_head": "9fe9119",
+ "prereg_commit": "9fe9119 2026-12-09T13:54:15+00:00"
+}
