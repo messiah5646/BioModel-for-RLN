@@ -71,3 +71,4 @@ S1W (r291): SLOW. 36/36 S1 week-52 non-responders respond by week 104 under anti
 ## BQ13 (r292): does B-cell-depletion benefit grow from week 52 to 104?
 Real-world check of r291 (S1 slow responders). PREREG experiments/bq13-late-response/PREREG-BQ13.md. Status: PREREG pushed; harvest >= 1 h + 2 min later.
 BQ13 r293: LUMEN's fixed prediction is DD <= 0 (the control flare resolves anyway). r291's 104-week read-out recommendation is withdrawn because S1W had no untreated control.
+BQ13 r294: UNDERPOWERED (only NOBILITY, n 125; DD +0.06, CI -0.16..0.29). Lead: the model's control arm resolves while the real SOC arm stays flat.

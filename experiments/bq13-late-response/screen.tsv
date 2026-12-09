@@ -1,0 +1,11 @@
+pmid	decision	reason
+33186226	exclude	review
+23917158	exclude	review
+41978236	exclude	systematic review (REGENCY+NOBILITY; no new 52/104 pair)
+30898822	exclude	SLE protocol, no LN results
+40911722	exclude	network meta-analysis
+34615636	include	NOBILITY primary: CRR wk52 22/63 vs 14/62, wk104 26/63 vs 14/62
+37947366	exclude	NOBILITY post hoc (same trial; CRR on <=7.5 mg pred at wk76/104 only, different endpoint)
+37462818	exclude	network meta-analysis
+39927615	exclude	REGENCY: primary at wk76; abstract gives no wk52+wk104 pair
+42791028	exclude	registry, not RCT; wk52 only
