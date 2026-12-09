@@ -1,0 +1,1 @@
+s1 38, s2 16, s3 2, s4 11 hits; ~60 unique; all titles screened, abstracts of all non-review RCT records checked for placebo ORR/PRR wk48-56

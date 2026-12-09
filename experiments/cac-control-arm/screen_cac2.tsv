@@ -1,0 +1,14 @@
+pmid	decision	reason
+36058429	include	BLISS-LN East Asian prespecified subgroup: placebo PERR wk52 37% of 68 (flag PERR)
+32937045	exclude	BLISS-LN primary: wk104 only in abstract
+33971155	exclude	AURORA 1: CRR wk52 only (23% placebo); no ORR/PRR in abstract
+30420324	exclude	AURA-LV: CRR wk24/48 only
+36039949	exclude	integrated voclosporin analysis: CRR only
+41410387	exclude	AURORA 2 Asian post hoc, 3-year UPCR
+32755035	exclude	open-label; comparator arm is rituximab+CYC (active), not placebo+SOC
+35144924	exclude	TULIP-LN: UPCR change and CRR only
+41092316	exclude	SELUNE: CRR only
+39927615	exclude	REGENCY: wk76
+34615636	exclude	NOBILITY: CRR only in abstract
+41241398	exclude	ALLURE biomarker substudy: response counts pooled across arms
+others	exclude	reviews, meta-analyses, protocols, post hoc without wk52 placebo ORR/PRR (see hits)

@@ -56,3 +56,4 @@
 | 2026-12-09 | CAC UNDERPOWERED (k3 n219); pooled SOC ORR 0.51 vs model 0.72 (descriptive over-resolution); recalibration not applied; CAC-2 queued | r298 |
 | 2026-12-09 | PREREG-CAC2 (broader control-arm search; decides s_inf recalibration) | r299 |
 | 2026-12-09 | Audit r300 PASS; corrected r298 (at s_inf~0.49 the wk104 gap shrinks, not grows) | r300 |
+| 2026-12-09 | CAC-2 UNDERPOWERED (k4 n287); same direction; parked; recalibration decision put to T | r301 |
