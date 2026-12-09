@@ -295,4 +295,5 @@ When a P item points at a main-queue item ("P2 = Q53"), mark both done with the 
 - [done: r274 UNDERPOWERED k2 n446; RR 0.71 (0.54-0.94); add-on gain not smaller in relapsed] BQ10 relapsing vs new-onset response within trials (S2 accumulation)
 - [watch] BQ10 follow-up: AURORA / NOBILITY / REGENCY post hoc papers with relapse-status response counts (would bring BQ10 to 3+ trials)
 - [done/parked: r278 UNDERPOWERED n 9 (8/9 or 0/9 by coding); event definition does not map onto S4; re-open needs >= 15 biopsies with activity + clinical response] BQ11 S4 share from post-CAR-T repeat biopsies
-- [doing: PREREG-BQ12 pushed round 281; harvest due >= 1 h + 2 min later] BQ12 CAR-T relapse by target class (plasma-cell lever, durability)
+- [done: r283 UNDERPOWERED (BCMA k1 n11; CD19 3/35 relapsed); S1 long-lived reservoir challenged by 43072371] BQ12 CAR-T relapse by target class (plasma-cell lever, durability)
+- [todo-candidate] S1 reservoir respecification: replenished (B-cell-fed) plasma pool vs long-lived; check whether it reproduces BQ8 +0.12 and BQ12 durability (needs PREREG; decision: plasma_targeting lever size in BQ2)
