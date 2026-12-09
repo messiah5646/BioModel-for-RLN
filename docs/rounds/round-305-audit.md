@@ -6,4 +6,4 @@
 - **Numbers:** the placebo-arm numbers (n 287, pooled 47%) and the identical regimen ranking (6/6, tau 1.0) reproduce.
 - **Caveat:** the "trial sizes about 2.5x smaller" figure uses BQ2's equal-thirds patient mix. With the working mix (15% non-responsive) the ratio will differ, though the direction (smaller trials) holds.
 
-**Next:** the queue needs a new big question. The candidates are in AUTONOMOUS-QUEUE.md.
+**Next:** the reviewer items R-20261209-1 to R-20261209-4 and RT-20261209-1 (queued 12:20 UTC). They were missed in rounds 299-304 and are next in queue order.
