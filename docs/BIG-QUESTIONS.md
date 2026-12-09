@@ -83,3 +83,5 @@ BQ14 r311: ROBUST. The top regimen is stable under per-class strength x[1/3, 1] 
 
 ## BQ15 (r312): is antibody clearance, LUMEN's top-ranked component, borne out in patients?
 Model: ~100% of non-S4 patients respond. PREREG experiments/bq15-antibody-clearance/PREREG-BQ15.md. One-arm test; the comparative test was skipped (power < 0.5).
+
+**BQ15 result (r314): UNDERPOWERED** (k 1, n 11). Immunoadsorption cohort 6/11 remission by 1 y (0.55, 0.28-0.79) vs model ~1.0; descriptive only. Parked.

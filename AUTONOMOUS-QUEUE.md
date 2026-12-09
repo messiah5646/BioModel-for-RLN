@@ -311,4 +311,4 @@ When a P item points at a main-queue item ("P2 = Q53"), mark both done with the 
 
 - **Rule 8 entry (r308, RT-20261209-1 NOT VALIDATED):** LUMEN does not print absolute drug gaps or trial sizes. The BQ track reports regimen RANKINGS only, until a pre-registered calibrate-then-validate test passes. SOC-strength calibration alone cannot pass, because treated responses do not depend on s_inf (r308).
 - [done r311: ROBUST (5/6 cells 20/20; S4-threshold 12/20, tie within antibody-clearance regimens)] BQ14 ranking robustness to per-class strength mis-scaling (experiments/bq14-strength-perturb). New value: tests LUMEN's last reported output (rankings) against the r308 failure mode.
-- [doing: PREREG-BQ15 r312; harvest >= 19:57 UTC] BQ15 antibody clearance (LUMEN's top-ranked component) vs patient data, one-arm test (experiments/bq15-antibody-clearance)
+- [parked: r314 UNDERPOWERED k1 n11, 6/11 IAS remission (0.55, 0.28-0.79) vs model ~1.0; re-open on a 2nd LN apheresis arm with counts] BQ15 antibody clearance (LUMEN's top-ranked component) vs patient data, one-arm test (experiments/bq15-antibody-clearance)
