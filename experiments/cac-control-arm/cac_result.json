@@ -34,7 +34,7 @@
   "verdict": "UNDERPOWERED",
   "model": 0.719
  },
- "run_utc": "2026-12-09T11:56:51Z",
- "git_head": "f59a826",
+ "run_utc": "2026-12-09T12:23:46Z",
+ "git_head": "e7c26b3",
  "prereg_commit": "f59a826 2026-12-09T11:24:21+00:00"
 }
