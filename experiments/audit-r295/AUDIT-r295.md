@@ -18,3 +18,5 @@
 - The r294 lead stays **Emerging (weak)**, framed as a question, not a mismatch.
 
 Verdict: PASS. The decisions of r293 (104-week recommendation withdrawn) and r294 (BQ13 UNDERPOWERED) stand.
+
+**Correction (r297):** the model's control arm already includes standard care (s_inf 0.3), so it is not 'untreated'. The DD <= 0 prediction holds only at s_inf 0.3. With weaker SOC (s_inf >= 0.6) the gap grows by week 104 (experiments/cac-control-arm/sens_sinf.json).

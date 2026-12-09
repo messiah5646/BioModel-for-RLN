@@ -52,3 +52,4 @@
 | 2026-12-09 | BQ13 UNDERPOWERED (k1 n125); queue control-arm calibration of LUMEN | r294 |
 | 2026-12-09 | Audit r295 PASS; r294 control-arm wording corrected (endpoint mismatch: UPCR-halving vs CRR) | r295 |
 | 2026-12-09 | PREREG-CAC: is LUMEN's untreated course calibrated vs SOC control arms (ORR wk52)? Model none-type share 0.72 fixed pre-harvest | r296 |
+| 2026-12-09 | r297: model control = SOC (s_inf 0.3), not untreated (corrects r293/r295). Drug gaps vary ~6x with s_inf; absolute effect sizes and trial sizes provisional until CAC | r297 |

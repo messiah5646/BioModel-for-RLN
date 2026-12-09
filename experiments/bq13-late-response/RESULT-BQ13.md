@@ -28,3 +28,5 @@
 - Re-open BQ13 when a second B-cell-depletion RCT publishes CRR at both week 52 and week 104 (e.g. REGENCY full text, or a rituximab/ocrelizumab long-term report).
 
 **Audit r295 note:** LUMEN's response (a 50% or greater UPCR fall) is not CRR, so the "72% vs 23%" levels are not comparable. Only the trend direction is, and weakly. The control-arm calibration must use a matched endpoint.
+
+**Correction (r297):** the model's control arm already includes standard care (s_inf 0.3), so it is not 'untreated'. The DD <= 0 prediction holds only at s_inf 0.3. With weaker SOC (s_inf >= 0.6) the gap grows by week 104 (experiments/cac-control-arm/sens_sinf.json).

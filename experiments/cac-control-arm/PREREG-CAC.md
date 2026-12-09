@@ -32,3 +32,17 @@
 **Caveat:** untreated is not SOC. Real patients all get SOC, so the test is one-sided by design. A model untreated share at or above SOC is the problem signal.
 
 **Timing:** harvest no earlier than 1 h + 2 min after this commit.
+
+## Addendum (round 297, before harvest)
+**Correction of framing.**
+- LUMEN's "untreated" arm is not untreated. The core applies background MMF/steroid-like immunosuppression, s(t) = s_inf + (1 - s_inf)·exp(-t/tau_s), with s_inf 0.3 (core_rln.py lines 66-67). So the model's control arm IS a standard-of-care arm.
+- The comparison is therefore like-for-like, and the caveat above ("untreated is not SOC") is withdrawn.
+- Verdict meanings: OVER-RESOLVES = the model's SOC is too strong. PLAUSIBLE becomes "the model's SOC is too weak". INSIDE = calibrated.
+
+**Recalibration map (sens_sinf.py, 64 sets, 'none' type, week-52 control share):**
+
+| s_inf | 0.3 | 0.45 | 0.6 | 0.8 |
+|---|---|---|---|---|
+| control share at week 52 | 0.75 | 0.61 | 0.22 | 0.00 |
+
+If the verdict is not INSIDE, s_inf will be re-set by interpolating this map at the pooled ORR. That is a post-verdict step and is labelled as such.
