@@ -67,3 +67,4 @@
 | 2026-12-09 | BQ14 ROBUST: cross-class ranking survives strength mis-scaling (5/6 cells; S4-threshold tie); rankings remain LUMEN's output | r311 |
 | 2026-12-09 | PREREG-BQ15: is antibody clearance (top-ranked component) borne out in patients? Model predicts ~100% response; comparative test skipped (power < 0.5, rule 9(iv)) | r312 |
 | 2026-12-09 r314 | BQ15 UNDERPOWERED (k1 n11; IAS 6/11 vs model ~1.0, descriptive only); parked, BQ2 unchanged |
+| 2026-12-09 r315 | Audit 311-314 PASS; r314 BQ15 direction claim withdrawn (endpoint stricter than model's) |

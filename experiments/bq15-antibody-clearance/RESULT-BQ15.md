@@ -10,3 +10,5 @@ New value: first check of LUMEN's top-ranked component (antibody clearance) agai
 - Descriptive only (not a verdict): 6/11 = 0.55, Wilson 95% 0.28-0.79, against the model's ~1.0 in non-S4 types. The direction disagrees with the model, and the declared prior (Lewis 1992 null) points the same way, but the PREREG rule does not allow a verdict.
 - Caveat: this cohort was refractory to conventional therapy, so it is closest to the model's non-responder types; the model predicts S4 does not respond (0/0), which could explain part of a shortfall.
 - Action: none on BQ2. The rule 8 entry (rankings only) stands. Parked; re-open with a second LN apheresis arm with counts (full texts of Loo 2010 or Lewis 1992 would do).
+
+**Audit r315 note:** the included endpoint (proteinuria <= 1.0 g/d) is stricter than the model's UPCR halving; the abstract's mean fall is 75%. 0.55 is a lower bound for the matched endpoint, so the descriptive gap is not informative about direction.
