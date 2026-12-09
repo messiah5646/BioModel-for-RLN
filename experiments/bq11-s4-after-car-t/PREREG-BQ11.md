@@ -42,3 +42,11 @@ The primary analysis includes them. A sensitivity analysis excludes them, so it 
 - 1 event: 0.32 at n 15, 0.25 at n 20, 0.17 at n 30.
 - 2 events: 0.32 at n 20, 0.22 at n 30.
 - So S4 SMALL needs about 20 or more biopsies with at most 1 event, or 30 with 2.
+
+**Pre-harvest note (round 277, before any BQ11 search; does not change the rule):**
+- r273 gives u = S2 + S4 = 0.15 (0.07-0.26). Under LUMEN, S4 does not respond to CAR-T, so S4 <= u, and r273 therefore predicts **S4 SMALL**.
+- So BQ11 is a biopsy-based check of a response-based estimate.
+- Stakes, computed in experiments/bq2-regimen/u015_split.json along the u line:
+  - at u = 0.15, all-comers needs 20-21 per arm, the S4-marker design 13-21, and activity enrichment 13-21, depending on how u splits between S2 and S4;
+  - the best design saves at most about 7 patients per arm.
+- BQ11 decides which marker to use (activity vs S4). It no longer decides whether a trial is feasible.

@@ -34,3 +34,4 @@
 | 2026-12-09 | BQ10 UNDERPOWERED (BLISS-LN 2 arms n 446): relapsed RR 0.71; add-on gain not smaller -> relapse deficit not all S2; stratify trials by relapse status | r274 |
 | 2026-12-09 | Audit r275: r271 '3/3 non-responders damage-only' corrected to 1 explicit + 1 group-level association (Emerging, weak); BQ9 verdict and r273 fit unaffected | r275 |
 | 2026-12-09 | PREREG-BQ11: S4 share from post-CAR-T repeat biopsies (BQ6's named decisive data); S4 SMALL -> deprioritise BQ4-C/S4-marker designs | r276 |
+| 2026-12-09 | r277: along u=0.15 all-comers 20-21/arm, best enrichment 13-21 (saves <=~7/arm); marker work is a refinement; r273 predicts BQ11 S4 SMALL (recorded pre-harvest) | r277 |
