@@ -57,4 +57,4 @@ LUMEN predicts plasma-cell-targeted rescue beats anti-CD20 rescue by +0.22 (S2 0
 If S2 >= 0.14 (r268), no therapy exceeds ~0.86 renal response in refractory LN. Tested on published CAR-T LN cohorts. PREREG experiments/bq9-car-t-ceiling/PREREG-BQ9.md. Status: r271 UNDERPOWERED (n 19); pooled 0.78 (0.55-0.91), ceiling not broken. All 3 CAR-T non-responders were attributed by authors to chronic damage or podocytopathy (Emerging evidence that S2 exists).
 
 ## BQ10 (r272): does resistance build up with each LN flare?
-Within trial arms, is renal response lower in relapsing than in new-onset LN? LUMEN's S2 accumulation predicts a risk ratio <= 0.86. PREREG experiments/bq10-relapse-accumulation/PREREG-BQ10.md. Status: PREREG pushed r272; harvest >= 1 h + 2 min later.
+Within trial arms, is renal response lower in relapsing than in new-onset LN? LUMEN's S2 accumulation predicts a risk ratio <= 0.86. PREREG experiments/bq10-relapse-accumulation/PREREG-BQ10.md. Status: r274 UNDERPOWERED (BLISS-LN only, 2 arms, n 446). Relapsed vs new-onset RR 0.71 (0.54-0.94). The belimumab gain is not smaller in relapsed patients, so the deficit is not damage alone (Hypothetical).

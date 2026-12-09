@@ -1,0 +1,36 @@
+{
+ "arms": [
+  {
+   "trial": "BLISS-LN",
+   "pmid": "37463054",
+   "arm": "belimumab+SOC",
+   "endpoint": "PERR wk104",
+   "x_rel": "27",
+   "n_rel": "75",
+   "x_new": "69",
+   "n_new": "148"
+  },
+  {
+   "trial": "BLISS-LN",
+   "pmid": "37463054",
+   "arm": "placebo+SOC",
+   "endpoint": "PERR wk104",
+   "x_rel": "17",
+   "n_rel": "75",
+   "x_new": "55",
+   "n_new": "148"
+  }
+ ],
+ "pool": {
+  "rr": 0.710015125389484,
+  "lo": 0.5371927438028979,
+  "hi": 0.9384368722352149,
+  "tau2": 0.0,
+  "k": 2,
+  "n": 446,
+  "verdict": "UNDERPOWERED"
+ },
+ "run_utc": "2026-12-09T00:26:59Z",
+ "git_head": "4e2a9b7",
+ "prereg_commit": "0c046dd 2026-12-08T23:24:25+00:00"
+}

@@ -1,0 +1,11 @@
+pmid	decision	reason
+37463054	include	BLISS-LN post hoc: PERR and CRR by newly diagnosed vs relapsed, per arm
+32937045	exclude	BLISS-LN main paper; subgroups superseded by 37463054
+37947366	exclude	obinutuzumab NOBILITY post hoc; abstract has no new-onset vs relapsing counts; no open full text
+25550339;32448782	exclude	tacrolimus vs MMF RCT; no relapse-status subgroup in abstract; no open full text
+40104960	exclude	anti-CD40 phase 2; no relapse-status subgroup in abstract
+42741554	exclude	cohort, membranous class comparison
+41541783	exclude	pooled sex-difference analysis, no relapse-status split of response
+35486369;33572385	exclude	reviews
+28325471;41342907;42806593	exclude	systematic reviews or meta-analyses
+42641035	exclude	metadata not returned by connector; not screened
