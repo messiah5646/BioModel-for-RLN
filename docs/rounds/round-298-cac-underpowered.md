@@ -9,7 +9,7 @@
 - Descriptively, the model's standard care works too well (Emerging, n 219).
 
 **What it would mean:**
-- A weaker model SOC (s_inf about 0.49), which roughly doubles the model's drug gaps and makes the benefit grow by week 104 (the r297 table). That is not applied yet.
+- A weaker model SOC (s_inf about 0.49), which roughly doubles the model's drug gaps and keeps the week-104 benefit positive but smaller than at week 52 (corrected in audit r300; growth needs s_inf >= 0.6). That is not applied yet.
 
 **Next:** CAC-2, a broader pre-registered search to pass 300 patients.
 

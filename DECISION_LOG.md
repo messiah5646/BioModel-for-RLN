@@ -55,3 +55,4 @@
 | 2026-12-09 | r297: model control = SOC (s_inf 0.3), not untreated (corrects r293/r295). Drug gaps vary ~6x with s_inf; absolute effect sizes and trial sizes provisional until CAC | r297 |
 | 2026-12-09 | CAC UNDERPOWERED (k3 n219); pooled SOC ORR 0.51 vs model 0.72 (descriptive over-resolution); recalibration not applied; CAC-2 queued | r298 |
 | 2026-12-09 | PREREG-CAC2 (broader control-arm search; decides s_inf recalibration) | r299 |
+| 2026-12-09 | Audit r300 PASS; corrected r298 (at s_inf~0.49 the wk104 gap shrinks, not grows) | r300 |
