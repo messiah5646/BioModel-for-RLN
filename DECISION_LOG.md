@@ -64,3 +64,4 @@
 | 2026-12-09 | RT-1 NOT VALIDATED: LUMEN reports rankings only (no absolute drug gaps or trial sizes); rule 8 entry | r308 |
 | 2026-12-09 | PREREG-BQ14: does the cross-class regimen ranking survive per-class strength mis-scaling (1/3-1x)? Decides whether LUMEN reports any cross-class ranking | r309 |
 | 2026-12-09 | Audit r310 PASS; RT-1 scenario cut-off corrected 0.14 -> 0.23 | r310 |
+| 2026-12-09 | BQ14 ROBUST: cross-class ranking survives strength mis-scaling (5/6 cells; S4-threshold tie); rankings remain LUMEN's output | r311 |

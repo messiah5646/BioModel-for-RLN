@@ -79,3 +79,4 @@ BQ13 r294: UNDERPOWERED (only NOBILITY, n 125; DD +0.06, CI -0.16..0.29). Lead: 
 
 ## BQ14 (r309): does LUMEN's regimen ranking survive mis-scaled drug strengths?
 After RT-1 failed (r308), rankings are LUMEN's only output. PREREG experiments/bq14-strength-perturb/PREREG-BQ14.md. Status: PREREG pushed; run >= 1 h later.
+BQ14 r311: ROBUST. The top regimen is stable under per-class strength x[1/3, 1] in 5/6 cells; S4-threshold is a tie between two antibody-clearance regimens. Rankings stay LUMEN's output (Hypothetical, not patient-validated).

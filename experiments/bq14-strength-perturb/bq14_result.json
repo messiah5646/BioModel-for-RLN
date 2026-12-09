@@ -1,0 +1,352 @@
+{
+ "ref_top1": {
+  "S1|linear|base": "plasma_targeting+antibody_clearance",
+  "S1|threshold1x|base": "antibody_clearance@80",
+  "S4|linear|base": "plasma_targeting+antibody_clearance",
+  "S4|threshold1x|base": "antibody_clearance@80",
+  "S5|linear|base": "plasma_targeting+antibody_clearance",
+  "S5|threshold1x|base": "antibody_clearance@80"
+ },
+ "same_top1": {
+  "S1|linear|base": 1.0,
+  "S1|threshold1x|base": 1.0,
+  "S4|linear|base": 1.0,
+  "S4|threshold1x|base": 0.6,
+  "S5|linear|base": 1.0,
+  "S5|threshold1x|base": 1.0
+ },
+ "same_combo": {
+  "S1|linear|base": 1.0,
+  "S1|threshold1x|base": 1.0,
+  "S4|linear|base": 1.0,
+  "S4|threshold1x|base": 0.6,
+  "S5|linear|base": 1.0,
+  "S5|threshold1x|base": 1.0
+ },
+ "verdict": "ROBUST",
+ "draws": [
+  {
+   "factors": {
+    "cd19_depletion": 0.7590199452299448,
+    "plasma_targeting": 0.4440986082664142,
+    "activation_block": 0.48993770478908966,
+    "antibody_clearance": 0.411139588060773
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "antibody_clearance@80",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.48996770805578294,
+    "plasma_targeting": 0.3429413057073897,
+    "activation_block": 0.4362680410645187,
+    "antibody_clearance": 0.7782485694861172
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "antibody_clearance@80",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.7105497387476312,
+    "plasma_targeting": 0.34180811508108566,
+    "activation_block": 0.8468765888119911,
+    "antibody_clearance": 0.8351352316724886
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "antibody_clearance@80",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.495290731271353,
+    "plasma_targeting": 0.3620120466691613,
+    "activation_block": 0.3433324626710145,
+    "antibody_clearance": 0.3720503169145887
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "plasma_targeting+antibody_clearance",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.4263711093908323,
+    "plasma_targeting": 0.5821913022732526,
+    "activation_block": 0.7356769495797523,
+    "antibody_clearance": 0.8759421122777997
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "antibody_clearance@80",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.7484982031175867,
+    "plasma_targeting": 0.35472115770657414,
+    "activation_block": 0.9474474220104172,
+    "antibody_clearance": 0.5553075212736938
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "antibody_clearance@80",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.7804916889707714,
+    "plasma_targeting": 0.5023974596698786,
+    "activation_block": 0.4696487474183885,
+    "antibody_clearance": 0.39625261813800816
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "plasma_targeting+antibody_clearance",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.993984658741015,
+    "plasma_targeting": 0.7574559547380544,
+    "activation_block": 0.48494649689165775,
+    "antibody_clearance": 0.42741335322223406
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "plasma_targeting+antibody_clearance",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.5636094022871847,
+    "plasma_targeting": 0.6623008021673952,
+    "activation_block": 0.6745276874985048,
+    "antibody_clearance": 0.8843789378282637
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "antibody_clearance@80",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.6862838979942637,
+    "plasma_targeting": 0.4352613023540302,
+    "activation_block": 0.44777550402122696,
+    "antibody_clearance": 0.5384008011678502
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "antibody_clearance@80",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.5400182238014581,
+    "plasma_targeting": 0.6377926821717158,
+    "activation_block": 0.4829618010696366,
+    "antibody_clearance": 0.3604450132332627
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "plasma_targeting+antibody_clearance",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.5346439149830138,
+    "plasma_targeting": 0.7297640729091638,
+    "activation_block": 0.39568351471687097,
+    "antibody_clearance": 0.49229870660391406
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "plasma_targeting+antibody_clearance",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.545353881303258,
+    "plasma_targeting": 0.40671493896237193,
+    "activation_block": 0.4968709492543787,
+    "antibody_clearance": 0.8858154893641902
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "antibody_clearance@80",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.8988257176306521,
+    "plasma_targeting": 0.7102303418947419,
+    "activation_block": 0.5213531444761168,
+    "antibody_clearance": 0.39125900130701713
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "plasma_targeting+antibody_clearance",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.9377976362985588,
+    "plasma_targeting": 0.6652170821620511,
+    "activation_block": 0.44382994175607665,
+    "antibody_clearance": 0.6095961232101574
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "antibody_clearance@80",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.9069351668358444,
+    "plasma_targeting": 0.6556498300958833,
+    "activation_block": 0.5573011085295952,
+    "antibody_clearance": 0.9099285503562503
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "antibody_clearance@80",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.5968975967004829,
+    "plasma_targeting": 0.9764161320903963,
+    "activation_block": 0.6762698431102828,
+    "antibody_clearance": 0.3846968197181056
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "plasma_targeting+antibody_clearance",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.4464220657987288,
+    "plasma_targeting": 0.5376144478949405,
+    "activation_block": 0.8859552059343981,
+    "antibody_clearance": 0.6569874436324308
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "antibody_clearance@80",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.72069528445997,
+    "plasma_targeting": 0.8216837341636094,
+    "activation_block": 0.6451342570941189,
+    "antibody_clearance": 0.4490425121559473
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "plasma_targeting+antibody_clearance",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  },
+  {
+   "factors": {
+    "cd19_depletion": 0.34440581670404813,
+    "plasma_targeting": 0.36014235095927144,
+    "activation_block": 0.790215314915106,
+    "antibody_clearance": 0.4200320656877031
+   },
+   "top1": {
+    "S1|linear|base": "plasma_targeting+antibody_clearance",
+    "S1|threshold1x|base": "antibody_clearance@80",
+    "S4|linear|base": "plasma_targeting+antibody_clearance",
+    "S4|threshold1x|base": "antibody_clearance@80",
+    "S5|linear|base": "plasma_targeting+antibody_clearance",
+    "S5|threshold1x|base": "antibody_clearance@80"
+   }
+  }
+ ],
+ "run_utc": "2026-12-09T18:34:30Z",
+ "git_head": "800b9e2",
+ "prereg_commit": "1d3772e 2026-12-09T17:24:44+00:00"
+}
