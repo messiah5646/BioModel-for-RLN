@@ -10,3 +10,5 @@
 - **Prediction recorded before BQ11's harvest:** S4 cannot exceed u, so r273 predicts BQ11 = S4 SMALL.
 
 **Next:** BQ11 harvest from 02:26 UTC.
+
+**Audit r280:** "at most about a third" holds at u = 0.15. At u = 0.26, enrichment saves up to about half (30-33 -> 15-18 per arm). Still a refinement: no scenario needs more than 33 per arm.
