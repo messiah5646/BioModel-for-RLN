@@ -37,3 +37,5 @@ The same holds in both damage forms, with 64/64 sets each. The remaining +0.07 c
 **Audit r340 note:** this run multiplied d_Pl without f_l, so the plasma-cell pool shrinks to 1/m (not only shorter-lived). RECONCILES is provisional until BQ21 re-runs with f_l x m.
 
 **Round 342 correction:** r286 had already run the pool-held check post hoc (sens_fl.json: cd19 1.00 at m = 3-30); RECONCILES survives the r340 confound. The r340 "provisional" note is withdrawn.
+
+**Round 344 (BQ21) note:** with the pool held, S1 also responds to standard care alone (0.94 at m = 3, 1.00 at m = 10). Reading corrected: S1 disappears as a refractory type under fast turnover, rather than "becomes CD19-responsive".
