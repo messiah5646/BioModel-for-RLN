@@ -70,11 +70,11 @@ The decisive data type BQ6 named: repeat biopsies in B-cell-depleted LN patients
 This is a second endpoint for LUMEN's plasma-cell lever: relapse after CD19-class vs BCMA-class CAR-T. PREREG experiments/bq12-car-t-durability/PREREG-BQ12.md. Status: PREREG pushed r281; harvest >= 1 h + 2 min later. Power: only a large gap (about 0.25 vs 0.05) is detectable.
 Status (BQ12): r283 UNDERPOWERED (BCMA class 1 cohort, n 11). CD19-class relapse 3/35. External Cell 2026 (43072371) says lupus plasma cells are short-lived and B-cell-replenished, which challenges LUMEN's long-lived S1 reservoir (Emerging, 1 study).
 S1R (r286): RECONCILES. With a d_Pl 3x shorter (replenished plasma cells), S1 becomes fully CD19-responsive and the plasma-cell gap drops to +0.07 (S5 only). BQ2 plasma-cell regimens lose their S1 rank (Hypothetical).
-S1W (r291): SLOW. 36/36 S1 week-52 non-responders respond by week 104 under anti-CD19. S1 is relabelled 'slow responder'. BQ2 recommends 104-week read-outs for CD19-agent refractory-LN trials (Hypothetical).
+S1W (r291): SLOW. 36/36 S1 week-52 non-responders respond by week 104 under anti-CD19. S1 is relabelled 'slow responder'. BQ2 ranked 104-week read-outs higher (model ranking, Hypothetical, not validated, not advice; withdrawn r293) for CD19-agent refractory-LN trials (Hypothetical).
 
 ## BQ13 (r292): does B-cell-depletion benefit grow from week 52 to 104?
 Real-world check of r291 (S1 slow responders). PREREG experiments/bq13-late-response/PREREG-BQ13.md. Status: PREREG pushed; harvest >= 1 h + 2 min later.
-BQ13 r293: LUMEN's fixed prediction is DD <= 0 (the control flare resolves anyway). r291's 104-week read-out recommendation is withdrawn because S1W had no untreated control.
+BQ13 r293: LUMEN's fixed prediction is DD <= 0 (the control flare resolves anyway). r291's 104-week read-out ranking (not advice) is withdrawn because S1W had no untreated control.
 BQ13 r294: UNDERPOWERED (only NOBILITY, n 125; DD +0.06, CI -0.16..0.29). Lead: the model's control arm resolves while the real SOC arm stays flat.
 
 ## BQ14 (r309): does LUMEN's regimen ranking survive mis-scaled drug strengths?

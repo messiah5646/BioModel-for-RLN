@@ -1,0 +1,2 @@
+# Round 351 (2026-12-10, 14:23 trigger): reviewer items R-20261210-1..3 done
+New value: the RT-1 settlement is narrowed to what the data show. It passes at a damage-only share <= 0.23 with no S4 and fails at the pre-registered 0.36, so the absolute layer is conditional on S2, not failed outright. Absolute numbers stay unprinted. The loop prompt now takes R- items first, and "recommend/advice" wording is replaced with "model ranking (Hypothetical, not validated, not advice)".

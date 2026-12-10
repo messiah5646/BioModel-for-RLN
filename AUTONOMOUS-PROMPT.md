@@ -1,5 +1,7 @@
 # Prompt for the recurring "LUMEN autonomous research loop" scheduled task (hourly)
 
+START OF EVERY RUN: grep '^- [todo] R-' AUTONOMOUS-QUEUE.md (reviewer items, any section); if any, take it first (rule 13; r305 and r350 misses).
+
 You are continuing Thomas Raju's autonomous research project on lupus nephritis (LN) and refractory LN: LUMEN, an
 AI system that simulates lupus biology and fast-forwards drug trials. Work like a careful scientist; teach clearly.
 

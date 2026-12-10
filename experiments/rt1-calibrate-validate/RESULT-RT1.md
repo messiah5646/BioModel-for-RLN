@@ -21,4 +21,4 @@
 **Decision (pre-registered):**
 - LUMEN stops printing absolute drug gaps and trial sizes. The BQ track reports **rankings only** (rule 8 entry added).
 - The PROVISIONAL tag is replaced by "not reported". The r304 ROBUST rankings remain the BQ2 output.
-- s_inf stays 0.3 in the code. Recalibrating would fix the control arm but would not validate, so T's recalibrate-or-wait question is answered: recalibration alone is not enough.
+- s_inf stays 0.3 in the code. Recalibrating would fix the control arm but would not validate, so T's recalibrate-or-wait question is answered: recalibration alone is not enough at the pre-registered S2 0.36. **Narrowed (r351, R-20261210-1):** NOT VALIDATED at the pre-registered S2 0.36; the secondary grid passes at S2 <= 0.23 with no S4. The absolute layer hinges on the damage-only share, which open data cannot pin; re-open if a pre-registered S2 estimate <= 0.23 comes from new data.

@@ -13,6 +13,6 @@
 
 **Decision:**
 - LUMEN stops printing absolute drug effects and trial sizes. The BQ track reports regimen rankings only, and those were shown robust in r304.
-- T's recalibrate-or-wait question is answered: recalibration alone would not help.
+- T's recalibrate-or-wait question is answered: recalibration alone would not help at the pre-registered S2 0.36. (Narrowed r351: NOT VALIDATED at the pre-registered S2 0.36; the secondary grid passes at S2 <= 0.23 with no S4. The absolute layer hinges on the damage-only share, which open data cannot pin; re-open if a pre-registered S2 estimate <= 0.23 comes from new data.)
 
 Source: PMID 42806593 (rescue ORR); CAC arms doi:10.1002/art.34359, 10.2215/CJN.0000000000000297, 10.1002/art.38037.
