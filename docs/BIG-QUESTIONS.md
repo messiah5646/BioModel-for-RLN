@@ -95,3 +95,6 @@ PREREG experiments/bq16-clearance-delivery/PREREG-BQ16.md. Apheresis courses vs 
 PREREG experiments/bq17-plasma-delivery/PREREG-BQ17.md. 6-month course set by antibody fall vs FcRn-type 60% lowering; simulation.
 
 **BQ17 result (r324): FCRN-LEADS.** A 6-month plasma-cell course trails FcRn-type 60% sustained lowering on 2-year damage (0/6, 1/6 cells); response equal. Hypothetical.
+
+## BQ18 (r326): does the efgartigimod LN RCT support the delivered-strength leader?
+PREREG experiments/bq18-efgartigimod-ln/PREREG-BQ18.md. NCT05810948, week-24 UPCR, directional.
