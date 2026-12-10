@@ -22,7 +22,8 @@ K_DEFAULT = 1.0          # harm per unit of normalised exposure (s / s_max per d
 TAU_REC_DEFAULT = 180.0  # days; recovery time constant of the reversible load (order of B-lineage recovery, months)
 
 LABEL = ("Hypothetical (simulation, C10 round 212; harm is a declared assumption, not fitted, and does not feed back "
-         "into the core)")
+         "into the core). Equal class coefficient: class differences not detected in 51 lupus RCTs (BQ24 round 358: "
+         "any SAE p 0.052, serious infection p 0.42; n 20,130)")
 ASSUMPTION = (
     "Declared assumption, not fitted: harm depends only on the effector's normalised intensity u = s / s_max over "
     "time, with the same coefficient k for every effector class (no open data rank the classes). Form 'cumulative': "
