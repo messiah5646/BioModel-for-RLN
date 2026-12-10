@@ -93,3 +93,5 @@ PREREG experiments/bq16-clearance-delivery/PREREG-BQ16.md. Apheresis courses vs 
 
 ## BQ17 (r321): does plasma-cell targeting lead at delivered strengths?
 PREREG experiments/bq17-plasma-delivery/PREREG-BQ17.md. 6-month course set by antibody fall vs FcRn-type 60% lowering; simulation.
+
+**BQ17 result (r324): FCRN-LEADS.** A 6-month plasma-cell course trails FcRn-type 60% sustained lowering on 2-year damage (0/6, 1/6 cells); response equal. Hypothetical.

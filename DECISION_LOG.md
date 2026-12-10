@@ -70,3 +70,4 @@
 | 2026-12-09 r315 | Audit 311-314 PASS; r314 BQ15 direction claim withdrawn (endpoint stricter than model's) |
 | 2026-12-09 r319 | BQ16 IMPLAUSIBLE-STRENGTH: antibody-clearance top rank needs ~92% sustained lowering; rule 8 entry (Hypothetical) |
 | 2026-12-09 r320 | Audit 316-319 PASS; @80 lowering 86-96% across sets (wording); no decision change |
+| 2026-12-10 r324 | BQ17 FCRN-LEADS: sustained FcRn-type lowering leads at delivered strengths; r319 plasma-lead wording corrected (Hypothetical) |
