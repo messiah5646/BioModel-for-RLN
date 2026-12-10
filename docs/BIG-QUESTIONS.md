@@ -105,3 +105,6 @@ PREREG experiments/bq18-efgartigimod-ln/PREREG-BQ18.md. NCT05810948, week-24 UPC
 PREREG experiments/bq19-matched-class/PREREG-BQ19.md; simulation.
 
 **BQ19 result (r334): CLASS-NEUTRAL.** Class winner flips with damage form; ranking names only sustained antibody lowering. Hypothetical.
+
+## BQ20 (r336): does BQ19 class-neutrality survive short-lived plasma cells?
+PREREG experiments/bq20-class-plasma-life/PREREG-BQ20.md; simulation.
