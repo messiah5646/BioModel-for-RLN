@@ -25,3 +25,10 @@ Disclosure: published headline results of several of these trials (e.g. belimuma
 - Baseline: a no-slope null, i.e. the mean dR predicts every trial. Report leave-one-out MAE of the linear fit vs that null.
 
 **Part D:** RESULT-BQ22.md, rule 8 entry, round doc. Harvest (Part B onward) from 13:00 UTC, in the 13:23 slot or later.
+
+**Addendum 1 (same round, before any value is read; changes inclusion, so the 1 h clock restarts from this commit):**
+A format check (param/unit only) showed that 3 of the 11 trials report anti-dsDNA as a share of participants (e.g. turning negative), and that several report a mean level, not a change. Part B therefore also accepts these, in this order of preference:
+(a) a change from baseline, as an SMD (as above);
+(b) a mean level at follow-up, as an SMD of drug vs control, with spread as above; log-scale values are used as given;
+(c) a share of participants with a favourable serology status (negative, or normalised C3), converted to an SMD by Chinn's method (log odds ratio x sqrt(3)/pi), with 0.5 added to the cells if any cell is zero.
+Sign: favourable is positive in every case. The test stays Spearman (rank-based), so mixing (a)-(c) does not change scale assumptions. Harvest from 13:05 UTC.
