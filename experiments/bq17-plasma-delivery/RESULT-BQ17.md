@@ -24,3 +24,5 @@ Median damage ratio vs SOC at 104 weeks / week-52 responder share:
 - Action (per PREREG): r319's wording "at delivered strengths plasma-cell targeting leads" is CORRECTED. LUMEN's ranking now
   names sustained FcRn-type antibody lowering (>= 60%) as the delivered-strength leader (Hypothetical, damage-based).
   This raises the value of the efgartigimod LN RCT watch (NCT05810948; PREREG before reading results).
+
+**Audit r325 correction:** fcrn60 gives 0.38-0.39 of SOC antibody at day 180, so pt6m_25 is deeper at 6 months yet still loses 5/6. The lead reflects 2-year sustained lowering, not FcRn as a class. Wording narrowed: "sustained (2-year) antibody lowering, by any mechanism".
