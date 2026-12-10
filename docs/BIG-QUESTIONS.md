@@ -103,3 +103,5 @@ PREREG experiments/bq18-efgartigimod-ln/PREREG-BQ18.md. NCT05810948, week-24 UPC
 
 ## BQ19 (r331): at a matched antibody fall, does drug class matter, or only duration?
 PREREG experiments/bq19-matched-class/PREREG-BQ19.md; simulation.
+
+**BQ19 result (r334): CLASS-NEUTRAL.** Class winner flips with damage form; ranking names only sustained antibody lowering. Hypothetical.

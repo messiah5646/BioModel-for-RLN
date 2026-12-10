@@ -74,3 +74,4 @@
 | 2026-12-10 r325 | Audit 321-324 PASS; BQ17 lead narrowed to sustained antibody lowering (duration, not FcRn class) |
 | 2026-12-10 r329 | BQ18 UNAVAILABLE (efgartigimod LN RCT results not public); watch at W1 |
 | 2026-12-10 r330 | Audit 326-329 PASS; no corrections |
+| 2026-12-10 r334 | BQ19 CLASS-NEUTRAL: ranking names only sustained antibody lowering, no class (Hypothetical) |

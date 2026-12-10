@@ -1,0 +1,163 @@
+{
+ "label": "Hypothetical (simulation; Count: parameter sets)",
+ "cells": {
+  "S1|linear": {
+   "plasma_targeting|sus": {
+    "n": 64,
+    "med_dmg_ratio": 0.44295098286014073,
+    "resp52": 1.0
+   },
+   "plasma_targeting|6m": {
+    "n": 64,
+    "med_dmg_ratio": 0.5908279923706141,
+    "resp52": 1.0
+   },
+   "antibody_clearance|sus": {
+    "n": 64,
+    "med_dmg_ratio": 0.5406763169155172,
+    "resp52": 1.0
+   },
+   "antibody_clearance|6m": {
+    "n": 64,
+    "med_dmg_ratio": 0.8191122564521982,
+    "resp52": 0.328125
+   }
+  },
+  "S1|threshold1x": {
+   "plasma_targeting|sus": {
+    "n": 64,
+    "med_dmg_ratio": 0.3471884259823092,
+    "resp52": 1.0
+   },
+   "plasma_targeting|6m": {
+    "n": 64,
+    "med_dmg_ratio": 0.34749036392927113,
+    "resp52": 1.0
+   },
+   "antibody_clearance|sus": {
+    "n": 64,
+    "med_dmg_ratio": 0.1718142634808386,
+    "resp52": 1.0
+   },
+   "antibody_clearance|6m": {
+    "n": 64,
+    "med_dmg_ratio": 0.5766803162743728,
+    "resp52": 0.3125
+   }
+  },
+  "S4|linear": {
+   "plasma_targeting|sus": {
+    "n": 64,
+    "med_dmg_ratio": 0.9060997083734745,
+    "resp52": 0.0
+   },
+   "plasma_targeting|6m": {
+    "n": 64,
+    "med_dmg_ratio": 0.9302068960333956,
+    "resp52": 0.0
+   },
+   "antibody_clearance|sus": {
+    "n": 64,
+    "med_dmg_ratio": 0.9144470198289858,
+    "resp52": 0.0
+   },
+   "antibody_clearance|6m": {
+    "n": 64,
+    "med_dmg_ratio": 0.9628272311291621,
+    "resp52": 0.0
+   }
+  },
+  "S4|threshold1x": {
+   "plasma_targeting|sus": {
+    "n": 64,
+    "med_dmg_ratio": 0.5336610375617941,
+    "resp52": 0.0
+   },
+   "plasma_targeting|6m": {
+    "n": 64,
+    "med_dmg_ratio": 0.537029131957389,
+    "resp52": 0.0
+   },
+   "antibody_clearance|sus": {
+    "n": 64,
+    "med_dmg_ratio": 0.36097706384130224,
+    "resp52": 0.0
+   },
+   "antibody_clearance|6m": {
+    "n": 64,
+    "med_dmg_ratio": 0.6422618013384805,
+    "resp52": 0.0
+   }
+  },
+  "S5|linear": {
+   "plasma_targeting|sus": {
+    "n": 64,
+    "med_dmg_ratio": 0.5083376000620226,
+    "resp52": 1.0
+   },
+   "plasma_targeting|6m": {
+    "n": 64,
+    "med_dmg_ratio": 0.6297896954134719,
+    "resp52": 1.0
+   },
+   "antibody_clearance|sus": {
+    "n": 64,
+    "med_dmg_ratio": 0.5572213886599187,
+    "resp52": 1.0
+   },
+   "antibody_clearance|6m": {
+    "n": 64,
+    "med_dmg_ratio": 0.8093397010395753,
+    "resp52": 0.734375
+   }
+  },
+  "S5|threshold1x": {
+   "plasma_targeting|sus": {
+    "n": 64,
+    "med_dmg_ratio": 0.4530348302582518,
+    "resp52": 1.0
+   },
+   "plasma_targeting|6m": {
+    "n": 64,
+    "med_dmg_ratio": 0.4579871575873954,
+    "resp52": 1.0
+   },
+   "antibody_clearance|sus": {
+    "n": 64,
+    "med_dmg_ratio": 0.2612980244023756,
+    "resp52": 1.0
+   },
+   "antibody_clearance|6m": {
+    "n": 64,
+    "med_dmg_ratio": 0.5703529158527323,
+    "resp52": 0.734375
+   }
+  }
+ },
+ "best_sustained": {
+  "S1|linear": "plasma_targeting",
+  "S1|threshold1x": "antibody_clearance",
+  "S4|linear": "plasma_targeting",
+  "S4|threshold1x": "antibody_clearance",
+  "S5|linear": "plasma_targeting",
+  "S5|threshold1x": "antibody_clearance"
+ },
+ "best_count": 3,
+ "margin_cells": 4,
+ "verdict": "CLASS-NEUTRAL",
+ "reached_target": {
+  "cd19_depletion": 8,
+  "plasma_targeting": 384,
+  "antibody_clearance": 384,
+  "activation_block": 0
+ },
+ "calibrated_rows": 384,
+ "sustained_beats_course_cells": {
+  "cd19_depletion": 0,
+  "plasma_targeting": 6,
+  "antibody_clearance": 6,
+  "activation_block": 0
+ },
+ "run_utc": "2026-12-10T05:53:55Z",
+ "git_head": "16153fa"
+}
