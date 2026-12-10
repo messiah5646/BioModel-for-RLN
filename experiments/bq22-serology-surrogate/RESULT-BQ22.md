@@ -32,3 +32,5 @@ Rule 8 entry:
 - Do not re-test until at least 12 trials qualify (e.g. after new CT.gov postings).
 
 Supported claims: none. Evidence label for the premise: Hypothetical (unchanged). Data: committed CT.gov snapshot 2026-12-07 (n per trial in bq22_result.json).
+
+**Audit r350 note:** verdict FRAGILE. LUNAR category (CRR vs ORR) and the NCT02437890 level-vs-change choice move Spearman 0.21 -> 0.67 (post hoc, p 0.035). INCONCLUSIVE stands; re-test with ORR and change-based serology fixed in advance.

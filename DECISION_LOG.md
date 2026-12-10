@@ -83,3 +83,4 @@
 | 2026-12-10 r345 | Audit 341-344 PASS; BQ21 m=10 head-to-head note (clearance > plasma 5/6, not pre-registered; no class named) |
 - 2026-12-10: Thomas agreed to slow the loop and point it at real data: rule 9g, BQ22-BQ25 queued (real data in repo + connectors), idle slots silent, simulation-only rounds capped at one per 6 h.
 | 2026-12-10 r349 | BQ22 INCONCLUSIVE (k 8, r 0.21): antibody-lowering premise neither supported nor refuted by trial-level serology; ranking stays Hypothetical |
+| 2026-12-10 r350 | Audit 346-349: BQ22 INCONCLUSIVE but FRAGILE (0.21 -> 0.67 with 2 post hoc extraction fixes); R-20261210 items missed, next |
