@@ -100,3 +100,6 @@ PREREG experiments/bq17-plasma-delivery/PREREG-BQ17.md. 6-month course set by an
 PREREG experiments/bq18-efgartigimod-ln/PREREG-BQ18.md. NCT05810948, week-24 UPCR, directional.
 
 **BQ18 result (r329): UNAVAILABLE.** No public results for NCT05810948; re-check at W1 weekly.
+
+## BQ19 (r331): at a matched antibody fall, does drug class matter, or only duration?
+PREREG experiments/bq19-matched-class/PREREG-BQ19.md; simulation.
