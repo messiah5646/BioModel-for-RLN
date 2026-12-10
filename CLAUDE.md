@@ -14,3 +14,7 @@ Standing rules for any Claude session working in this repo. The full rule set is
   unexplained RLN treatment resistance first; keep docs/DISCOVERY-REGISTRY.md current (classes A-E, transfer tiers T1-T5,
   negative results kept); never call a generated hypothesis a discovery.
 - Open data only. Pre-register before analysis (rule 12b). Never push or merge to main.
+- **Optimistic trying, real results (Thomas, 2026-12-10; AUTONOMOUS-QUEUE rule 9h).** Verbatim: "be optimistic with trying and
+  curiosity, be real with the results and testing." In practice, attempt bold or long-shot questions when open data could answer
+  them. A low prior is not a reason to skip, but rule 9(iv) power still applies. Results are reported exactly as the
+  pre-registered rule says, with negatives, fragility and post hoc fixes stated plainly and never upgraded.
