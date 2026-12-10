@@ -90,3 +90,4 @@
 | 2026-12-10 r357 | r279 withdrawal REFUTED (Table 1 header = 1 year after CAR-T); r278 surprise reinstated narrowed: class/any-activity on 1-yr biopsy does not separate CAR-T responders (8/9), low AI might. Hypothetical n 9 |
 | 2026-12-10 r358 | BQ24 NOT-SEPARABLE borderline (any SAE p 0.052, infection p 0.42; k 51): harm.py equal weights kept, now data-backed |
 | 2026-12-10 r360 | Audit 356-359 PASS; H-LABEL queued |
+| 2026-12-10 r362 | BQ26 FLAT (OR 1.07, CI upper 1.21; k 34): exchangeable dose arms in drug_effect Supported |
