@@ -148,3 +148,6 @@ Data: lumen-bench SRI-4/BICLA/LN tables, 34 trials with >= 2 dose arms. Decision
 Data: lumen-bench SRI-4 + BICLA tables, 21 trials reporting both. Decision: pool endpoint priors (time-forward test) or keep separate. PREREG r363.
 
 **BQ27 result (r364): CONCORDANT (just).** SRI-4 vs BICLA within 21 trials: Spearman 0.61, no offset; BQ27-F queued.
+
+## BQ28: does a drug effect shrink when placebo response is higher?
+Data: SRI-4 table, 40 trials; attenuation-corrected slope of drug-arm logit on control-arm logit (1 = constant OR). PREREG r367.
