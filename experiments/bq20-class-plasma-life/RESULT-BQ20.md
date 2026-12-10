@@ -21,3 +21,5 @@ Week-52 response is equal (1.00) in S1/S5 for both classes at both m; the gap is
   short-lived (d_Pl x >= 3, favoured by PMID 43072371, Emerging), it names sustained antibody clearance (e.g. FcRn-type) as the
   leading class. Hypothetical. Keeps BQ18 (efgartigimod LN RCT, NCT05810948) the most relevant patient check.
 - Caveat: d_Pl was multiplied without re-equilibrating the initial state (same as S1R); not tested here.
+
+**Audit r340: SUSPENDED (confounded).** d_Pl x m without f_l x m shrinks the plasma-cell pool to 1/m and starts it out of balance; this is not "shorter-lived, same pool". Verdict provisional until BQ21 re-runs with f_l x m.
