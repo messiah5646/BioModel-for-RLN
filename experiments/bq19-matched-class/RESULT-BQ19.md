@@ -27,3 +27,5 @@ Median damage ratio vs SOC / week-52 responder share:
 - Also descriptive: CD19 depletion and activation blocking cannot halve antibodies by 6 months in LUMEN (8/384, 0/384),
   because long-lived plasma cells keep making antibody (model assumption, r286-290 caveats apply).
 - Action (per PREREG): rule 8 entry. LUMEN's ranking names only "sustained antibody lowering"; no drug class is named.
+
+**Audit r335 correction:** for plasma targeting under threshold damage, sustained vs 6-month course differ by only 0.0003-0.005 (a tie). Duration matters for clearance in 6/6 cells, and for plasma targeting only under linear damage.

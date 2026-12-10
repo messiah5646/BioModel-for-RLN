@@ -75,3 +75,4 @@
 | 2026-12-10 r329 | BQ18 UNAVAILABLE (efgartigimod LN RCT results not public); watch at W1 |
 | 2026-12-10 r330 | Audit 326-329 PASS; no corrections |
 | 2026-12-10 r334 | BQ19 CLASS-NEUTRAL: ranking names only sustained antibody lowering, no class (Hypothetical) |
+| 2026-12-10 r335 | Audit 331-334 PASS; BQ19 duration wording corrected (plasma course ~ sustained under threshold damage) |
