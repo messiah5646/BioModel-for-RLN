@@ -11,3 +11,5 @@
 - **Note for the r280 audit:** BQ11's event definition did not separate activity from non-response.
 
 **Next:** round 279, then the r280 audit.
+
+**Reinstated, narrowed (round 357):** class / any-activity on a ~1-year biopsy does not separate responders after CAR-T (8/9); a low NIH AI might. Hypothetical, n 9.

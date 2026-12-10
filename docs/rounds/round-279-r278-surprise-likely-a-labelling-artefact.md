@@ -9,3 +9,5 @@
 - Label: descriptive, post hoc.
 
 **Next:** round 280 audit (with Notion sync).
+
+**REFUTED (round 357):** the paper's own Table 1 header reads "LN stage (1 year after cCAR treatment)" (PMC12857108), and the supplement captions (relayed) match post-treatment classes 8/9. This withdrawal is refuted; see round-357.

@@ -87,3 +87,4 @@
 | 2026-12-10 r352 | BQ23 NOT-DISCRIMINATING (k 4 vs 5; diff +0.027, p 0.32, direction agrees); ranking stays Hypothetical |
 | 2026-12-10 r355 | Audit 351-354: BQ24 group rule fixed pre-harvest (k 60 -> 51, power 0.74, run >= 17:05); others PASS |
 | 2026-12-10 r356 | BQ25 NOT-SUPPORTED (k 23 targets, r -0.07): no genetics term in drug_effect |
+| 2026-12-10 r357 | r279 withdrawal REFUTED (Table 1 header = 1 year after CAR-T); r278 surprise reinstated narrowed: class/any-activity on 1-yr biopsy does not separate CAR-T responders (8/9), low AI might. Hypothetical n 9 |
