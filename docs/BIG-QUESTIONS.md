@@ -143,3 +143,6 @@ Data: Open Targets connector (SLE MONDO_0007915, LN MONDO_0005556) for targets o
 Data: lumen-bench SRI-4/BICLA/LN tables, 34 trials with >= 2 dose arms. Decision: dose term in drug_effect (time-forward test) or exchangeable arms confirmed. PREREG r359.
 
 **BQ26 result (r362): FLAT.** High vs low dose within 34 lupus RCTs: OR 1.07 (CI 0.94-1.21); exchangeable dose arms Supported.
+
+## BQ27: do SRI-4 and BICLA agree within the same lupus trial?
+Data: lumen-bench SRI-4 + BICLA tables, 21 trials reporting both. Decision: pool endpoint priors (time-forward test) or keep separate. PREREG r363.
