@@ -108,3 +108,5 @@ PREREG experiments/bq19-matched-class/PREREG-BQ19.md; simulation.
 
 ## BQ20 (r336): does BQ19 class-neutrality survive short-lived plasma cells?
 PREREG experiments/bq20-class-plasma-life/PREREG-BQ20.md; simulation.
+
+**BQ20 result (r339): CONDITIONAL.** Under short-lived plasma cells (x3, x10) sustained antibody clearance is best in 6/6 cells; class-neutral only under long-lived plasma cells. Hypothetical.
