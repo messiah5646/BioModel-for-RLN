@@ -81,3 +81,4 @@
 | 2026-12-10 r342 | Audit r340 over-corrected: S1R pool-held check existed (sens_fl, r286); S1R stands; BQ20 still suspended |
 | 2026-12-10 r344 | BQ21 ROBUST-NEUTRAL (r339 amendment dropped); S1 responds to SOC under fast turnover -> S1R reading corrected |
 | 2026-12-10 r345 | Audit 341-344 PASS; BQ21 m=10 head-to-head note (clearance > plasma 5/6, not pre-registered; no class named) |
+- 2026-12-10: Thomas agreed to slow the loop and point it at real data: rule 9g, BQ22-BQ25 queued (real data in repo + connectors), idle slots silent, simulation-only rounds capped at one per 6 h.

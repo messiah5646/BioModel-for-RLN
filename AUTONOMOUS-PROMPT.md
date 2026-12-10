@@ -25,4 +25,4 @@ new claims. If Notion is unreachable, add a [todo] line to the queue and carry o
 NEVER contact anyone, send messages, create accounts, submit forms, spend money, delete data, merge or push to main, or give
 clinical advice.
 
-FINISH with SendUserMessage: 3-5 short lines — what was tested, the decision it changed (or "none"), the verdict, the next queue item. A no-op run (rule 9) sends one line.
+FINISH with SendUserMessage: 3-5 short lines — what was tested, the decision it changed (or "none"), the verdict, the next queue item. A no-op run sends NO message and commits nothing (rule 9g, 2026-12-10).

@@ -1,4 +1,6 @@
-# CURRENT_PRIORITIES (Part 0, s0.4) - re-ranked 2026-12-09 15:55 UTC (round 306)
+# CURRENT_PRIORITIES (Part 0, s0.4) - re-ranked 2026-12-10 11:50 UTC (rule 9g)
+
+**Now (2026-12-10, rule 9g, Thomas):** real-data questions first: BQ22 (does antibody lowering predict benefit across real trials) > BQ23 (LUMEN class ranking vs LN RCT effects) > BQ24 (serious-infection cost by class) > BQ25 (genetic support vs trial effect) > W1 weekly 2026-12-14 (incl. BQ18 re-harvest). Simulation-only work only as a follow-up of a real-data result, at most one round per 6 h. Idle slots are silent.
 
 **Now (r306):** RT-20261209-1, calibrate s_inf on the CAC arms and validate on the r264 rescue > T's recalibrate-or-wait decision (CAC-2 parked, n 287) > W1 weekly 2026-12-14. Recent: BQ13 UNDERPOWERED (r294); S1W withdrawn (r293); SINF ROBUST (r304). Audit checklist: header dates must fall inside the audit window.
 

@@ -115,3 +115,18 @@ PREREG experiments/bq20-class-plasma-life/PREREG-BQ20.md; simulation.
 PREREG experiments/bq21-pool-held/PREREG-BQ21.md; simulation.
 
 **BQ21 result (r344): ROBUST-NEUTRAL; S1R-CONFIRMED.** No class named with the pool held; S1 responds to SOC under fast turnover (0.94-1.00). Hypothetical.
+
+## Real-data big questions (from 2026-12-10, rule 9g; Thomas agreed to "point the loop at a question real data can answer")
+BQ1-BQ21 are parked on missing patient data or answered in simulation only. BQ22-BQ25 use data already committed in the repo or reachable through the working connectors, so each can end in a real verdict. Order: BQ22 > BQ23 > BQ24 > BQ25. Each starts with a count/power pre-check (rule 9 (iv)) and an umbrella PREREG (rule 12b).
+
+## BQ22: does lowering antibodies predict clinical benefit across real lupus trials?
+Data: data/real/ctgov/lupus_with_results.json.gz and lupus_outcomes_long.csv (18 trials report anti-dsDNA, 23 report C3). Parts: (A) count trials with serology change AND a response endpoint in both arms; (B) extract drug-minus-control serology and response differences; (C) weighted trial-level regression vs a no-slope null; (D) synthesis. Decision: LUMEN's "sustained antibody lowering" ranking kept (with an empirical slope) or flagged "premise not supported by trial data", which stops further antibody-class simulation.
+
+## BQ23: does LUMEN's class ranking match observed LN trial effects?
+Data: experiments/lumen-bench/resp_table_plus_pub.csv (LN RCTs by class). Parts: (A) map trial arms to LUMEN classes, count classes with >= 2 trials; (B) fixed LUMEN ranking from committed runs; (C) rank agreement vs chance; (D) synthesis. Outcomes are known to the project; disclose it.
+
+## BQ24: what does each drug class cost in serious infections?
+Data: adverseEventsModule of the 232 committed trials. Parts: (A) class map + count; (B) per-trial drug-vs-control serious infection and SAE risk ratios; (C) random-effects pooling by class; (D) synthesis. Decision: empirical harm weights in lumen/layers/harm.py, or harm stays declared.
+
+## BQ25: does human genetic support for a target predict trial effect in lupus?
+Data: Open Targets connector (SLE MONDO_0007915, LN MONDO_0005556) for targets of the pooled-prior trials. Parts: (A) count distinct targets with outcomes + power; (B) genetic scores frozen before linking to outcomes; (C) association vs null; (D) synthesis. Decision: genetic-support term in drug_effect or a recorded negative.
