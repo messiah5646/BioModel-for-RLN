@@ -2,13 +2,13 @@
 import gzip, json, math, sys, collections
 import numpy as np
 from scipy import stats
-sys.path.insert(0, "experiments/bq24-harm-by-class"); from classmap import cls_of, is_control
+sys.path.insert(0, "experiments/bq24-harm-by-class"); from classmap import cls_of, is_control, usable, EXCLUDE_TRIALS
 J = json.load(gzip.open("data/real/ctgov/lupus_with_results.json.gz"))
 rows = []
 for t in J:
     ae = t["resultsSection"].get("adverseEventsModule")
-    if not ae: continue
-    G = ae.get("eventGroups", []); ctl = [g["id"] for g in G if is_control(g["title"])]; drug = [g["id"] for g in G if not is_control(g["title"])]
+    if not ae or t["protocolSection"]["identificationModule"]["nctId"] in EXCLUDE_TRIALS: continue
+    G = [g for g in ae.get("eventGroups", []) if usable(g["title"])]; ctl = [g["id"] for g in G if is_control(g["title"])]; drug = [g["id"] for g in G if not is_control(g["title"])]
     c = cls_of(" ".join(i.get("name", "") for i in t["protocolSection"].get("armsInterventionsModule", {}).get("interventions", [])))
     if not (ctl and drug and c and c != "multi"): continue
     gi = {g["id"]: g for g in G}

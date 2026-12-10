@@ -26,3 +26,23 @@ Decision: SEPARABLE -> harm.py gets empirical per-class relative weights (pooled
 - Confounder note, stated now: any SAE includes lupus flares, which drug benefit lowers. So any-SAE RR can fall below 1 for effective drugs. Serious infection is the cleaner harm measure but has lower power.
 
 **Part D:** RESULT-BQ24.md; if SEPARABLE, a harm.py change in a separate round, with tests. Harvest from 16:05 UTC.
+
+**Addendum 1 (audit r355, 15:58 UTC, before any event count was read; changes inclusion, so the 1 h clock restarts; harvest from 17:05 UTC):**
+A title-only check of event groups found that "pool all non-control groups" mixed in other kinds of group:
+- open-label and extension periods;
+- placebo-to-drug crossovers;
+- "Total" and "All patients" groups;
+- follow-up phases;
+- other-disease cohorts (IgAN, pSS, RA);
+- a withdrawal study (NCT02119156).
+
+It also found three class errors:
+- cenerimod (an S1P modulator) had been put in the JAK/TYK2/BTK class;
+- branebrutinib + abatacept (multi-indication) was counted as co-stimulation;
+- ianalumab (VAY736) + iscalimab was counted as co-stimulation.
+
+Fixes (classmap.py EXCL / usable() / EXCLUDE_TRIALS; extract_bq24.py filters groups with usable()):
+- Only double-blind, randomized-period groups are used.
+- Cenerimod gets its own s1p class (k 2, descriptive only). Branebrutinib is added to the BTK list, which makes that trial "multi". VAY736 is added to B-cell depletion, which makes its trial "multi". Both of those trials are excluded.
+- New count: 51 trials in the 7 classes with k >= 4 (BAFF/APRIL 14, interferon 9, CD40/co-stimulation 9, other cytokine 6, B-cell depletion 5, JAK/TYK2/BTK 4, calcineurin 4), n 20,130.
+- Power for the primary outcome (two classes at RR 1.5): 0.74. Type I error 0.02. Rule 9(iv) is still met. All other rules are unchanged.

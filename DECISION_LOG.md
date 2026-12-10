@@ -85,3 +85,4 @@
 | 2026-12-10 r349 | BQ22 INCONCLUSIVE (k 8, r 0.21): antibody-lowering premise neither supported nor refuted by trial-level serology; ranking stays Hypothetical |
 | 2026-12-10 r350 | Audit 346-349: BQ22 INCONCLUSIVE but FRAGILE (0.21 -> 0.67 with 2 post hoc extraction fixes); R-20261210 items missed, next |
 | 2026-12-10 r352 | BQ23 NOT-DISCRIMINATING (k 4 vs 5; diff +0.027, p 0.32, direction agrees); ranking stays Hypothetical |
+| 2026-12-10 r355 | Audit 351-354: BQ24 group rule fixed pre-harvest (k 60 -> 51, power 0.74, run >= 17:05); others PASS |
