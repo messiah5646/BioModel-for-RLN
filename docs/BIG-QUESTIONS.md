@@ -138,3 +138,6 @@ Data: Open Targets connector (SLE MONDO_0007915, LN MONDO_0005556) for targets o
 **BQ25 result (r356): NOT-SUPPORTED.** Gene-level Open Targets SLE genetic score vs pooled SRI-4 log OR: r -0.07 (CI upper 0.35), k 23 targets; drug_effect unchanged.
 
 **BQ24 result (r358): NOT-SEPARABLE (borderline).** Any SAE across 7 classes p 0.052 (k 51, n 20,130); serious infection p 0.42. BAFF RR 0.85, B-depletion 1.30, JAK 1.23.
+
+## BQ26: do higher doses beat lower doses within lupus RCTs?
+Data: lumen-bench SRI-4/BICLA/LN tables, 34 trials with >= 2 dose arms. Decision: dose term in drug_effect (time-forward test) or exchangeable arms confirmed. PREREG r359.
