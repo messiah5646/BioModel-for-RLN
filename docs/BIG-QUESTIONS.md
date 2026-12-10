@@ -146,3 +146,5 @@ Data: lumen-bench SRI-4/BICLA/LN tables, 34 trials with >= 2 dose arms. Decision
 
 ## BQ27: do SRI-4 and BICLA agree within the same lupus trial?
 Data: lumen-bench SRI-4 + BICLA tables, 21 trials reporting both. Decision: pool endpoint priors (time-forward test) or keep separate. PREREG r363.
+
+**BQ27 result (r364): CONCORDANT (just).** SRI-4 vs BICLA within 21 trials: Spearman 0.61, no offset; BQ27-F queued.

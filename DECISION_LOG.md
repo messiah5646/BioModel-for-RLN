@@ -91,3 +91,4 @@
 | 2026-12-10 r358 | BQ24 NOT-SEPARABLE borderline (any SAE p 0.052, infection p 0.42; k 51): harm.py equal weights kept, now data-backed |
 | 2026-12-10 r360 | Audit 356-359 PASS; H-LABEL queued |
 | 2026-12-10 r362 | BQ26 FLAT (OR 1.07, CI upper 1.21; k 34): exchangeable dose arms in drug_effect Supported |
+| 2026-12-10 r364 | BQ27 CONCORDANT just (r 0.61, k 21): pooled-prior time-forward test queued (BQ27-F) |
