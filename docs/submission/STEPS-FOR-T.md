@@ -16,11 +16,11 @@
 OSF instead? Create a project at https://osf.io, upload the same zip, then **Create DOI** in project settings. Zenodo is quicker.
 
 ## B. CT Open (nothing to submit tonight)
-- The Winter Open 2026 deadline was **30 Nov 2026**, so the next round we can enter is **Spring Open 2027 (due 28 Feb 2027)**.
+- Checked on the live site 2026-12-10: the last round (Winter 2027) closed **1 Dec 2026**. No round is open now; the next one
+  is not listed yet (expect a deadline around late Feb 2027). Every question in a round must be answered (JSON, letters a/b/c).
 - CT Open gives you the trials; you cannot upload your own list. Our 38 trials are type-eligible and none is in their past sets.
-1. Open https://ct-open.net in your browser and register / sign up for updates (our cloud shell cannot open that site).
-2. Note where the Spring 2027 question set will be posted and in what file format, and paste that into the project chat.
-3. When the set is out: `python docs/submission/ct_open/to_ctopen.py <question_set_file> lumen_spring2027` gives the answer
-   file plus a report of which of our trials were in it. We can run this for you if you drop the file into the project.
-4. Submit the answer file through their site before 28 Feb 2027.
+1. Create an account at https://ct-open.net/register and verify your email (needed before any upload).
+2. When a new round appears on the Benchmarks page, download its question file and drop it into the project.
+3. We run `to_ctopen.py` on it: it writes `*_ctopen_submission.json` (the upload file) and a report.
+4. Upload that JSON on the round's page before its deadline.
 Details, rules and the honest expectation (our forecasts say "no significant win" for every trial): `ct_open/CT-OPEN-NOTES.md`.

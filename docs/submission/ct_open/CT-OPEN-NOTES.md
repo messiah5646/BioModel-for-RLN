@@ -1,3 +1,16 @@
+# UPDATE 2026-12-10: live site read (ct-open.net, cloud browser)
+- The live schedule differs from the paper. Rounds so far: Winter 2025, Summer 2025, Summer 2026 (answers released),
+  Fall 2026 (closed 31 Aug 2026), **Winter 2027 (closed 1 Dec 2026, leaderboard 7 Mar 2027)**. No later round is listed yet.
+  The next round's question set and deadline will appear on the Benchmarks page; expect the next deadline around late Feb 2027.
+- **Live submission format:** UTF-8 JSON dict `{question_id: ["a"]}` (letters a/b/c, one per prediction run, all lists equal
+  length), file <= 5 MB, uploaded while the round is open, by a logged-in account with a verified email. Latest upload counts.
+- **You must answer EVERY question in the set**, not only ours. `to_ctopen.py` now also writes `<prefix>_ctopen_submission.json`:
+  LUMEN argmax letters for our trials, and a labelled base-rate filler ("no significant win / not met / no difference") for
+  all other questions. That filler is not a LUMEN forecast and our scored claim is only about our 38 trials.
+- Leaderboard: per category (Endpoint, Superiority, Comparative Effect) Macro-F1 and balanced accuracy, on argmax letters only,
+  so our probabilities are not scored there; the frozen probabilities stay our own record.
+- Question files for closed rounds stay downloadable (Winter 2027: ct-open.net/api/benchmarks/5/download). Not downloaded here.
+
 # CT Open: rules, format, and what our frozen forecasts can enter (checked 2026-12-08)
 
 Sources: paper arXiv 2604.16742 (COLM 2026); official repo github.com/ClinicalTrial-OpenChallenge/CT_Open (README and

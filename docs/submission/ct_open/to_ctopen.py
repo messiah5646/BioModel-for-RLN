@@ -16,7 +16,7 @@ Rules (no new forecasting, nothing tuned to CT Open):
   * Anything we cannot map with certainty is skipped and listed in the report, never guessed.
 The question set is untrusted input: pickles are opened with a restricted unpickler that only builds dict/list/tuple/str/num.
 """
-import csv, io, json, os, pickle, re, sys, ast
+import csv, hashlib, io, json, os, pickle, re, sys, ast
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TABLE = os.path.join(HERE, "lumen_ctopen_forecasts.csv")
@@ -116,6 +116,30 @@ def main():
                       f"Repo github.com/messiah5646/BioModel-for-RLN; see docs/submission.")
             out[(nct, om, qi)] = "DECISION: (" + ", ".join(f"{v:.4f}" for v in vals) + ")\n\nREASON: " + reason
             report.append(f"| {nct} | {str(omd.get('measure',''))[:60]} | q{qi} answered {tuple(round(v,4) for v in vals)} |")
+    # Live-site format (ct-open.net/about, read 2026-12-10): UTF-8 JSON dict {question_id: ["a"|"b"|"c", ...]},
+    # EVERY question in the set must be answered, all lists the same length, file <= 5 MB.
+    # Our questions: letter of the option with the highest frozen probability (argmax).
+    # All other questions (not our 38 trials, or unmappable): FILLER = the "no significant win / not met / no difference"
+    # option when recognisable, else option a. The filler is a base-rate default, not a LUMEN forecast; it is counted in the report.
+    letters = "abc"
+    live, n_ours, n_fill, n_blind = {}, 0, 0, 0
+    for key, item in qs.items():
+        for qi, options in enumerate(item.get("question_list_of_lists", [])):
+            qid = item.get("question_ids", [None] * 99)[qi] if isinstance(item.get("question_ids"), list) else None
+            qid = qid or f"{key[0]}|{qi}|{hashlib.md5(str(key[1]).encode()).hexdigest()[:8]}"
+            k = (key[0], key[1], qi)
+            if k in out:
+                vals = [float(x) for x in out[k].split("DECISION: (")[1].split(")")[0].split(",")]
+                live[qid] = [letters[vals.index(max(vals))]]; n_ours += 1
+            else:
+                roles = [option_role(o) for o in options]
+                idx = next((i for i, r in enumerate(roles) if r in ("not_win", "nodiff")), None)
+                if idx is None:
+                    idx, n_blind = 0, n_blind + 1
+                live[qid] = [letters[idx]]; n_fill += 1
+    json.dump(live, open(prefix + "_ctopen_submission.json", "w", encoding="utf-8"))
+    report.insert(0, f"| LIVE FILE | {prefix}_ctopen_submission.json | {n_ours} LUMEN answers, {n_fill} filler answers ({n_blind} defaulted to option a) |")
+    report.insert(1, "| NOTE | question ids | if the live set names its id field differently from `question_ids`, edit one line in to_ctopen.py before submitting |")
     with open(prefix + ".pickle", "wb") as fh:
         pickle.dump(out, fh)
     json.dump([{"nctid": k[0], "outcome_measure": k[1], "question_list_idx": k[2], "output": v} for k, v in out.items()],
