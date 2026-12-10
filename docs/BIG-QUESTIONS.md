@@ -130,3 +130,5 @@ Data: adverseEventsModule of the 232 committed trials. Parts: (A) class map + co
 
 ## BQ25: does human genetic support for a target predict trial effect in lupus?
 Data: Open Targets connector (SLE MONDO_0007915, LN MONDO_0005556) for targets of the pooled-prior trials. Parts: (A) count distinct targets with outcomes + power; (B) genetic scores frozen before linking to outcomes; (C) association vs null; (D) synthesis. Decision: genetic-support term in drug_effect or a recorded negative.
+
+**BQ22 result (r349): INCONCLUSIVE.** k 8 RCTs, Spearman 0.21 (CI -0.58 to 0.80); serology change does not help predict response gap (LOO 0.076 vs null 0.080). No decision changed.

@@ -1,0 +1,96 @@
+{
+ "k": 8,
+ "dropped": {},
+ "rows": [
+  {
+   "nct": "NCT00282347",
+   "fmt": "a",
+   "dS": 0.38897714118233173,
+   "dR": -0.04199999999999998,
+   "nD": 72.0,
+   "nC": 72.0,
+   "S_title": "Change From Baseline in Anti-double-stranded DNA at Week 52",
+   "R_title": "Percentage of Participants Who Achieved a Complete Renal Response (CRR), a Partial Renal Response (PRR), or no Renal Response (NRR) at Week 52"
+  },
+  {
+   "nct": "NCT00774852",
+   "fmt": "c",
+   "dS": 0.0,
+   "dR": 0.024509803921568596,
+   "nD": 66.0,
+   "nC": 68.0,
+   "S_title": "Lupus Disease Activity - Participants Who Were Anti-dsDNA Positive at Baseline and Negative at Week 104",
+   "R_title": "Number of Participants With Complete Response"
+  },
+  {
+   "nct": "NCT01196091",
+   "fmt": "a",
+   "dS": -0.0008853141942976751,
+   "dR": 0.025000000000000022,
+   "nD": 381.0,
+   "nC": 379.0,
+   "S_title": "Change From Baseline to 52 Weeks in Anti-double Stranded Deoxyribonucleic Acid (Anti-dsDNA) Level",
+   "R_title": "Percentage of Participants Achieving an SLE Responder Index Response at Week 52"
+  },
+  {
+   "nct": "NCT01205438",
+   "fmt": "a",
+   "dS": 0.33904282792999874,
+   "dR": 0.10800000000000004,
+   "nD": 372.0,
+   "nC": 376.0,
+   "S_title": "Change From Baseline to 52 Weeks in Anti-double Stranded Deoxyribonucleic Acid (Anti-dsDNA) Level",
+   "R_title": "Percentage of Participants Achieving an SLE Responder Index Response at Week 52"
+  },
+  {
+   "nct": "NCT02437890",
+   "fmt": "b",
+   "dS": 0.33616981071539775,
+   "dR": -0.09677419354838707,
+   "nD": 62.0,
+   "nC": 62.0,
+   "S_title": "Actual Values of Anti-double-stranded (ds) DNA Concentrations at Baseline, Week 24, and Week 48",
+   "R_title": "Number and Percentage of Subjects Who Achieved a Response at Week 24 According to the Modified British Isles Lupus Assessment Group (BILAG)-Based Composite Lupus Assessment (mBICLA) Score"
+  },
+  {
+   "nct": "NCT02550652",
+   "fmt": "a",
+   "dS": 0.6805249672639015,
+   "dR": 0.12339989759344597,
+   "nD": 63.0,
+   "nC": 62.0,
+   "S_title": "Change From Baseline in Anti-Double Stranded Deoxyribonucleic Acid (Anti-dsDNA) Antibody Levels at Week 52",
+   "R_title": "Percentage of Participants Who Achieve Protocol Defined Complete Renal Response (CRR) at Week 52"
+  },
+  {
+   "nct": "NCT03252587",
+   "fmt": "a",
+   "dS": 0.5057924156593855,
+   "dR": 0.10499375780274656,
+   "nD": 89.0,
+   "nC": 90.0,
+   "S_title": "Percent Change From Baseline in Anti-Double-Stranded DNA (dsDNA) Antibody Levels at Week 32",
+   "R_title": "Number of Participants Who Meet Response Criteria for Systemic Lupus Erythematosus (SLE) Responder Index [SRI(4)] at Week 32"
+  },
+  {
+   "nct": "NCT04221477",
+   "fmt": "a",
+   "dS": 0.319460156212982,
+   "dR": 0.13299999999999995,
+   "nD": 135.0,
+   "nC": 136.0,
+   "S_title": "Change in Log-transformed Anti-double-stranded Deoxyribonucleic Acid (Anti-dsDNA) Titer",
+   "R_title": "Percentage of Participants With Complete Renal Response (CRR)"
+  }
+ ],
+ "spearman": 0.2142857142857143,
+ "p_one_sided": 0.30517220782263343,
+ "ci95": [
+  -0.5776173161269771,
+  0.7984051196368316
+ ],
+ "verdict": "INCONCLUSIVE",
+ "pearson": 0.3304911877888204,
+ "loo_mae_fit": 0.07557844596029029,
+ "loo_mae_null": 0.07980829214614442
+}
