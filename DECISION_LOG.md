@@ -84,3 +84,4 @@
 - 2026-12-10: Thomas agreed to slow the loop and point it at real data: rule 9g, BQ22-BQ25 queued (real data in repo + connectors), idle slots silent, simulation-only rounds capped at one per 6 h.
 | 2026-12-10 r349 | BQ22 INCONCLUSIVE (k 8, r 0.21): antibody-lowering premise neither supported nor refuted by trial-level serology; ranking stays Hypothetical |
 | 2026-12-10 r350 | Audit 346-349: BQ22 INCONCLUSIVE but FRAGILE (0.21 -> 0.67 with 2 post hoc extraction fixes); R-20261210 items missed, next |
+| 2026-12-10 r352 | BQ23 NOT-DISCRIMINATING (k 4 vs 5; diff +0.027, p 0.32, direction agrees); ranking stays Hypothetical |

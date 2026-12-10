@@ -132,3 +132,5 @@ Data: adverseEventsModule of the 232 committed trials. Parts: (A) class map + co
 Data: Open Targets connector (SLE MONDO_0007915, LN MONDO_0005556) for targets of the pooled-prior trials. Parts: (A) count distinct targets with outcomes + power; (B) genetic scores frozen before linking to outcomes; (C) association vs null; (D) synthesis. Decision: genetic-support term in drug_effect or a recorded negative.
 
 **BQ22 result (r349): INCONCLUSIVE.** k 8 RCTs, Spearman 0.21 (CI -0.58 to 0.80); serology change does not help predict response gap (LOO 0.076 vs null 0.080). No decision changed.
+
+**BQ23 result (r352): NOT-DISCRIMINATING.** CD20 +0.052 vs co-stimulation +0.025 pooled RD (k 4 vs 5); diff +0.027 p 0.32. PALIZADE (plasma-cell, k 1) -0.14 descriptive.
