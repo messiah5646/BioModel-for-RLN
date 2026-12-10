@@ -86,3 +86,4 @@
 | 2026-12-10 r350 | Audit 346-349: BQ22 INCONCLUSIVE but FRAGILE (0.21 -> 0.67 with 2 post hoc extraction fixes); R-20261210 items missed, next |
 | 2026-12-10 r352 | BQ23 NOT-DISCRIMINATING (k 4 vs 5; diff +0.027, p 0.32, direction agrees); ranking stays Hypothetical |
 | 2026-12-10 r355 | Audit 351-354: BQ24 group rule fixed pre-harvest (k 60 -> 51, power 0.74, run >= 17:05); others PASS |
+| 2026-12-10 r356 | BQ25 NOT-SUPPORTED (k 23 targets, r -0.07): no genetics term in drug_effect |

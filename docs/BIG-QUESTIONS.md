@@ -134,3 +134,5 @@ Data: Open Targets connector (SLE MONDO_0007915, LN MONDO_0005556) for targets o
 **BQ22 result (r349): INCONCLUSIVE.** k 8 RCTs, Spearman 0.21 (CI -0.58 to 0.80); serology change does not help predict response gap (LOO 0.076 vs null 0.080). No decision changed.
 
 **BQ23 result (r352): NOT-DISCRIMINATING.** CD20 +0.052 vs co-stimulation +0.025 pooled RD (k 4 vs 5); diff +0.027 p 0.32. PALIZADE (plasma-cell, k 1) -0.14 descriptive.
+
+**BQ25 result (r356): NOT-SUPPORTED.** Gene-level Open Targets SLE genetic score vs pooled SRI-4 log OR: r -0.07 (CI upper 0.35), k 23 targets; drug_effect unchanged.
