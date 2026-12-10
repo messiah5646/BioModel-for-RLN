@@ -93,3 +93,4 @@
 | 2026-12-10 r362 | BQ26 FLAT (OR 1.07, CI upper 1.21; k 34): exchangeable dose arms in drug_effect Supported |
 | 2026-12-10 r364 | BQ27 CONCORDANT just (r 0.61, k 21): pooled-prior time-forward test queued (BQ27-F) |
 | 2026-12-10 r365 | Audit 361-364 PASS (BQ26 FLAT robust to fixed effect; BQ27 r 0.610 reproduced) |
+| 2026-12-10 r366 | BQ27-F parked: pooling endpoint priors can gain at most ~2-4% (k already 40/26) |
