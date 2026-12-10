@@ -24,3 +24,8 @@ plasma cells) is reinstated or dropped, and (B) whether S1R's "S1 becomes CD19-r
 
 **Power (rule 9(iv)):** not applicable (deterministic simulation).
 **Declared prior knowledge:** BQ19, BQ20 (confounded) and S1R (confounded) tables. No pool-held run has been made.
+
+**Disclosure (round 342, before the run; changes no model, metric, rule or inclusion):** Part B's outcome was effectively seen
+before this PREREG: r286's post hoc sens_fl.json (f_l x m, S1, cd19@80 / plasma@80) gives cd19 1.00 at m = 3 and 10 in both
+forms. Part B is therefore a pre-registered confirmation, not a blind test. Part A (classes at matched antibody fall, pool held)
+has not been run in any form.

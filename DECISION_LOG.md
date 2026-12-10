@@ -78,3 +78,4 @@
 | 2026-12-10 r335 | Audit 331-334 PASS; BQ19 duration wording corrected (plasma course ~ sustained under threshold damage) |
 | 2026-12-10 r339 | BQ20 CONDITIONAL: short-lived plasma cells -> sustained antibody clearance leads 6/6; r334 entry amended (Hypothetical) |
 | 2026-12-10 r340 | Audit 336-339: BQ20 and S1R confounded (pool shrinks); r339 amendment SUSPENDED; BQ21 queued |
+| 2026-12-10 r342 | Audit r340 over-corrected: S1R pool-held check existed (sens_fl, r286); S1R stands; BQ20 still suspended |

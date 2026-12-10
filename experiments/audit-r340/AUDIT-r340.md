@@ -18,3 +18,8 @@
 
 **Verdict:** process PASS; premise FAIL with the actions above. Lesson: when changing a rate in a steady-state model, hold the
 steady state (or state that it moves) and check the untreated arm before comparing treatments.
+
+**Correction (round 342):** audit r340 missed that r286 already ran a declared post hoc sensitivity with f_l x m alongside d_Pl x m
+(experiments/s1r-replenished/sens_fl.py, sens_fl.json): S1 cd19@80 responder share 1.00 at m = 3, 10, 30 in both forms, the
+same as the confounded run. So S1R's conclusion was already shown to survive the pool-held fix (post hoc, not pre-registered).
+S1R is not "provisional" on this account; the r340 wording is withdrawn. BQ20 remains suspended (it had no such check).

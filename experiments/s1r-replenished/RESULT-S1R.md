@@ -35,3 +35,5 @@ The same holds in both damage forms, with 64/64 sets each. The remaining +0.07 c
 - For scale: the core's d_Pl = 0.0019/day is a half-life of about 1 year; m = 3 is about 4 months.
 \n**Audit r290:** BQ8's CI (-0.11 to +0.35) contains both the current (+0.19) and the replenished (+0.07) gap, so BQ8 does not discriminate between them. The S1-rank decision rests mainly on 43072371 (Emerging) and r287's fragility result. It stays Hypothetical, conditional on replication.\n
 **Audit r340 note:** this run multiplied d_Pl without f_l, so the plasma-cell pool shrinks to 1/m (not only shorter-lived). RECONCILES is provisional until BQ21 re-runs with f_l x m.
+
+**Round 342 correction:** r286 had already run the pool-held check post hoc (sens_fl.json: cd19 1.00 at m = 3-30); RECONCILES survives the r340 confound. The r340 "provisional" note is withdrawn.
