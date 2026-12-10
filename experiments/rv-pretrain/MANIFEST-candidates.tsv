@@ -1,0 +1,12 @@
+id	accession	role	what	approx_size	host	status
+PEREZ2022	GSE174188 / CELLxGENE (Perez et al., Science 2022)	pretrain	SLE + healthy PBMC, cross-sectional, ~260 donors	~1.2M cells	CELLxGENE, GEO	candidate; lupus-specific unlabelled cells; check no donor overlaps an eval set
+NEHAR2020	GSE135779 (Nehar-Belaid et al., Nat Immunol 2020)	pretrain	childhood SLE + healthy PBMC	~0.3M cells	GEO	candidate; verify format at fetch
+KPMP	CELLxGENE KPMP kidney atlas (Lake et al., Nature 2023)	pretrain	human kidney, healthy + AKI/CKD	~0.3-0.5M cells	CELLxGENE	candidate; gives the encoder kidney immune and parenchymal states (no LN)
+TABULA_SAPIENS	CELLxGENE Tabula Sapiens (immune subset)	pretrain	healthy multi-tissue immune cells	~0.5M+ cells	CELLxGENE	candidate; optional breadth
+KANG2018	GSE96583 (Kang et al., Nat Biotechnol 2018)	positive_control	PBMC +/- IFN-beta, 8 donors	~25k cells	GEO	T6 positive control (Lee & Ryu 2026 task); never lupus
+PARSE_PBMC_CYTOKINE	Parse Biosciences 10M PBMC cytokine screen (2025)	perturb	PBMC x ~90 cytokines, 12 donors	~10M cells	Parse website / CZI	optional; subsample; check licence before use
+A319	CELLxGENE collection 6c147b03 (CD3xCD19 bispecific, Nat Med 2026)	lupus_eval	SLE PBMC pre/post, 11 patients	~3.2 GB h5ad	CELLxGENE	LOCKED (VC-1, VC-T)
+GSE263931	GSE263931	lupus_eval	SLE pre/post CAR-T	~0.6 GB	GEO	LOCKED (VC-T)
+GSE304878	GSE304878	lupus_eval	SLE pre/post	~0.6 GB	GEO	LOCKED (VC-T)
+GSE324824	GSE324824	transfer_eval	MS CD19 CAR-T PBMC	~0.6 GB	GEO	LOCKED (VC-T transfer set)
+GSE316688	GSE316688	transfer_eval	MS ocrelizumab PBMC	~7.3 GB h5mu	GEO	LOCKED (VC-T transfer set)

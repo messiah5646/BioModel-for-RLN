@@ -1,0 +1,10 @@
+{
+ "note": "LUMEN-RV eval lock (2026-12-10). Every donor of every lupus post-therapy evaluation set is locked out of encoder pretraining, pre and post cells alike. Entries are dataset:donor or dataset:* . A PREREG may ADD entries; removing one is a model change that restarts the rule-12b clock. Dataset names must match the `dataset` value given to lumen.rv.data.h5ad_to_shards.",
+ "donors": [
+  "A319:*",
+  "GSE263931:*",
+  "GSE304878:*",
+  "GSE324824:*",
+  "GSE316688:*"
+ ]
+}

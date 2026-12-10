@@ -9,11 +9,14 @@ description = "LUMEN v3: a self-auditing lupus nephritis trial forecaster with a
 requires-python = ">=3.10"
 dependencies = ["numpy", "pandas", "scipy"]
 
+[project.optional-dependencies]
+rv = ["torch>=2.2", "anndata>=0.10"]   # LUMEN-RV encoder pretraining (candidate, not shipped)
+
 [project.scripts]
 lumen = "lumen.cli:main"
 
 [tool.setuptools]
-packages = ["lumen", "lumen.layers"]
+packages = ["lumen", "lumen.layers", "lumen.rv"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
