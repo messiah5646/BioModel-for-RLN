@@ -110,3 +110,6 @@ PREREG experiments/bq19-matched-class/PREREG-BQ19.md; simulation.
 PREREG experiments/bq20-class-plasma-life/PREREG-BQ20.md; simulation.
 
 **BQ20 result (r339): CONDITIONAL.** Under short-lived plasma cells (x3, x10) sustained antibody clearance is best in 6/6 cells; class-neutral only under long-lived plasma cells. Hypothetical.
+
+## BQ21 (r341): BQ20 and S1R with the plasma-cell pool held
+PREREG experiments/bq21-pool-held/PREREG-BQ21.md; simulation.
