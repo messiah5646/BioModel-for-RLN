@@ -73,3 +73,4 @@
 | 2026-12-10 r324 | BQ17 FCRN-LEADS: sustained FcRn-type lowering leads at delivered strengths; r319 plasma-lead wording corrected (Hypothetical) |
 | 2026-12-10 r325 | Audit 321-324 PASS; BQ17 lead narrowed to sustained antibody lowering (duration, not FcRn class) |
 | 2026-12-10 r329 | BQ18 UNAVAILABLE (efgartigimod LN RCT results not public); watch at W1 |
+| 2026-12-10 r330 | Audit 326-329 PASS; no corrections |
