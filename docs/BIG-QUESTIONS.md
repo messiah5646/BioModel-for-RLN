@@ -98,3 +98,5 @@ PREREG experiments/bq17-plasma-delivery/PREREG-BQ17.md. 6-month course set by an
 
 ## BQ18 (r326): does the efgartigimod LN RCT support the delivered-strength leader?
 PREREG experiments/bq18-efgartigimod-ln/PREREG-BQ18.md. NCT05810948, week-24 UPCR, directional.
+
+**BQ18 result (r329): UNAVAILABLE.** No public results for NCT05810948; re-check at W1 weekly.
