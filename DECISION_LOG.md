@@ -80,3 +80,4 @@
 | 2026-12-10 r340 | Audit 336-339: BQ20 and S1R confounded (pool shrinks); r339 amendment SUSPENDED; BQ21 queued |
 | 2026-12-10 r342 | Audit r340 over-corrected: S1R pool-held check existed (sens_fl, r286); S1R stands; BQ20 still suspended |
 | 2026-12-10 r344 | BQ21 ROBUST-NEUTRAL (r339 amendment dropped); S1 responds to SOC under fast turnover -> S1R reading corrected |
+| 2026-12-10 r345 | Audit 341-344 PASS; BQ21 m=10 head-to-head note (clearance > plasma 5/6, not pre-registered; no class named) |
