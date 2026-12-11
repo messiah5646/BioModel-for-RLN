@@ -1,0 +1,34 @@
+{
+ "SRI4_primary": {
+  "k": 40,
+  "us_share_range": [
+   0.0,
+   1.0
+  ],
+  "OR_all_US_vs_none": 0.523,
+  "CI": [
+   0.304,
+   0.899
+  ],
+  "p": 0.0189,
+  "tau2": 0.0342,
+  "OR_at_no_US_sites": 1.677,
+  "verdict": "SMALLER-IN-US"
+ },
+ "BICLA_secondary": {
+  "k": 26,
+  "us_share_range": [
+   0.09,
+   1.0
+  ],
+  "OR_all_US_vs_none": 1.005,
+  "CI": [
+   0.4,
+   2.523
+  ],
+  "p": 0.992,
+  "tau2": 0.0445,
+  "OR_at_no_US_sites": 1.335,
+  "verdict": "INCONCLUSIVE"
+ }
+}
