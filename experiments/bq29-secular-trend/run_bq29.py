@@ -1,0 +1,44 @@
+"""BQ29: has the drug-vs-placebo effect changed with calendar time (trial start year)? PREREG-BQ29.md."""
+import csv, gzip, json, math, sys
+import numpy as np
+from scipy import stats
+R = 'experiments/lumen-bench/sle/'
+ct = {s['protocolSection']['identificationModule']['nctId']: s for s in json.load(gzip.open('data/real/ctgov/lupus_with_results.json.gz'))}
+def start_year(nct):
+    d = ct[nct]['protocolSection']['statusModule']['startDateStruct']['date']
+    y, m = int(d[:4]), int(d[5:7]) if len(d) >= 7 else 6
+    return y + (m - 0.5) / 12
+def trials(f):
+    T = {}
+    for r in csv.DictReader(open(R + f)):
+        t = T.setdefault(r['nct'], {'rd': 0, 'nd': 0, 'rc': int(r['r_ctrl']), 'nc': int(r['n_ctrl'])})
+        t['rd'] += int(r['r_drug']); t['nd'] += int(r['n_drug'])   # drug arms combined vs shared control
+    out = []
+    for n, t in T.items():
+        a, b, c, d = t['rd'] + .5, t['nd'] - t['rd'] + .5, t['rc'] + .5, t['nc'] - t['rc'] + .5
+        out.append((n, start_year(n), math.log(a * d / (b * c)), 1/a + 1/b + 1/c + 1/d))
+    return out
+def dl_metareg(y, v, x):
+    X = np.c_[np.ones_like(x), x]
+    def fit(tau2):
+        W = np.diag(1 / (v + tau2)); C = np.linalg.inv(X.T @ W @ X); b = C @ X.T @ W @ y
+        return b, C, W
+    b, C, W = fit(0.0); Q = float((y - X @ b) @ W @ (y - X @ b)); k = len(y)
+    P = W - W @ X @ C @ X.T @ W
+    tau2 = max(0.0, (Q - (k - 2)) / np.trace(P))
+    b, C, _ = fit(tau2); return b, np.sqrt(np.diag(C)), tau2
+res = {}
+for name, f in [('SRI4_primary', 'sri4_table.csv'), ('BICLA_secondary', 'bicla_table.csv')]:
+    T = trials(f); y = np.array([t[2] for t in T]); v = np.array([t[3] for t in T])
+    x = (np.array([t[1] for t in T]) - 2015.0) / 10.0   # per decade, centred 2015
+    b, se, tau2 = dl_metareg(y, v, x)
+    s, lo, hi = b[1], b[1] - 1.96 * se[1], b[1] + 1.96 * se[1]; p = 2 * stats.norm.sf(abs(s / se[1]))
+    if s < 0 and p < 0.05: verdict = 'SHRINKING'
+    elif s > 0 and p < 0.05: verdict = 'GROWING'
+    elif lo >= math.log(0.8) and hi <= math.log(1.25): verdict = 'STABLE'
+    else: verdict = 'INCONCLUSIVE'
+    res[name] = dict(k=len(T), years=[round(min(t[1] for t in T), 1), round(max(t[1] for t in T), 1)],
+                     OR_per_decade=round(math.exp(s), 3), CI=[round(math.exp(lo), 3), round(math.exp(hi), 3)],
+                     p=round(p, 4), tau2=round(tau2, 4), OR_at_2015=round(math.exp(b[0]), 3), verdict=verdict)
+    print(name, res[name])
+json.dump(res, open('experiments/bq29-secular-trend/bq29_result.json', 'w'), indent=1)
