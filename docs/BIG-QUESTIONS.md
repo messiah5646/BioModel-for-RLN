@@ -153,3 +153,5 @@ Data: lumen-bench SRI-4 + BICLA tables, 21 trials reporting both. Decision: pool
 Data: SRI-4 table, 40 trials; attenuation-corrected slope of drug-arm logit on control-arm logit (1 = constant OR). PREREG r367.
 
 **BQ28 result (r368): INCONCLUSIVE.** No ceiling across 40 SRI-4 trials; corrected slope 1.37 (CI 1.04-1.85), raw 1.02; correction-dependent.
+
+**BQ29 result (r371): INCONCLUSIVE (narrow).** OR per decade 0.99 (CI 0.78-1.26), k 40 SRI-4; no trend; STABLE band missed by 0.01-0.02.
