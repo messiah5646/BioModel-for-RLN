@@ -95,3 +95,4 @@
 | 2026-12-10 r365 | Audit 361-364 PASS (BQ26 FLAT robust to fixed effect; BQ27 r 0.610 reproduced) |
 | 2026-12-10 r366 | BQ27-F parked: pooling endpoint priors can gain at most ~2-4% (k already 40/26) |
 | 2026-12-11 r368 | BQ28 INCONCLUSIVE: no ceiling (corrected slope 1.37, raw 1.02, k 40); no prior change |
+| 2026-12-11 r370 | Audit 366-369 PASS; BQ29 visit-summing bug fixed pre-run (addendum 1); run from 03:05 UTC |

@@ -9,10 +9,19 @@ def start_year(nct):
     y, m = int(d[:4]), int(d[5:7]) if len(d) >= 7 else 6
     return y + (m - 0.5) / 12
 def trials(f):
+    # Addendum 1 (audit r370): the tables hold several visits per arm. Per trial keep only the visit closest to week 52
+    # (ties: earlier file row), then sum the drug arms at that visit vs the control at that visit.
+    rows = list(csv.DictReader(open(R + f)))
+    best = {}
+    for i, r in enumerate(rows):
+        key = (abs(int(r['week']) - 52), i)
+        if r['nct'] not in best or key < best[r['nct']]: best[r['nct']] = key
     T = {}
-    for r in csv.DictReader(open(R + f)):
-        t = T.setdefault(r['nct'], {'rd': 0, 'nd': 0, 'rc': int(r['r_ctrl']), 'nc': int(r['n_ctrl'])})
-        t['rd'] += int(r['r_drug']); t['nd'] += int(r['n_drug'])   # drug arms combined vs shared control
+    for i, r in enumerate(rows):
+        if int(r['week']) != int(rows[best[r['nct']][1]]['week']): continue
+        t = T.setdefault(r['nct'], {'rd': 0, 'nd': 0, 'rc': int(r['r_ctrl']), 'nc': int(r['n_ctrl']), 'arms': set()})
+        if r['arm'] in t['arms']: continue   # one row per arm
+        t['arms'].add(r['arm']); t['rd'] += int(r['r_drug']); t['nd'] += int(r['n_drug'])
     out = []
     for n, t in T.items():
         a, b, c, d = t['rd'] + .5, t['nd'] - t['rd'] + .5, t['rc'] + .5, t['nc'] - t['rc'] + .5

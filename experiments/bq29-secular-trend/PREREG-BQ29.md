@@ -24,3 +24,10 @@ Disclosures: per-trial arm rates have been seen in BQ28 and earlier rounds, but 
 placebo response in SLE trials is thought to have risen; BQ28 found no ceiling, so a rising placebo rate need not shrink the OR.
 Combining arms mixes doses; BQ26 found dose arms exchangeable (FLAT), which supports this.
 Run: `python3 experiments/bq29-secular-trend/run_bq29.py` FOREGROUND from 02:35 UTC (02:53 slot).
+
+## Addendum 1 (audit r370, 2026-12-11 ~01:57 UTC, before any run): visit selection bug fixed; clock restarts
+The tables hold several visits per arm (SRI-4: 119 rows, up to 6 per arm). The original script summed responders across
+ALL visits and kept the first row's control. Fix: per trial keep only the visit closest to week 52 (ties: earlier file row,
+the same rule as BQ26/BQ28), then sum the drug arms at that visit vs the control at that visit. Checked without outcomes:
+40 and 26 trials, one control per trial at the chosen visit. Method and rules otherwise unchanged.
+Run: FOREGROUND from 03:05 UTC (03:23 slot).
