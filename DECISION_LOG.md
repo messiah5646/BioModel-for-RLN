@@ -103,3 +103,4 @@
 | 2026-12-11 r377 | H-SITE built: optional us_site_share Emerging block for SRI-4 forecasts, headline unchanged; 205 tests pass |
 | 2026-12-11 r378 | Reviewer R-20261211-1..3: H-SITE downgraded to EXPLORATORY (1 of 5 modifiers, Bonferroni 0.095), behind exploratory flag; bootstrap reproduced; r358 wording fixed |
 | 2026-12-11 r380 | Audit 376-379 PASS: reviewer fixes verified; RT-SITE M0/M1 construction difference disclosed; no shipped forecast changed in r366-379 |
+| 2026-12-11 r382 | RT-SITE frozen: 16 SRI-4-type trials, shares 0-0.30 (test mostly of level, not slope); md5 4930036 |
