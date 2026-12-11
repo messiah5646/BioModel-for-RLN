@@ -12,7 +12,8 @@ for name, f in [('SRI4_primary', 'sri4_table.csv'), ('BICLA_secondary', 'bicla_t
     k = len(T); h0 = k - k // 2   # held out: the latest half
     rows = []
     for i in range(h0, k):
-        tr = T[:i]; y = np.array([t[2] for t in tr]); v = np.array([t[3] for t in tr]); x = np.array([t[1] for t in tr])
+        tr = [t for t in T[:i] if b.start_year(t[0]) < b.start_year(T[i][0])]   # addendum 1: strictly earlier start month
+        y = np.array([t[2] for t in tr]); v = np.array([t[3] for t in tr]); x = np.array([t[1] for t in tr])
         be, _, _ = b.dl_metareg(y, v, x)
         rows.append(dict(nct=T[i][0], obs=T[i][2], v=T[i][3], null=0.0, M0=pooled(y, v), M1=be[0] + be[1] * T[i][1]))
     w = np.array([1 / r['v'] for r in rows])

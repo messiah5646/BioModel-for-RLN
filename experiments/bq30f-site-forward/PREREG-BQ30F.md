@@ -17,3 +17,8 @@ Descriptive only: US-share slope with target fixed effects (targets with >= 2 tr
 Disclosure: in-sample BQ30 results are known; held-out per-trial errors are not. 20 held-out trials is small; a NO-GAIN
 does not prove the effect is absent, only that it does not help forecasts at this n.
 Run: `python3 experiments/bq30f-site-forward/run_bq30f.py` FOREGROUND from 07:05 UTC (07:23 slot).
+
+## Addendum 1 (audit r375, 2026-12-11 ~06:26 UTC, before any run): "strictly before" enforced; clock restarts
+Start dates have month resolution, and 4 SRI-4 / 3 BICLA months hold two trials. The script trained on all trials earlier in
+sort order, which let a same-month trial into training. Fixed: training set = trials with an earlier start month than the
+held-out trial, as the PREREG text says. No other change. Run FOREGROUND from 07:35 UTC (07:53 slot).

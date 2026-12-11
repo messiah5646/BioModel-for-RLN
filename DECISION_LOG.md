@@ -98,3 +98,4 @@
 | 2026-12-11 r370 | Audit 366-369 PASS; BQ29 visit-summing bug fixed pre-run (addendum 1); run from 03:05 UTC |
 | 2026-12-11 r371 | BQ29 INCONCLUSIVE (narrow): no secular trend in drug-vs-placebo OR (0.99/decade, CI 0.78-1.26, k 40); no prior change |
 | 2026-12-11 r373 | BQ30 SMALLER-IN-US (SRI-4 k 40, OR 0.52, p 0.019; BICLA not replicated); Emerging; queued BQ30-F time-forward test; no LUMEN change yet |
+| 2026-12-11 r375 | Audit 371-374 PASS; BQ30 multiplicity note (1 of 5 tests p<0.05); BQ30F same-month leak fixed pre-run (addendum 1), run from 07:35 UTC |
