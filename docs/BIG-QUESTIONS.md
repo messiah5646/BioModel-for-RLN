@@ -151,3 +151,5 @@ Data: lumen-bench SRI-4 + BICLA tables, 21 trials reporting both. Decision: pool
 
 ## BQ28: does a drug effect shrink when placebo response is higher?
 Data: SRI-4 table, 40 trials; attenuation-corrected slope of drug-arm logit on control-arm logit (1 = constant OR). PREREG r367.
+
+**BQ28 result (r368): INCONCLUSIVE.** No ceiling across 40 SRI-4 trials; corrected slope 1.37 (CI 1.04-1.85), raw 1.02; correction-dependent.
