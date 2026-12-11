@@ -1,4 +1,5 @@
-"""Optional US-site-share adjustment for SRI-4 drug_effect forecasts (H-SITE, round 377). Emerging, off by default.
+"""EXPLORATORY US-site-share adjustment for SRI-4 drug_effect forecasts (H-SITE, round 377; relabelled round 378, R-20261211-1).
+Outside the shipped forecast: only returned when drug_effect.forecast(..., exploratory=True, us_site_share=x) is called.
 
 Evidence: BQ30 (round 373) in-sample, SRI-4 k 40: OR all-US vs no-US sites 0.52 (CI 0.30-0.90, p 0.019); BICLA k 26 not
 replicated (1.00). BQ30F (round 376) time-forward, 20 held-out SRI-4 trials: IV-MSE 0.889x the pooled prior (threshold 0.90;
@@ -12,9 +13,9 @@ from collections import Counter
 import numpy as np
 from ..provenance import verify
 
-LABEL = ("Emerging, SRI-4 only, off by default: US-site-share term passed its time-forward rule by a thin margin "
-         "(BQ30F round 376: held-out error 0.889x pooled, bootstrap 0.81-1.02, 20 trials); BICLA not replicated (1.07x). "
-         "The pooled prior stays the headline.")
+LABEL = ("EXPLORATORY: 1 of 5 modifiers on the same 40 SRI-4 trials (BQ26-BQ30; BQ30 p 0.019, Bonferroni p 0.095); "
+         "held-out trials also used for covariate selection; bootstrap includes no gain (BQ30F ratio 0.889, 0.81-1.02); "
+         "BICLA not replicated. Not part of the forecast; awaits prospective test RT-20261211-1.")
 _FIT = None
 
 

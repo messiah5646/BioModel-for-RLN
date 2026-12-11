@@ -11,20 +11,22 @@ def test_fit_reproduces_bq30():
 def test_direction_and_label():
     lo, hi = site_mix.adjusted(1.0), site_mix.adjusted(0.0)
     assert lo["OR"] < hi["OR"]
-    assert "Emerging" in lo["label"] and "headline" in lo["label"]
+    assert lo["label"].startswith("EXPLORATORY") and "Bonferroni" in lo["label"]
 
 
 def test_off_by_default_and_headline_unchanged():
     base = drug_effect.forecast("belimumab", "BAFF", table_name="sri4")
-    adj = drug_effect.forecast("belimumab", "BAFF", table_name="sri4", us_site_share=0.5)
-    assert "site_adjusted_EMERGING" not in base
+    adj = drug_effect.forecast("belimumab", "BAFF", table_name="sri4", us_site_share=0.5, exploratory=True)
+    with pytest.raises(ValueError):
+        drug_effect.forecast("belimumab", "BAFF", table_name="sri4", us_site_share=0.5)
+    assert "site_EXPLORATORY" not in base
     assert adj["OR"] == base["OR"] and adj["OR_95"] == base["OR_95"]
-    assert adj["site_adjusted_EMERGING"]["us_site_share"] == 0.5
+    assert adj["site_EXPLORATORY"]["us_site_share"] == 0.5
 
 
 def test_other_tables_not_available():
-    out = drug_effect.forecast("belimumab", "BAFF", table_name="bicla", us_site_share=0.5)
-    assert out["site_adjusted_EMERGING"]["available"] is False
+    out = drug_effect.forecast("belimumab", "BAFF", table_name="bicla", us_site_share=0.5, exploratory=True)
+    assert out["site_EXPLORATORY"]["available"] is False
 
 
 def test_bounds():

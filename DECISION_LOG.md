@@ -88,7 +88,7 @@
 | 2026-12-10 r355 | Audit 351-354: BQ24 group rule fixed pre-harvest (k 60 -> 51, power 0.74, run >= 17:05); others PASS |
 | 2026-12-10 r356 | BQ25 NOT-SUPPORTED (k 23 targets, r -0.07): no genetics term in drug_effect |
 | 2026-12-10 r357 | r279 withdrawal REFUTED (Table 1 header = 1 year after CAR-T); r278 surprise reinstated narrowed: class/any-activity on 1-yr biopsy does not separate CAR-T responders (8/9), low AI might. Hypothetical n 9 |
-| 2026-12-10 r358 | BQ24 NOT-SEPARABLE borderline (any SAE p 0.052, infection p 0.42; k 51): harm.py equal weights kept, now data-backed |
+| 2026-12-10 r358 | BQ24 NOT-SEPARABLE borderline (any SAE p 0.052, infection p 0.42; k 51): harm.py equal class weights kept; classes not separated (any SAE p 0.052; RR 0.85-1.3, CIs include 1; k 51, n 20,130). Not evidence of equality [corrected r378] |
 | 2026-12-10 r360 | Audit 356-359 PASS; H-LABEL queued |
 | 2026-12-10 r362 | BQ26 FLAT (OR 1.07, CI upper 1.21; k 34): exchangeable dose arms in drug_effect Supported |
 | 2026-12-10 r364 | BQ27 CONCORDANT just (r 0.61, k 21): pooled-prior time-forward test queued (BQ27-F) |
@@ -101,3 +101,4 @@
 | 2026-12-11 r375 | Audit 371-374 PASS; BQ30 multiplicity note (1 of 5 tests p<0.05); BQ30F same-month leak fixed pre-run (addendum 1), run from 07:35 UTC |
 | 2026-12-11 r376 | BQ30F SITE-TERM-HELPS (thin): SRI-4 held-out M1/M0 0.889, boot 0.81-1.02; BICLA 1.07; within-target OR 0.52; queued H-SITE optional Emerging adjustment, headline unchanged |
 | 2026-12-11 r377 | H-SITE built: optional us_site_share Emerging block for SRI-4 forecasts, headline unchanged; 205 tests pass |
+| 2026-12-11 r378 | Reviewer R-20261211-1..3: H-SITE downgraded to EXPLORATORY (1 of 5 modifiers, Bonferroni 0.095), behind exploratory flag; bootstrap reproduced; r358 wording fixed |

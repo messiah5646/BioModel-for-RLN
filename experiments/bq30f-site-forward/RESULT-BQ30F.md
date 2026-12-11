@@ -21,3 +21,5 @@ Run: foreground at 07:53:23. Addendum 1 was committed at 06:24:18, 1 h 29 min ea
 
 **Decision (per the pre-registered rule):** queue H-SITE, a separate round with tests first. It adds an OPTIONAL site-mix adjustment to drug_effect, off by default, labelled Emerging, and applied to SRI-4 forecasts only. The pooled prior stays the headline.
 Label: US-site effect modification Emerging (k 40 in-sample; 20 held-out trials; a margin of 0.011 below threshold; BICLA not replicated; within-target estimate unchanged). This is not a discovery. Re-test it in the W3 prospective set as trials report.
+
+**Reviewer correction (round 378, R-20261211-1):** downgraded to EXPLORATORY. BQ30 was 1 nominal hit among 5 modifier tests on the same 40 trials (Bonferroni p 0.095); BQ30F's held-out trials were also used to select the covariate; the bootstrap (seeded script boot_bq30f.py, 0.81-1.02) includes no gain. The only route back is the prospective test RT-20261211-1.

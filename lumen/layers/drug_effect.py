@@ -48,7 +48,7 @@ def prior(molecule: str, target: str, table_name: str = "ln", holdout: str | Non
 
 def forecast(molecule: str, target: str, table_name: str = "ln", early=None, holdout: str | None = None,
              anchor: bool = False, use_early_update: bool = False,
-             us_site_share: float | None = None) -> dict:
+             us_site_share: float | None = None, exploratory: bool = False) -> dict:
     """Same JSON as `python lumen_forecast.py MOL TARGET [--early ...]`, plus a v3 'layer' block."""
     L = core()
     R = table(table_name)
@@ -89,12 +89,14 @@ def forecast(molecule: str, target: str, table_name: str = "ln", early=None, hol
                              "time-forward: the base_rate_positive analogue over-predicted by +0.11 (0.80 vs 0.69, CAL1, n 50)")
     if table_name == "bicla":
         out["P_benefit_note"] += "; calibration scored on LN CRR + SLE SRI-4 only"
-    if us_site_share is not None:   # H-SITE (round 377): optional, Emerging, never the headline
+    if us_site_share is not None and not exploratory:
+        raise ValueError("us_site_share is EXPLORATORY (R-20261211-1): pass exploratory=True to see it")
+    if us_site_share is not None:   # H-SITE: EXPLORATORY since round 378, outside the shipped forecast
         if table_name == "sri4":
             from .site_mix import adjusted
-            out["site_adjusted_EMERGING"] = adjusted(us_site_share)
+            out["site_EXPLORATORY"] = adjusted(us_site_share)
         else:
-            out["site_adjusted_EMERGING"] = {"available": False,
+            out["site_EXPLORATORY"] = {"available": False,
                                              "note": "SRI-4 only; BICLA showed no gain (BQ30F 1.07x), LN untested"}
     out["control_rate"] = "pooled, not modelled; absolute arm rates not output (round 129, RT-2 PREREG d5b5f84)"
     if early and use_early_update:
