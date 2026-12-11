@@ -102,3 +102,4 @@
 | 2026-12-11 r376 | BQ30F SITE-TERM-HELPS (thin): SRI-4 held-out M1/M0 0.889, boot 0.81-1.02; BICLA 1.07; within-target OR 0.52; queued H-SITE optional Emerging adjustment, headline unchanged |
 | 2026-12-11 r377 | H-SITE built: optional us_site_share Emerging block for SRI-4 forecasts, headline unchanged; 205 tests pass |
 | 2026-12-11 r378 | Reviewer R-20261211-1..3: H-SITE downgraded to EXPLORATORY (1 of 5 modifiers, Bonferroni 0.095), behind exploratory flag; bootstrap reproduced; r358 wording fixed |
+| 2026-12-11 r380 | Audit 376-379 PASS: reviewer fixes verified; RT-SITE M0/M1 construction difference disclosed; no shipped forecast changed in r366-379 |
