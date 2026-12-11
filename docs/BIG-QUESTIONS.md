@@ -157,3 +157,5 @@ Data: SRI-4 table, 40 trials; attenuation-corrected slope of drug-arm logit on c
 **BQ29 result (r371): INCONCLUSIVE (narrow).** OR per decade 0.99 (CI 0.78-1.26), k 40 SRI-4; no trend; STABLE band missed by 0.01-0.02.
 
 **BQ30 result (r373): SMALLER-IN-US (primary).** OR 0.52 all-US vs no-US (CI 0.30-0.90), k 40 SRI-4; BICLA 1.00 (no replication). Emerging; BQ30-F queued.
+
+**BQ30F result (r376): SITE-TERM-HELPS (thin).** SRI-4 held-out error -11% (boot -19% to +2%); BICLA +7%; within-target OR 0.52. Optional Emerging site adjustment queued (H-SITE).

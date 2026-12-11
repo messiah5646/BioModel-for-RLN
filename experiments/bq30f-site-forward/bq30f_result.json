@@ -1,0 +1,34 @@
+{
+ "SRI4_primary": {
+  "k": 40,
+  "held_out": 20,
+  "ivmse": {
+   "null": 0.2719,
+   "M0": 0.1647,
+   "M1": 0.1465
+  },
+  "M1_over_M0": 0.889,
+  "verdict": "SITE-TERM-HELPS"
+ },
+ "BICLA_secondary": {
+  "k": 26,
+  "held_out": 13,
+  "ivmse": {
+   "null": 0.3168,
+   "M0": 0.1931,
+   "M1": 0.2072
+  },
+  "M1_over_M0": 1.073,
+  "verdict": "NO-GAIN"
+ },
+ "within_target_descriptive": {
+  "trials": 23,
+  "targets": 8,
+  "OR_all_US_vs_none": 0.522,
+  "CI": [
+   0.307,
+   0.887
+  ],
+  "note": "fixed-effect, descriptive"
+ }
+}
