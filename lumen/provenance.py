@@ -12,6 +12,7 @@ FROZEN = {
     "experiments/lumen-bench/resp_table_plus_pub.csv": "9631ac1b0638f5cfd17ffa017a457b8a",
     "experiments/lumen-bench/sle/sri4_table.csv": "b37dd7cd72c9e912ba079088532c3765",
     "experiments/lumen-bench/sle/bicla_table.csv": "99eb279e207302973fef6899f0e86722",
+    "data/real/ctgov/lupus_with_results.json.gz": "1b31cd52ccc62dc6124cd611342ba5d0",   # H-SITE site shares (round 377)
 }
 
 class ProvenanceError(RuntimeError):

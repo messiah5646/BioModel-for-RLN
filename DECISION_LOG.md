@@ -100,3 +100,4 @@
 | 2026-12-11 r373 | BQ30 SMALLER-IN-US (SRI-4 k 40, OR 0.52, p 0.019; BICLA not replicated); Emerging; queued BQ30-F time-forward test; no LUMEN change yet |
 | 2026-12-11 r375 | Audit 371-374 PASS; BQ30 multiplicity note (1 of 5 tests p<0.05); BQ30F same-month leak fixed pre-run (addendum 1), run from 07:35 UTC |
 | 2026-12-11 r376 | BQ30F SITE-TERM-HELPS (thin): SRI-4 held-out M1/M0 0.889, boot 0.81-1.02; BICLA 1.07; within-target OR 0.52; queued H-SITE optional Emerging adjustment, headline unchanged |
+| 2026-12-11 r377 | H-SITE built: optional us_site_share Emerging block for SRI-4 forecasts, headline unchanged; 205 tests pass |
