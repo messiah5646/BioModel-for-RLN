@@ -25,3 +25,12 @@ Scoring (at each W1 scoring look; nothing scored before 10 trials report):
   [weighted SE(M1) - weighted SE(M0)] lies entirely below 0. Otherwise FAIL. Rule 2b: null (log OR 0) is reported too.
 Power (rule 9(iv)): not computable without outcomes. At n 10-16, only a large gain can pass the CI rule; a FAIL is weak
 evidence of no effect and is labelled so.
+
+## Addendum 1 (round 381, 2026-12-11 ~14:30 UTC, before the freeze): site source; clock restarts
+The connector returns whole trial records (about 90 sites each); counting 16 of them by hand is error-prone. Source change:
+site shares are computed by script from the committed CT.gov records already in the repo (W1-SLE raw/ctgov_sle_p1.json,
+captured 2026-11-26; W3 sources/ and raw/, captured 2026-11-28), with `United States` sites over all listed sites (Puerto Rico
+counted as listed, i.e. not US, as in BQ30).
+Spot check against the connector today (14:23 UTC): NCT05039840 22/73 and NCT05624749 15/90. Both match the snapshot exactly.
+Disclosure: 6 W3 trials list only 1-2 sites (early registrations), so their shares (0) may change as sites open. The frozen share
+is the one scored, as pre-registered. No other change. Freeze run FOREGROUND from 15:35 UTC (15:53 slot).
