@@ -28,6 +28,7 @@ The active work is on branch `rounds-70-72` and its descendants; `main` holds ea
 pip install -e .            # numpy, pandas, scipy
 lumen verify                # md5 of every frozen input
 lumen repro                 # rebuilds the offline decision results from git in fresh worktrees
+bash scripts/reproduce_paper.sh   # frozen-file check, headline CIs, robustness, ledger in one command
 python -m pytest -q         # reproduction and write-once tests
 python3 experiments/review-2026-12-12/tf_check.py experiments/lumen-bench/timeforward/rt1_predictions.csv
                             # confidence intervals on the headline time-forward comparison

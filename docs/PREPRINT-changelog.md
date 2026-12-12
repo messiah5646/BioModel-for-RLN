@@ -1,5 +1,7 @@
 # Preprint changelog (moved out of the draft header in v0.4.0)
 
+*v0.5.1 (2026-12-12; post hoc and descriptive, no new test, no frozen file changed): §3.1 adds two rows on the headline: no single trial reverses the pooled-vs-null direction, but in LN it depends on the two voclosporin trials (ratio 1.12 without them), and about 100 time-forward trials would be needed for 80% power at the observed ratio (`experiments/review-2026-12-12/robustness.py`). Key point 1 and one limitation updated. §3.3 adds the 2026-12-12 results watch (0 of 38 posted; five past primary completion flagged for a topline check). `scripts/reproduce_paper.sh` rebuilds the checked numbers; `docs/LIMITS-OF-OPEN-DATA.md` says what is binding.*
+
 *v0.5.0 (2026-12-12, outside-review preparation; post hoc, no new test, no frozen file changed): §2.0 adds an AI-use statement with a placeholder for the author's role; key points, abstract and §3.1 add trial-level bootstrap CIs to the time-forward pooled-vs-null comparison (combined 0.72, 0.52 to 1.01; LN 0.77, 0.49 to 1.40; SLE 0.70, 0.47 to 1.07) and a noise-floor row; O1, O3 and RT-2 relabelled "Not shown (underpowered)" and O2 "did not beat pooled" with its CI; §2.2 names the six confirmatory tests and points to `docs/TEST-LEDGER.md` (96 PREREGs); §5 adds limitations on the ClinicalTrials.gov-only sample, multiplicity, the secondary status of the headline, the G1 blinding screen (see `AMENDMENT-G1-scoring-blinding.md`) and AI-run analysis; §7 adds the licence and author-role items. Script: `experiments/review-2026-12-12/tf_check.py`.*
 
 *v0.4.0 (2026-12-08, flagship thread): narrowed to the trial-forecasting claim. New title, key points, shorter abstract and introduction. Added §2.4 and §3.3 rows for the reasoning-model freeze (G1, rounds 193, 201) and the reporting-lag projection (C4, round 203, audit-205 wording), moved the IgAN/DKD transfer tests from §5 to §3.4, and moved patient-level IFN, cell-model, mechanistic-harness, reset-therapy and kidney-tissue results to `PREPRINT-supplement-patient-level-and-reset.md` unchanged. No new analysis; no label changes.*
@@ -25,22 +27,3 @@
 *v0.3.0 (round 179, F2): no new test. Abstract (1) gains the CAL1 sentence; abstract (6), §2.6 and §3.7 add the reset-therapy cure track (rounds 163, 173, 174, 175; simulation, Hypothetical); §2.7 and §3.8 add the trial simulator `lumen simulate` (round 178; arithmetic checked, assurance not validated); §3.3 brings the prospective record to 38 write-once frozen trials (rounds 166, 171) and the POW1 detectability limit (round 167); §3.5 fills the round-82 numbers; §4 adds the MBMA comparison (descriptive, post hoc); Figures 1 and 2 drawn by script from committed result files; audits 160–175 listed. No verdict or label changes.*
 
 ---
-
-## Closed to-do items carried from v0.3.3
-- [x] R-20261123-3: audit-r120 number corrections applied (v0.1.2, round 125).
-- [x] R-20261123-6: round-100 P7 exclusion timing added to §5 (v0.1.3, round 126).
-- [x] Time-forward backtest (RT-20261123-1): FAIL for the shrunk early update; abstract now claims the pooled prior only (v0.1.4, round 127).
-- [x] Control-arm model (RT-20261123-2): no absolute-rate claims; §3.1 rows added (v0.1.5, audit round 130).
-- [x] R-20261124-1: pooled prior not validated on early-read-out arms; abstract (2), Conclusions, §3.2, §4, §5 (v0.1.6, round 132).
-- [x] R-20261124-2: RT-1/RT-2 relabelled 12b-timed; §2.2, §3.1, §3.2, §5 (v0.1.7, round 133).
-- [x] R-20261126-3: RT-4 row and the CLI side-by-side display added to §3.2 (v0.1.8, round 144).
-- [x] RT-3 (round 136) and VC-1 (round 142, + round 143 descriptive) rows added; wording checked in audit 145 (v0.1.9).
-- [x] O1, O3, O2 (rounds 151, 152, 154) rows added to §3.1 at audit-155 labels (v0.2.0).
-- [x] R-20261127-1: O3 direction wording and phase-3 coverage label corrected (v0.2.1, round 157).
-- [x] RT-20261127-1: calibration of the printed P_benefit: CAL1 FAIL, P_benefit dropped (round 161); base-rate row with its time-forward gap added (v0.2.2, round 168, R-20261128-1).
-- [x] Abstract (1): CAL1 sentence (v0.3.0, round 179).
-- [x] CURE rows (§2.6, §3.7, abstract (6)) and trial-simulator rows (§2.7, §3.8) (v0.3.0, round 179).
-- [x] Round-82 numbers (§3.5); Figures 1 and 2 drawn by script from committed files (v0.3.0, round 179).
-- [x] MBMA comparison (§4; descriptive, post hoc; no comparable held-out errors published) (v0.3.0, round 179).
-- [ ] Audit 180 checks v0.3.0 numbers against the committed files (figures, MBMA check, CURE and F1 rows).
-- (Audit 180 item: done in round 180, see `docs/rounds` / project round-180 doc.)

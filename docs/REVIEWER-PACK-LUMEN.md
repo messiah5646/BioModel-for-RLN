@@ -1,4 +1,4 @@
-# LUMEN: one-page pack for an outside reader (v0.5, 2026-12-12)
+# LUMEN: one-page pack for an outside reader (v0.5.1, 2026-12-12)
 
 *For one nephrologist and one trial statistician or pharmacometrician. Thomas Raju sends it; the autonomous loop never contacts anyone. Research only; not clinical or drug-development guidance.*
 
@@ -8,7 +8,7 @@
 
 **Four results we would like checked**
 
-1. **Pooled beats null, time-forward, in direction.** Each trial forecast only from trials posted before it, scored by IV-weighted MSE on the log OR. Error ratio pooled/null 0.72 overall (95% CI 0.52 to 1.01, resampling whole trials; 50 trials), 0.77 in LN (0.49 to 1.40; 15 trials), 0.70 in SLE (0.47 to 1.07; 35 trials). Borderline overall and not shown in LN alone. *Fig. 1.*
+1. **Pooled beats null, time-forward, in direction.** Each trial forecast only from trials posted before it, scored by IV-weighted MSE on the log OR. Error ratio pooled/null 0.72 overall (95% CI 0.52 to 1.01, resampling whole trials; 50 trials), 0.77 in LN (0.49 to 1.40; 15 trials), 0.70 in SLE (0.47 to 1.07; 35 trials). Borderline overall and not shown in LN alone. No single trial reverses it; in LN it rests on the two voclosporin trials, and confirming the overall ratio would take about 100 trials. *Fig. 1.*
 2. **No refinement was shown to help.** Same-molecule or same-target anchoring (SLE 31% worse, 23 trials), mechanism class, a random-effects/t interval, a phase covariate and two control-rate models all missed pre-set margins (50–60 trials each). These are underpowered nulls: for the random-effects interval, the CI still includes a gain as large as the margin.
 3. **No calibrated probability.** Predicted P(drug arm beats control) averaged 0.80 against 0.69 observed time-forward (gap +0.11, CI 0.002 to 0.229; 50 trials); the historical base rate erred the same way. LUMEN prints no "probability the drug works".
 4. **A blind prospective registry.** 38 unreported trials frozen write-once (md5s in `experiments/lumen-bench/prospective/FROZEN-MD5.tsv`; [DOI once deposited]), including blind reasoning-model forecasts for 36. It can catch only gross errors for years (a perfectly right version of those forecasts would beat the base rate by only about 7%), so outside scoring of these forecasts on trials we do not have is welcome.
@@ -19,8 +19,8 @@
 - *Nephrologist:* Are the LN trials and complete-renal-response definitions pooled sensibly (§2.1, `resp_table.csv`)? Is the refractory-LN bar (about 91% CR for a 35-patient single-arm trial, §3.5) clinically meaningful?
 - *Both:* Which claim would you not believe, and what one dataset or analysis would change your mind? Do you know of trials (company or registry data) we could score our frozen forecasts against sooner?
 
-**How to check us.** `lumen verify` checks every frozen file; `lumen repro` rebuilds the offline decision results from git; `experiments/review-2026-12-12/tf_check.py` rebuilds the confidence intervals above. Audits every fifth round re-ran the numbers in a clean copy. `docs/TEST-LEDGER.md` lists all 96 pre-registered analyses; only six are confirmatory for the paper.
+**How to check us.** `bash scripts/reproduce_paper.sh` checks the frozen files and rebuilds the intervals, the robustness checks and the ledger in one go. `lumen verify` checks every frozen file; `lumen repro` rebuilds the offline decision results from git; `experiments/review-2026-12-12/tf_check.py` rebuilds the confidence intervals above. Audits every fifth round re-ran the numbers in a clean copy. `docs/TEST-LEDGER.md` lists all 96 pre-registered analyses; only six are confirmatory for the paper.
 
-**Known weak points.** Arm-level data only; only trials that posted results on ClinicalTrials.gov, ordered by posting date; small n for LN; many exploratory questions asked of the same trials; the analyst knew some trial headlines, so no scored test is verifiably pre-registered; the headline comparison is a secondary analysis with a post hoc interval; no outside review yet; the frozen files are not yet DOI-stamped.
+**Known weak points.** Arm-level data only; only trials that posted results on ClinicalTrials.gov, ordered by posting date; small n for LN; many exploratory questions asked of the same trials; the analyst knew some trial headlines, so no scored test is verifiably pre-registered; the headline comparison is a secondary analysis with a post hoc interval; no outside review yet; the frozen files are not yet DOI-stamped; five frozen trials are past their primary completion date, so a topline may already be public outside the registry. `docs/LIMITS-OF-OPEN-DATA.md` says what more data would change.
 
 *Replies go to Thomas, in any form. We record each point and whether it changed a result.*
