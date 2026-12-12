@@ -1,24 +1,26 @@
-# LUMEN: one-page pack for an outside reader (v0.4, 2026-12-08)
+# LUMEN: one-page pack for an outside reader (v0.5, 2026-12-12)
 
 *For one nephrologist and one trial statistician or pharmacometrician. Thomas Raju sends it; the autonomous loop never contacts anyone. Research only; not clinical or drug-development guidance.*
 
-**The one claim.** On 60 randomised lupus trials rebuilt by script from ClinicalTrials.gov (20 lupus nephritis, 40 SLE), the pooled relative effect of earlier trials is the forecaster to beat, and nothing we tried beat it. We found no published held-out error for any lupus trial forecaster, so we report one, and we have frozen blind forecasts, including a reasoning model's, for 38 trials that have not reported yet. Full draft: `docs/PREPRINT-draft-LN-forecasting.md` (branch `rounds-70-72`); patient-level and reset-therapy results are in the supplement beside it.
+**How it was made.** An autonomous AI coding agent ran the analyses and wrote the drafts under rules Thomas wrote; every step is in the public git history (`docs/PREPRINT-draft-LN-forecasting.md` §2.0). [AUTHOR ROLE: one sentence by T. Raju.] We say this first because it is the first thing you should weigh.
+
+**The one claim.** On 60 randomised lupus trials rebuilt by script from ClinicalTrials.gov (20 lupus nephritis, 40 SLE), the pooled relative effect of earlier trials is the forecaster to beat. Nothing we tried was shown to beat it, though our tests could catch only large gains. Full draft: `docs/PREPRINT-draft-LN-forecasting.md` (branch `rounds-70-72` and descendants); patient-level and reset-therapy results are in the supplement beside it.
 
 **Four results we would like checked**
 
-1. **Pooled beats null, time-forward.** Each trial forecast only from trials posted before it: IV-weighted MSE on the log OR, LN 0.327 vs null 0.427 (15 trials), SLE 0.132 vs 0.190 (35 trials). *Fig. 1.*
-2. **Nothing beat pooled.** Same-molecule or same-target anchoring (SLE 31% worse, 23 trials; LN missed its margin, 20), mechanism class, a random-effects/t interval, a phase covariate and two control-rate models all failed pre-registered margins (50–60 trials each).
+1. **Pooled beats null, time-forward, in direction.** Each trial forecast only from trials posted before it, scored by IV-weighted MSE on the log OR. Error ratio pooled/null 0.72 overall (95% CI 0.52 to 1.01, resampling whole trials; 50 trials), 0.77 in LN (0.49 to 1.40; 15 trials), 0.70 in SLE (0.47 to 1.07; 35 trials). Borderline overall and not shown in LN alone. *Fig. 1.*
+2. **No refinement was shown to help.** Same-molecule or same-target anchoring (SLE 31% worse, 23 trials), mechanism class, a random-effects/t interval, a phase covariate and two control-rate models all missed pre-set margins (50–60 trials each). These are underpowered nulls: for the random-effects interval, the CI still includes a gain as large as the margin.
 3. **No calibrated probability.** Predicted P(drug arm beats control) averaged 0.80 against 0.69 observed time-forward (gap +0.11, CI 0.002 to 0.229; 50 trials); the historical base rate erred the same way. LUMEN prints no "probability the drug works".
-4. **A blind prospective record.** 38 unreported trials frozen write-once (md5s in `experiments/lumen-bench/prospective/FROZEN-MD5.tsv`), including blind reasoning-model forecasts for 36. A power simulation says even a perfectly right version of those forecasts would beat the base rate by only ~7%, and most decision looks are unlikely before 2030 at current reporting rates.
+4. **A blind prospective registry.** 38 unreported trials frozen write-once (md5s in `experiments/lumen-bench/prospective/FROZEN-MD5.tsv`; [DOI once deposited]), including blind reasoning-model forecasts for 36. It can catch only gross errors for years (a perfectly right version of those forecasts would beat the base rate by only about 7%), so outside scoring of these forecasts on trials we do not have is welcome.
 
 **What we ask you** (15–30 minutes; any subset helps)
 
-- *Statistician:* Is IV-weighted MSE on the log OR, leave-one-trial-out and time-forward, a fair scoring rule? Is the calibration test (§3.1, CAL1) sound? Is the reasoning-model freeze (§2.4) designed so that a positive result would be believable?
+- *Statistician:* Is IV-weighted MSE on the log OR, scored time-forward with trial-level resampling, a fair rule? Is the calibration test (§3.1, CAL1) sound? Is the reasoning-model freeze (§2.4, plus the scoring-time blinding amendment) designed so that a positive result would be believable?
 - *Nephrologist:* Are the LN trials and complete-renal-response definitions pooled sensibly (§2.1, `resp_table.csv`)? Is the refractory-LN bar (about 91% CR for a 35-patient single-arm trial, §3.5) clinically meaningful?
 - *Both:* Which claim would you not believe, and what one dataset or analysis would change your mind? Do you know of trials (company or registry data) we could score our frozen forecasts against sooner?
 
-**How to check us.** Every number is regenerated by committed scripts. Audits every fifth round since round 111 (latest, round 230) re-run them in a clean copy, and code has reproduced in every one. Analyses ran at least one hour after their pre-registration, but on data the analyst could have seen earlier, so no scored test counts as "verifiably pre-registered". The frozen forecasts are the only fully blind test.
+**How to check us.** `lumen verify` checks every frozen file; `lumen repro` rebuilds the offline decision results from git; `experiments/review-2026-12-12/tf_check.py` rebuilds the confidence intervals above. Audits every fifth round re-ran the numbers in a clean copy. `docs/TEST-LEDGER.md` lists all 96 pre-registered analyses; only six are confirmatory for the paper.
 
-**Known weak points.** Arm-level data only; small n for LN; the analyst knew some trial headlines; no outside review yet; the prospective record can catch only gross errors for years; frozen files are not yet DOI-stamped (pending).
+**Known weak points.** Arm-level data only; only trials that posted results on ClinicalTrials.gov, ordered by posting date; small n for LN; many exploratory questions asked of the same trials; the analyst knew some trial headlines, so no scored test is verifiably pre-registered; the headline comparison is a secondary analysis with a post hoc interval; no outside review yet; the frozen files are not yet DOI-stamped.
 
 *Replies go to Thomas, in any form. We record each point and whether it changed a result.*

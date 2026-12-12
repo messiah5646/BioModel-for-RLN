@@ -1,0 +1,3 @@
+LN: arms 22 trials 15 | IV-MSE null 0.4267 pooled 0.3266 | diff -0.1001 (95% CI -0.2737 to +0.1173) | ratio 0.77 (0.49-1.40) | P(ratio>=1) 0.174 | noise floor 0.1554 | share obs>0 0.55
+SLE: arms 71 trials 35 | IV-MSE null 0.1899 pooled 0.1323 | diff -0.0576 (95% CI -0.1269 to +0.0105) | ratio 0.70 (0.47-1.07) | P(ratio>=1) 0.048 | noise floor 0.0853 | share obs>0 0.70
+combined: arms 93 trials 50 | IV-MSE null 0.2244 pooled 0.1606 | diff -0.0638 (95% CI -0.1312 to +0.0018) | ratio 0.72 (0.52-1.01) | P(ratio>=1) 0.028 | noise floor 0.0955 | share obs>0 0.67

@@ -1,5 +1,7 @@
 # Preprint changelog (moved out of the draft header in v0.4.0)
 
+*v0.5.0 (2026-12-12, outside-review preparation; post hoc, no new test, no frozen file changed): §2.0 adds an AI-use statement with a placeholder for the author's role; key points, abstract and §3.1 add trial-level bootstrap CIs to the time-forward pooled-vs-null comparison (combined 0.72, 0.52 to 1.01; LN 0.77, 0.49 to 1.40; SLE 0.70, 0.47 to 1.07) and a noise-floor row; O1, O3 and RT-2 relabelled "Not shown (underpowered)" and O2 "did not beat pooled" with its CI; §2.2 names the six confirmatory tests and points to `docs/TEST-LEDGER.md` (96 PREREGs); §5 adds limitations on the ClinicalTrials.gov-only sample, multiplicity, the secondary status of the headline, the G1 blinding screen (see `AMENDMENT-G1-scoring-blinding.md`) and AI-run analysis; §7 adds the licence and author-role items. Script: `experiments/review-2026-12-12/tf_check.py`.*
+
 *v0.4.0 (2026-12-08, flagship thread): narrowed to the trial-forecasting claim. New title, key points, shorter abstract and introduction. Added §2.4 and §3.3 rows for the reasoning-model freeze (G1, rounds 193, 201) and the reporting-lag projection (C4, round 203, audit-205 wording), moved the IgAN/DKD transfer tests from §5 to §3.4, and moved patient-level IFN, cell-model, mechanistic-harness, reset-therapy and kidney-tissue results to `PREPRINT-supplement-patient-level-and-reset.md` unchanged. No new analysis; no label changes.*
 
 
