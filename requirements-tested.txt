@@ -1,5 +1,6 @@
 # Versions the outside-review scripts were run with on 2026-12-14 (scripts/reproduce_paper.sh steps 1-4).
-# Python 3.13.18. scipy was not installed in that environment, so `lumen verify`, `lumen repro` and the
-# scipy-dependent tests were not run with these versions; pin scipy once they are.
+# Python 3.13.18. Later the same day scipy 1.18.1 was added: all 205 tests pass, `lumen verify` all true,
+# `lumen repro` 17 of 19 plus o1/o3 identical apart from a longer md5 list (experiments/review-2026-12-14/REPRO-2026-12-14.md).
 numpy==2.5.3
 pandas==3.0.5
+scipy==1.18.1
