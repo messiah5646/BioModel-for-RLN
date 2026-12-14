@@ -1,0 +1,29 @@
+{
+ "n_trials": 15,
+ "responders": 293,
+ "patients": 1070,
+ "pooled_crr": 0.274,
+ "median_trial_crr": 0.306,
+ "range": [
+  0.062,
+  0.475
+ ],
+ "trials": [
+  "ALLURE",
+  "ALXN2050",
+  "ATLAS",
+  "AURA-LV",
+  "AURORA",
+  "BELONG",
+  "BI655064",
+  "BMS-LN",
+  "CALIBRATE",
+  "LUNAR",
+  "NOBILITY",
+  "ORCHID-LN",
+  "SANCTUARY",
+  "SELUNE",
+  "TULIP-LN1"
+ ],
+ "published_comparator": "~27% (J Rheumatol 52 Suppl 1:154)"
+}

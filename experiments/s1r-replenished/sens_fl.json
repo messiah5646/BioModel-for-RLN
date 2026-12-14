@@ -1,0 +1,42 @@
+{
+ "linear|m=1": {
+  "cd19_depletion@80": 0.4375,
+  "plasma_targeting@80": 1.0,
+  "n": 64
+ },
+ "linear|m=3": {
+  "cd19_depletion@80": 1.0,
+  "plasma_targeting@80": 1.0,
+  "n": 64
+ },
+ "linear|m=10": {
+  "cd19_depletion@80": 1.0,
+  "plasma_targeting@80": 1.0,
+  "n": 64
+ },
+ "linear|m=30": {
+  "cd19_depletion@80": 1.0,
+  "plasma_targeting@80": 1.0,
+  "n": 64
+ },
+ "threshold1x|m=1": {
+  "cd19_depletion@80": 0.4375,
+  "plasma_targeting@80": 1.0,
+  "n": 64
+ },
+ "threshold1x|m=3": {
+  "cd19_depletion@80": 1.0,
+  "plasma_targeting@80": 1.0,
+  "n": 64
+ },
+ "threshold1x|m=10": {
+  "cd19_depletion@80": 1.0,
+  "plasma_targeting@80": 1.0,
+  "n": 64
+ },
+ "threshold1x|m=30": {
+  "cd19_depletion@80": 1.0,
+  "plasma_targeting@80": 1.0,
+  "n": 64
+ }
+}

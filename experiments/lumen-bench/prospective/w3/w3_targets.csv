@@ -1,0 +1,18 @@
+nct,trial_label,molecule,target,table,endpoint,primary_week,target_source
+NCT06791772,CM313 ph2,CM313,unknown,sri4,SRI-4,24,registry text names no target
+NCT06859931,TQB3702 ph2,TQB3702,unknown,sri4,SRI-4,24,registry text 'selective kinase inhibitor' (kinase not named)
+NCT07447986,SG301 ph2,SG301,unknown,sri4,SRI-4,25,registry text names no target
+NCT07509892,TQH3906 ph2,TQH3906,TYK2,sri4,SRI-4,32,registry text 'Tyrosine Kinase 2 (TYK2) inhibitor'
+NCT07299422,SHR-2173 ph2,SHR-2173,unknown,sri4,SRI-4,24,registry text names no target
+NCT07760155,ESG206 ph2,ESG206,BAFF-R,sri4,SRI-4,25,registry text 'Anti-BAFF-R Monoclonal Antibody' (no BAFF-R row in table; anchors only if target string matches)
+NCT07311200,D-2570 ph2,D-2570,unknown,sri4,SRI-4,32,registry text names no target
+NCT07405970,MIL62 ph3,MIL62,unknown,sri4,SRI-4,52,registry text names no target
+NCT07438496,nipocalimab ph3,nipocalimab,unknown,sri4,SRI-4,52,registry text names no target
+NCT06535412,IMC-002/IMM0306S ph1/2,IMC-002;IMM0306S,unknown,sri4,SRI-4,24,registry text names no target; two active molecules each vs placebo (same pooled prior)
+NCT07409181,BI 3000202 ph2,BI 3000202,unknown,sri4,SRI-4,32,registry text names no target
+NCT06617325,dapirolizumab pegol ph3,dapirolizumab,CD40L,bicla,BICLA,48,molecule already in bicla_table.csv (target from table)
+NCT07515014,E6742 ph2,E6742,unknown,bicla,BICLA,24,registry text names no target
+NCT05835310,anifrolumab paediatric ph3 Part B,anifrolumab,IFNAR,bicla,BICLA,52,molecule already in bicla_table.csv (target from table)
+NCT07937501,IPG11406 ph2,IPG11406,unknown,ln,CRR,24,registry text names no target
+NCT03673748,allogeneic MSC ph2,MSC,unknown,ln,CRR,24,registry text names no target
+NCT07678203,dapagliflozin ph1/2,dapagliflozin,unknown,ln,KDIGO-2024 renal remission (scored as CRR),13,registry time frame 'one month and three months' -> 3 months = 13 wk (derived)

@@ -1,0 +1,34 @@
+Trial: NCT06859931
+Brief title: Clinical Trial of TQB3702 Tablets in Subjects With Systemic Lupus Erythematosus (SLE)
+Official title: A Randomized, Double-blind, Placebo-controlled, Multicenter Phase II Clinical Trial Evaluating the Efficacy and Safety of TQB3702 Tablets in Patients With Systemic Lupus Erythematosus
+Sponsor: Chia Tai Tianqing Pharmaceutical Group Co., Ltd.
+Conditions: Systemic Lupus Erythematosus
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2025-03
+Enrollment: 120 (ESTIMATED)
+Arms:
+  - TQB3702 Tablets [EXPERIMENTAL]: Administer orally on an empty stomach, once daily, for 24 consecutive weeks.
+    interventions: Drug: TQB3702 Tablets
+  - TQB3702 Tablets+TQB3702 Placebo [EXPERIMENTAL]: Administer orally on an empty stomach, once daily, for 24 consecutive weeks. Placebo was administered orally once a day for 24 weeks.
+    interventions: Drug: TQB3702 Tablets+TQB3702 Placebo
+  - TQB3702 Placebo [PLACEBO_COMPARATOR]: Placebo was administered orally once a day for 24 weeks.
+    interventions: Drug: TQB3702 Placebo
+Interventions:
+  - DRUG: TQB3702 Tablets: TQB3702 is a selective kinase inhibitor.
+  - DRUG: TQB3702 Tablets+TQB3702 Placebo: TQB3702 is a selective kinase inhibitor； A placebo is a simulated drug whose physical properties, such as appearance, size, color, dosage form, weight, taste, and odor are substantially the same as the test drug, but cannot contain the active ingredients of the test drug.
+  - DRUG: TQB3702 Placebo: TQB3702 Placebo without drug substance.
+Primary outcomes:
+  - SLE response index -4 (SRI-4) (time frame: Baseline to week 24)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+* The subjects voluntarily participate in the study and sign the informed consent;
+* Male and female, ≥18 years old and ≤70 years old (subject to the date of signing the informed consent);
+* The diagnosis meets the classification criteria of SLE established by the International Clinical Collaboration on Lupus Research (SLICC) in 2012 and has been in place for at least 6 months (Appendix 16), excluding drug-related lupus;
+* Meet the Systemic lupus erythematosus disease activity index-2K score requirements
+* Positive for one or more of the following antibodies: positive for anti-nuclear antibodies (ANA titers greater than or equal to 1:80 by immunofluorescence) and/or positive for anti-DSDNA antibodies and/or positive for anti-Smith(anti-SM);
+* Subjects were receiving standard treatment for SLE and had received treatment for at least 3 months prior to randomization. Standard therapeutic doses of SLE were stable for at least 30 days and glucocorticoids were stable for at least 2 weeks prior to initial administration. The standard treatment for SLE may be corticosteroids, and/or antimalarial drugs, and/or immunosuppressants
+* At the time of screening, if the subject is taking an angiotensin-converting enzyme inhibitor or an angiotensin-II receptor blocker or a non-steroidal anti-inflammatory drug (NSAID) orally, it must be at least 2 weeks since the pre-screening dose stabilized;
+* Subjects must stop all opioids at least 1 week before the first dose;
+* Fertil

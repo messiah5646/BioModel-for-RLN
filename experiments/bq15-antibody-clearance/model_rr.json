@@ -1,0 +1,25 @@
+{
+ "none": {
+  "treated": 1.0,
+  "soc": 0.719,
+  "RR": 1.39
+ },
+ "S1": {
+  "treated": 1.0,
+  "soc": 0.344,
+  "RR": 2.91
+ },
+ "S4": {
+  "treated": 0.0,
+  "soc": 0.0,
+  "RR": null
+ },
+ "S5": {
+  "treated": 1.0,
+  "soc": 0.734,
+  "RR": 1.36
+ },
+ "run_utc": "2026-12-09T18:53:53Z",
+ "git_head": "c4a937f",
+ "prereg_commit": ""
+}

@@ -1,0 +1,131 @@
+{
+ "tool": "lumen repro (C3, round 202)",
+ "ref": "c93a607a2e29c8be0194061abdb5397b8315a02d",
+ "checked_utc": "2026-12-04T17:29:50Z",
+ "n_entries": 16,
+ "n_ok": 16,
+ "n_fail": 0,
+ "entries": [
+  {
+   "id": "rt1",
+   "script": "experiments/lumen-bench/timeforward/run_rt1.py",
+   "output": "experiments/lumen-bench/timeforward/rt1_result.json",
+   "seconds": 7.1,
+   "status": "OK_OVERWRITE"
+  },
+  {
+   "id": "rt2",
+   "script": "experiments/lumen-bench/control-arm/run_rt2.py",
+   "output": "experiments/lumen-bench/control-arm/rt2_result.json",
+   "seconds": 1.1,
+   "float_noise": [
+    "experiments/lumen-bench/control-arm/rt2_predictions.csv",
+    "experiments/lumen-bench/control-arm/rt2_result.json"
+   ],
+   "max_rel_diff": 6.526594201922971e-16,
+   "status": "OK_FLOAT"
+  },
+  {
+   "id": "p3",
+   "script": "experiments/lumen-bench/sle/run_p3.py",
+   "output": "experiments/lumen-bench/sle/p3_result.json",
+   "seconds": 0.7,
+   "status": "OK"
+  },
+  {
+   "id": "rt3",
+   "script": "experiments/lumen-bench/newtrials/run_rt3.py",
+   "output": "experiments/lumen-bench/newtrials/rt3_result.json",
+   "seconds": 0.9,
+   "status": "OK_OVERWRITE"
+  },
+  {
+   "id": "rt4",
+   "script": "experiments/lumen-bench/regdocs/run_rt4.py",
+   "output": "experiments/lumen-bench/regdocs/rt4_result.json",
+   "seconds": 17.4,
+   "status": "OK_OVERWRITE"
+  },
+  {
+   "id": "o1",
+   "script": "experiments/lumen-v3/run_o1.py",
+   "output": "experiments/lumen-v3/o1_result.json",
+   "seconds": 10.6,
+   "status": "OK"
+  },
+  {
+   "id": "o3",
+   "script": "experiments/lumen-v3/run_o3.py",
+   "output": "experiments/lumen-v3/o3_result.json",
+   "seconds": 8.4,
+   "status": "OK"
+  },
+  {
+   "id": "o2",
+   "script": "experiments/lumen-v3/run_o2.py",
+   "output": "experiments/lumen-v3/o2_result.json",
+   "seconds": 7.5,
+   "status": "OK"
+  },
+  {
+   "id": "cal1",
+   "script": "experiments/lumen-v3/run_cal1.py",
+   "output": "experiments/lumen-v3/cal1_result.json",
+   "seconds": 7.5,
+   "status": "OK"
+  },
+  {
+   "id": "pow1",
+   "script": "experiments/lumen-v3/pow1_sim.py",
+   "output": "experiments/lumen-v3/pow1_result.json",
+   "seconds": 29.5,
+   "status": "OK"
+  },
+  {
+   "id": "g2_extract",
+   "script": "experiments/g2-igan/extract_g2.py",
+   "output": "experiments/g2-igan/extraction_g2.csv",
+   "seconds": 0.0,
+   "status": "OK"
+  },
+  {
+   "id": "g2",
+   "script": "experiments/g2-igan/run_g2.py",
+   "output": "experiments/g2-igan/g2_result.json",
+   "aside": true,
+   "seconds": 24.9,
+   "status": "OK_OVERWRITE"
+  },
+  {
+   "id": "g3_power",
+   "script": "experiments/g3-ifn/power_g3.py",
+   "output": "experiments/g3-ifn/power_g3_result.json",
+   "seconds": 2.3,
+   "status": "OK"
+  },
+  {
+   "id": "g4_extract",
+   "script": "experiments/g4-dkd/extract_g4.py",
+   "output": "experiments/g4-dkd/extraction_g4.csv",
+   "seconds": 0.1,
+   "status": "OK"
+  },
+  {
+   "id": "g4",
+   "script": "experiments/g4-dkd/run_g4.py",
+   "output": "experiments/g4-dkd/g4_result.json",
+   "aside": true,
+   "seconds": 95.9,
+   "status": "OK_OVERWRITE"
+  },
+  {
+   "id": "g1_power",
+   "script": "experiments/g1-reasoning/power_g1.py",
+   "output": "experiments/g1-reasoning/power_g1_result.json",
+   "seconds": 96.4,
+   "status": "OK"
+  }
+ ],
+ "run_utc": "2026-12-04T17:29:50Z",
+ "git_head": "c93a607"
+}

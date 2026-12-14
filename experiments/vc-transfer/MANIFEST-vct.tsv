@@ -1,0 +1,15 @@
+fetch_utc	url	outfile	bytes	md5	http_last_modified
+2026-12-02T12:24:11Z	https://datasets.cellxgene.cziscience.com/f3d8a246-5608-493d-9859-564cc808ebe1.h5ad	CD3xCD19_Bcells.h5ad	63039131	5c869ad5331eb7a39834c71abca19b65	Tue, 24 Nov 2026 19:37:40 GMT
+2026-12-02T12:24:31Z	https://datasets.cellxgene.cziscience.com/5aea78fc-3b9d-481e-b218-53f70fb642c7.h5ad	CD3xCD19_LDG.h5ad	256263774	0cf6282bce02d897c115abdec98d8910	Tue, 24 Nov 2026 19:37:41 GMT
+2026-12-02T12:25:28Z	https://datasets.cellxgene.cziscience.com/e50cf20c-e9e1-4160-b85a-0cfe355308c5.h5ad	CD3xCD19_Monocytes.h5ad	747230430	ee2e06cd8ddafb9ba515567894c483d6	Tue, 24 Nov 2026 19:38:35 GMT
+2026-12-02T12:26:42Z	https://datasets.cellxgene.cziscience.com/60b09f14-c439-4cd2-881f-74b72b385762.h5ad	CD3xCD19_Tcells.h5ad	1084988364	dd61442c0fe93059517ea3b2d5bfd38b	Tue, 24 Nov 2026 19:42:36 GMT
+2026-12-02T12:27:43Z	https://datasets.cellxgene.cziscience.com/5713a9d0-622c-40f5-8f44-08ddb7834c39.h5ad	CD3xCD19_Myeloid.h5ad	1101762110	5fe73c9630dcf744d53d8fe7a881449f	Tue, 24 Nov 2026 19:45:47 GMT
+2026-12-02T12:28:18Z	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE263nnn/GSE263931/suppl/GSE263931_RAW.tar	GSE263931_RAW.tar	584089600	c68681e750eed0ba3581e3297fb3ab74	Fri, 13 Nov 2026 23:49:21 GMT
+2026-12-02T12:28:54Z	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE304nnn/GSE304878/suppl/GSE304878_RAW.tar	GSE304878_RAW.tar	616253440	5d7d01e6e0f72af0a90f7d8260d2ae2c	Sat, 09 Aug 2025 04:20:08 GMT
+2026-12-02T12:30:23Z	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE290nnn/GSE290722/suppl/GSE290722_RAW.tar	GSE290722_RAW.tar	913756160	04ca29e6f4ea6146949104f5368f3a18	Mon, 18 Aug 2025 11:20:25 GMT
+2026-12-02T12:31:11Z	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE324nnn/GSE324824/suppl/GSE324824_PBMC_RNA_matrix.mtx.gz	GSE324824_PBMC_RNA_matrix.mtx.gz	580623073	2f8673f6b2b7cf59f0d55a340501af36	Fri, 13 Mar 2026 18:38:42 GMT
+2026-12-02T12:31:13Z	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE324nnn/GSE324824/suppl/GSE324824_PBMC_RNA_features.tsv.gz	GSE324824_PBMC_RNA_features.tsv.gz	140286	7aa9315f8a1ddcb8a591130af302a560	Fri, 13 Mar 2026 18:37:11 GMT
+2026-12-02T12:31:13Z	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE324nnn/GSE324824/suppl/GSE324824_PBMC_RNA_barcodes.tsv.gz	GSE324824_PBMC_RNA_barcodes.tsv.gz	372142	71f157fdd523358ddb9b3ad91447ae72	Fri, 13 Mar 2026 18:37:11 GMT
+2026-12-02T12:31:13Z	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE324nnn/GSE324824/suppl/GSE324824_PBMC_metadata_per_cell.csv.gz	GSE324824_PBMC_metadata_per_cell.csv.gz	2207192	aafa2e2828dc6d6d6a9abab21d6f75e5	Fri, 13 Mar 2026 18:38:42 GMT
+2026-12-02T12:40:28Z	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE316nnn/GSE316688/suppl/GSE316688_annotated_discovery.h5mu	GSE316688_annotated_discovery.h5mu	7285375193	4d59b7a0105ca7d30d75bf4c9f517cf3	Thu, 15 Jan 2026 14:59:33 GMT
+2026-12-02T12:40:52Z	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE316nnn/GSE316688/suppl/GSE316688_donor_metadata.tsv.gz	GSE316688_donor_metadata.tsv.gz	675	7d3503747b5338a6f97839a3e8d6b89f	Thu, 15 Jan 2026 20:05:12 GMT

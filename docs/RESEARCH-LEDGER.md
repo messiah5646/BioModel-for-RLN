@@ -1,0 +1,68 @@
+# Research ledger — SLE / refractory lupus nephritis (LUMEN)
+
+**Absolute drug effects and trial sizes are PROVISIONAL:** the control arm over-responds (0.72 vs 0.51, k 3, n 219, r298; 0.47, k 4, n 287, r301) and rescue under-responds (0.43 vs 0.70, n 445, r264). **Update r308: calibrate-then-validate FAILED (RT-1); absolute drug effects and trial sizes are NOT REPORTED. Rankings only** (R-20261209-1; rankings checked robust to SOC strength in r304).
+
+Started round 208 (2026-12-07) at Thomas's request, so a new session can see in one page what is finished, what
+is only proposed, and what the next most valuable task is, without re-reading 207 rounds.
+
+**Rule:** this file records status only. It copies claims from the round docs and `lumen status`; it never makes
+a new one. Statuses are COMPLETED / PARTIAL / NOT STARTED / NEEDS VALIDATION. Update it at the end of any round
+that changes a slot, a label or a re-open condition.
+
+Canonical sources, in order: `lumen status` (the L3 slot map, machine-checked), `claude/where-this-stands.md`
+(narrative, in the project), `docs/rounds/round-NN-*.md` (one per round), `AUTONOMOUS-QUEUE.md` (rules + queue).
+
+## A. Trial-forecasting track (what LUMEN ships)
+
+| Objective | Status | Existing work | Evidence / validation | Remaining gap | Next action |
+|---|---|---|---|---|---|
+| Forecast a drug's relative effect in LN/SLE | **COMPLETED (shipped)** | `drug_effect.pooled_prior` | Supported, n 50 trials time-forward: pooled prior beats null (r127); no refinement beats it (O1/O2/O3, n 50 each, r151–154) | printed probability not calibrated (CAL1 FAIL, r161) | nothing until W1 scores ≥ 5 frozen trials |
+| Use an early read-out to update a forecast | **COMPLETED — settled FAIL** | RT-1/RT-3/RT-4 | Underpowered on open data: 0/36 candidates (r136), 3/10 regulatory documents (r141) | — | do not re-test (rule 8) |
+| Predict control-arm response rates | **COMPLETED — settled FAIL** | O2 | Supported, n 50 trials (r154) | — | LUMEN stays relative-effects-only |
+| Transfer the prior to another disease | **PARTIAL** | G2 IgAN (r194), G4 DKD (r198) | IgAN untested (6 scorable < 8); DKD INCONCLUSIVE, n 14 | more results-posted trials | `lumen gates` counts them; ≥ 10 new DKD trials re-opens G4 |
+| Reasoning-model forecaster beside the prior | **NEEDS VALIDATION** | G1: 120 write-once forecasts, 36 trials, frozen 2026-12-04 | none yet — prospective by construction | no trial has reported | W1 scoring at n ≥ 20; C2 says the ceiling is ~7% over the base rate |
+| Fast-forward a planned two-arm trial | **NEEDS VALIDATION** | `lumen simulate` (r178) | Procedural: 10 synthetic checks; assurance not validated | prospective calibration | AMENDMENT-W3-assurance at n 50 |
+| Score frozen trials when results appear | **COMPLETED (tooling)** | `lumen score`, `lumen extract`, `lumen repro`, `lumen gates` (C1–C7, r199–207) | Procedural: positive controls reproduce committed tables | no outcome exists yet (0/38 posted) | wait on the gates; C4: W1-LN median ETA 2027-08 |
+
+## B. Biology / mechanism track (what the model can and cannot say)
+
+| Objective | Status | Existing work | Evidence / validation | Remaining gap | Next action |
+|---|---|---|---|---|---|
+| Six-state RLN core (B / Ps / CD19⁻ Pl / Ab / activity / damage) | **COMPLETED as a structural tool** | `experiments/rln-identifiability/model.py`, now also `lumen/layers/core_rln.py` | slot `mechanistic` **FAILED** for prediction (loses to a 0–1 parameter rule, r50/53/61/78/82/83/85) | it is not a patient predictor and should not be presented as one | use it only for identifiability and controllability questions |
+| What measurement can identify | **COMPLETED** | r40–r61: structural zero, feedback cannot rescue it, severity worth 437×, chronicity falsified (r56) | reproduced in-repo; audited | — | the project's strongest results; keep them |
+| What an intervention can reach (controllability) | **PARTIAL (new, r208; R1-R5 and the parking decision are a C-item outcome, not pre-registered; G5 (r214) is the pre-registered check, with reference values known when its cut-offs were set)** | `lumen/layers/intervention.py`, `lumen control`, `experiments/control/c8_result.json` | Hypothetical, simulation; 17 synthetic checks; R1/R3/R4 robust in 64/64 sampled parameter sets (G5, r214) | no patient data on the targeted compartments | see slot re-open condition below |
+| Conditional / gated (e.g. logic- or light-gated) delivery | **UN-PARKED - worth it only if LN damage accrues above an activity threshold** (G6, r218; was PARKED r208, conditional r216) | `g6_result.json` (+ c8, c10, G5) | Hypothetical (simulation; damage forms declared, not fitted; Count: sets): R4 (no gate saves >=10% exposure within 1.25x damage) holds 64/64 linear, 63/64 threshold A_c=0.5x floor, 47/64 convex, 22/64 threshold A_c=1x, 6/64 A_c=2x. Where it fails, the best gate uses a median 0.63x (1x) / 0.26x (2x) of continuous exposure for 1.12x / 1.03x the damage (CD19, G6). G8 (r222, 40% of max per class): the un-park holds for every class (R4 under threshold 1x/2x: plasma 34/7, activation-block 31/3, antibody-clearance 64/40 of 64); activation blocking at 40% of max fails R4 even under linear damage (0/64), but G9 (r224) shows this is strength-specific: gating pays under linear damage at 20% of max (64/64, also with a 1.10x cutoff), 40% (64/64; 15/64 at 1.10x), 60% (42/64), not at 80% (0/64); so gated delivery stays damage-form-dependent except for weak activation blocking G10 (r227): with a lagged readout, gating still pays at a 91-day (quarterly-visit) lag if the damage threshold is 2x the floor (R4 fails cd19 50/64, plasma 23/64) but mostly not at 1x (cd19 2/64, plasma 0/64), so quarterly readouts are enough only if damage needs clearly above-floor activity | which damage form holds in human LN; partly by construction: a threshold at or above the floor makes tail activity harmless by declaration | Untestable on open data (r219: 0 of 16 screened papers eligible on abstract; best case 1 cohort with graded proteinuria, n=172); re-open on a new open data type with graded proteinuria vs long-term eGFR (>= 3 cohorts, n >= 300; C11 power check, r228, Procedural, not pre-registered: n 300 gives only 0.15-0.30 power to tell threshold from linear; about 2,000 (6 ml/min/yr gap) to 4,000 (4 ml/min/yr) patients are needed for 0.80, and a 2 ml/min/yr gap is not reached by 4,000); G11 (r233): published low-range evidence UNINFORMATIVE (Count: 2 classifiable sources of 162 records, n 259, both graded) |
+| Combination of effector classes | **COMPLETED (simulation, G12 r236)** | experiments/g12-combination | Hypothetical, Count: 64 sets: every pair beats its better single 64/64; no synergy (additive or mixed on damage, linear); threshold 1x: CD19 + activation block sub-additive 62/64; concurrent from day 0 only, sequencing untested (audit r240) | mechanisms the core lacks (T help, kidney-local loop) | none until one of those is built |
+| Immune-reset / cure fraction | **COMPLETED — gated** | CURE1–CURE4, `lumen reset-check` (r173, r174) | Hypothetical (simulation); open data cannot identify cure (n 23, current-status) | per-patient relapse times, ≥ 10 y | CURE5 frailty-robust criterion, or new open data |
+| Blood interferon as a usable state | **COMPLETED — settled FAIL** | r117, r120, r123, G3 r196 | Supported, n 135 placebo patients: a patient set point, 6–11% over carry-forward; no module consumes it | a consumer | none; re-opens only with a pre-registered consumer |
+| Learned cell-state / virtual-cell layer | **COMPLETED — settled FAIL** | VC-1 (r142), VC-T (r187) | Emerging, n 11 and n 23 patients: 1.3× worse than the population average | an open longitudinal lupus set ≥ 30 patients | W2 watches monthly |
+| Flare prediction | **COMPLETED — settled FAIL** | r122 | Supported, n 39 patients | a new data type (urine, kidney) | none |
+
+## C. Standing gaps in the biology (named, not yet addressed)
+
+These are model gaps that no round has closed. Listed so they are not rediscovered.
+
+- **No T-cell compartment and no regulatory-T-cell compartment.** Flagged as the highest-priority structural gap
+  since round 50; their omission previously changed the dynamical class.
+- **No germinal centre and no T-cell help**; autoreactive B-cell activation is a single lumped term.
+- **No interferon axis inside the core**, although interferon was measured and settled as a patient set point.
+- **Refractoriness is not a state.** The core has no variable that distinguishes a refractory patient from a
+  severe one — directly relevant to RLN and the reason "refractory" is currently an inclusion label, not a mechanism.
+  Round 211 (C9): PARKED. Five readings enumerated (experiments/c9-refractory/STRUCTURES-C9.md); the only open
+  discriminating test (plasma-cell-directed vs anti-CD20 CR in refractory cohorts) is underpowered (0.10 with the 1
+  existing cohort); reservoir and damage readings stay expressible as parameter regimes; no state added.
+- **No kidney compartment structure** beyond a single monotone damage variable (kidney data looked at in r103, r200306).
+- **No toxicity or exposure–harm axis**, which is exactly what round 208 found a gated design would need.
+  Round 212 (C10): ADDED as a readout (`lumen control --harm`, lumen/layers/harm.py), declared assumption, not
+  fitted, no feedback into the core. Hypothetical: with harm declared linear in exposure, harm saved equals exposure saved by construction (0.80 exposure ->
+  0.80-0.85 harm for 2.1x damage), so gated delivery stays parked; the trade is now visible, not weighed.
+
+## D. Next highest-value tasks, in order (as of round 208)
+
+1. ~~A refractoriness state~~ parked in round 211 (underpowered on open data). (Was: closes the biggest gap that is specific to RLN, and the core already fails
+   predictively, so a structural addition cannot make that worse). Must come with a rule-7 decision line.
+2. ~~A toxicity / exposure axis~~ added as a readout in round 212. (Was: without which neither gated delivery nor dose-sparing can be judged (r208 R4).
+3. **Audit round 210** (rule 10) over rounds 206–209.
+4. Keep the weekly watchers running: W1 (frozen-trial results), W2 (new open single-cell lupus data), `lumen gates`.
+
+*Research and simulation only. Not clinical or drug-development guidance.*

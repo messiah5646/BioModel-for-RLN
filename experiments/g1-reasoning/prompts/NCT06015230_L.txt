@@ -1,0 +1,58 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT06015230
+Brief title: Clinical Study to Investigate the Safety, Tolerability, and Pharmacokinetics of GR1603 in SLE
+Official title: A Phase Ⅰb/Ⅱ, Randomized, Double-blind, Placebo-controlled Study to Investigate the Tolerability, Safety,Pharmacokinetics and Efficacy of an Intravenous Treatment Regimen of GR1603 in Subjects with Systemic Lupus Erythematosus
+Sponsor: Genrix (Shanghai) Biopharmaceutical Co., Ltd.
+Conditions: Lupus Erythematosus, Systemic
+Phase: PHASE1, PHASE2
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2022-03-08
+Enrollment: 136 (ESTIMATED)
+Arms:
+  - Treatment group 1-Ⅰb [EXPERIMENTAL]: 6 subjects in GR1603 low dose，2 subjects in placebo
+    interventions: Biological: low dose GR1603 in phase Ⅰb
+  - Treatment group 2-Ⅰb [EXPERIMENTAL]: 6 subjects in GR1603 high dose，2 subjects in placebo
+    interventions: Biological: high dose GR1603 in phaseⅠb
+  - treatment group 3-Ⅱ [EXPERIMENTAL]: low dose GR1603 monthly
+    interventions: Biological: low dose GR1603 in phase Ⅱ
+  - treatment group 4-Ⅱ [EXPERIMENTAL]: high dose GR1603 monthly
+    interventions: Biological: high dose GR1603 in phase Ⅱ
+  - treatment group 5-Ⅱ [PLACEBO_COMPARATOR]: placebo
+    interventions: Biological: Placebo in phase Ⅱ
+Interventions:
+  - BIOLOGICAL: low dose GR1603 in phase Ⅰb: 6 subjects in GR1603 low dose，2 subjects in placebo
+  - BIOLOGICAL: high dose GR1603 in phaseⅠb: 6 subjects in GR1603 high dose，2 subjects in placebo
+  - BIOLOGICAL: low dose GR1603 in phase Ⅱ: low dose GR1603 monthly
+  - BIOLOGICAL: high dose GR1603 in phase Ⅱ: high dose GR1603 monthly
+  - BIOLOGICAL: Placebo in phase Ⅱ: Placebo
+Primary outcomes:
+  - Adverse events(phase Ib) (time frame: up to week 16)
+  - Number of participants who achieved BICLA response (phase Ⅱ) (time frame: week 24)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+* Diagnosis of SLE according to the ACR 1997 ≥24 weeks
+* Active moderate to severe SLE
+* At least one of these antibodies positive: ANA, anti-dsDNA and anti-Smith.
+
+Exclusion Criteria:
+
+* Active severe or unstable neuropsychiatric SLE
+* Clinically significant laboratory test
+* Clinically significant active infection
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "treatment group 3-Ⅱ" vs control arm "treatment group 5-Ⅱ", endpoint BICLA at week 24
+[1] arm "treatment group 4-Ⅱ" vs control arm "treatment group 5-Ⅱ", endpoint BICLA at week 24
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

@@ -1,0 +1,2 @@
+CURE pi0.5 m12 n150+150 [all, a, b]: [0.0, 0.36, 0.0]
+WEIB k0.5 matched     [all, a, b]: [0.0, 0.63, 0.0]

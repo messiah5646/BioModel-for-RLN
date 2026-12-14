@@ -1,0 +1,36 @@
+Trial: NCT05810948
+Brief title: A Study to Assess Effectiveness and Safety of Efgartigimod in Chinese Patients With Lupus Nephritis (ZL-1103-013)
+Official title: A Multicenter, Randomized, Double-Blinded, Placebo-Controlled, Proof-of-Concept Study to Evaluate the Efficacy and Safety of Efgartigimod in Chinese Patients With Lupus Nephritis
+Sponsor: argenx
+Conditions: Lupus Nephritis
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2023-02-21
+Enrollment: 73 (ACTUAL)
+Arms:
+  - efgartigimod IV [EXPERIMENTAL]: Patients receiving intravenous (IV) infusions of efgartigimod
+    interventions: Biological: efgartigimod IV
+  - Placebo [PLACEBO_COMPARATOR]: Patients receiving intravenous (IV) infusions of placebo
+    interventions: Other: Placebo
+Interventions:
+  - BIOLOGICAL: efgartigimod IV: Intravenous (IV) infusion of efgartigimod
+  - OTHER: Placebo: Intravenous (IV) infusion of placebo
+Primary outcomes:
+  - Change from baseline to week 24 in urine protein creatinine ratio (UPCR) (time frame: up to 24 weeks)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+* Aged ≥18 years when signing the informed consent form (ICF)
+* Capable of providing signed informed consent, and complying with protocol requirements
+* Diagnosis of SLE according to the Systemic Lupus Erythematosus International Collaborating Clinic (SLICC) 2012 classification criteria
+* Active, proliferative LN Class III or IV \[excluding Class III (C), IV-S (C), and IV-G (C)\], either with or without the presence of Class V using the 2003 International Society of Nephrology (ISN)/Renal Pathology Society (RPS) criteria, proven by kidney biopsy within 6 months before randomization and confirmed by the central biopsy reading group
+* Require LN induction therapy (glucocorticoids and MMF/MPA) based on investigator's clinical judgment. Induction therapy may begin before screening but should be initiated within 60 days before randomization
+* Agree to use contraceptives consistent with local regulations. Full inclusion criteria can be found in the protocol
+
+Exclusion Criteria:
+
+* Active or chronic infection requiring treatment
+* Any evidence of central nervous system lupus (including but not limited to seizures, psychosis, organic brain syndrome, cerebrovascular accident, cerebritis, or CNS vasculitis)
+* Currently on renal dialysis or expected to require dialysis during study period
+* Previous kidney transplantation or planned transplantation during study period
+* History of malignancy unless deemed cured by adequate treatment with no evidence of recurrence fo

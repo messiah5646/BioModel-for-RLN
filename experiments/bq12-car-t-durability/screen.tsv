@@ -1,0 +1,8 @@
+pmid	decision	reason
+40386685;41037957	exclude	relma-cel CD19: no relapse count in abstract
+40681435	exclude	BCMA CAR-T 7 LN: no relapse count in abstract; no open full text
+41787704	exclude	BCMA-CD19 5 SLE single-cell study: no relapse count
+41240964	exclude	CAR-NK, not CAR-T
+38777376	exclude	superseded by 41612420
+43072371	note	Cell 2026 mechanistic: recurrent autoantibodies after CD19 CAR-T derive from newly generated B cells; plasma cells short-lived (mouse); not a cohort
+other	exclude	reviews, mouse, non-SLE, safety-only, case reports

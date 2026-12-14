@@ -1,0 +1,929 @@
+{
+ "what": "C10: exposure, harm and damage side by side (no combined score)",
+ "label": "Hypothetical (simulation, C10 round 212; harm is a declared assumption, not fitted, and does not feed back into the core)",
+ "assumption": "Declared assumption, not fitted: harm depends only on the effector's normalised intensity u = s / s_max over time, with the same coefficient k for every effector class (no open data rank the classes). Form 'cumulative': harm = k * integral of u dt (irreversible, linear in exposure). Form 'reversible': a load z with dz/dt = k*u - z/tau_rec (tau_rec 180 d by default); harm = integral of z dt (load-days), peak_load = max z. Both are linear in exposure at fixed timing, so they can show what gating SAVES in harm, never that it is worth the damage it costs.",
+ "sources": [
+  {
+   "doi": "10.1001/jamanetworkopen.2018.4169",
+   "pmid": "30646343",
+   "used_for": "shape of the reversible load: severe infections rose after rituximab (17.2% -> 21.7%, n 4479), with hypogammaglobulinaemia after B-lineage depletion (Barmettler 2018)"
+  },
+  {
+   "doi": "10.1007/s10067-016-3492-6",
+   "pmid": "27889859",
+   "used_for": "shape of the cumulative form: higher cumulative glucocorticoid dose associated with higher SLICC damage index in SLE (n 357; Tarr 2017)"
+  }
+ ],
+ "gate_cumulative_cd19": {
+  "modality": "cd19_depletion",
+  "strength": 0.2,
+  "harm": {
+   "form": "cumulative",
+   "k": 1.0,
+   "label": "Hypothetical (simulation, C10 round 212; harm is a declared assumption, not fitted, and does not feed back into the core)",
+   "assumption": "Declared assumption, not fitted: harm depends only on the effector's normalised intensity u = s / s_max over time, with the same coefficient k for every effector class (no open data rank the classes). Form 'cumulative': harm = k * integral of u dt (irreversible, linear in exposure). Form 'reversible': a load z with dz/dt = k*u - z/tau_rec (tau_rec 180 d by default); harm = integral of z dt (load-days), peak_load = max z. Both are linear in exposure at fixed timing, so they can show what gating SAVES in harm, never that it is worth the damage it costs.",
+   "sources": [
+    {
+     "doi": "10.1001/jamanetworkopen.2018.4169",
+     "pmid": "30646343",
+     "used_for": "shape of the reversible load: severe infections rose after rituximab (17.2% -> 21.7%, n 4479), with hypogammaglobulinaemia after B-lineage depletion (Barmettler 2018)"
+    },
+    {
+     "doi": "10.1007/s10067-016-3492-6",
+     "pmid": "27889859",
+     "used_for": "shape of the cumulative form: higher cumulative glucocorticoid dose associated with higher SLICC damage index in SLE (n 357; Tarr 2017)"
+    }
+   ]
+  },
+  "continuous": {
+   "exposure": 145.6,
+   "harm": 291.2,
+   "peak_load": 291.2,
+   "damage_104w": 0.09805
+  },
+  "gated": [
+   {
+    "threshold": 0.02,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.7981,
+    "harm_vs_continuous": 0.7981,
+    "peak_load": 232.4,
+    "damage_104w": 0.20197,
+    "excess_damage_vs_continuous": 0.10392
+   },
+   {
+    "threshold": 0.02,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.7115,
+    "harm_vs_continuous": 0.7115,
+    "peak_load": 207.2,
+    "damage_104w": 0.25188,
+    "excess_damage_vs_continuous": 0.15383
+   },
+   {
+    "threshold": 0.05,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.625,
+    "harm_vs_continuous": 0.625,
+    "peak_load": 182.0,
+    "damage_104w": 0.26904,
+    "excess_damage_vs_continuous": 0.17099
+   },
+   {
+    "threshold": 0.05,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.625,
+    "harm_vs_continuous": 0.625,
+    "peak_load": 182.0,
+    "damage_104w": 0.28155,
+    "excess_damage_vs_continuous": 0.1835
+   },
+   {
+    "threshold": 0.08,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.5962,
+    "harm_vs_continuous": 0.5962,
+    "peak_load": 173.6,
+    "damage_104w": 0.27566,
+    "excess_damage_vs_continuous": 0.17761
+   },
+   {
+    "threshold": 0.08,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.6154,
+    "harm_vs_continuous": 0.6154,
+    "peak_load": 179.2,
+    "damage_104w": 0.28289,
+    "excess_damage_vs_continuous": 0.18484
+   },
+   {
+    "threshold": 0.1,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.4808,
+    "harm_vs_continuous": 0.4808,
+    "peak_load": 140.0,
+    "damage_104w": 0.32922,
+    "excess_damage_vs_continuous": 0.23117
+   },
+   {
+    "threshold": 0.1,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.5481,
+    "harm_vs_continuous": 0.5481,
+    "peak_load": 159.6,
+    "damage_104w": 0.30919,
+    "excess_damage_vs_continuous": 0.21114
+   },
+   {
+    "threshold": 0.15,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.2115,
+    "harm_vs_continuous": 0.2115,
+    "peak_load": 61.6,
+    "damage_104w": 0.42662,
+    "excess_damage_vs_continuous": 0.32857
+   },
+   {
+    "threshold": 0.15,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.2404,
+    "harm_vs_continuous": 0.2404,
+    "peak_load": 70.0,
+    "damage_104w": 0.4227,
+    "excess_damage_vs_continuous": 0.32465
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.125,
+    "harm_vs_continuous": 0.125,
+    "peak_load": 36.4,
+    "damage_104w": 0.44365,
+    "excess_damage_vs_continuous": 0.3456
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.1538,
+    "harm_vs_continuous": 0.1538,
+    "peak_load": 44.8,
+    "damage_104w": 0.43955,
+    "excess_damage_vs_continuous": 0.3415
+   }
+  ]
+ },
+ "gate_cumulative_plasma": {
+  "modality": "plasma_targeting",
+  "strength": 0.2,
+  "harm": {
+   "form": "cumulative",
+   "k": 1.0,
+   "label": "Hypothetical (simulation, C10 round 212; harm is a declared assumption, not fitted, and does not feed back into the core)",
+   "assumption": "Declared assumption, not fitted: harm depends only on the effector's normalised intensity u = s / s_max over time, with the same coefficient k for every effector class (no open data rank the classes). Form 'cumulative': harm = k * integral of u dt (irreversible, linear in exposure). Form 'reversible': a load z with dz/dt = k*u - z/tau_rec (tau_rec 180 d by default); harm = integral of z dt (load-days), peak_load = max z. Both are linear in exposure at fixed timing, so they can show what gating SAVES in harm, never that it is worth the damage it costs.",
+   "sources": [
+    {
+     "doi": "10.1001/jamanetworkopen.2018.4169",
+     "pmid": "30646343",
+     "used_for": "shape of the reversible load: severe infections rose after rituximab (17.2% -> 21.7%, n 4479), with hypogammaglobulinaemia after B-lineage depletion (Barmettler 2018)"
+    },
+    {
+     "doi": "10.1007/s10067-016-3492-6",
+     "pmid": "27889859",
+     "used_for": "shape of the cumulative form: higher cumulative glucocorticoid dose associated with higher SLICC damage index in SLE (n 357; Tarr 2017)"
+    }
+   ]
+  },
+  "continuous": {
+   "exposure": 145.6,
+   "harm": 291.2,
+   "peak_load": 291.2,
+   "damage_104w": 0.01734
+  },
+  "gated": [
+   {
+    "threshold": 0.02,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.5385,
+    "harm_vs_continuous": 0.5385,
+    "peak_load": 156.8,
+    "damage_104w": 0.16616,
+    "excess_damage_vs_continuous": 0.14882
+   },
+   {
+    "threshold": 0.02,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.5385,
+    "harm_vs_continuous": 0.5385,
+    "peak_load": 156.8,
+    "damage_104w": 0.23142,
+    "excess_damage_vs_continuous": 0.21407
+   },
+   {
+    "threshold": 0.05,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.5288,
+    "harm_vs_continuous": 0.5288,
+    "peak_load": 154.0,
+    "damage_104w": 0.16666,
+    "excess_damage_vs_continuous": 0.14932
+   },
+   {
+    "threshold": 0.05,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.5288,
+    "harm_vs_continuous": 0.5288,
+    "peak_load": 154.0,
+    "damage_104w": 0.23554,
+    "excess_damage_vs_continuous": 0.2182
+   },
+   {
+    "threshold": 0.08,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.4231,
+    "harm_vs_continuous": 0.4231,
+    "peak_load": 123.2,
+    "damage_104w": 0.21962,
+    "excess_damage_vs_continuous": 0.20227
+   },
+   {
+    "threshold": 0.08,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.5096,
+    "harm_vs_continuous": 0.5096,
+    "peak_load": 148.4,
+    "damage_104w": 0.24343,
+    "excess_damage_vs_continuous": 0.22609
+   },
+   {
+    "threshold": 0.1,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.3365,
+    "harm_vs_continuous": 0.3365,
+    "peak_load": 98.0,
+    "damage_104w": 0.27548,
+    "excess_damage_vs_continuous": 0.25814
+   },
+   {
+    "threshold": 0.1,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.4712,
+    "harm_vs_continuous": 0.4712,
+    "peak_load": 137.2,
+    "damage_104w": 0.26489,
+    "excess_damage_vs_continuous": 0.24754
+   },
+   {
+    "threshold": 0.15,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.1154,
+    "harm_vs_continuous": 0.1154,
+    "peak_load": 33.6,
+    "damage_104w": 0.40966,
+    "excess_damage_vs_continuous": 0.39231
+   },
+   {
+    "threshold": 0.15,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.1827,
+    "harm_vs_continuous": 0.1827,
+    "peak_load": 53.2,
+    "damage_104w": 0.40515,
+    "excess_damage_vs_continuous": 0.38781
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.0481,
+    "harm_vs_continuous": 0.0481,
+    "peak_load": 14.0,
+    "damage_104w": 0.43353,
+    "excess_damage_vs_continuous": 0.41619
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.0769,
+    "harm_vs_continuous": 0.0769,
+    "peak_load": 22.4,
+    "damage_104w": 0.43491,
+    "excess_damage_vs_continuous": 0.41757
+   }
+  ]
+ },
+ "gate_reversible_cd19": {
+  "modality": "cd19_depletion",
+  "strength": 0.2,
+  "harm": {
+   "form": "reversible",
+   "k": 1.0,
+   "label": "Hypothetical (simulation, C10 round 212; harm is a declared assumption, not fitted, and does not feed back into the core)",
+   "assumption": "Declared assumption, not fitted: harm depends only on the effector's normalised intensity u = s / s_max over time, with the same coefficient k for every effector class (no open data rank the classes). Form 'cumulative': harm = k * integral of u dt (irreversible, linear in exposure). Form 'reversible': a load z with dz/dt = k*u - z/tau_rec (tau_rec 180 d by default); harm = integral of z dt (load-days), peak_load = max z. Both are linear in exposure at fixed timing, so they can show what gating SAVES in harm, never that it is worth the damage it costs.",
+   "sources": [
+    {
+     "doi": "10.1001/jamanetworkopen.2018.4169",
+     "pmid": "30646343",
+     "used_for": "shape of the reversible load: severe infections rose after rituximab (17.2% -> 21.7%, n 4479), with hypogammaglobulinaemia after B-lineage depletion (Barmettler 2018)"
+    },
+    {
+     "doi": "10.1007/s10067-016-3492-6",
+     "pmid": "27889859",
+     "used_for": "shape of the cumulative form: higher cumulative glucocorticoid dose associated with higher SLICC damage index in SLE (n 357; Tarr 2017)"
+    }
+   ],
+   "tau_rec_days": 180.0
+  },
+  "continuous": {
+   "exposure": 145.6,
+   "harm": 39683.0519,
+   "peak_load": 70.7386,
+   "damage_104w": 0.09805
+  },
+  "gated": [
+   {
+    "threshold": 0.02,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.7981,
+    "harm_vs_continuous": 0.8348,
+    "peak_load": 55.0477,
+    "damage_104w": 0.20197,
+    "excess_damage_vs_continuous": 0.10392
+   },
+   {
+    "threshold": 0.02,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.7115,
+    "harm_vs_continuous": 0.7577,
+    "peak_load": 54.245,
+    "damage_104w": 0.25188,
+    "excess_damage_vs_continuous": 0.15383
+   },
+   {
+    "threshold": 0.05,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.625,
+    "harm_vs_continuous": 0.6568,
+    "peak_load": 43.744,
+    "damage_104w": 0.26904,
+    "excess_damage_vs_continuous": 0.17099
+   },
+   {
+    "threshold": 0.05,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.625,
+    "harm_vs_continuous": 0.6683,
+    "peak_load": 45.8827,
+    "damage_104w": 0.28155,
+    "excess_damage_vs_continuous": 0.1835
+   },
+   {
+    "threshold": 0.08,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.5962,
+    "harm_vs_continuous": 0.6206,
+    "peak_load": 38.9213,
+    "damage_104w": 0.27566,
+    "excess_damage_vs_continuous": 0.17761
+   },
+   {
+    "threshold": 0.08,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.6154,
+    "harm_vs_continuous": 0.6383,
+    "peak_load": 43.6867,
+    "damage_104w": 0.28289,
+    "excess_damage_vs_continuous": 0.18484
+   },
+   {
+    "threshold": 0.1,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.4808,
+    "harm_vs_continuous": 0.5267,
+    "peak_load": 36.5214,
+    "damage_104w": 0.32922,
+    "excess_damage_vs_continuous": 0.23117
+   },
+   {
+    "threshold": 0.1,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.5481,
+    "harm_vs_continuous": 0.5866,
+    "peak_load": 41.3966,
+    "damage_104w": 0.30919,
+    "excess_damage_vs_continuous": 0.21114
+   },
+   {
+    "threshold": 0.15,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.2115,
+    "harm_vs_continuous": 0.2711,
+    "peak_load": 34.2486,
+    "damage_104w": 0.42662,
+    "excess_damage_vs_continuous": 0.32857
+   },
+   {
+    "threshold": 0.15,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.2404,
+    "harm_vs_continuous": 0.3074,
+    "peak_load": 38.9213,
+    "damage_104w": 0.4227,
+    "excess_damage_vs_continuous": 0.32465
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.125,
+    "harm_vs_continuous": 0.1613,
+    "peak_load": 27.5867,
+    "damage_104w": 0.44365,
+    "excess_damage_vs_continuous": 0.3456
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.1538,
+    "harm_vs_continuous": 0.1983,
+    "peak_load": 33.354,
+    "damage_104w": 0.43955,
+    "excess_damage_vs_continuous": 0.3415
+   }
+  ]
+ },
+ "gate_reversible_plasma": {
+  "modality": "plasma_targeting",
+  "strength": 0.2,
+  "harm": {
+   "form": "reversible",
+   "k": 1.0,
+   "label": "Hypothetical (simulation, C10 round 212; harm is a declared assumption, not fitted, and does not feed back into the core)",
+   "assumption": "Declared assumption, not fitted: harm depends only on the effector's normalised intensity u = s / s_max over time, with the same coefficient k for every effector class (no open data rank the classes). Form 'cumulative': harm = k * integral of u dt (irreversible, linear in exposure). Form 'reversible': a load z with dz/dt = k*u - z/tau_rec (tau_rec 180 d by default); harm = integral of z dt (load-days), peak_load = max z. Both are linear in exposure at fixed timing, so they can show what gating SAVES in harm, never that it is worth the damage it costs.",
+   "sources": [
+    {
+     "doi": "10.1001/jamanetworkopen.2018.4169",
+     "pmid": "30646343",
+     "used_for": "shape of the reversible load: severe infections rose after rituximab (17.2% -> 21.7%, n 4479), with hypogammaglobulinaemia after B-lineage depletion (Barmettler 2018)"
+    },
+    {
+     "doi": "10.1007/s10067-016-3492-6",
+     "pmid": "27889859",
+     "used_for": "shape of the cumulative form: higher cumulative glucocorticoid dose associated with higher SLICC damage index in SLE (n 357; Tarr 2017)"
+    }
+   ],
+   "tau_rec_days": 180.0
+  },
+  "continuous": {
+   "exposure": 145.6,
+   "harm": 39683.0519,
+   "peak_load": 70.7386,
+   "damage_104w": 0.01734
+  },
+  "gated": [
+   {
+    "threshold": 0.02,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.5385,
+    "harm_vs_continuous": 0.5466,
+    "peak_load": 36.2852,
+    "damage_104w": 0.16616,
+    "excess_damage_vs_continuous": 0.14882
+   },
+   {
+    "threshold": 0.02,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.5385,
+    "harm_vs_continuous": 0.5536,
+    "peak_load": 39.0533,
+    "damage_104w": 0.23142,
+    "excess_damage_vs_continuous": 0.21407
+   },
+   {
+    "threshold": 0.05,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.5288,
+    "harm_vs_continuous": 0.5342,
+    "peak_load": 36.2195,
+    "damage_104w": 0.16666,
+    "excess_damage_vs_continuous": 0.14932
+   },
+   {
+    "threshold": 0.05,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.5288,
+    "harm_vs_continuous": 0.5471,
+    "peak_load": 38.9971,
+    "damage_104w": 0.23554,
+    "excess_damage_vs_continuous": 0.2182
+   },
+   {
+    "threshold": 0.08,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.4231,
+    "harm_vs_continuous": 0.4257,
+    "peak_load": 30.5126,
+    "damage_104w": 0.21962,
+    "excess_damage_vs_continuous": 0.20227
+   },
+   {
+    "threshold": 0.08,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.5096,
+    "harm_vs_continuous": 0.5106,
+    "peak_load": 36.1379,
+    "damage_104w": 0.24343,
+    "excess_damage_vs_continuous": 0.22609
+   },
+   {
+    "threshold": 0.1,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.3365,
+    "harm_vs_continuous": 0.3585,
+    "peak_load": 23.9473,
+    "damage_104w": 0.27548,
+    "excess_damage_vs_continuous": 0.25814
+   },
+   {
+    "threshold": 0.1,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.4712,
+    "harm_vs_continuous": 0.49,
+    "peak_load": 34.0913,
+    "damage_104w": 0.26489,
+    "excess_damage_vs_continuous": 0.24754
+   },
+   {
+    "threshold": 0.15,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.1154,
+    "harm_vs_continuous": 0.1479,
+    "peak_load": 17.5356,
+    "damage_104w": 0.40966,
+    "excess_damage_vs_continuous": 0.39231
+   },
+   {
+    "threshold": 0.15,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.1827,
+    "harm_vs_continuous": 0.2331,
+    "peak_load": 28.7584,
+    "damage_104w": 0.40515,
+    "excess_damage_vs_continuous": 0.38781
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 0.0,
+    "exposure_vs_continuous": 0.0481,
+    "harm_vs_continuous": 0.0622,
+    "peak_load": 10.3724,
+    "damage_104w": 0.43353,
+    "excess_damage_vs_continuous": 0.41619
+   },
+   {
+    "threshold": 0.3,
+    "delay_days": 28.0,
+    "exposure_vs_continuous": 0.0769,
+    "harm_vs_continuous": 0.0995,
+    "peak_load": 19.2505,
+    "damage_104w": 0.43491,
+    "excess_damage_vs_continuous": 0.41757
+   }
+  ]
+ },
+ "reach_cumulative": {
+  "cd19_depletion": {
+   "acts_on": "B, Ps (CD19+)",
+   "note": "cannot reach the CD19-negative long-lived pool (structural)",
+   "max_strength": 0.5,
+   "unit": "per day",
+   "at_max_strength": {
+    "activity_min": 0.0041,
+    "activity_end": 0.0041,
+    "autoantibody_104w": 0.0041,
+    "damage_104w": 0.0626,
+    "exposure": 364.0,
+    "harm": 728.0
+   },
+   "reach": [
+    {
+     "modality": "cd19_depletion",
+     "target": 0.5,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.06322,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.02701,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0632,
+     "damage_104w": 0.28651,
+     "exposure": 19.663,
+     "max_strength": 0.5,
+     "unit": "per day",
+     "harm": 39.3266,
+     "peak_load": 39.3266
+    },
+    {
+     "modality": "cd19_depletion",
+     "target": 0.3,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.03793,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.06101,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0379,
+     "damage_104w": 0.19679,
+     "exposure": 44.415,
+     "max_strength": 0.5,
+     "unit": "per day",
+     "harm": 88.8306,
+     "peak_load": 88.8306
+    },
+    {
+     "modality": "cd19_depletion",
+     "target": 0.1,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.01264,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.21977,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0126,
+     "damage_104w": 0.09296,
+     "exposure": 159.992,
+     "max_strength": 0.5,
+     "unit": "per day",
+     "harm": 319.9851,
+     "peak_load": 319.9851
+    }
+   ]
+  },
+  "plasma_targeting": {
+   "acts_on": "B, Ps, Pl",
+   "note": "reaches the long-lived pool as well",
+   "max_strength": 0.5,
+   "unit": "per day",
+   "at_max_strength": {
+    "activity_min": 0.0004,
+    "activity_end": 0.0004,
+    "autoantibody_104w": 0.0004,
+    "damage_104w": 0.00735,
+    "exposure": 364.0,
+    "harm": 728.0
+   },
+   "reach": [
+    {
+     "modality": "plasma_targeting",
+     "target": 0.5,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.06322,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.00268,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0632,
+     "damage_104w": 0.31312,
+     "exposure": 1.951,
+     "max_strength": 0.5,
+     "unit": "per day",
+     "harm": 3.9021,
+     "peak_load": 3.9021
+    },
+    {
+     "modality": "plasma_targeting",
+     "target": 0.3,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.03793,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.00756,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0379,
+     "damage_104w": 0.22793,
+     "exposure": 5.503,
+     "max_strength": 0.5,
+     "unit": "per day",
+     "harm": 11.0074,
+     "peak_load": 11.0074
+    },
+    {
+     "modality": "plasma_targeting",
+     "target": 0.1,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.01264,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.03838,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0126,
+     "damage_104w": 0.09415,
+     "exposure": 27.938,
+     "max_strength": 0.5,
+     "unit": "per day",
+     "harm": 55.8813,
+     "peak_load": 55.8813
+    }
+   ]
+  },
+  "activation_block": {
+   "acts_on": "B-cell activation (s_B)",
+   "note": "production-side block; leaves existing plasma cells and antibody in place",
+   "max_strength": 1.0,
+   "unit": "fraction blocked",
+   "at_max_strength": {
+    "activity_min": -0.0,
+    "activity_end": -0.0,
+    "autoantibody_104w": -0.0,
+    "damage_104w": 0.04157,
+    "exposure": 728.0,
+    "harm": 728.0
+   },
+   "reach": [
+    {
+     "modality": "activation_block",
+     "target": 0.5,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.06322,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.5,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0632,
+     "damage_104w": 0.2905,
+     "exposure": 364.0,
+     "max_strength": 1.0,
+     "unit": "fraction blocked",
+     "harm": 364.0,
+     "peak_load": 364.0
+    },
+    {
+     "modality": "activation_block",
+     "target": 0.3,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.03793,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.7,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0379,
+     "damage_104w": 0.20328,
+     "exposure": 509.6,
+     "max_strength": 1.0,
+     "unit": "fraction blocked",
+     "harm": 509.6,
+     "peak_load": 509.6
+    },
+    {
+     "modality": "activation_block",
+     "target": 0.1,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.01264,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.9,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0126,
+     "damage_104w": 0.10029,
+     "exposure": 655.2,
+     "max_strength": 1.0,
+     "unit": "fraction blocked",
+     "harm": 655.2,
+     "peak_load": 655.2
+    }
+   ]
+  },
+  "antibody_clearance": {
+   "acts_on": "autoantibody removal (d_Ab)",
+   "note": "removes the product, not the producer",
+   "max_strength": 0.5,
+   "unit": "per day",
+   "at_max_strength": {
+    "activity_min": 0.0063,
+    "activity_end": 0.0063,
+    "autoantibody_104w": 0.0062,
+    "damage_104w": 0.04279,
+    "exposure": 364.0,
+    "harm": 728.0
+   },
+   "reach": [
+    {
+     "modality": "antibody_clearance",
+     "target": 0.5,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.06322,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.03233,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0632,
+     "damage_104w": 0.27977,
+     "exposure": 23.538,
+     "max_strength": 0.5,
+     "unit": "per day",
+     "harm": 47.0725,
+     "peak_load": 47.0725
+    },
+    {
+     "modality": "antibody_clearance",
+     "target": 0.3,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.03793,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.07549,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0379,
+     "damage_104w": 0.18397,
+     "exposure": 54.959,
+     "max_strength": 0.5,
+     "unit": "per day",
+     "harm": 109.9134,
+     "peak_load": 109.9134
+    },
+    {
+     "modality": "antibody_clearance",
+     "target": 0.1,
+     "target_mode": "relative",
+     "untreated_activity_in_window": 0.1264,
+     "target_absolute": 0.01264,
+     "window": [
+      364.0,
+      728.0
+     ],
+     "reachable": true,
+     "min_strength": 0.29134,
+     "tolerance": 0.0,
+     "activity_max_in_window": 0.0126,
+     "damage_104w": 0.06828,
+     "exposure": 212.099,
+     "max_strength": 0.5,
+     "unit": "per day",
+     "harm": 424.191,
+     "peak_load": 424.191
+    }
+   ]
+  }
+ },
+ "tau_rec_sensitivity": {
+  "30.0": {
+   "threshold": 0.02,
+   "delay_days": 0.0,
+   "exposure_vs_continuous": 0.7981,
+   "harm_vs_continuous": 0.8072,
+   "peak_load": 11.9931,
+   "damage_104w": 0.20197,
+   "excess_damage_vs_continuous": 0.10392
+  },
+  "90.0": {
+   "threshold": 0.02,
+   "delay_days": 0.0,
+   "exposure_vs_continuous": 0.7981,
+   "harm_vs_continuous": 0.8196,
+   "peak_load": 33.0119,
+   "damage_104w": 0.20197,
+   "excess_damage_vs_continuous": 0.10392
+  },
+  "180.0": {
+   "threshold": 0.02,
+   "delay_days": 0.0,
+   "exposure_vs_continuous": 0.7981,
+   "harm_vs_continuous": 0.8348,
+   "peak_load": 55.0477,
+   "damage_104w": 0.20197,
+   "excess_damage_vs_continuous": 0.10392
+  },
+  "365.0": {
+   "threshold": 0.02,
+   "delay_days": 0.0,
+   "exposure_vs_continuous": 0.7981,
+   "harm_vs_continuous": 0.8508,
+   "peak_load": 93.7405,
+   "damage_104w": 0.20197,
+   "excess_damage_vs_continuous": 0.10392
+  }
+ },
+ "run_utc": "2026-12-07T08:30:38Z",
+ "git_head": "bc6c149"
+}

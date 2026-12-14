@@ -1,0 +1,49 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT07201129
+Brief title: A Research Trial to Assess if Cenerimod is Efficacious and Safe to Treat Active Lupus Nephritis on Top of Regular Treatment
+Official title: A Phase 3, Multicenter, Double-blind, Randomized, Placebo-controlled, Parallel-group Trial to Assess the Efficacy, Safety and Tolerability of Cenerimod in Adult Patients With Systemic Lupus Erythematosus and Active Lupus Nephritis in Combination With Background Therapy
+Sponsor: Viatris Innovation GmbH
+Conditions: Nephritis, Lupus; Lupus Erythematosus, Systemic
+Phase: PHASE3
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2026-02-09
+Enrollment: 300 (ESTIMATED)
+Arms:
+  - Cenerimod 4 mg [EXPERIMENTAL]: Participants will receive cenerimod once daily in addition to background lupus nephritis (LN) therapy.
+    interventions: Drug: Cenerimod
+  - Matching placebo [PLACEBO_COMPARATOR]: Participants will receive matching placebo once daily in addition to background LN therapy.
+    interventions: Drug: Placebo
+Interventions:
+  - DRUG: Cenerimod: Cenerimod will be supplied as a film-coated tablets at the dose of 4 mg.
+  - DRUG: Placebo: Matching placebo will be supplied as identical film-coated tablets formulated with the same excipients but without the active ingredient, cenerimod.
+Primary outcomes:
+  - Complete renal response (CRR) (time frame: At Week 76)
+Eligibility (first 1500 characters):
+Main Inclusion Criteria:
+
+* Classification of systemic lupus erythematosus (SLE) made according to the 2019 European Alliance of Associations for Rheumatology / American College of Rheumatology (EULAR/ACR) criteria.
+* Renal biopsy within 6 months prior to Screening visit indicating Class III or IV active glomerulonephritis with or without co-existing Class V, OR pure Class V membranous LN. If no biopsy was performed within 6 months of Screening, a biopsy will be performed during the Screening period, after all other inclusion/exclusion criteria are verified.
+* Active renal disease defined as urine protein/creatinine ratio ≥ 1 mg/mg, assessed on a 24h urine collection.
+* eGFR ≥ 15 mL/min/1.73 m\^2. Enrollment of participants with eGFR between ≥ 15 and \< 30 mL/min/1.73 m\^2 requires:
+
+  * a renal biopsy during the screening period showing sclerosis in ≤ 50% of glomeruli,
+  * activity index ≥ 2, and chronicity index \< 4, on the National Institutes for Health 2018 activity and chronicity indices. These indices must be assessed on the kidney biopsy dated less than 6 months prior to Screening and confirmed by a nephropathologist.
+* Initiation of the induction therapy with the mandatory following background therapy:
+
+  1. Mycophenolate mofetil 1-3 g/day orally or mycophenolate sodium 720-2160 mg/day orally at Randomization. This treatment can be in place before Screening or started at Screening.
+  2. Corticosteroids: 1-3 intravenous (i.v.) pulses of methylprednisolone at 250 to 10
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "Cenerimod 4 mg" vs control arm "Matching placebo", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

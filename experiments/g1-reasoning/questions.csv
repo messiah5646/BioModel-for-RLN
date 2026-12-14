@@ -1,0 +1,61 @@
+nct,arm_index,active_arm,control_arm,question,P1,B
+NCT03673748,0,Mesenchymal stem cells (MSC),Placebo,"arm ""Mesenchymal stem cells (MSC)"" vs control arm ""Placebo"", endpoint CRR at week 24",0.6257,0.62
+NCT04643470,0,Zanubrutinib Low Dose,Placebo,"arm ""Zanubrutinib Low Dose"" vs control arm ""Placebo"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.7209,0.62
+NCT04643470,1,Zanubrutinib High Dose,Placebo,"arm ""Zanubrutinib High Dose"" vs control arm ""Placebo"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.7209,0.62
+NCT04643470,2,Zanubrutinib Medium Dose,Placebo,"arm ""Zanubrutinib Medium Dose"" vs control arm ""Placebo"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.7209,0.62
+NCT05039619,0,Blinded Obinutuzumab,Placebo,"arm ""Blinded Obinutuzumab"" vs control arm ""Placebo"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.6422,0.62
+NCT05039840,0,Frexalimab,Placebo,"arm ""Frexalimab"" vs control arm ""Placebo"", endpoint SRI-4 at week 24",0.7713,0.74
+NCT05126277,0,Arm 1 - ianalumab s.c. q4w,Arm 3 - placebo s.c. q4w,"arm ""Arm 1 - ianalumab s.c. q4w"" vs control arm ""Arm 3 - placebo s.c. q4w"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.792,0.62
+NCT05126277,1,Arm 2 - ianalumab s.c. q12w,Arm 3 - placebo s.c. q4w,"arm ""Arm 2 - ianalumab s.c. q12w"" vs control arm ""Arm 3 - placebo s.c. q4w"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.792,0.62
+NCT05138133,0,Anifrolumab,Placebo,"arm ""Anifrolumab"" vs control arm ""Placebo"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.8,0.62
+NCT05201469,0,VIB4920,VIB4920 Placebo,"arm ""VIB4920"" vs control arm ""VIB4920 Placebo"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.7088,0.62
+NCT05268289,0,Iptacopan + standard of care (part 1),Placebo matching iptacopan + standard of care (part 1),"arm ""Iptacopan + standard of care (part 1)"" vs control arm ""Placebo matching iptacopan + standard of care (part 1)"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.6541,0.62
+NCT05268289,1,Iptacopan + standard of care (part 2),Placebo matching iptacopan + standard of care (part 2),"arm ""Iptacopan + standard of care (part 2)"" vs control arm ""Placebo matching iptacopan + standard of care (part 2)"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.6541,0.62
+NCT05268289,2,Iptacopan + placebo (part 2),Placebo matching iptacopan + standard of care (part 2),"arm ""Iptacopan + placebo (part 2)"" vs control arm ""Placebo matching iptacopan + standard of care (part 2)"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.6541,0.62
+NCT05624749,0,ianalumab s.c. monthly,placebo s.c. monthly,"arm ""ianalumab s.c. monthly"" vs control arm ""placebo s.c. monthly"", endpoint SRI-4 at week 60",0.8583,0.74
+NCT05639114,0,Ianalumab s.c. monthly,Placebo s.c. monthly,"arm ""Ianalumab s.c. monthly"" vs control arm ""Placebo s.c. monthly"", endpoint SRI-4 at week 60",0.8591,0.74
+NCT05639114,1,Ianalumab s.c. quarterly,Placebo s.c. monthly,"arm ""Ianalumab s.c. quarterly"" vs control arm ""Placebo s.c. monthly"", endpoint SRI-4 at week 60",0.8591,0.74
+NCT05648500,0,Cenerimod 4 mg,Matching placebo,"arm ""Cenerimod 4 mg"" vs control arm ""Matching placebo"", endpoint SRI-4 at week 52",0.8932,0.74
+NCT05672576,0,Cenerimod 4 mg,Placebo,"arm ""Cenerimod 4 mg"" vs control arm ""Placebo"", endpoint SRI-4 at week 52",0.8906,0.74
+NCT05810948,0,efgartigimod IV,Placebo,"arm ""efgartigimod IV"" vs control arm ""Placebo"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.7079,0.62
+NCT05835310,0,Anifrolumab,Placebo,"arm ""Anifrolumab"" vs control arm ""Placebo"", endpoint BICLA at week 52",0.705,0.66
+NCT05843643,0,Study 1- Upadacitinib Dose A,Study 1- Placebo,"arm ""Study 1- Upadacitinib Dose A"" vs control arm ""Study 1- Placebo"", endpoint BICLA at week 52",0.7416,0.66
+NCT05843643,1,Study 2- Upadacitinib Dose A,Study 2- Placebo,"arm ""Study 2- Upadacitinib Dose A"" vs control arm ""Study 2- Placebo"", endpoint BICLA at week 52",0.7416,0.66
+NCT06015230,0,treatment group 3-Ⅱ,treatment group 5-Ⅱ,"arm ""treatment group 3-Ⅱ"" vs control arm ""treatment group 5-Ⅱ"", endpoint BICLA at week 24",0.6633,0.66
+NCT06015230,1,treatment group 4-Ⅱ,treatment group 5-Ⅱ,"arm ""treatment group 4-Ⅱ"" vs control arm ""treatment group 5-Ⅱ"", endpoint BICLA at week 24",0.6633,0.66
+NCT06406205,0,Voclosporin（QL1074）,Placebo Oral Capsule,"arm ""Voclosporin（QL1074）"" vs control arm ""Placebo Oral Capsule"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.7869,0.62
+NCT06535412,0,IMC-002 + SOC,Placebo + SOC,"arm ""IMC-002 + SOC"" vs control arm ""Placebo + SOC"", endpoint SRI-4 at week 24",0.7983,0.74
+NCT06535412,1,IMM0306S + SOC,Placebo + SOC,"arm ""IMM0306S + SOC"" vs control arm ""Placebo + SOC"", endpoint SRI-4 at week 24",0.7983,0.74
+NCT06617325,0,Dapirolizumab pegol,Placebo,"arm ""Dapirolizumab pegol"" vs control arm ""Placebo"", endpoint BICLA at week 48",0.7996,0.66
+NCT06791772,0,Group A,Group C,"arm ""Group A"" vs control arm ""Group C"", endpoint SRI-4 at week 24",0.7632,0.74
+NCT06791772,1,Group B,Group C,"arm ""Group B"" vs control arm ""Group C"", endpoint SRI-4 at week 24",0.7632,0.74
+NCT06859931,0,TQB3702 Tablets,TQB3702 Placebo,"arm ""TQB3702 Tablets"" vs control arm ""TQB3702 Placebo"", endpoint SRI-4 at week 24",0.7424,0.74
+NCT06859931,1,TQB3702 Tablets+TQB3702 Placebo,TQB3702 Placebo,"arm ""TQB3702 Tablets+TQB3702 Placebo"" vs control arm ""TQB3702 Placebo"", endpoint SRI-4 at week 24",0.7424,0.74
+NCT07044115,0,MIL62,placebo,"arm ""MIL62"" vs control arm ""placebo"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.6691,0.62
+NCT07201129,0,Cenerimod 4 mg,Matching placebo,"arm ""Cenerimod 4 mg"" vs control arm ""Matching placebo"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.7918,0.62
+NCT07229742,0,SHR-2173 Injection Group,SHR-2173 Injection Placebo Group,"arm ""SHR-2173 Injection Group"" vs control arm ""SHR-2173 Injection Placebo Group"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.6836,0.62
+NCT07299422,0,SHR-2173 Injection Group,SHR-2173 Injection Placebo Group,"arm ""SHR-2173 Injection Group"" vs control arm ""SHR-2173 Injection Placebo Group"", endpoint SRI-4 at week 24",0.8461,0.74
+NCT07311200,0,Group A: D-2570 and placebo,Placebo Control Group,"arm ""Group A: D-2570 and placebo"" vs control arm ""Placebo Control Group"", endpoint SRI-4 at week 32",0.7166,0.74
+NCT07311200,1,Group B: D-2570 and placebo,Placebo Control Group,"arm ""Group B: D-2570 and placebo"" vs control arm ""Placebo Control Group"", endpoint SRI-4 at week 32",0.7166,0.74
+NCT07311200,2,Group C: D-2570,Placebo Control Group,"arm ""Group C: D-2570"" vs control arm ""Placebo Control Group"", endpoint SRI-4 at week 32",0.7166,0.74
+NCT07363460,0,200mg QD,Placebo,"arm ""200mg QD"" vs control arm ""Placebo"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.705,0.62
+NCT07363460,1,300mg QD,Placebo,"arm ""300mg QD"" vs control arm ""Placebo"", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint",0.705,0.62
+NCT07405970,0,MIL62,Placebo,"arm ""MIL62"" vs control arm ""Placebo"", endpoint SRI-4 at week 52",0.8656,0.74
+NCT07409181,0,Arm 1: BI 3000202 dose 1,Arm 5: Placebo,"arm ""Arm 1: BI 3000202 dose 1"" vs control arm ""Arm 5: Placebo"", endpoint SRI-4 at week 32",0.8084,0.74
+NCT07409181,1,Arm 2: BI 3000202 dose 2,Arm 5: Placebo,"arm ""Arm 2: BI 3000202 dose 2"" vs control arm ""Arm 5: Placebo"", endpoint SRI-4 at week 32",0.8084,0.74
+NCT07409181,2,Arm 3: BI 3000202 dose 3,Arm 5: Placebo,"arm ""Arm 3: BI 3000202 dose 3"" vs control arm ""Arm 5: Placebo"", endpoint SRI-4 at week 32",0.8084,0.74
+NCT07409181,3,Arm 4: BI 3000202 dose 4,Arm 5: Placebo,"arm ""Arm 4: BI 3000202 dose 4"" vs control arm ""Arm 5: Placebo"", endpoint SRI-4 at week 32",0.8084,0.74
+NCT07438496,0,Nipocalimab,Placebo,"arm ""Nipocalimab"" vs control arm ""Placebo"", endpoint SRI-4 at week 52",0.9072,0.74
+NCT07447986,0,SG301 SC - A,Placebo,"arm ""SG301 SC - A"" vs control arm ""Placebo"", endpoint SRI-4 at week 25",0.7424,0.74
+NCT07447986,1,SG301 SC -B,Placebo,"arm ""SG301 SC -B"" vs control arm ""Placebo"", endpoint SRI-4 at week 25",0.7424,0.74
+NCT07509892,0,16 mg TQH3906 capsule,TQH3906 placebo,"arm ""16 mg TQH3906 capsule"" vs control arm ""TQH3906 placebo"", endpoint SRI-4 at week 32",0.7893,0.74
+NCT07509892,1,24 mg TQH3906 capsules,TQH3906 placebo,"arm ""24 mg TQH3906 capsules"" vs control arm ""TQH3906 placebo"", endpoint SRI-4 at week 32",0.7893,0.74
+NCT07515014,0,E6742 Dose A,Placebo,"arm ""E6742 Dose A"" vs control arm ""Placebo"", endpoint BICLA at week 24",0.7224,0.66
+NCT07515014,1,E6742 Dose B,Placebo,"arm ""E6742 Dose B"" vs control arm ""Placebo"", endpoint BICLA at week 24",0.7224,0.66
+NCT07515014,2,E6742 Dose C,Placebo,"arm ""E6742 Dose C"" vs control arm ""Placebo"", endpoint BICLA at week 24",0.7224,0.66
+NCT07678203,0,Dapagliflozin Group,Monitoring Group,"arm ""Dapagliflozin Group"" vs control arm ""Monitoring Group"", endpoint KDIGO-2024 renal remission (scored as CRR) at week 13",0.6493,0.62
+NCT07760155,0,ESG206 High Dose,Placebo,"arm ""ESG206 High Dose"" vs control arm ""Placebo"", endpoint SRI-4 at week 25",0.6526,0.74
+NCT07760155,1,ESG206 Low Dose,Placebo,"arm ""ESG206 Low Dose"" vs control arm ""Placebo"", endpoint SRI-4 at week 25",0.6526,0.74
+NCT07937501,0,10mg IPG11406 tablet group,the placebo group,"arm ""10mg IPG11406 tablet group"" vs control arm ""the placebo group"", endpoint CRR at week 24",0.7263,0.62
+NCT07937501,1,20mg IPG11406 tablet group,the placebo group,"arm ""20mg IPG11406 tablet group"" vs control arm ""the placebo group"", endpoint CRR at week 24",0.7263,0.62
+NCT07937501,2,40mg IPG11406 tablet group,the placebo group,"arm ""40mg IPG11406 tablet group"" vs control arm ""the placebo group"", endpoint CRR at week 24",0.7263,0.62

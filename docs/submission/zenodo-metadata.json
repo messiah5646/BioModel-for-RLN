@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "upload_type": "dataset",
+    "title": "LUMEN write-once prospective forecasts for 38 unreported randomised lupus trials (frozen 2026-11-21 to 2026-12-04)",
+    "creators": [{"name": "FILL IN: Surname, Given name", "affiliation": "FILL IN or delete", "orcid": "FILL IN or delete"}],
+    "description": "<p>Dated, immutable copy of forecasts committed to a public git repository before the trials reported. Primary-endpoint effects (log odds ratio, active vs control) and P(statistically significant win) for 38 randomised lupus trials (SLE: SRI-4 / BICLA; lupus nephritis: complete renal response) that had not reported when frozen, from a pooled-prior trial forecaster (LUMEN), three pre-registered refinements, three recalibration competitors, and blind reasoning-model forecasts for 36 trials with all raw replies. Includes the pre-registrations, input tables, freeze code, md5/sha256 manifest with first-commit hashes, and the preprint draft (v0.4.0). Purpose: let anyone score these forecasts against published results later and verify they were not changed. Open data only; not clinical advice.</p>",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": ["systemic lupus erythematosus", "lupus nephritis", "clinical trial forecasting", "prospective prediction", "pre-registration", "meta-analysis prior", "reasoning model", "CT Open"],
+    "version": "1.0 (repo commit FILLED BY make_bundle: see zip name)",
+    "language": "eng",
+    "related_identifiers": [
+      {"identifier": "https://github.com/messiah5646/BioModel-for-RLN/tree/rounds-70-72", "relation": "isSupplementTo", "resource_type": "software"},
+      {"identifier": "arXiv:2604.16742", "relation": "references", "resource_type": "publication-preprint"}
+    ],
+    "notes": "Frozen-file md5s are in FROZEN-MD5.tsv (append-only, first-commit values); full manifest in BUNDLE-MANIFEST.tsv."
+  }
+}

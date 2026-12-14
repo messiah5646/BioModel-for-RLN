@@ -1,0 +1,204 @@
+{
+ "label": "Hypothetical (simulation; Count: parameter sets)",
+ "cells": {
+  "S1|linear": {
+   "n": 64,
+   "plex_once": {
+    "med_dmg_ratio": 0.9371091433417275,
+    "resp52": 0.34375
+   },
+   "plex_q3m": {
+    "med_dmg_ratio": 0.6782272416145185,
+    "resp52": 0.46875
+   },
+   "fcrn60": {
+    "med_dmg_ratio": 0.42944375244339106,
+    "resp52": 1.0
+   },
+   "fcrn75": {
+    "med_dmg_ratio": 0.2795768761956332,
+    "resp52": 1.0
+   },
+   "clear80_ref": {
+    "med_dmg_ratio": 0.1013310037073194,
+    "resp52": 1.0
+   },
+   "plasma40": {
+    "med_dmg_ratio": 0.10617874117093673,
+    "resp52": 1.0
+   },
+   "cd19_80": {
+    "med_dmg_ratio": 0.8955878849114878,
+    "resp52": 0.4375
+   },
+   "soc_resp52": 0.34375
+  },
+  "S1|threshold1x": {
+   "n": 64,
+   "plex_once": {
+    "med_dmg_ratio": 0.847794098222554,
+    "resp52": 0.34375
+   },
+   "plex_q3m": {
+    "med_dmg_ratio": 0.3975002965981751,
+    "resp52": 0.453125
+   },
+   "fcrn60": {
+    "med_dmg_ratio": 0.08430669617473818,
+    "resp52": 1.0
+   },
+   "fcrn75": {
+    "med_dmg_ratio": 0.04735647783059738,
+    "resp52": 1.0
+   },
+   "clear80_ref": {
+    "med_dmg_ratio": 0.02346560703057702,
+    "resp52": 1.0
+   },
+   "plasma40": {
+    "med_dmg_ratio": 0.08850862213554256,
+    "resp52": 1.0
+   },
+   "cd19_80": {
+    "med_dmg_ratio": 0.7846719685773047,
+    "resp52": 0.4375
+   },
+   "soc_resp52": 0.34375
+  },
+  "S4|linear": {
+   "n": 64,
+   "plex_once": {
+    "med_dmg_ratio": 0.9840149364208925,
+    "resp52": 0.0
+   },
+   "plex_q3m": {
+    "med_dmg_ratio": 0.9391131310070769,
+    "resp52": 0.0
+   },
+   "fcrn60": {
+    "med_dmg_ratio": 0.8923038609941569,
+    "resp52": 0.0
+   },
+   "fcrn75": {
+    "med_dmg_ratio": 0.8637953199000401,
+    "resp52": 0.0
+   },
+   "clear80_ref": {
+    "med_dmg_ratio": 0.8309919066757825,
+    "resp52": 0.0
+   },
+   "plasma40": {
+    "med_dmg_ratio": 0.8356489611239449,
+    "resp52": 0.0
+   },
+   "cd19_80": {
+    "med_dmg_ratio": 0.9612902108292153,
+    "resp52": 0.0
+   },
+   "soc_resp52": 0.0
+  },
+  "S4|threshold1x": {
+   "n": 64,
+   "plex_once": {
+    "med_dmg_ratio": 0.8328315847265053,
+    "resp52": 0.0
+   },
+   "plex_q3m": {
+    "med_dmg_ratio": 0.4772701373756404,
+    "resp52": 0.0
+   },
+   "fcrn60": {
+    "med_dmg_ratio": 0.2507061509436326,
+    "resp52": 0.0
+   },
+   "fcrn75": {
+    "med_dmg_ratio": 0.15271404793051546,
+    "resp52": 0.0
+   },
+   "clear80_ref": {
+    "med_dmg_ratio": 0.07753194332653887,
+    "resp52": 0.0
+   },
+   "plasma40": {
+    "med_dmg_ratio": 0.20804448906513037,
+    "resp52": 0.0
+   },
+   "cd19_80": {
+    "med_dmg_ratio": 0.6741631099901866,
+    "resp52": 0.0
+   },
+   "soc_resp52": 0.015625
+  },
+  "S5|linear": {
+   "n": 64,
+   "plex_once": {
+    "med_dmg_ratio": 0.9163383347652805,
+    "resp52": 0.734375
+   },
+   "plex_q3m": {
+    "med_dmg_ratio": 0.6802443528999471,
+    "resp52": 0.84375
+   },
+   "fcrn60": {
+    "med_dmg_ratio": 0.4388063574174272,
+    "resp52": 1.0
+   },
+   "fcrn75": {
+    "med_dmg_ratio": 0.2886058883280347,
+    "resp52": 1.0
+   },
+   "clear80_ref": {
+    "med_dmg_ratio": 0.11384612352217235,
+    "resp52": 1.0
+   },
+   "plasma40": {
+    "med_dmg_ratio": 0.14164914726512667,
+    "resp52": 1.0
+   },
+   "cd19_80": {
+    "med_dmg_ratio": 0.8046798360089744,
+    "resp52": 0.890625
+   },
+   "soc_resp52": 0.734375
+  },
+  "S5|threshold1x": {
+   "n": 64,
+   "plex_once": {
+    "med_dmg_ratio": 0.8054668892767336,
+    "resp52": 0.75
+   },
+   "plex_q3m": {
+    "med_dmg_ratio": 0.4042087915629532,
+    "resp52": 0.828125
+   },
+   "fcrn60": {
+    "med_dmg_ratio": 0.15870043726987446,
+    "resp52": 1.0
+   },
+   "fcrn75": {
+    "med_dmg_ratio": 0.08124936401554411,
+    "resp52": 1.0
+   },
+   "clear80_ref": {
+    "med_dmg_ratio": 0.03898408157571152,
+    "resp52": 1.0
+   },
+   "plasma40": {
+    "med_dmg_ratio": 0.15054489666425735,
+    "resp52": 1.0
+   },
+   "cd19_80": {
+    "med_dmg_ratio": 0.6043907510245418,
+    "resp52": 0.890625
+   },
+   "soc_resp52": 0.765625
+  }
+ },
+ "plex_once_worse_cells": 6,
+ "fcrn60_worse_cells": 5,
+ "fcrn75_worse_cells": 3,
+ "plex_q3m_worse_cells": 6,
+ "verdict": "IMPLAUSIBLE-STRENGTH",
+ "run_utc": "2026-12-09T22:23:52Z",
+ "git_head": "f7623eb"
+}

@@ -1,0 +1,59 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT07515014
+Brief title: A Study of E6742 in Participants With Systemic Lupus Erythematosus
+Official title: A Phase 2, Randomized, Double-Blind, Placebo-Controlled, Multicenter, Dose Response Study to Evaluate the Efficacy and Safety of E6742 in Subjects With Systemic Lupus Erythematosus
+Sponsor: Eisai Co., Ltd.
+Conditions: Systemic Lupus Erythematosus
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: DOUBLE
+Start date: 2026-03-31
+Enrollment: 256 (ESTIMATED)
+Arms:
+  - Placebo [PLACEBO_COMPARATOR]: 
+    interventions: Other: Placebo
+  - E6742 Dose A [EXPERIMENTAL]: 
+    interventions: Drug: E6742
+  - E6742 Dose B [EXPERIMENTAL]: 
+    interventions: Drug: E6742
+  - E6742 Dose C [EXPERIMENTAL]: 
+    interventions: Drug: E6742
+Interventions:
+  - DRUG: E6742: E6742 oral tablets.
+  - OTHER: Placebo: Placebo oral tablets.
+Primary outcomes:
+  - Percentage of Participants who Achieve a BICLA Response with Low Dose of OCS (Prednisone or Equivalent) at Week 24 (time frame: At Week 24)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+1. Male or female adult, age \>=18 years (the minimum age may be different from 18 years in certain countries based on regional requirements) and \<=75 years at the time of informed consent
+2. Diagnosed with SLE at least 6 months before the informed consent AND fulfill the 2019 EULAR/ACR classification criteria at Screening based on medical history
+3. At least BILAG-2004 category A in \>=1 organ system or BILAG-2004 category B in \>=2 organ systems at screening
+4. SLEDAI-2K score \>=6 points at Screening AND Clinical SLEDAI-2K score \>=4 points at Baseline
+5. Receiving at least one of the following treatments for SLE (if more than 1 treatment is used, all medications must be within the dosage defined in the protocol):
+
+   1. OCS (\<=30 mg/day, prednisone or equivalent): The dosing regimen should be stable for at least 4 weeks before the first dose of study drug.
+   2. Oral hydroxychloroquine (\<=400 mg/day): These medications should have been initiated or discontinued at least 12 weeks before the first dose of study drug, and the dosing regimen should remain stable for at least 8 weeks before the first dose.
+   3. Immunosuppressants: The following medications should have been initiated or discontinued at least 12 weeks before the first dose of study drug, and the dosing regimen should remain stable for at least 8 weeks before the first dose
+
+      * Mycophenolate mofetil (\<=3 g/day)
+      * Mycophenolate sodium (\<=2160 mg/day)
+      * Azathioprine (\<=2
+
+LUMEN's pooled prior for this endpoint's table (bicla): log OR mean 0.259, sd 0.237 (95% interval -0.21 to 0.72); share of past active arms with observed log OR > 0 in this table: 0.66; nominal control-arm rate p0 0.33; anticipated per-arm n 64.
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "E6742 Dose A" vs control arm "Placebo", endpoint BICLA at week 24
+[1] arm "E6742 Dose B" vs control arm "Placebo", endpoint BICLA at week 24
+[2] arm "E6742 Dose C" vs control arm "Placebo", endpoint BICLA at week 24
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

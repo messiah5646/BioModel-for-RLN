@@ -1,0 +1,57 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT07311200
+Brief title: A Study of D-2570 in Patients With Active Systemic Lupus Erythematosus (SLE)
+Official title: A Phase II, Multicenter, Randomized, Double-Blind, Placebo-Controlled Clinical Study to Evaluate the Efficacy and Safety of D-2570 in Patients With Active Systemic Lupus Erythematosus
+Sponsor: InventisBio Co., Ltd
+Conditions: Active Systemic Lupus Erythematosus
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2026-02-12
+Enrollment: 120 (ESTIMATED)
+Arms:
+  - Group A: D-2570 and placebo [EXPERIMENTAL]: 
+    interventions: Drug: D-2570; Drug: D-2570 Placebo
+  - Group B: D-2570 and placebo [EXPERIMENTAL]: 
+    interventions: Drug: D-2570; Drug: D-2570 Placebo
+  - Group C: D-2570 [EXPERIMENTAL]: 
+    interventions: Drug: D-2570
+  - Placebo Control Group [PLACEBO_COMPARATOR]: 
+    interventions: Drug: D-2570 Placebo
+Interventions:
+  - DRUG: D-2570: Participants will be assigned to one of the following groups: Group A, Group B, Group C, or the placebo control group.
+  - DRUG: D-2570 Placebo: D-2570 Placebo
+Primary outcomes:
+  - Proportion of subjects achieving the Systemic Lupus Erythematosus Responder Index-4 (SRI-4) at Week 32 (time frame: Week 32)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+* The patient voluntarily participates in this study after full informed consent.
+* The age is 18 years ≤ age ≤ 70 years, regardless of gender.
+* Diagnosed with Systemic Lupus Erythematosus (SLE) at least ≥ 24 weeks prior to screening.
+* SLEDAI-2K total score ≥ 8.
+* On stable treatment for systemic lupus erythematosus at least 4 weeks prior to randomization, and should remain at a stable dose throughout the trial period.
+
+Exclusion Criteria:
+
+* History of infection as defined in the protocol.
+* Any of the medical diseases or disorders listed in the protocol.
+* Significant, uncontrolled or unstable disease in any organ.
+
+LUMEN's pooled prior for this endpoint's table (sri4): log OR mean 0.313, sd 0.170 (95% interval -0.02 to 0.65); share of past active arms with observed log OR > 0 in this table: 0.74; nominal control-arm rate p0 0.42; anticipated per-arm n 30.
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "Group A: D-2570 and placebo" vs control arm "Placebo Control Group", endpoint SRI-4 at week 32
+[1] arm "Group B: D-2570 and placebo" vs control arm "Placebo Control Group", endpoint SRI-4 at week 32
+[2] arm "Group C: D-2570" vs control arm "Placebo Control Group", endpoint SRI-4 at week 32
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

@@ -1,0 +1,102 @@
+{
+ "n_i": "U[3,15]",
+ "results": {
+  "p0.7_k3": {
+   "BELOW CEILING": 0.146,
+   "CONSISTENT": 0.734,
+   "UNDERPOWERED": 0.12
+  },
+  "p0.7_k5": {
+   "BELOW CEILING": 0.287,
+   "CONSISTENT": 0.713
+  },
+  "p0.7_k8": {
+   "BELOW CEILING": 0.524,
+   "CONSISTENT": 0.475
+  },
+  "p0.8_k3": {
+   "BELOW CEILING": 0.009,
+   "CONSISTENT": 0.87,
+   "UNDERPOWERED": 0.121,
+   "sec_STRAINED": 0.004
+  },
+  "p0.8_k5": {
+   "BELOW CEILING": 0.023,
+   "CONSISTENT": 0.977,
+   "sec_STRAINED": 0.003
+  },
+  "p0.8_k8": {
+   "BELOW CEILING": 0.026,
+   "CONSISTENT": 0.974,
+   "sec_STRAINED": 0.001
+  },
+  "p0.86_k3": {
+   "BELOW CEILING": 0.002,
+   "CONSISTENT": 0.872,
+   "UNDERPOWERED": 0.127,
+   "sec_STRAINED": 0.022
+  },
+  "p0.86_k5": {
+   "BELOW CEILING": 0.001,
+   "CONSISTENT": 0.999,
+   "UNDERPOWERED": 0.001,
+   "sec_STRAINED": 0.034
+  },
+  "p0.86_k8": {
+   "BELOW CEILING": 0.001,
+   "CONSISTENT": 1.0,
+   "sec_STRAINED": 0.038
+  },
+  "p0.92_k3": {
+   "CONSISTENT": 0.872,
+   "UNDERPOWERED": 0.129,
+   "sec_STRAINED": 0.129
+  },
+  "p0.92_k5": {
+   "CEILING BROKEN": 0.001,
+   "CONSISTENT": 0.998,
+   "UNDERPOWERED": 0.002,
+   "sec_STRAINED": 0.232
+  },
+  "p0.92_k8": {
+   "CEILING BROKEN": 0.003,
+   "CONSISTENT": 0.998,
+   "sec_STRAINED": 0.394
+  },
+  "p0.97_k3": {
+   "CONSISTENT": 0.862,
+   "UNDERPOWERED": 0.138,
+   "sec_STRAINED": 0.461
+  },
+  "p0.97_k5": {
+   "CEILING BROKEN": 0.021,
+   "CONSISTENT": 0.979,
+   "UNDERPOWERED": 0.001,
+   "sec_STRAINED": 0.77
+  },
+  "p0.97_k8": {
+   "CEILING BROKEN": 0.09,
+   "CONSISTENT": 0.909,
+   "sec_STRAINED": 0.944
+  },
+  "p1.0_k3": {
+   "CONSISTENT": 0.891,
+   "UNDERPOWERED": 0.108,
+   "sec_STRAINED": 0.891
+  },
+  "p1.0_k5": {
+   "CEILING BROKEN": 0.125,
+   "CONSISTENT": 0.875,
+   "UNDERPOWERED": 0.001,
+   "sec_STRAINED": 1.0
+  },
+  "p1.0_k8": {
+   "CEILING BROKEN": 0.593,
+   "CONSISTENT": 0.407,
+   "sec_STRAINED": 1.0
+  }
+ },
+ "run_utc": "2026-12-08T21:54:29Z",
+ "git_head": "10ea90c",
+ "prereg_commit": ""
+}

@@ -1,0 +1,56 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT06791772
+Brief title: Study of CM313(SC) Injection in Systemic Lupus Erythematosus(SLE)
+Official title: A Randomized, Double-blind, Placebo-controlled Phase II Clinical Study Evaluating the Efficacy and Safety of CM313(SC) Injection in Subjects With Systemic Lupus Erythematosus
+Sponsor: Keymed Biosciences Co.Ltd
+Conditions: Systemic Lupus Erythematosus
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: TRIPLE
+Start date: 2025-02
+Enrollment: 150 (ESTIMATED)
+Arms:
+  - Group A [EXPERIMENTAL]: CM313
+    interventions: Biological: CM313 injection
+  - Group B [EXPERIMENTAL]: CM313
+    interventions: Biological: CM313 injection
+  - Group C [PLACEBO_COMPARATOR]: Placebo
+    interventions: Drug: Placebo
+Interventions:
+  - BIOLOGICAL: CM313 injection: CM313 600mg（4ml）/vial. Subcutaneous injection 600mg. The first 5 doses were administered weekly, followed by every two weeks, a total of 14 doses.
+  - BIOLOGICAL: CM313 injection: CM313 600mg（4ml）/vial. Subcutaneous injection 1200mg. The first 5 doses were administered weekly, followed by every two weeks, a total of 14 doses.
+  - DRUG: Placebo: Placebo 4 mL/vial. Subcutaneous injection 4 or 8 mL. The first 5 doses were administered weekly, followed by every two weeks, a total of 14 doses.
+Primary outcomes:
+  - Proportion of subjects achieving Systemic Lupus Erythematosus Responder Index -4 (SRI-4) (time frame: Up to week 24)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+1. Males or females aged 18 to 65 years.
+2. Voluntarily signed the informed consent form (ICF).
+3. Patients were diagnosed with systemic lupus erythematosus(SLE) according to the diagnostic classification criteria of the European League against Rheumatism (EULAR)/American College of Rheumatology (ACR) in 2019.
+4. Systemic Lupus Erythematosus Disease Activity Index - 2000(SLEDAI-2K) score ≥6 during screening, and SLEDAI-2K clinical score (except for low complement and/or positive anti-dsDNA antibodies) ≥4 during screening and at baseline.
+5. Positive antinuclear antibody and/or anti-dsDNA antibody results defined in accordance with the laboratory reference value range of the Central laboratory during the screening.
+6. ≥1British Isles Lupus Assessment Group-2004 (BILAG-2004) organ system rated as A or ≥ 2 organ system rated as B, and Physician's Global Assessment(PGA) score ≥1.0 during screening.
+7. Maintain a stable standard treatment regimen for at least 30 days prior to initial dosing of the investigational product.
+
+Exclusion Criteria:
+
+1. Kidney disease: Severe lupus nephritis within within 8 weeks prior to randomization.
+2. Patients with systemic lupus erythematosus(SLE) or non-SLE related central nervous system disease within 8 weeks prior to randomization.
+3. There were non-SLE inflammatory skin or joint diseases that the investigators thought might be evaluated during the screening period.
+4. History of clinically significant diseases.
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "Group A" vs control arm "Group C", endpoint SRI-4 at week 24
+[1] arm "Group B" vs control arm "Group C", endpoint SRI-4 at week 24
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

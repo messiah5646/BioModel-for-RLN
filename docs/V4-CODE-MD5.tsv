@@ -1,0 +1,71 @@
+# LUMEN v4 code freeze (F4, round 182). md5 of every file the shipped/gated outputs import or that reproduces a frozen forecast or committed result, at commit a49a5c4 (2026-11-29). Path relative to repo root. Record only: a later change is v4.x and must be listed below this table with its round; no test enforces it (W1 scoring edits simulate.SCORED_K).
+experiments/cure/cure4_design_sim.py	5ac2be67649c8598c4cb8d62055b6375
+experiments/cure/cure_ident_posctrl.py	27ea41afc087c109c23ca98d959db6dc
+experiments/cure/cure_ident_sim.py	bd8a5caf9d9b0297e55b92f08147d619
+experiments/lumen-bench/lumen_forecast.py	2c11b9a5aba5c047c0817140c7d5cbe6
+experiments/lumen-bench/prospective/w1-sle/catalogue_w1sle.py	ee9040f3a2da142ae6d571ab16d458cb
+experiments/lumen-bench/prospective/w1-sle/freeze_w1sle.py	5a530407466b735b51e2c3f2136bb7b5
+experiments/lumen-bench/prospective/w1/build_table.py	dca36765e17537b9569693a0fd1f6bcc
+experiments/lumen-bench/prospective/w1/forecast_prior.py	abced871e26dc7a9d4de0323f146462a
+experiments/lumen-bench/prospective/w1/freeze.py	961c40a2a80f21c41710c7667f858f54
+experiments/lumen-bench/prospective/w3/catalogue_w3.py	2ad1a322cb8f5b46aa44681300185a99
+experiments/lumen-bench/prospective/w3/freeze_w3.py	9b015625864f624365e4a4d98047c0a0
+experiments/lumen-bench/resp_table/build_resp_table.py	3828f6ed31154f404c69db84be887d5f
+experiments/lumen-bench/sle/build_sle_table.py	ea42d9c7d6b37934fb5dc8ef74eb310d
+experiments/lumen-v3/freeze_rec1.py	471998ce8246821e0377091da65a88ff
+experiments/lumen-v3/pow1_sim.py	b146eaabd5e2d552bbe442b52b67fcef
+experiments/lumen-v3/run_cal1.py	2111dbb549398369e7b18d9654fb3b3f
+experiments/lumen-v3/run_o1.py	8417a36106408161135506a53ef2fe63
+experiments/lumen-v3/run_o2.py	831af043b12c559a30bf4f8c7dbc7314
+experiments/lumen-v3/run_o3.py	e011d90d0545bf8897e7d80f8701b404
+experiments/lumen-v3/sim_o1.py	291852f6a59c0f6b6151b81fdf5b1b88
+experiments/preprint/make_figures.py	24d0d5a76c162b31323a89091d26c10d
+experiments/preprint/mbma_check.py	88c21a70d4264e81ff7c88c412e0e808
+lumen/__init__.py	34fed481ed0dac9b181ca0b080eef6ab
+lumen/baselines.py	f2e520b849ce6ac7ddedf285c5122044
+lumen/candidates.py	99f696da016fb51762cb668402e005b4
+lumen/cli.py	304080ff916a0d8c8659f983896913db
+lumen/contracts.py	f4b659e3d0e73ee798f41a1140c73aad
+lumen/gate.py	c050de5832d46536a63fc445a3941596
+lumen/layers/__init__.py	5ee827e8c6d82612ee01a2e267a6e217
+lumen/layers/drug_effect.py	321b63ebae7701f390152c666b3b82b4
+lumen/layers/reset_therapy.py	f4ddc9534d893613f196e62c156ae24f
+lumen/layers/simulate.py	50da7eb79545744f649887ce972d1eab
+lumen/provenance.py	3d034506004f13456a7ed32d131f6436
+lumen/registry.py	e2bc3bffa3c329efed810cae8c557863
+scripts/provenance/fetch.sh	4165bab8f72dee66fd8929e3edff191d
+scripts/provenance/stamp.py	ca14be70b213b98bbc2b830e2b092329
+tests/test_candidates.py	81b49249036c6179739ed76adb2d9eb0
+tests/test_frozen_write_once.py	f585fa621173fb756de2ed3f38e9e1f9
+tests/test_gate_contracts.py	6e705ea862c17f7ee1bcb0443304493b
+tests/test_no_bare_result_writes.py	226eda9d6251541696cb9da03a9ba7ed
+tests/test_reproduction.py	821174314a2331339cdf5a7e6bb080df
+tests/test_reset_therapy.py	687ab5bfc83b8ad676891aa5ad14a92b
+tests/test_simulate.py	328c59e0b7e4a91e8a1d452abd428b01
+tests/test_status_map.py	8b2c741854ecab44987f1be55a24ab40
+# v4.1 (round 187, ecc35ad; recorded in audit 190): lumen/registry.py cell_state slot text gained the VC-T line (display text only; status failed unchanged)	new md5 321e124bd075b5717eae31bb2efcc4c0
+# v4.2 (round 194, G2): lumen/registry.py drug_effect slot text gained the IgAN-transfer scope line (display text only; status shipped unchanged)	new md5 357643abf7bfab65d7e69a459aa94f6d
+# v4.3 (audit round 195): tests/test_frozen_write_once.py also checks freezes kept beside their experiment (experiments/**/frozen_*.json); it failed at HEAD add2c40 because the G1 freeze (round 193) is listed in FROZEN-MD5.tsv but sits outside prospective/. Test-only change; no output changes	new md5 31187ea86507c243f6fb5cd2f59a81da
+# v4.4 (round 196, G3): lumen/registry.py patient_state slot gated -> failed (no open stratified data for a consumer; power 0.74 < 0.80) + module line	new md5 ae8f7c3136283104d27b54bd218d5646
+# v4.5 (round 198, G4): lumen/registry.py drug_effect slot text gained the DKD-transfer line (INCONCLUSIVE, n 14 trials; display text only; status shipped unchanged)	new md5 539846fba0926742514402bc5e238ea9
+# v4.6 (round 199, C1): lumen/gates.py new (re-open gate watcher, status/design fields only) + lumen/cli.py 'gates' subcommand + tests/test_gates.py (9 tests, committed first in bcdb10e); no output of forecast/simulate/reset-check/status changes; no slot change	new md5 gates.py 639909f875cfbecb4f57b6d71cb94db5 cli.py b2d3c1a93ba68fb8ad1537a9b2f62d3c test_gates.py d10f58c485651a4a24ab4294bc1a7af9
+# v4.7 (round 202, C3): lumen/repro.py new (clean-clone reproduction harness) + lumen/cli.py 'repro' subcommand + tests/test_repro.py (14 tests; first 9 committed in 2e3e933 before the code, float-noise and aside tests each committed before their code change) + docs/REPRO.tsv (18 entries); no output of forecast/simulate/reset-check/status/gates changes; no slot change	new md5 repro.py 49cbf84dc22ddc73dc2c4edefabda1f5 cli.py 40ac6740a8754eca4e6d1d0a3f427b35 test_repro.py afe858451e13c552256c1cce1850a76c
+# v4.8 (round 203, C4): lumen/gate_eta.py new (gate ETA projector, status fields only) + lumen/cli.py 'gates --eta [--raw]' + tests/test_gate_eta.py (9 tests, committed first in 44e35f7); raw pages experiments/gates/raw-eta-2026-12-04 via fetch.sh; no output of forecast/simulate/reset-check/status/gates/repro changes; no slot change	new md5 gate_eta.py 8d2016d80f12a730247b53c4498e8677 cli.py 3bf2a69d6820d49e0238333aebe0646a test_gate_eta.py 5319a70ca322a03069716d4c133917fa
+# v4.9 (round 204, C5): lumen/score.py new (pre-committed prospective scorer for REC1 and G1: PREREG-REC1 s6-s9, PREREG-G1 s7-s8; no network; reads only the frozen JSONs and an arm CSV) + lumen/cli.py 'score rec1|g1' + tests/test_score.py (21 tests, committed first in efb72d5; 2 fixtures corrected before the code commit) + experiments/score/IMPLEMENTATION-NOTES.md (11 choices); no output of forecast/simulate/reset-check/status/gates/repro changes; no slot change	new md5 score.py 815e0cc438443ed4e0dc1132a912cc61 cli.py 8e7dd14616a50a2eb83abad9029931f9 test_score.py 0e61a34f023661526b6d18f41f8eaca5
+# v4.10 (round 206, C6): lumen/score_w1.py new (pre-committed IV-MSE scorer for W1-LN and W1-SLE: PREREG-W1-2026-11-21 scoring rule, PREREG-W1-SLE s5-s10; no network; reads only the frozen JSONs and an arm CSV) + lumen/cli.py 'score w1ln|w1sle' + tests/test_score_w1.py (19 tests, committed first in 9bd843d) + IMPLEMENTATION-NOTES.md C6 section (choices 12-25); no output of forecast/simulate/reset-check/status/gates/repro/score rec1|g1 changes; no slot change	new md5 score_w1.py f26694372dc1e77363fba756524583db cli.py bc21fee60c7c7c8c8409f2ae15afe60e test_score_w1.py b3f04d909c87dcb5404e73673c34f11a
+# v4.11 (round 207, C7): lumen/extract.py new (pre-committed CT.gov results -> arm CSV extractor for the five frozen sets; SRI-4/BICLA/CRR rules ported unchanged from build_sle_table.py / build_resp_table.py, which tests re-build exactly; no network) + lumen/cli.py 'extract' + tests/test_extract.py (19 tests, committed first in 39c023f) + experiments/extract/posctrl_prospective_path.py + IMPLEMENTATION-NOTES.md C7 section (choices 26-34); no output of forecast/simulate/reset-check/status/gates/repro/score changes; no slot change	new md5 extract.py ed5394ce4176498af075053d8a94d3ef cli.py caeb56099cb1d9d7105cdeacda608b99 test_extract.py 35305796498234f8249dd79a765c13b0 posctrl_prospective_path.py 4f5866bd1106d9dcb480ed14e6cb991b
+# v4.12 (round 208, C8; row added late by audit 210 - round 208 changed these files without a v4.x row): lumen/layers/core_rln.py new (rounds-40-61 core + one effector hook, bit-identical with the hook unset) + lumen/layers/intervention.py new + lumen/cli.py 'control' subcommand + lumen/registry.py 'intervention' slot (gated, Hypothetical) + experiments/control/run_c8.py + tests/test_intervention.py (17 checks, committed first in 951d447; one test corrected in the code commit 251fa50 and declared in the round doc) + tests/test_status_map.py (L3 tuple gains intervention) + pyproject.toml (scipy dependency). md5 at 1c9668c: lumen/cli.py 7a5259642a53d2169b1bd2d027b8e27f; lumen/registry.py 1fddd1bb06d9309831d44902c43015fc; lumen/layers/core_rln.py 7f8843415fd3323227254deb4721cd20; lumen/layers/intervention.py 987326c88a9897305b8880ac5e0edaaf; experiments/control/run_c8.py c6b6980f01584a1467fe199e2a19b29a; tests/test_intervention.py 6c2e56b0b651c49e1549176162959c0e; tests/test_status_map.py f02f7260541b0796a1eef44054c32fb9; pyproject.toml 374f7fb2ffe2c3a63bcb5a61067aed19; 
+# v4.13 (round 212, C10): lumen/layers/harm.py new (exposure-harm READOUT, declared assumption, not fitted, no feedback into the core) + lumen/cli.py 'control --harm' + experiments/control/run_c10.py + tests/test_harm.py (10 tests, committed first in 710c6b8). md5: lumen/layers/harm.py 68672c163c70fb04a9815739de22f159; lumen/cli.py 24c9dfe70cae198f252ced556e844a70; experiments/control/run_c10.py 53ae4cf6ef6fa6d4b4da69760de98b08; tests/test_harm.py 40e1f6eb823fa3102bc65ac4f5eb1cc8; 
+# v4.14 (round 214, G5): lumen/registry.py intervention module + slot evidence text (robust across 64 sampled parameter sets; no status change) + experiments/g5-robust/run_g5.py (committed with PREREG fee8833). md5: lumen/registry.py 73779edb51d2049f3c1a4967f1d595b7; experiments/g5-robust/run_g5.py 4f0262b3727e0f8572f8d50e307d7ff7
+# v4.15 (audit 215): experiments/c9-refractory/power_c9.py (round 211, committed 5bfc8c3 before its result) md5 f7086a8773efec4218f7f26a26aba1b4; no code change
+# v4.16 (round 216, R-20261207-1): lumen/registry.py intervention module + slot evidence: gated-delivery verdict conditional on the untested linear no-threshold damage form (wording; no status change). md5 lumen/registry.py 20d2d1b52fe494c3f42e80a7e13d6387
+# v4.17 (round 217, G6): lumen/layers/core_rln.py damage-form switch (dmg_form None/linear = original expression, bit-identical; threshold, convex declared). md5 4157ebb5ed728ce113e0798e73baa0d2; tests/test_damage_form.py committed first (c67d9fd); 188 tests pass
+# v4.18 (round 218, G6 result): lumen/registry.py intervention module + slot text: gated-delivery verdict depends on damage form (G6 UN-PARK; wording, status stays gated, headline none). md5 lumen/registry.py 024dbeac8c0ef60f53e77d2e7d2cfb90; g6_result.json md5 2ddc8ee8c25955e6bb6751f94645553b
+# v4.19 (round 222, G8 result): lumen/registry.py intervention module + slot text: G8 modality scope (wording; status stays gated, headline none). md5 lumen/registry.py 5523f52f01eed81bd3f2c8af44a993ca; g8_result.json md5 3bcc7c2d93be3a1b2b753b8e3bfd28f5
+# v4.20 (round 224, G9 result): lumen/registry.py intervention module + slot text: activation-block linear-damage gating is strength-specific (wording; status stays gated). md5 lumen/registry.py 66dae15a4eb74d70387d7927e0ce3144; g9_result.json md5 313430d5dc4b31ecc1aabad7f3d89c25
+# v4.21 (round 227, G10 result): lumen/registry.py intervention slot text: gate readout delay (wording; status stays gated). md5 lumen/registry.py 961b8951c8e85ba78f2f3bfd43cfa892; g10_result.json md5 fb26c3dcdf18fdb07fb842aa020e9f8b
+# v4.22 (round 228, C11): experiments/c11-shape-power/power_c11.py md5 4281c4b3f2747eede101e038125fbd55 (tests f400d50 first); result md5 256c207038b1d393a65e8f804d7d8cbd
+# v4.23 (round 229, C12): lumen/layers/intervention.py gate_check + gate_check_text md5 bb61f3c9ce80081564846b4dfb5873b4; lumen/cli.py --gate-check md5 e162f48b3a406f3d26f197af81e27a1d; tests/test_gate_check.py committed first (74fbecc); 200 tests pass
+# v4.24 (round 236, G12 result): lumen/registry.py intervention slot text: combination statement (wording; status stays gated). md5 lumen/registry.py 677517562be63eb1f4d67bc4b9870d73; g12_result.json md5 8a767f75f530cdf8b84346d416357642
+# v4.25 (round 377, H-SITE): lumen/layers/site_mix.py md5 06ea67925c8e8d27344148e5d369d6fe; lumen/layers/drug_effect.py (us_site_share option) md5 df6f8804a278f5cc660946fe17f1625c; lumen/provenance.py (+ CT.gov snapshot md5) md5 9f60376db596700bde845643eb25cc71; tests/test_site_mix.py 5 tests (written with the code, not before: disclosed); 205 tests pass
+# v4.26 (round 378, R-20261211-1): site_mix.py relabelled EXPLORATORY md5 899f6af6bcdc9e76e6dea32f08db9f90; drug_effect.py exploratory flag md5 ce1510fefed7ee8c40091e4d42e31c7b; tests/test_site_mix.py updated; 205 tests pass

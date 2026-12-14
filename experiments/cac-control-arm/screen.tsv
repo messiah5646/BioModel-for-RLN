@@ -1,0 +1,9 @@
+pmid	decision	reason
+22231479	include	LUNAR placebo ORR wk52 33/72
+37607780	exclude	TULIP-LN year-2 extension; wk104 CRR only in abstract
+38110196	include	voclosporin trial subgroup UPCR>=3: control PRR 51% of 72 at 12 mo
+39035447	exclude	paediatric MMF dosing protocol, no placebo-SOC results
+42882068	exclude	meta-analysis
+42641035	exclude	metadata not retrievable via connector (disclosed)
+23740801	include	BELONG placebo ORR wk48 54.7% (n 75 inferred)
+40104960	exclude	maintenance extension of year-1 responders only

@@ -1,0 +1,30 @@
+Trial: NCT06617325
+Brief title: A Study to Evaluate the Efficacy and Safety of Dapirolizumab Pegol in Study Participants With Moderately to Severely Active Systemic Lupus Erythematosus
+Official title: A Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study to Evaluate the Efficacy and Safety of Dapirolizumab Pegol in Study Participants With Moderately to Severely Active Systemic Lupus Erythematosus
+Sponsor: UCB Biopharma SRL
+Conditions: Systemic Lupus Erythematosus
+Phase: PHASE3
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2024-11-21
+Enrollment: 450 (ESTIMATED)
+Arms:
+  - Dapirolizumab pegol [EXPERIMENTAL]: Study participants will receive dapriolizumab pegol throughout the Treatment Period.
+    interventions: Drug: DZP
+  - Placebo [PLACEBO_COMPARATOR]: Study participants will receive placebo throughout the Treatment Period.
+    interventions: Other: Placebo
+Interventions:
+  - DRUG: DZP: Study participants will receive dapirolizumab pegol (DZP) at prespecified time-points.
+  - OTHER: Placebo: Study participants will receive placebo at prespecified time-points.
+Primary outcomes:
+  - Achievement of British Isles Lupus Assessment Group Disease Activity Index 2004 (BILAG 2004)-based Composite Lupus Assessment (BICLA) response at Week 48 (time frame: Week 48)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+* Study participant must be ≥16 years of age, (≥18 years of age for China), unless restricted by local regulation, at the time of signing the Informed Consent form (ICF)
+* Study participants who have moderate to severe disease activity due to either persisting active systemic lupus erythematosus (SLE) or due to an acute worsening of SLE in the scope of frequent relapsing-remitting SLE despite stable standard of care(SOC) medication defined as:
+
+  a. Diagnosed with SLE at least 24 weeks before the Screening Visit by a qualified physician b. Classified by 2019 SLE European League Against Rheumatism/American College of Rheumatology (EULAR/ACR) classification criteria for SLE c. With serological evidence for SLE at Screening as demonstrated by at least 1 of the following: i) Evidence for anti-dsDNA (defined as evidence for anti-dsDNA antibodies in central laboratory) ii) Either complement C3 \<lower limit of normal (LLN) OR complement C4 \<LLN as measured by central laboratory iii) Antinuclear antibodies with a titer of at least 1:80 confirmed by central laboratory in combination with evidence of at least 1 of the following SLE typical autoantibodies:
+  1. Anti-Smith (anti-Sm) antibodies (central laboratory or source verifiable history)
+  2. Anti-Sjögren's syndrome antibody A (Anti-SSA) (Ro)/Anti-Sjögren's syndrome antibody B (anti-SSB) (La) autoantibodies (central laboratory)
+  3. Historical evidence for anti-dsDNA antibodies
+  4. Anti-ribonucleoprotein (RNP

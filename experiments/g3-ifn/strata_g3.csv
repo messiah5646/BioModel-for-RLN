@@ -1,0 +1,7 @@
+trial,drug,pbo_high,pbo_low,act_high,act_low,grade,source
+MUSE phase 2b,anifrolumab,76,26,153,50,printed,PMID 28130918 Table 2
+TULIP-1+TULIP-2 pooled,anifrolumab,302,64,298,62,printed,PMID 35338035 Table 1
+sifalimumab phase 2b,sifalimumab,88,20,262,61,derived,PMID 27009916
+PAISLEY phase 2,deucravacitinib,65,25,218,55,printed,NCT03252587 posted results
+BLISS-52+76 pooled,belimumab,230,43,232,49,printed,PMID 32366280 Table 1
+ROSE phase 2,rontalizumab,60,19,120,39,approx (abstract only),PMID 26038091

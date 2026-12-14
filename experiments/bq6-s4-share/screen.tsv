@@ -1,0 +1,32 @@
+pmid	decision	reason	n_nonresp	n_active	n_quiescent	n_active_quiescent	note
+40814557	maybe	indication rebiopsy for worsening/non-improvement; mix incl. flares	82	>=37 (crescents 45.1%)	NA	NA	activity count not stated; crescents as proxy only
+37754750	exclude	rebiopsy in clinical remission (BLISS-LN site)						
+28614228	exclude	flare rebiopsy						
+25396056	exclude	flare rebiopsy						
+24969191	exclude-abstract	protocol 6-mo biopsy, all patients; no non-responder split in abstract	40					group means only
+28444337	exclude-abstract	serial biopsies, flares mainly; no non-responder activity count	66					
+32353879	exclude	per-protocol 24-mo; reports activity in UPCR<1 (responders), not non-responders	42					10/42 AI>3 with UPCR<1 (reverse discordance)
+42063448	exclude-abstract	paediatric repeat biopsy; no activity count						
+42044932	INCLUDE	re-biopsy after induction; 6 non-TRR, 4 of them histological response	6	2	NA	NA	abstract: 'four patients achieved histological response without TRR'
+21931127	maybe-fulltext	2nd biopsy end of maintenance; NR 86% active, PR 67% active; group n not in abstract	?	?			needs n per group
+11950009	exclude	all post-CYC patients (9/18 active), no non-responder split						
+35568438	exclude-abstract	lack of renal response n=18 subgroup; activity per subgroup not in abstract	18	?			maybe full text
+22932086	exclude	flare rebiopsy						
+42513429	exclude-abstract	indication rebiopsy; class change only						
+40131447	INCLUDE	paediatric post-induction rebiopsy ~1 y; IRR group 11/12 persistent proliferative	12	11	NA	NA	activity = persistent proliferative class (authors); PMC12296845
+24401872	maybe-fulltext	rebiopsy after >=24 mo quiescence; ongoing proteinuria 500-1000 subgroup 60% no activity	?	?(40%)			n per subgroup not in abstract; no PMC
+28820361	exclude	flare vs protocol, no non-responder activity count						
+28420058	exclude-abstract	indication rebiopsy (36% proteinuria); class only						
+30045812	exclude	rebiopsy in remission (responders)
+40241656	exclude-abstract	indication rebiopsy NS/AKI; AI counts not given
+33840956	exclude-abstract	44% resistant indication; activity count not given	~27
+36325009	exclude	rebiopsy after clinical remission (responders); 11/56 AI>=2
+34304627	exclude	refractory cohort, 8 repeat biopsies, no activity count
+17393458	exclude	CYC-resistant + RTX, rebiopsy after rescue (responders), n7
+42690104	exclude-abstract	indication rebiopsy incl persistent activity; count not given
+41644365	exclude(n<5)	CD19 CAR-T refractory SLE-LN; 2 NR + 2 PR; day-180 rebiopsy 'no B-cell infiltration, dominant chronic changes and podocytopathies' (qualitative, S2 direction)	4	?
+40681435	exclude	BCMA CAR-T RLN n7; rebiopsy in responders, qualitative
+39691828	exclude	residual activity in clinical remission (responders)
+23287364	exclude-abstract	RTX in refractory LN n25 with follow-up biopsy; no non-responder activity split (3 NR)
+32300067	exclude	usCD163 vs AI in 19 repeat biopsies; no non-responder split
+26110394	exclude	baseline biopsies only

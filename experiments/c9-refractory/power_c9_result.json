@@ -1,0 +1,417 @@
+{
+ "what": "C9 power pre-check: plasma-cell-directed vs anti-CD20 CR in refractory LN cohorts (simulation only)",
+ "inputs": {
+  "k_A": 5,
+  "n_A": 19,
+  "p_A": 0.23,
+  "n_P": 12,
+  "source": "experiments/rln-evidence/RESULT-r88.md"
+ },
+ "nsim": 4000,
+ "seed": 20261207,
+ "cells": [
+  {
+   "tau2": 0.58,
+   "k_P": 1,
+   "R": 1.0,
+   "power_wald": 0.039,
+   "power_hksj": 0.0215
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 1,
+   "R": 2.0,
+   "power_wald": 0.1395,
+   "power_hksj": 0.064
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 1,
+   "R": 3.0,
+   "power_wald": 0.2195,
+   "power_hksj": 0.10325
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 1,
+   "R": 5.0,
+   "power_wald": 0.39975,
+   "power_hksj": 0.1855
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 2,
+   "R": 1.0,
+   "power_wald": 0.03575,
+   "power_hksj": 0.02025
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 2,
+   "R": 2.0,
+   "power_wald": 0.1655,
+   "power_hksj": 0.094
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 2,
+   "R": 3.0,
+   "power_wald": 0.30925,
+   "power_hksj": 0.17175
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 2,
+   "R": 5.0,
+   "power_wald": 0.5065,
+   "power_hksj": 0.316
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 3,
+   "R": 1.0,
+   "power_wald": 0.04975,
+   "power_hksj": 0.02925
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 3,
+   "R": 2.0,
+   "power_wald": 0.19875,
+   "power_hksj": 0.11575
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 3,
+   "R": 3.0,
+   "power_wald": 0.382,
+   "power_hksj": 0.236
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 3,
+   "R": 5.0,
+   "power_wald": 0.61875,
+   "power_hksj": 0.43375
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 5,
+   "R": 1.0,
+   "power_wald": 0.04725,
+   "power_hksj": 0.02825
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 5,
+   "R": 2.0,
+   "power_wald": 0.24275,
+   "power_hksj": 0.16625
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 5,
+   "R": 3.0,
+   "power_wald": 0.458,
+   "power_hksj": 0.31325
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 5,
+   "R": 5.0,
+   "power_wald": 0.74375,
+   "power_hksj": 0.59
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 8,
+   "R": 1.0,
+   "power_wald": 0.0505,
+   "power_hksj": 0.03625
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 8,
+   "R": 2.0,
+   "power_wald": 0.28425,
+   "power_hksj": 0.20075
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 8,
+   "R": 3.0,
+   "power_wald": 0.542,
+   "power_hksj": 0.417
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 8,
+   "R": 5.0,
+   "power_wald": 0.8345,
+   "power_hksj": 0.73725
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 12,
+   "R": 1.0,
+   "power_wald": 0.05,
+   "power_hksj": 0.03975
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 12,
+   "R": 2.0,
+   "power_wald": 0.312,
+   "power_hksj": 0.23525
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 12,
+   "R": 3.0,
+   "power_wald": 0.60525,
+   "power_hksj": 0.501
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 12,
+   "R": 5.0,
+   "power_wald": 0.88825,
+   "power_hksj": 0.8105
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 20,
+   "R": 1.0,
+   "power_wald": 0.04725,
+   "power_hksj": 0.03725
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 20,
+   "R": 2.0,
+   "power_wald": 0.37275,
+   "power_hksj": 0.30175
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 20,
+   "R": 3.0,
+   "power_wald": 0.6695,
+   "power_hksj": 0.59425
+  },
+  {
+   "tau2": 0.58,
+   "k_P": 20,
+   "R": 5.0,
+   "power_wald": 0.92575,
+   "power_hksj": 0.88375
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 1,
+   "R": 1.0,
+   "power_wald": 0.03575,
+   "power_hksj": 0.023
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 1,
+   "R": 2.0,
+   "power_wald": 0.15,
+   "power_hksj": 0.08875
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 1,
+   "R": 3.0,
+   "power_wald": 0.26125,
+   "power_hksj": 0.1505
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 1,
+   "R": 5.0,
+   "power_wald": 0.47475,
+   "power_hksj": 0.26125
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 2,
+   "R": 1.0,
+   "power_wald": 0.03175,
+   "power_hksj": 0.0235
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 2,
+   "R": 2.0,
+   "power_wald": 0.1885,
+   "power_hksj": 0.12025
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 2,
+   "R": 3.0,
+   "power_wald": 0.37125,
+   "power_hksj": 0.243
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 2,
+   "R": 5.0,
+   "power_wald": 0.64975,
+   "power_hksj": 0.45275
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 3,
+   "R": 1.0,
+   "power_wald": 0.03075,
+   "power_hksj": 0.0265
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 3,
+   "R": 2.0,
+   "power_wald": 0.222,
+   "power_hksj": 0.1405
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 3,
+   "R": 3.0,
+   "power_wald": 0.45625,
+   "power_hksj": 0.32
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 3,
+   "R": 5.0,
+   "power_wald": 0.762,
+   "power_hksj": 0.58175
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 5,
+   "R": 1.0,
+   "power_wald": 0.03675,
+   "power_hksj": 0.028
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 5,
+   "R": 2.0,
+   "power_wald": 0.30025,
+   "power_hksj": 0.216
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 5,
+   "R": 3.0,
+   "power_wald": 0.586,
+   "power_hksj": 0.46175
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 5,
+   "R": 5.0,
+   "power_wald": 0.8735,
+   "power_hksj": 0.77025
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 8,
+   "R": 1.0,
+   "power_wald": 0.0365,
+   "power_hksj": 0.0295
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 8,
+   "R": 2.0,
+   "power_wald": 0.34175,
+   "power_hksj": 0.279
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 8,
+   "R": 3.0,
+   "power_wald": 0.68925,
+   "power_hksj": 0.58975
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 8,
+   "R": 5.0,
+   "power_wald": 0.93225,
+   "power_hksj": 0.8785
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 12,
+   "R": 1.0,
+   "power_wald": 0.04375,
+   "power_hksj": 0.0345
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 12,
+   "R": 2.0,
+   "power_wald": 0.41475,
+   "power_hksj": 0.34475
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 12,
+   "R": 3.0,
+   "power_wald": 0.7535,
+   "power_hksj": 0.67925
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 12,
+   "R": 5.0,
+   "power_wald": 0.96675,
+   "power_hksj": 0.946
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 20,
+   "R": 1.0,
+   "power_wald": 0.0445,
+   "power_hksj": 0.04025
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 20,
+   "R": 2.0,
+   "power_wald": 0.468,
+   "power_hksj": 0.413
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 20,
+   "R": 3.0,
+   "power_wald": 0.821,
+   "power_hksj": 0.77
+  },
+  {
+   "tau2": 0.3,
+   "k_P": 20,
+   "R": 5.0,
+   "power_wald": 0.98875,
+   "power_hksj": 0.9805
+  }
+ ],
+ "min_k_P_for_power_0.80_hksj": {
+  "tau2=0.58,R=2.0": null,
+  "tau2=0.58,R=3.0": null,
+  "tau2=0.58,R=5.0": 12,
+  "tau2=0.3,R=2.0": null,
+  "tau2=0.3,R=3.0": null,
+  "tau2=0.3,R=5.0": 8
+ },
+ "label": "Procedural (simulation); no outcome data read",
+ "run_utc": "2026-12-07T07:28:11Z",
+ "git_head": "5bfc8c3"
+}

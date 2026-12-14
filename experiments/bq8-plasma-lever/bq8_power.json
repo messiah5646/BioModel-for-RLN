@@ -1,0 +1,90 @@
+{
+ "n_i": "U[3,15]",
+ "results": {
+  "gap-0.2_k3": {
+   "LEVER TOO STRONG": 0.646,
+   "UNDERPOWERED": 0.128,
+   "UNRESOLVED": 0.226
+  },
+  "gap-0.2_k5": {
+   "LEVER TOO STRONG": 0.875,
+   "UNRESOLVED": 0.125
+  },
+  "gap-0.2_k8": {
+   "LEVER TOO STRONG": 0.976,
+   "UNRESOLVED": 0.024
+  },
+  "gap-0.1_k3": {
+   "LEVER TOO STRONG": 0.286,
+   "UNDERPOWERED": 0.14,
+   "UNRESOLVED": 0.574
+  },
+  "gap-0.1_k5": {
+   "LEVER TOO STRONG": 0.474,
+   "UNRESOLVED": 0.525
+  },
+  "gap-0.1_k8": {
+   "LEVER TOO STRONG": 0.639,
+   "UNRESOLVED": 0.36
+  },
+  "gap0.0_k3": {
+   "LEVER SUPPORTED": 0.001,
+   "LEVER TOO STRONG": 0.058,
+   "UNDERPOWERED": 0.137,
+   "UNRESOLVED": 0.805
+  },
+  "gap0.0_k5": {
+   "LEVER TOO STRONG": 0.072,
+   "UNDERPOWERED": 0.001,
+   "UNRESOLVED": 0.927
+  },
+  "gap0.0_k8": {
+   "LEVER TOO STRONG": 0.077,
+   "UNRESOLVED": 0.922
+  },
+  "gap0.11_k3": {
+   "LEVER SUPPORTED": 0.007,
+   "LEVER TOO STRONG": 0.003,
+   "UNDERPOWERED": 0.122,
+   "UNRESOLVED": 0.868
+  },
+  "gap0.11_k5": {
+   "LEVER SUPPORTED": 0.004,
+   "LEVER TOO STRONG": 0.001,
+   "UNRESOLVED": 0.996
+  },
+  "gap0.11_k8": {
+   "LEVER SUPPORTED": 0.001,
+   "UNRESOLVED": 0.999
+  },
+  "gap0.22_k3": {
+   "LEVER SUPPORTED": 0.172,
+   "UNDERPOWERED": 0.128,
+   "UNRESOLVED": 0.7
+  },
+  "gap0.22_k5": {
+   "LEVER SUPPORTED": 0.177,
+   "UNRESOLVED": 0.823
+  },
+  "gap0.22_k8": {
+   "LEVER SUPPORTED": 0.151,
+   "UNRESOLVED": 0.849
+  },
+  "gap0.29_k3": {
+   "LEVER SUPPORTED": 0.745,
+   "UNDERPOWERED": 0.129,
+   "UNRESOLVED": 0.127
+  },
+  "gap0.29_k5": {
+   "LEVER SUPPORTED": 0.901,
+   "UNRESOLVED": 0.099
+  },
+  "gap0.29_k8": {
+   "LEVER SUPPORTED": 0.972,
+   "UNRESOLVED": 0.028
+  }
+ },
+ "run_utc": "2026-12-08T20:54:02Z",
+ "git_head": "c3acc7e",
+ "prereg_commit": "c3acc7e 2026-12-08T20:24:21+00:00"
+}

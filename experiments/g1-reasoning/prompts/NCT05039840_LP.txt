@@ -1,0 +1,58 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT05039840
+Brief title: Efficacy and Safety of Frexalimab (SAR441344) in the Treatment of Systemic Lupus Erythematosus
+Official title: Efficacy and Safety of SAR441344 in the Treatment of Systemic Lupus Erythematosus: A Randomized, Double Blind, Placebo-controlled, Phase 2, Proof of Concept Study
+Sponsor: Sanofi
+Conditions: Systemic Lupus Erythematosus
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2021-11-10
+Enrollment: 109 (ACTUAL)
+Arms:
+  - Frexalimab [EXPERIMENTAL]: Frexalimab intravenous (IV) loading dose followed by subcutaneous (SC) doses, 24 weeks
+    interventions: Drug: SAR441344 IV; Drug: SAR441344 SC
+  - Placebo [PLACEBO_COMPARATOR]: Placebo IV loading dose followed by SC, 24 weeks
+    interventions: Drug: Placebo IV; Drug: Placebo SC
+Interventions:
+  - DRUG: SAR441344 IV: Pharmaceutical form: solution Route of administration: Intravenous infusion
+  - DRUG: SAR441344 SC: Pharmaceutical form: solution Route of administration: subcutaneous injection
+  - DRUG: Placebo IV: Pharmaceutical form: solution Route of administration: Intravenous infusion
+  - DRUG: Placebo SC: Pharmaceutical form: solution Route of administration: subcutaneous injection
+Primary outcomes:
+  - Percentage of participants who achieved a Systemic Lupus Erythematosus Responder Index (SRI-4) response at Week 24. (time frame: At Week 24)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+* Diagnosis of SLE for at least 6 months prior to screening by fulfilling the Revised Criteria for Classification of SLE according to the 1997 Update of the 1982 ACR criteria
+* Positive antinuclear antibody (ANA) (titer ≥1:80) during screening
+* Positivity for at least one serological characteristic
+* Total hSELENA-SLEDAI score ≥6 (including points attributed from arthritis and rash) during screening and at least 4 points from clinical features at randomization as confirmed by a Sponsor-selected independent reviewer(s)
+* At least 1 BILAG A score or 2 BILAG B scores during screening as confirmed by a Sponsor-selected independent reviewer(s)
+* Receiving at least one of the standard of care (SOC) for SLE (combination is possible)
+* Body weight within 45 kg to 120 kg (inclusive) at screening
+* Contraceptive use by men or women should be consistent with local regulations regarding the methods of contraception for those participating in clinical studies.
+
+Exclusion Criteria:
+
+* Primary diagnosis of a rheumatic disease besides SLE or an inflammatory joint or skin disease other than SLE that could confound the disease activity assessments
+* Active and severe lupus nephritis
+* Active severe or unstable neuropsychiatric SLE including but not limited to seizures, psychosis, acute confusional state, transverse myelitis, central nervous system vasculitis and optic neuritis
+* Known or suspected drug-induced lupus
+* History, clinical evidence, suspicion or significant r
+
+LUMEN's pooled prior for this endpoint's table (sri4): log OR mean 0.313, sd 0.170 (95% interval -0.02 to 0.65); share of past active arms with observed log OR > 0 in this table: 0.74; nominal control-arm rate p0 0.42; anticipated per-arm n 54.
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "Frexalimab" vs control arm "Placebo", endpoint SRI-4 at week 24
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

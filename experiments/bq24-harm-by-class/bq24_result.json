@@ -1,0 +1,763 @@
+{
+ "n_rows": 56,
+ "primary_any_sae": {
+  "k_trials": 51,
+  "Q_between": 12.465593068980695,
+  "df": 6,
+  "p": 0.05235242464577003,
+  "tau2": 0.03422108381157658,
+  "per_class": {
+   "b_depletion": {
+    "k": 5,
+    "n": 985,
+    "RR": 1.295268937337179,
+    "lo": 0.9746542979322328,
+    "hi": 1.7213504558384825,
+    "tau2": 0.031996159661133346
+   },
+   "baff_april": {
+    "k": 14,
+    "n": 11764,
+    "RR": 0.8543441551554446,
+    "lo": 0.7523290524145494,
+    "hi": 0.9701924086351482,
+    "tau2": 0.021767962176150547
+   },
+   "calcineurin": {
+    "k": 4,
+    "n": 840,
+    "RR": 1.0590643065555123,
+    "lo": 0.7547603120012508,
+    "hi": 1.486057477566533,
+    "tau2": 0.03119484879224517
+   },
+   "costim_cd40": {
+    "k": 9,
+    "n": 965,
+    "RR": 1.1386816324238018,
+    "lo": 0.9086343800416536,
+    "hi": 1.4269720456317045,
+    "tau2": 0.0
+   },
+   "cytokine_other": {
+    "k": 6,
+    "n": 1201,
+    "RR": 0.8184740032047869,
+    "lo": 0.6061537241116051,
+    "hi": 1.1051646921808362,
+    "tau2": 0.0
+   },
+   "interferon": {
+    "k": 9,
+    "n": 2163,
+    "RR": 0.9054941376876883,
+    "lo": 0.6630220255207164,
+    "hi": 1.236640114244819,
+    "tau2": 0.09260294733436845
+   },
+   "jak_tyk2_btk": {
+    "k": 4,
+    "n": 2212,
+    "RR": 1.2276312190815455,
+    "lo": 0.8378986581249076,
+    "hi": 1.798640438733078,
+    "tau2": 0.0625831825928434
+   },
+   "complement": {
+    "k": 2,
+    "n": 96,
+    "RR": 1.5737862518806143,
+    "lo": 0.6113719648934697,
+    "hi": 4.051221365768726,
+    "tau2": 0.0
+   },
+   "plasma_cell": {
+    "k": 1,
+    "n": 84,
+    "RR": 1.9624060150375937,
+    "lo": 0.6615539321158314,
+    "hi": 5.821199422908806,
+    "tau2": 0.0
+   },
+   "s1p": {
+    "k": 2,
+    "n": 493,
+    "RR": 0.5913294581419973,
+    "lo": 0.11235770688449188,
+    "hi": 3.112118765702323,
+    "tau2": 0.733599848635719
+   }
+  },
+  "loo_p": {
+   "b_depletion": 0.15258314433473913,
+   "baff_april": 0.24359168424763614,
+   "calcineurin": 0.03240720939044677,
+   "costim_cd40": 0.06875751096778913,
+   "cytokine_other": 0.03968309905444746,
+   "interferon": 0.033664482639176145,
+   "jak_tyk2_btk": 0.06506456601996864
+  },
+  "verdict": "NOT-SEPARABLE"
+ },
+ "secondary_serious_infection": {
+  "k_trials": 51,
+  "Q_between": 6.059352201225273,
+  "df": 6,
+  "p": 0.4165743844524491,
+  "tau2": 0.0349185854540034,
+  "per_class": {
+   "b_depletion": {
+    "k": 5,
+    "n": 985,
+    "RR": 1.0913245943012224,
+    "lo": 0.5303904622187264,
+    "hi": 2.2454954509260734,
+    "tau2": 0.47308622036754117
+   },
+   "baff_april": {
+    "k": 14,
+    "n": 11764,
+    "RR": 0.8896350453791424,
+    "lo": 0.7601711787800622,
+    "hi": 1.0411477520587984,
+    "tau2": 0.015521864282545273
+   },
+   "calcineurin": {
+    "k": 4,
+    "n": 840,
+    "RR": 1.0430282024716533,
+    "lo": 0.6581872402091519,
+    "hi": 1.6528850222097042,
+    "tau2": 0.047164533063435536
+   },
+   "costim_cd40": {
+    "k": 9,
+    "n": 965,
+    "RR": 1.1970087849064386,
+    "lo": 0.8660025254758249,
+    "hi": 1.6545333171585386,
+    "tau2": 0.0
+   },
+   "cytokine_other": {
+    "k": 6,
+    "n": 1201,
+    "RR": 0.7801090360636119,
+    "lo": 0.513064228620668,
+    "hi": 1.1861479990218566,
+    "tau2": 0.0
+   },
+   "interferon": {
+    "k": 9,
+    "n": 2163,
+    "RR": 0.8941056558872101,
+    "lo": 0.6590413006985739,
+    "hi": 1.2130118750404866,
+    "tau2": 0.006440873854719399
+   },
+   "jak_tyk2_btk": {
+    "k": 4,
+    "n": 2212,
+    "RR": 1.457332267498886,
+    "lo": 0.8966275914712017,
+    "hi": 2.3686727445099574,
+    "tau2": 0.0
+   },
+   "complement": {
+    "k": 2,
+    "n": 96,
+    "RR": 1.5374431127269552,
+    "lo": 0.1665850645537208,
+    "hi": 14.189335227644532,
+    "tau2": 1.9953503604747265
+   },
+   "plasma_cell": {
+    "k": 1,
+    "n": 84,
+    "RR": 2.543859649122807,
+    "lo": 0.4669970066700664,
+    "hi": 13.857095060583829,
+    "tau2": 0.0
+   },
+   "s1p": {
+    "k": 2,
+    "n": 493,
+    "RR": 0.9492420366779671,
+    "lo": 0.2631942418648313,
+    "hi": 3.423556829405458,
+    "tau2": 0.0
+   }
+  },
+  "loo_p": {
+   "b_depletion": 0.31361290647792567,
+   "baff_april": 0.4674923386811032,
+   "calcineurin": 0.3133820496329766,
+   "costim_cd40": 0.5160811967474148,
+   "cytokine_other": 0.3849109067491338,
+   "interferon": 0.31890097546875174,
+   "jak_tyk2_btk": 0.6294901756408355
+  },
+  "verdict": "NOT-SEPARABLE"
+ },
+ "rows": [
+  {
+   "nct": "NCT04433585",
+   "cls": "cytokine_other",
+   "nD": 217,
+   "nC": 74,
+   "saeD": 11,
+   "saeC": 5,
+   "infD": 3,
+   "infC": 3
+  },
+  {
+   "nct": "NCT01283139",
+   "cls": "interferon",
+   "nD": 323,
+   "nC": 108,
+   "saeD": 59,
+   "saeC": 19,
+   "infD": 30,
+   "infC": 12
+  },
+  {
+   "nct": "NCT03616912",
+   "cls": "jak_tyk2_btk",
+   "nD": 507,
+   "nC": 253,
+   "saeD": 58,
+   "saeC": 19,
+   "infD": 21,
+   "infC": 4
+  },
+  {
+   "nct": "NCT01639339",
+   "cls": "baff_april",
+   "nD": 224,
+   "nC": 224,
+   "saeD": 65,
+   "saeC": 78,
+   "infD": 47,
+   "infC": 56
+  },
+  {
+   "nct": "NCT02708095",
+   "cls": "jak_tyk2_btk",
+   "nD": 209,
+   "nC": 105,
+   "saeD": 21,
+   "saeC": 5,
+   "infD": 8,
+   "infC": 2
+  },
+  {
+   "nct": "NCT01649765",
+   "cls": "baff_april",
+   "nD": 53,
+   "nC": 40,
+   "saeD": 9,
+   "saeC": 14,
+   "infD": 4,
+   "infC": 5
+  },
+  {
+   "nct": "NCT00424476",
+   "cls": "baff_april",
+   "nD": 578,
+   "nC": 287,
+   "saeD": 88,
+   "saeC": 36,
+   "infD": 39,
+   "infC": 23
+  },
+  {
+   "nct": "NCT02962960",
+   "cls": "interferon",
+   "nD": 27,
+   "nC": 9,
+   "saeD": 6,
+   "saeC": 0,
+   "infD": 2,
+   "infC": 0
+  },
+  {
+   "nct": "NCT01972568",
+   "cls": "baff_april",
+   "nD": 206,
+   "nC": 100,
+   "saeD": 15,
+   "saeC": 12,
+   "infD": 14,
+   "infC": 12
+  },
+  {
+   "nct": "NCT02437890",
+   "cls": "cytokine_other",
+   "nD": 250,
+   "nC": 62,
+   "saeD": 16,
+   "saeC": 7,
+   "infD": 11,
+   "infC": 4
+  },
+  {
+   "nct": "NCT03597464",
+   "cls": "calcineurin",
+   "nD": 116,
+   "nC": 100,
+   "saeD": 21,
+   "saeC": 23,
+   "infD": 8,
+   "infC": 10
+  },
+  {
+   "nct": "NCT01705977",
+   "cls": "baff_april",
+   "nD": 2002,
+   "nC": 2001,
+   "saeD": 233,
+   "saeC": 241,
+   "infD": 106,
+   "infC": 117
+  },
+  {
+   "nct": "NCT02270957",
+   "cls": "costim_cd40",
+   "nD": 31,
+   "nC": 35,
+   "saeD": 6,
+   "saeC": 4,
+   "infD": 1,
+   "infC": 1
+  },
+  {
+   "nct": "NCT03385564",
+   "cls": "costim_cd40",
+   "nD": 43,
+   "nC": 26,
+   "saeD": 9,
+   "saeC": 4,
+   "infD": 6,
+   "infC": 0
+  },
+  {
+   "nct": "NCT02550652",
+   "cls": "b_depletion",
+   "nD": 64,
+   "nC": 61,
+   "saeD": 17,
+   "saeC": 18,
+   "infD": 7,
+   "infC": 18
+  },
+  {
+   "nct": "NCT03610516",
+   "cls": "costim_cd40",
+   "nD": 39,
+   "nC": 18,
+   "saeD": 6,
+   "saeC": 3,
+   "infD": 6,
+   "infC": 0
+  },
+  {
+   "nct": "NCT01345253",
+   "cls": "baff_april",
+   "nD": 470,
+   "nC": 235,
+   "saeD": 58,
+   "saeC": 43,
+   "infD": 28,
+   "infC": 18
+  },
+  {
+   "nct": "NCT04963296",
+   "cls": "b_depletion",
+   "nD": 151,
+   "nC": 151,
+   "saeD": 24,
+   "saeC": 18,
+   "infD": 19,
+   "infC": 12
+  },
+  {
+   "nct": "NCT01438489",
+   "cls": "interferon",
+   "nD": 204,
+   "nC": 101,
+   "saeD": 34,
+   "saeC": 19,
+   "infD": 16,
+   "infC": 9
+  },
+  {
+   "nct": "NCT04221477",
+   "cls": "b_depletion",
+   "nD": 136,
+   "nC": 132,
+   "saeD": 44,
+   "saeC": 24,
+   "infD": 32,
+   "infC": 14
+  },
+  {
+   "nct": "NCT02446899",
+   "cls": "interferon",
+   "nD": 180,
+   "nC": 182,
+   "saeD": 16,
+   "saeC": 34,
+   "infD": 8,
+   "infC": 14
+  },
+  {
+   "nct": "NCT02847598",
+   "cls": "interferon",
+   "nD": 76,
+   "nC": 56,
+   "saeD": 4,
+   "saeC": 6,
+   "infD": 0,
+   "infC": 1
+  },
+  {
+   "nct": "NCT02429934",
+   "cls": "costim_cd40",
+   "nD": 15,
+   "nC": 13,
+   "saeD": 1,
+   "saeC": 0,
+   "infD": 0,
+   "infC": 0
+  },
+  {
+   "nct": "NCT04931563",
+   "cls": "interferon",
+   "nD": 138,
+   "nC": 138,
+   "saeD": 30,
+   "saeC": 17,
+   "infD": 18,
+   "infC": 8
+  },
+  {
+   "nct": "NCT02141672",
+   "cls": "calcineurin",
+   "nD": 177,
+   "nC": 88,
+   "saeD": 47,
+   "saeC": 14,
+   "infD": 31,
+   "infC": 8
+  },
+  {
+   "nct": "NCT05540665",
+   "cls": "interferon",
+   "nD": 13,
+   "nC": 6,
+   "saeD": 1,
+   "saeC": 0,
+   "infD": 1,
+   "infC": 0
+  },
+  {
+   "nct": "NCT05097989",
+   "cls": "complement",
+   "nD": 23,
+   "nC": 16,
+   "saeD": 6,
+   "saeC": 2,
+   "infD": 10,
+   "infC": 1
+  },
+  {
+   "nct": "NCT05781750",
+   "cls": "plasma_cell",
+   "nD": 56,
+   "nC": 28,
+   "saeD": 13,
+   "saeC": 3,
+   "infD": 7,
+   "infC": 1
+  },
+  {
+   "nct": "NCT02446912",
+   "cls": "interferon",
+   "nD": 273,
+   "nC": 184,
+   "saeD": 37,
+   "saeC": 35,
+   "infD": 16,
+   "infC": 17
+  },
+  {
+   "nct": "NCT02547922",
+   "cls": "interferon",
+   "nD": 96,
+   "nC": 49,
+   "saeD": 19,
+   "saeC": 8,
+   "infD": 11,
+   "infC": 5
+  },
+  {
+   "nct": "NCT00624338",
+   "cls": "baff_april",
+   "nD": 301,
+   "nC": 154,
+   "saeD": 53,
+   "saeC": 27,
+   "infD": 32,
+   "infC": 14
+  },
+  {
+   "nct": "NCT01196091",
+   "cls": "baff_april",
+   "nD": 775,
+   "nC": 387,
+   "saeD": 98,
+   "saeC": 50,
+   "infD": 52,
+   "infC": 20
+  },
+  {
+   "nct": "NCT03252587",
+   "cls": "jak_tyk2_btk",
+   "nD": 273,
+   "nC": 90,
+   "saeD": 22,
+   "saeC": 11,
+   "infD": 4,
+   "infC": 1
+  },
+  {
+   "nct": "NCT00573157",
+   "cls": "baff_april",
+   "nD": 4,
+   "nC": 2,
+   "saeD": 3,
+   "saeC": 0,
+   "infD": 4,
+   "infC": 0
+  },
+  {
+   "nct": "NCT00071487",
+   "cls": "baff_april",
+   "nD": 336,
+   "nC": 113,
+   "saeD": 54,
+   "saeC": 22,
+   "infD": 22,
+   "infC": 4
+  },
+  {
+   "nct": "NCT01632241",
+   "cls": "baff_april",
+   "nD": 331,
+   "nC": 165,
+   "saeD": 36,
+   "saeC": 31,
+   "infD": 11,
+   "infC": 15
+  },
+  {
+   "nct": "NCT00137969",
+   "cls": "b_depletion",
+   "nD": 169,
+   "nC": 88,
+   "saeD": 72,
+   "saeC": 32,
+   "infD": 32,
+   "infC": 25
+  },
+  {
+   "nct": "NCT01484496",
+   "cls": "baff_april",
+   "nD": 556,
+   "nC": 280,
+   "saeD": 60,
+   "saeC": 44,
+   "infD": 30,
+   "infC": 16
+  },
+  {
+   "nct": "NCT00539838",
+   "cls": "b_depletion",
+   "nD": 23,
+   "nC": 10,
+   "saeD": 9,
+   "saeC": 0,
+   "infD": 7,
+   "infC": 0
+  },
+  {
+   "nct": "NCT00774852",
+   "cls": "costim_cd40",
+   "nD": 69,
+   "nC": 68,
+   "saeD": 28,
+   "saeC": 26,
+   "infD": 13,
+   "infC": 11
+  },
+  {
+   "nct": "NCT00705367",
+   "cls": "costim_cd40",
+   "nD": 6,
+   "nC": 3,
+   "saeD": 0,
+   "saeC": 0,
+   "infD": 0,
+   "infC": 0
+  },
+  {
+   "nct": "NCT04376827",
+   "cls": "cytokine_other",
+   "nD": 17,
+   "nC": 16,
+   "saeD": 1,
+   "saeC": 1,
+   "infD": 0,
+   "infC": 0
+  },
+  {
+   "nct": "NCT03742037",
+   "cls": "s1p",
+   "nD": 340,
+   "nC": 86,
+   "saeD": 23,
+   "saeC": 6,
+   "infD": 10,
+   "infC": 2
+  },
+  {
+   "nct": "NCT00430677",
+   "cls": "costim_cd40",
+   "nD": 198,
+   "nC": 100,
+   "saeD": 61,
+   "saeC": 31,
+   "infD": 48,
+   "infC": 23
+  },
+  {
+   "nct": "NCT05306873",
+   "cls": "calcineurin",
+   "nD": 2,
+   "nC": 1,
+   "saeD": 0,
+   "saeC": 0,
+   "infD": 0,
+   "infC": 0
+  },
+  {
+   "nct": "NCT04181762",
+   "cls": "cytokine_other",
+   "nD": 137,
+   "nC": 138,
+   "saeD": 30,
+   "saeC": 39,
+   "infD": 18,
+   "infC": 24
+  },
+  {
+   "nct": "NCT02770170",
+   "cls": "costim_cd40",
+   "nD": 81,
+   "nC": 40,
+   "saeD": 22,
+   "saeC": 8,
+   "infD": 18,
+   "infC": 5
+  },
+  {
+   "nct": "NCT02349061",
+   "cls": "cytokine_other",
+   "nD": 60,
+   "nC": 42,
+   "saeD": 5,
+   "saeC": 4,
+   "infD": 2,
+   "infC": 0
+  },
+  {
+   "nct": "NCT03616964",
+   "cls": "jak_tyk2_btk",
+   "nD": 519,
+   "nC": 256,
+   "saeD": 67,
+   "saeC": 26,
+   "infD": 30,
+   "infC": 12
+  },
+  {
+   "nct": "NCT04564339",
+   "cls": "complement",
+   "nD": 38,
+   "nC": 19,
+   "saeD": 6,
+   "saeC": 2,
+   "infD": 3,
+   "infC": 3
+  },
+  {
+   "nct": "NCT01205438",
+   "cls": "baff_april",
+   "nD": 745,
+   "nC": 376,
+   "saeD": 105,
+   "saeC": 70,
+   "infD": 44,
+   "infC": 29
+  },
+  {
+   "nct": "NCT00410384",
+   "cls": "baff_april",
+   "nD": 544,
+   "nC": 275,
+   "saeD": 124,
+   "saeC": 54,
+   "infD": 50,
+   "infC": 21
+  },
+  {
+   "nct": "NCT01499355",
+   "cls": "cytokine_other",
+   "nD": 125,
+   "nC": 63,
+   "saeD": 21,
+   "saeC": 7,
+   "infD": 11,
+   "infC": 4
+  },
+  {
+   "nct": "NCT03021499",
+   "cls": "calcineurin",
+   "nD": 178,
+   "nC": 178,
+   "saeD": 37,
+   "saeC": 38,
+   "infD": 21,
+   "infC": 24
+  },
+  {
+   "nct": "NCT00119678",
+   "cls": "costim_cd40",
+   "nD": 121,
+   "nC": 59,
+   "saeD": 24,
+   "saeC": 4,
+   "infD": 3,
+   "infC": 1
+  },
+  {
+   "nct": "NCT02472795",
+   "cls": "s1p",
+   "nD": 50,
+   "nC": 17,
+   "saeD": 0,
+   "saeC": 1,
+   "infD": 0,
+   "infC": 0
+  }
+ ]
+}
