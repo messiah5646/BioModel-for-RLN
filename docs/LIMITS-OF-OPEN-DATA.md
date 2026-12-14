@@ -5,7 +5,7 @@
 ## Where it stands
 - The headline (pooled relative effect beats "no effect", time-forward) holds in direction at 50 trials, with a trial-level CI that touches 1 (ratio 0.72, 0.52 to 1.01).
 - No single trial reverses it, in either stratum or combined (`robustness_output.txt`).
-- In LN alone it rests on one drug: dropping voclosporin's two trials (AURORA, AURA-LV) moves the LN ratio from 0.77 to 1.12, so pooled is then worse than null. The SLE and combined results survive dropping any one molecule (worst 0.74 and 0.76).
+- In LN alone most of the gain comes from one drug: rebuilding every forecast without voclosporin's two trials (AURORA, AURA-LV) moves the LN ratio from 0.77 to 0.95, close to no gain over null (corrected 2026-12-14; the first figure, 1.12, held the forecasts fixed). The SLE and combined results survive dropping any one molecule (worst 0.74 and 0.76).
 - To show the observed combined ratio with 80% power would need roughly 100 time-forward trials (90 in SLE alone, 120 in LN alone), against 50 now. The noise floor (combined IV-MSE 0.096 against 0.161 for pooled) leaves little room for any forecaster at this n.
 
 ## What is binding, in order

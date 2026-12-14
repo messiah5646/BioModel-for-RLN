@@ -15,6 +15,8 @@ echo "== 2. Headline confidence intervals (trial-level bootstrap)"
 python3 -I experiments/review-2026-12-12/tf_check.py experiments/lumen-bench/timeforward/rt1_predictions.csv
 echo "== 3. Headline robustness (drop one trial, drop one molecule, trials needed)"
 python3 -I experiments/review-2026-12-12/robustness.py experiments/lumen-bench/timeforward/rt1_predictions.csv
+echo "== 3b. Independent re-implementation of the headline, with refitted influence checks"
+python3 -I experiments/review-2026-12-14/independent_rt1.py
 echo "== 4. Test ledger matches docs/TEST-LEDGER.md (needs full git history: git fetch --unshallow)"
 if python3 -I scripts/build_ledger.py . | diff -q - docs/TEST-LEDGER.md >/dev/null; then echo "ok   ledger"; else echo "DIFF ledger (new PREREGs since it was built, or a shallow clone)"; fi
 echo "== 5. Package checks (need scipy)"

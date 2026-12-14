@@ -1,5 +1,8 @@
 """Robustness of the time-forward pooled-vs-null headline (RT-1 secondary S3). Post hoc, descriptive.
 Usage: python3 experiments/review-2026-12-12/robustness.py experiments/lumen-bench/timeforward/rt1_predictions.csv
+NOTE (2026-12-14): the drop-one checks here keep every other forecast as it was (the dropped trial still informs later forecasts).
+The refitted version, which rebuilds every forecast without the dropped data, is experiments/review-2026-12-14/independent_rt1.py
+and is the one the paper reports.
 1. Leave-one-trial-out influence: the error ratio pooled/null with each trial dropped.
 2. Trial-level bootstrap SE of the log error ratio, and the number of trials needed for 80% power to show
    the observed ratio (two-sided 5%), assuming SE scales as 1/sqrt(trials). Reads only the committed prediction file."""

@@ -1,0 +1,11 @@
+LN: arms 22 trials 15 | IV-MSE null 0.4267 pooled 0.3266 | ratio 0.765
+SLE: arms 71 trials 35 | IV-MSE null 0.1899 pooled 0.1323 | ratio 0.697
+combined: arms 93 trials 50 | IV-MSE null 0.2244 pooled 0.1606 | ratio 0.716
+arms matched to committed predictions: 93 of 93 (committed 93); max |M1 difference| 1.67e-16
+refitted, one molecule removed from the data:
+  LN: range 0.660 (without secukinumab) to 0.948 (without voclosporin, 13 trials scored); ratio >= 1 in 0 of 15
+  SLE: range 0.651 (without efavaleukin) to 0.763 (without tabalumab, 33 trials scored); ratio >= 1 in 0 of 31
+refitted, one trial removed from the data:
+  LN: range 0.660 (without SELUNE) to 0.848 (without AURA-LV); ratio >= 1 in 0 of 20
+  SLE: range 0.647 (without TULIP-1) to 0.758 (without ILLUMINATE-2); ratio >= 1 in 0 of 40
+  combined: range 0.680 (without TULIP-1) to 0.760 (without ILLUMINATE-2); ratio >= 1 in 0 of 60

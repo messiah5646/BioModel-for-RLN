@@ -38,7 +38,7 @@ Requested by Thomas ("Fix it", 2026-12-12) after a pre-review that ranked ten we
 Frozen forecasts, PREREG files, result files, code under `lumen/`, labels other than those in item 3, Notion pages.
 
 ## Second pass, 2026-12-12 (v0.5.1)
-- `experiments/review-2026-12-12/robustness.py` and its output: drop-one-trial and drop-one-molecule influence on the headline, trial-level SE and trials needed. Finding: robust to any one trial; LN direction depends on voclosporin (1.12 without it); about 100 trials for 80% power.
+- `experiments/review-2026-12-12/robustness.py` and its output: drop-one-trial and drop-one-molecule influence on the headline, trial-level SE and trials needed. Finding: robust to any one trial; LN direction depends on voclosporin (1.12 without it, with forecasts held fixed; corrected 2026-12-14 to 0.95 with forecasts rebuilt); about 100 trials for 80% power.
 - `experiments/review-2026-12-12/RESULTS-WATCH-2026-12-12.md`: 0 of 38 frozen trials posted; five past primary completion flagged.
 - `scripts/reproduce_paper.sh`: one-command rebuild (exit 0 on this clone; package step skipped without scipy).
 - `docs/LIMITS-OF-OPEN-DATA.md`: what is binding and who can move it.
