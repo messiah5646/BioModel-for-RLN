@@ -60,5 +60,14 @@
   "ci_hi": 0.614,
   "share_ratio_ge_1": 0.0
  },
- "S1_earliest_public_date": "not run (public_dates.csv absent)"
+ "S1_earliest_public_date": {
+  "n_trials": 57,
+  "n_arms": 101,
+  "ivmse_M0": 0.3444,
+  "ivmse_M1": 0.2183,
+  "ratio": 0.634,
+  "ci_lo": 0.497,
+  "ci_hi": 0.821,
+  "share_ratio_ge_1": 0.001
+ }
 }
