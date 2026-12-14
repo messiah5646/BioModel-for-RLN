@@ -11,7 +11,8 @@ CONF = {  # the paper's primary tests, by path, with verdicts as reported in the
     'experiments/lumen-v3/PREREG-O3.md': 'INCONCLUSIVE (preprint 3.1)',
     'experiments/lumen-v3/PREREG-CAL1.md': 'FAIL (preprint 3.1)'}
 NOTE = {  # exploratory tests whose scraped verdict word needs its qualifier beside it
-    'experiments/lumen-bench/pubaug/PREREG-RT5.md': 'PASS by the locked code; UNDERPOWERED on a strict journal-only count; headline label not raised (RESULT-RT5.md)'}
+    'experiments/lumen-bench/pubaug/PREREG-RT5.md': 'PASS by the locked code; UNDERPOWERED on a strict journal-only count; headline label not raised (RESULT-RT5.md)',
+    'experiments/lumen-bench/calib/PREREG-RT6.md': 'INCONCLUSIVE: M4/M1 0.99 (0.87-1.11); M1 stays default (RESULT-RT6.md)'}
 def first_commit(p):
     out = subprocess.run(['git', '-C', str(root), 'log', '--diff-filter=A', '--format=%cs', '--', str(p)],
                          capture_output=True, text=True).stdout.split()
