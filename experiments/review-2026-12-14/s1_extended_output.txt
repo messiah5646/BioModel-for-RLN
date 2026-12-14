@@ -1,0 +1,24 @@
+14 rows checked, 0 failed
+moved earlier: 15 of 60
+{
+ "primary_combined": {
+  "n_trials": 57,
+  "n_arms": 102,
+  "ivmse_M0": 0.3061,
+  "ivmse_M1": 0.1997,
+  "ratio": 0.652,
+  "ci_lo": 0.504,
+  "ci_hi": 0.864,
+  "share_ratio_ge_1": 0.003
+ },
+ "S1_earliest_public_date": {
+  "n_trials": 57,
+  "n_arms": 102,
+  "ivmse_M0": 0.3427,
+  "ivmse_M1": 0.2086,
+  "ratio": 0.609,
+  "ci_lo": 0.476,
+  "ci_hi": 0.78,
+  "share_ratio_ge_1": 0.0
+ }
+}

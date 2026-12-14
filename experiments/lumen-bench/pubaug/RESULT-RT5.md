@@ -30,6 +30,7 @@ MUSE is used only as training data: it has only 3 earlier SLE trials, so the 5-t
 | LN without voclosporin (refitted) | 0.92 (0.60 to 1.37) | 14, 20 |
 | The journal trials alone | 0.57 (0.31 to 0.61) | 6, 8 |
 | S1 (order by earliest public date, journal or registry) | 0.63 (0.50 to 0.82) | 57, 101 |
+| *Not pre-registered:* S1 adding 4 result papers the `[si]` search missed (AURA-LV, BELONG, Lupuzor IIb, RSLV-132; 15 of 60 moved earlier) | 0.61 (0.48 to 0.78) | 57, 102 |
 | *Not pre-registered:* strict journal-only (4 trials with no registry results) | 0.68 (0.54 to 0.90); code verdict UNDERPOWERED | 54, 99 |
 | *Not pre-registered:* also adding low-dose IL-2 phase IIb with per-protocol counts | 0.65 (0.51 to 0.84) | 58, 105 |
 
@@ -38,6 +39,7 @@ Files: `rt5_result.json`, `rt5_predictions.csv`, `rt5_sensitivity.json` (from `r
 ## What it means
 - The direction of the headline survives seven more trials, and the interval now sits below 1. The gain comes from SLE.
 - Ordering trials by when their results first became public anywhere (S1) gives the same answer, 0.63: the headline does not depend on using registry dates.
+- **Where the gain comes from (post hoc, descriptive).** Splitting the scored trials by whether a result paper exists: registry trials with a paper, 0.54 (0.36 to 0.83; 34 trials); registry trials with no paper found, 1.32 (0.75 to 2.72; 17 trials), where the average drug effect is close to zero (log OR 0.08). So the pooled prior's advantage comes from trials that reached a journal. Publication happens after the result, so this split cannot be used when forecasting; it shows that adding journal trials tilts the sample towards trials the pooled prior suits, and that the registry sample, which keeps unpublished trials, is the fairer test. Twelve of the 17 posted results in 2024 or later, so some may simply not be published yet. (`experiments/review-2026-12-14/pubdir_check.py`.)
 - LN is still not shown: one more LN trial (16 in all), the interval still crosses 1, and without voclosporin the pooled prior is barely better than null (0.92).
 
 ## Caveats
@@ -54,7 +56,7 @@ Files: `rt5_result.json`, `rt5_predictions.csv`, `rt5_sensitivity.json` (from `r
 6. EMBRACE uses SRI with SLEDAI-2K (the trial's own SRI-4 definition, no steroid condition), included under PREREG rule 2.
 7. Molecule, target and class labels for the four new drugs were assigned after their outcomes had been read during screening (the PREREG asked for labels first). These labels do not enter M0 or M1, the two forecasts compared here.
 8. Only the visits openly printed were entered: ustekinumab and telitacicept phase 3 from abstracts (one visit each); telitacicept phase 2b reports earlier visits only in a figure. RT-1 scores the last visit, so this does not change the scored rows.
-10. **S1 dating.** The dating rule (`S1-DATING-RULE.md`, commit b928eef) was written after the primary result was known but before any S1 search. PubMed `[si]` searches for all 60 registry trials found result papers for 39; for 12 of them the journal date came before the registry date, and those trials moved earlier. Two hits were skipped as not reporting a result of their trial (a hepatitis B drug paper tagged to NCT01345253; a phase 1 PK/PD model tagged to NCT02847598); both are named in `public_dates.csv`, which also carries a note column the rule did not list. One arm fewer is scored because the new order shifts which arms pass burn-in. The primary numbers are unchanged by the S1 run.
+10. **S1 dating.** The dating rule (`S1-DATING-RULE.md`, commit b928eef) was written after the primary result was known but before any S1 search. PubMed `[si]` searches for all 60 registry trials found result papers for 39; for 12 of them the journal date came before the registry date, and those trials moved earlier. Two hits were skipped as not reporting a result of their trial (a hepatitis B drug paper tagged to NCT01345253; a phase 1 PK/PD model tagged to NCT02847598); both are named in `public_dates.csv`, which also carries a note column the rule did not list. A later drug-name search (not part of the rule) found result papers without an NCT tag for AURA-LV, BELONG, the Lupuzor phase IIb and RSLV-132, and showed that the `[si]` hit for AURA-LV was the guselkumab LN paper; adding them gives 0.61 (row above, `experiments/review-2026-12-14/s1_extended.py`). One arm fewer is scored because the new order shifts which arms pass burn-in. The primary numbers are unchanged by the S1 run.
 9. The PREREG's PASS rule would move the headline label to "Supported (journal-augmented)". It is not moved, for caveats 1 and 2.
 
 Research only. Not clinical guidance.
