@@ -1,0 +1,5 @@
+# Versions the outside-review scripts were run with on 2026-12-14 (scripts/reproduce_paper.sh steps 1-4).
+# Python 3.13.18. scipy was not installed in that environment, so `lumen verify`, `lumen repro` and the
+# scipy-dependent tests were not run with these versions; pin scipy once they are.
+numpy==2.5.3
+pandas==3.0.5
