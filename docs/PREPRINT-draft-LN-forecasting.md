@@ -169,7 +169,7 @@ All data are public (ClinicalTrials.gov, GEO, CELLxGENE, FDA/EMA documents, open
 
 ## 7. To do before circulation
 - [ ] **Thomas:** write the author-role sentence in §2.0 and choose a licence for the repository [LICENCE: to be chosen by T. Raju] before the deposit.
-- [ ] **Time-critical (Thomas):** deposit the frozen files and `FROZEN-MD5.tsv` on Zenodo (or OSF) for a DOI and timestamp before more trials post. Without this, an outside reader has only our git history as proof that the forecasts came first.
+- [ ] **Time-critical (Thomas):** deposit the frozen files and `FROZEN-MD5.tsv` on Zenodo (or OSF) for a DOI and timestamp before more trials post. The package is built by `scripts/build_deposit.py` (it checks every md5 first); steps in `docs/DEPOSIT-STEPS.md`. Without this, an outside reader has only our git history as proof that the forecasts came first.
 - [ ] Thomas: enter the frozen forecasts in the CT Open forecasting challenge (outside, prospective scoring).
 - [ ] Thomas: merge branch `rounds-70-72`; send `docs/REVIEWER-PACK-LUMEN.md` to one nephrologist and one trial statistician or pharmacometrician.
 - [ ] Next audit checks v0.4.0 against the committed files (all numbers are copied verbatim from v0.3.3 or from round docs 193, 201, 203 and 209).
