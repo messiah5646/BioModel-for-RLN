@@ -78,7 +78,7 @@ Count: 97 PREREG files (template excluded); 6 confirmatory.
 | W1-2026-11-21 | experiments/lumen-bench/prospective/w1/PREREG-W1-2026-11-21.md | 2026-11-21 | no RESULT file beside PREREG (see round docs) | exploratory |
 | W1-SLE | experiments/lumen-bench/prospective/w1-sle/PREREG-W1-SLE.md | 2026-11-26 | no RESULT file beside PREREG (see round docs) | exploratory |
 | W3 | experiments/lumen-bench/prospective/w3/PREREG-W3.md | 2026-11-28 | no RESULT file beside PREREG (see round docs) | exploratory |
-| RT5 | experiments/lumen-bench/pubaug/PREREG-RT5.md | 2026-12-14 | no RESULT file beside PREREG (see round docs) | exploratory |
+| RT5 | experiments/lumen-bench/pubaug/PREREG-RT5.md | 2026-12-14 | PASS by the locked code; UNDERPOWERED on a strict journal-only count; headline label not raised (RESULT-RT5.md) | exploratory |
 | RT4 | experiments/lumen-bench/regdocs/PREREG-RT4.md | 2026-11-25 | no RESULT file beside PREREG (see round docs) | exploratory |
 | Q17 | experiments/lumen-bench/resp_table/PREREG-Q17.md | 2026-11-22 | PASS (RESULT-Q17.txt) | exploratory |
 | P3 | experiments/lumen-bench/sle/PREREG-P3.md | 2026-11-23 | FAIL (RESULT-P3.md) | exploratory |

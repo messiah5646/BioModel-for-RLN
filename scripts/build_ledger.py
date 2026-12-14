@@ -10,6 +10,8 @@ CONF = {  # the paper's primary tests, by path, with verdicts as reported in the
     'experiments/lumen-v3/PREREG-O2.md': 'FAIL (preprint 3.1)',
     'experiments/lumen-v3/PREREG-O3.md': 'INCONCLUSIVE (preprint 3.1)',
     'experiments/lumen-v3/PREREG-CAL1.md': 'FAIL (preprint 3.1)'}
+NOTE = {  # exploratory tests whose scraped verdict word needs its qualifier beside it
+    'experiments/lumen-bench/pubaug/PREREG-RT5.md': 'PASS by the locked code; UNDERPOWERED on a strict journal-only count; headline label not raised (RESULT-RT5.md)'}
 def first_commit(p):
     out = subprocess.run(['git', '-C', str(root), 'log', '--diff-filter=A', '--format=%cs', '--', str(p)],
                          capture_output=True, text=True).stdout.split()
@@ -26,6 +28,7 @@ for p in sorted(root.rglob('PREREG*')):
     data = 'simulation' if re.search(r'sim|pow|cure|bq', str(rel), re.I) else 'see PREREG'
     kind = 'confirmatory (paper primary)' if str(rel) in CONF else 'exploratory'
     if str(rel) in CONF: verdict = CONF[str(rel)]
+    if str(rel) in NOTE: verdict = NOTE[str(rel)]
     rows.append((tid, str(rel), first_commit(rel), verdict or 'no RESULT file beside PREREG (see round docs)', kind))
 print('# Test ledger (generated 2026-12-12 by scripts/build_ledger.py)\n')
 print('Every pre-registration file in this repository, when it was first committed, and the first verdict word found in a '

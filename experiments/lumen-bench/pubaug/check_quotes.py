@@ -2,7 +2,9 @@
 Usage (repo root): python3 -I experiments/lumen-bench/pubaug/check_quotes.py [table]
 A count passes if the integer appears in the quote as a whole number, or if a percentage in the quote times the
 arm N (which must itself appear in the quote) gives the count after rounding half up. week must appear too
-(as a number). Exit code 1 if any row fails. Quotes may join several sentences or table cells with ' | '."""
+(as a number), or, when the visit is reported in months, a month count m in the quote with round(m*52/12) == week
+(rule added 2026-12-14 after extraction began, for visits printed as "6 m"/"12 months"; it changes no count).
+Exit code 1 if any row fails. Quotes may join several sentences or table cells with ' | '."""
 import sys, os, re, decimal
 import pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -15,7 +17,9 @@ for i, r in T.iterrows():
     q = r.quote; ns = nums(q); ints = {n for n in ns if '.' not in n}
     pcts = [m.replace(',', '') for m in re.findall(r'(\d+(?:\.\d+)?)\s*%', q)]
     probs = []
-    if str(int(float(r.week))) not in ints: probs.append(f'week {r.week}')
+    wk = int(float(r.week))
+    months = [float(m) for m in re.findall(r'(\d+(?:\.\d+)?)\s*(?:m\b|mo\b|months?\b)', q)]
+    if str(wk) not in ints and not any(round(m * 52 / 12) == wk for m in months): probs.append(f'week {r.week}')
     for rc, nc in [('r_drug', 'n_drug'), ('r_ctrl', 'n_ctrl')]:
         k, n = int(float(r[rc])), int(float(r[nc]))
         if str(n) not in ints: probs.append(f'{nc} {n}')

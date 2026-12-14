@@ -1,0 +1,64 @@
+{
+ "prereg": "experiments/lumen-bench/pubaug/PREREG-RT5.md",
+ "journal_only_trials_included": [
+  "EMBRACE",
+  "HCQ-paediatric-LN",
+  "MUSE",
+  "lowdose-IL2-ph2",
+  "telitacicept-ph2b",
+  "telitacicept-ph3",
+  "ustekinumab-ph2"
+ ],
+ "primary_combined": {
+  "n_trials": 57,
+  "n_arms": 102,
+  "ivmse_M0": 0.3061,
+  "ivmse_M1": 0.1997,
+  "ratio": 0.652,
+  "ci_lo": 0.504,
+  "ci_hi": 0.864,
+  "share_ratio_ge_1": 0.003
+ },
+ "verdict": "PASS",
+ "secondary_LN": {
+  "n_trials": 16,
+  "n_arms": 23,
+  "ivmse_M0": 0.4315,
+  "ivmse_M1": 0.3237,
+  "ratio": 0.75,
+  "ci_lo": 0.468,
+  "ci_hi": 1.342,
+  "share_ratio_ge_1": 0.148
+ },
+ "secondary_SLE": {
+  "n_trials": 41,
+  "n_arms": 79,
+  "ivmse_M0": 0.287,
+  "ivmse_M1": 0.1808,
+  "ratio": 0.63,
+  "ci_lo": 0.469,
+  "ci_hi": 0.869,
+  "share_ratio_ge_1": 0.004
+ },
+ "secondary_LN_without_voclosporin_refitted": {
+  "n_trials": 14,
+  "n_arms": 20,
+  "ivmse_M0": 0.2989,
+  "ivmse_M1": 0.2755,
+  "ratio": 0.922,
+  "ci_lo": 0.596,
+  "ci_hi": 1.369,
+  "share_ratio_ge_1": 0.355
+ },
+ "secondary_journal_only": {
+  "n_trials": 6,
+  "n_arms": 8,
+  "ivmse_M0": 1.3664,
+  "ivmse_M1": 0.7793,
+  "ratio": 0.57,
+  "ci_lo": 0.307,
+  "ci_hi": 0.614,
+  "share_ratio_ge_1": 0.0
+ },
+ "S1_earliest_public_date": "not run (public_dates.csv absent)"
+}

@@ -1,0 +1,104 @@
+{
+ "strict_journal_only_4": {
+  "journal_only_trials_included": [
+   "HCQ-paediatric-LN",
+   "lowdose-IL2-ph2",
+   "telitacicept-ph2b",
+   "telitacicept-ph3"
+  ],
+  "primary_combined": {
+   "n_trials": 54,
+   "n_arms": 99,
+   "ivmse_M0": 0.3071,
+   "ivmse_M1": 0.2096,
+   "ratio": 0.683,
+   "ci_lo": 0.54,
+   "ci_hi": 0.897,
+   "share_ratio_ge_1": 0.006
+  },
+  "verdict": "UNDERPOWERED (4 journal-only trials; descriptive only, headline label unchanged)",
+  "secondary_LN": {
+   "n_trials": 16,
+   "n_arms": 23,
+   "ivmse_M0": 0.4315,
+   "ivmse_M1": 0.3237,
+   "ratio": 0.75,
+   "ci_lo": 0.468,
+   "ci_hi": 1.342,
+   "share_ratio_ge_1": 0.148
+  },
+  "secondary_SLE": {
+   "n_trials": 38,
+   "n_arms": 76,
+   "ivmse_M0": 0.2865,
+   "ivmse_M1": 0.1907,
+   "ratio": 0.666,
+   "ci_lo": 0.507,
+   "ci_hi": 0.924,
+   "share_ratio_ge_1": 0.011
+  },
+  "secondary_journal_only": {
+   "n_trials": 4,
+   "n_arms": 6,
+   "ivmse_M0": 2.0567,
+   "ivmse_M1": 1.2614,
+   "ratio": 0.613,
+   "ci_lo": 0.399,
+   "ci_hi": 0.64,
+   "share_ratio_ge_1": 0.0
+  }
+ },
+ "plus_IL2_IIb_per_protocol": {
+  "journal_only_trials_included": [
+   "EMBRACE",
+   "HCQ-paediatric-LN",
+   "MUSE",
+   "lowdose-IL2-ph2",
+   "lowdose-IL2-ph2b",
+   "telitacicept-ph2b",
+   "telitacicept-ph3",
+   "ustekinumab-ph2"
+  ],
+  "primary_combined": {
+   "n_trials": 58,
+   "n_arms": 105,
+   "ivmse_M0": 0.3236,
+   "ivmse_M1": 0.21,
+   "ratio": 0.649,
+   "ci_lo": 0.509,
+   "ci_hi": 0.842,
+   "share_ratio_ge_1": 0.002
+  },
+  "verdict": "PASS",
+  "secondary_LN": {
+   "n_trials": 16,
+   "n_arms": 23,
+   "ivmse_M0": 0.4315,
+   "ivmse_M1": 0.3237,
+   "ratio": 0.75,
+   "ci_lo": 0.468,
+   "ci_hi": 1.342,
+   "share_ratio_ge_1": 0.148
+  },
+  "secondary_SLE": {
+   "n_trials": 42,
+   "n_arms": 82,
+   "ivmse_M0": 0.3073,
+   "ivmse_M1": 0.1928,
+   "ratio": 0.628,
+   "ci_lo": 0.473,
+   "ci_hi": 0.841,
+   "share_ratio_ge_1": 0.002
+  },
+  "secondary_journal_only": {
+   "n_trials": 7,
+   "n_arms": 11,
+   "ivmse_M0": 1.4609,
+   "ivmse_M1": 0.8458,
+   "ratio": 0.579,
+   "ci_lo": 0.447,
+   "ci_hi": 0.614,
+   "share_ratio_ge_1": 0.0
+  }
+ }
+}
