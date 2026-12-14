@@ -19,6 +19,10 @@ echo "== 3b. Independent re-implementation of the headline, with refitted influe
 python3 -I experiments/review-2026-12-14/independent_rt1.py
 echo "== 3c. RT5 journal-augmented headline: every number against its quote, then the scored run (about 80 s)"
 python3 -I experiments/lumen-bench/pubaug/run_rt5.py | grep -A9 '"primary_combined"'
+echo "== 3d. RT6 track-record shrinkage vs the plain pooled forecast (rewrites calib/rt6_result.json with identical numbers)"
+python3 -I experiments/lumen-bench/calib/run_rt6.py | grep -A6 '"primary_M4_over_M1"'
+echo "== 3e. Post hoc split by publication status (descriptive)"
+python3 -I experiments/review-2026-12-14/pubdir_check.py | tail -12
 echo "== 4. Test ledger matches docs/TEST-LEDGER.md (needs full git history: git fetch --unshallow)"
 if python3 -I scripts/build_ledger.py . | diff -q - docs/TEST-LEDGER.md >/dev/null; then echo "ok   ledger"; else echo "DIFF ledger (new PREREGs since it was built, or a shallow clone)"; fi
 echo "== 5. Package checks (need scipy)"
