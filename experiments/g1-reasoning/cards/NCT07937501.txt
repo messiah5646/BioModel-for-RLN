@@ -1,0 +1,34 @@
+Trial: NCT07937501
+Brief title: A Study of IPG11406 Tablets in Participants With Lupus Nephritis
+Official title: A Phase IIb, Multicenter, Randomized, Double-Blind, Placebo-Controlled Clinical Trial To Evaluate The Safety, Efficacy, And Pharmacokinetics Of IPG11406 Tablets In Participants With Lupus Nephritis
+Sponsor: Nanjing Immunophage Biotech Co., Ltd
+Conditions: Lupus Nephritis
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2026-11-20
+Enrollment: 192 (ESTIMATED)
+Arms:
+  - 10mg IPG11406 tablet group [EXPERIMENTAL]: 
+    interventions: Drug: IPG11406 tablet; Drug: placebo
+  - 20mg IPG11406 tablet group [EXPERIMENTAL]: 
+    interventions: Drug: IPG11406 tablet; Drug: placebo
+  - 40mg IPG11406 tablet group [EXPERIMENTAL]: 
+    interventions: Drug: IPG11406 tablet
+  - the placebo group [PLACEBO_COMPARATOR]: 
+    interventions: Drug: placebo
+Interventions:
+  - DRUG: IPG11406 tablet: Twice daily, oral administration for 24 weeks.
+  - DRUG: placebo: Twice daily, oral administration for 24 weeks.
+Primary outcomes:
+  - The proportion of participants who achieved complete renal remission (Completerenalresponse, CRR) at the 24th week. (time frame: From enrollment to the end of treatment at 24 weeks)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+1. Age: 18 - 70 years old (inclusive of 18 and 70), gender not restricted.
+2. Participants must meet the SLICC (Systemic Lupus International Collaborating Clinics, SLICC) criteria and have been diagnosed with systemic lupus erythematosus before screening.
+3. The 24-hour urine total protein of the participants is ≥ 1g or the urine protein-to-creatinine ratio (UPCR) is ≥ 1g/g (based on the collected 24-hour urine sample).
+4. The estimated glomerular filtration rate (eGFR) calculated using the CKD-EPI formula is \> 45 ml/min/1.73 m\^2.
+5. According to the 2018 International Society of Nephrology/Renal Pathology Society (ISN/RPS) classification criteria, there is active, biopsy-proven type III or IV lupus nephritis (with or without type V); if there is no biopsy result from the 6 months before the screening visit, a biopsy must be conducted during the screening period to determine if the participant meets this inclusion criteria.
+6. According to the researcher's opinion, the participant has active lupus nephritis and requires induction therapy with high-dose glucocorticoids combined with mycophenolate mofetil.
+7. The participant is willing to take oral mycophenolate mofetil (MMF) during the study period. If the participant has previously taken MMF, they can continue with the previous MMF treatment. If the participant has not taken MMF before, it can be initiated based on the baseline.
+8. For participants who are taking drugs that may affect renal function (su

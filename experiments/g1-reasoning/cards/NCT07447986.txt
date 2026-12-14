@@ -1,0 +1,38 @@
+Trial: NCT07447986
+Brief title: To Evaluate the Efficacy and Safety of SG301 SC Injection in Systemic Lupus Erythematosus
+Official title: A Randomized, Double-Blind, Placebo-Controlled Phase 2 Clinical Study to Evaluate the Efficacy and Safety of SG301 SC Injection in Patients With Systemic Lupus Erythematosus
+Sponsor: Hangzhou Sumgen Biotech Co., Ltd.
+Conditions: Systemic Lupus Erythematosus (SLE)
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: TRIPLE
+Start date: 2026-03-26
+Enrollment: 120 (ESTIMATED)
+Arms:
+  - SG301 SC - A [EXPERIMENTAL]: SG301 SC Injection
+    interventions: Drug: SG301 SC Injection
+  - SG301 SC -B [EXPERIMENTAL]: SG301 SC Injection
+    interventions: Drug: SG301 SC Injection
+  - Placebo [PLACEBO_COMPARATOR]: SG301 SC Placebo
+    interventions: Drug: SG301 SC placebo
+Interventions:
+  - DRUG: SG301 SC Injection: One injection per week for 8 doses, followed by one injection every two weeks for another 8 doses, with a total of 16 injections administered.
+  - DRUG: SG301 SC Injection: One injection per week for 8 doses, followed by one injection every two weeks for another 8 doses, with a total of 16 injections administered, among which 2 injections are placebos
+  - DRUG: SG301 SC placebo: One injection per week for 8 doses, followed by one injection every two weeks for another 8 doses, with a total of 16 injections administered.
+Primary outcomes:
+  - Proportion of subjects achieving Systemic Lupus Erythematosus Responder Index -4 (SRI-4) (time frame: From baseline to week 25)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+1. Voluntarily participate in the clinical study and sign a written informed consent form.
+2. Participants must be diagnosed with SLE in accordance with the 2019 European League Against Rheumatism (EULAR)/American College of Rheumatism (ACR) SLE classification criteria and have inadequate response to standard treatment, intolerance to standard treatment, or recurrent disease.
+3. SLEDAI-2K score ≥ 8 points, with clinical features corresponding to a SLEDAI-2K score ≥ 4 points.
+4. Positive serological test results for autoantibodies, defined as antinuclear antibody (ANA) positivity and/or anti-double-stranded DNA (anti-dsDNA) antibody positivity.
+5. Body weight ≥ 35 kg.
+6. Must have received standard treatment for at least 8 weeks before the first dose and maintained a stable dose of the treatment unchanged for at least 4 weeks before the first dose.
+7. Participants of childbearing potential or whose partners are of childbearing potential must agree to use effective contraceptive measures throughout the entire study period and within 6 months after the last dose.
+
+Exclusion Criteria:
+
+1. Previous use of CD38 or monoclonal antibodies targeting CD38.
+2. Active central nervous system (CNS) disease within 2 months before the first dose, or CNS disease that the investigator believes may require treatment with prohibited therapies specified in the protocol.
+3. Diagnosis of mixed connective tissue disease or a history of any overlap syndrome between SLE and systemi

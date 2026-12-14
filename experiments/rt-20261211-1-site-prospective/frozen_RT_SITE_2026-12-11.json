@@ -1,0 +1,318 @@
+{
+ "_meta": {
+  "prereg": "experiments/rt-20261211-1-site-prospective/PREREG-RT-SITE.md (+ addendum 1)",
+  "frozen_utc": "2026-12-11T15:53:33Z",
+  "git_head": "6cd32f0",
+  "M0": "drug_effect.forecast(molecule, target, 'sri4') pooled prior (arm-level, last visit <= 104 wk)",
+  "M1": "site_mix.adjusted(share): BQ30 trial-level meta-regression, visit nearest 52 wk (EXPLORATORY)",
+  "note": "M0/M1 built differently; agree at share 0.3 (1.37 vs 1.38), so the test is mostly of the slope (audit r380)",
+  "site_md5_lumen": {
+   "lumen/layers/site_mix.py": "899f6af6bcdc9e76e6dea32f08db9f90",
+   "lumen/layers/drug_effect.py": "ce1510fefed7ee8c40091e4d42e31c7b"
+  }
+ },
+ "NCT05039840": {
+  "set": "W1-SLE",
+  "molecule": "frexalimab",
+  "target": "CD40L",
+  "us_sites": 22,
+  "sites": 73,
+  "share": 0.3014,
+  "source": "experiments/lumen-bench/prospective/rec1/sources/NCT05039840.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.38,
+  "M1_OR_95_mean": [
+   1.25,
+   1.52
+  ]
+ },
+ "NCT05624749": {
+  "set": "W1-SLE",
+  "molecule": "ianalumab",
+  "target": "BAFF-R",
+  "us_sites": 15,
+  "sites": 90,
+  "share": 0.1667,
+  "source": "experiments/lumen-bench/prospective/rec1/sources/NCT05624749.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.51,
+  "M1_OR_95_mean": [
+   1.33,
+   1.7
+  ]
+ },
+ "NCT05639114": {
+  "set": "W1-SLE",
+  "molecule": "ianalumab",
+  "target": "BAFF-R",
+  "us_sites": 22,
+  "sites": 135,
+  "share": 0.163,
+  "source": "experiments/lumen-bench/prospective/rec1/sources/NCT05639114.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.51,
+  "M1_OR_95_mean": [
+   1.33,
+   1.71
+  ]
+ },
+ "NCT05648500": {
+  "set": "W1-SLE",
+  "molecule": "cenerimod",
+  "target": "S1P1",
+  "us_sites": 22,
+  "sites": 198,
+  "share": 0.1111,
+  "source": "experiments/lumen-bench/prospective/rec1/sources/NCT05648500.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.56,
+  "M1_OR_95_mean": [
+   1.36,
+   1.8
+  ]
+ },
+ "NCT05672576": {
+  "set": "W1-SLE",
+  "molecule": "cenerimod",
+  "target": "S1P1",
+  "us_sites": 17,
+  "sites": 147,
+  "share": 0.1156,
+  "source": "experiments/lumen-bench/prospective/rec1/sources/NCT05672576.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.56,
+  "M1_OR_95_mean": [
+   1.35,
+   1.79
+  ]
+ },
+ "NCT06535412": {
+  "set": "W3",
+  "molecule": "IMC-002;IMM0306S",
+  "target": "unknown",
+  "us_sites": 0,
+  "sites": 1,
+  "share": 0.0,
+  "source": "experiments/lumen-bench/prospective/w3/raw/ctgov_lupus_open.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.68,
+  "M1_OR_95_mean": [
+   1.39,
+   2.02
+  ]
+ },
+ "NCT06791772": {
+  "set": "W3",
+  "molecule": "CM313",
+  "target": "unknown",
+  "us_sites": 0,
+  "sites": 1,
+  "share": 0.0,
+  "source": "experiments/lumen-bench/prospective/w3/raw/ctgov_lupus_open.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.68,
+  "M1_OR_95_mean": [
+   1.39,
+   2.02
+  ]
+ },
+ "NCT06859931": {
+  "set": "W3",
+  "molecule": "TQB3702",
+  "target": "unknown",
+  "us_sites": 0,
+  "sites": 37,
+  "share": 0.0,
+  "source": "experiments/lumen-bench/prospective/w3/raw/ctgov_lupus_open.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.68,
+  "M1_OR_95_mean": [
+   1.39,
+   2.02
+  ]
+ },
+ "NCT07299422": {
+  "set": "W3",
+  "molecule": "SHR-2173",
+  "target": "unknown",
+  "us_sites": 0,
+  "sites": 2,
+  "share": 0.0,
+  "source": "experiments/lumen-bench/prospective/w3/raw/ctgov_lupus_open.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.68,
+  "M1_OR_95_mean": [
+   1.39,
+   2.02
+  ]
+ },
+ "NCT07311200": {
+  "set": "W3",
+  "molecule": "D-2570",
+  "target": "unknown",
+  "us_sites": 0,
+  "sites": 1,
+  "share": 0.0,
+  "source": "experiments/lumen-bench/prospective/w3/raw/ctgov_lupus_open.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.68,
+  "M1_OR_95_mean": [
+   1.39,
+   2.02
+  ]
+ },
+ "NCT07405970": {
+  "set": "W3",
+  "molecule": "MIL62",
+  "target": "unknown",
+  "us_sites": 0,
+  "sites": 1,
+  "share": 0.0,
+  "source": "experiments/lumen-bench/prospective/w3/raw/ctgov_lupus_open.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.68,
+  "M1_OR_95_mean": [
+   1.39,
+   2.02
+  ]
+ },
+ "NCT07409181": {
+  "set": "W3",
+  "molecule": "BI 3000202",
+  "target": "unknown",
+  "us_sites": 30,
+  "sites": 140,
+  "share": 0.2143,
+  "source": "experiments/lumen-bench/prospective/w3/raw/ctgov_lupus_open.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.46,
+  "M1_OR_95_mean": [
+   1.31,
+   1.63
+  ]
+ },
+ "NCT07438496": {
+  "set": "W3",
+  "molecule": "nipocalimab",
+  "target": "unknown",
+  "us_sites": 40,
+  "sites": 272,
+  "share": 0.1471,
+  "source": "experiments/lumen-bench/prospective/w3/raw/ctgov_lupus_open.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.52,
+  "M1_OR_95_mean": [
+   1.34,
+   1.73
+  ]
+ },
+ "NCT07447986": {
+  "set": "W3",
+  "molecule": "SG301",
+  "target": "unknown",
+  "us_sites": 0,
+  "sites": 40,
+  "share": 0.0,
+  "source": "experiments/lumen-bench/prospective/w3/raw/ctgov_lupus_open.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.68,
+  "M1_OR_95_mean": [
+   1.39,
+   2.02
+  ]
+ },
+ "NCT07509892": {
+  "set": "W3",
+  "molecule": "TQH3906",
+  "target": "TYK2",
+  "us_sites": 0,
+  "sites": 35,
+  "share": 0.0,
+  "source": "experiments/lumen-bench/prospective/w3/raw/ctgov_lupus_open.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.68,
+  "M1_OR_95_mean": [
+   1.39,
+   2.02
+  ]
+ },
+ "NCT07760155": {
+  "set": "W3",
+  "molecule": "ESG206",
+  "target": "BAFF-R",
+  "us_sites": 0,
+  "sites": 20,
+  "share": 0.0,
+  "source": "experiments/lumen-bench/prospective/w3/raw/ctgov_lupus_open.json",
+  "M0_OR": 1.37,
+  "M0_OR_95": [
+   0.98,
+   1.91
+  ],
+  "M1_OR": 1.68,
+  "M1_OR_95_mean": [
+   1.39,
+   2.02
+  ]
+ }
+}

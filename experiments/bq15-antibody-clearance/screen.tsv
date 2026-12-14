@@ -1,0 +1,8 @@
+pmid	decision	reason
+21617196	INCLUDE	prospective IAS cohort n11; 5 without remission after 1 y -> 6/11 remission (proteinuria <=1.0 g/d) at <=12 mo
+21051293	EXCLUDE	RCT IA vs PP n14+14; no responder counts in abstract
+37487569	EXCLUDE	retrospective DFPP cohort n70; no responder counts
+32052153	EXCLUDE	retrospective paediatric cGN, mixed diseases, PE n5 not LN-specific
+37268601	EXCLUDE	DAH not renal response, retrospective
+1569977;1518541;1472252;1419504	EXCLUDE	editorial/letters/review on Lewis 1992 RCT (primary paper not in screened set)
+other 50	EXCLUDE	reviews, case reports (n<5), TMA/aHUS/DAH indications, no LN-arm counts

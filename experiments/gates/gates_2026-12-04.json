@@ -1,0 +1,173 @@
+{
+ "what": "lumen gates: CT.gov-countable re-open conditions (status/design fields only; no outcome values)",
+ "checked_utc": "2026-12-04T10:26:48Z",
+ "n_status_records": 38,
+ "n_frozen_with_results": 0,
+ "crossed": [],
+ "gates": [
+  {
+   "id": "W1-LN scoring due",
+   "kind": "frozen",
+   "set": "W1-LN",
+   "n_frozen": 13,
+   "count": 0,
+   "threshold": 1,
+   "crossed": false,
+   "reported_ncts": [],
+   "then": "score the reporting LN trial(s) against w1_frozen (W1 weekly)",
+   "rule": "W1 item"
+  },
+  {
+   "id": "W1-SLE decision look",
+   "kind": "frozen",
+   "set": "W1-SLE",
+   "n_frozen": 8,
+   "count": 0,
+   "threshold": 5,
+   "crossed": false,
+   "reported_ncts": [],
+   "then": "score frozen_2026-11-26 per PREREG-W1-SLE",
+   "rule": "PREREG-W1-SLE"
+  },
+  {
+   "id": "REC1 decision look",
+   "kind": "frozen",
+   "set": "REC1",
+   "n_frozen": 21,
+   "count": 0,
+   "threshold": 5,
+   "crossed": false,
+   "reported_ncts": [],
+   "then": "score frozen_REC1 per PREREG-REC1 s6-s9",
+   "rule": "PREREG-REC1"
+  },
+  {
+   "id": "REC1 SWITCH look",
+   "kind": "frozen",
+   "set": "REC1",
+   "n_frozen": 21,
+   "count": 0,
+   "threshold": 10,
+   "crossed": false,
+   "reported_ncts": [],
+   "then": "REC1 SWITCH rule may fire",
+   "rule": "PREREG-REC1"
+  },
+  {
+   "id": "G1 decision look",
+   "kind": "frozen",
+   "set": "G1",
+   "n_frozen": 36,
+   "count": 0,
+   "threshold": 20,
+   "crossed": false,
+   "reported_ncts": [],
+   "then": "score frozen_G1 (L, LP vs P1, B, 0.5) per PREREG-G1",
+   "rule": "PREREG-G1"
+  },
+  {
+   "id": "G1 final look",
+   "kind": "frozen",
+   "set": "G1",
+   "n_frozen": 36,
+   "count": 0,
+   "threshold": 50,
+   "crossed": false,
+   "reported_ncts": [],
+   "then": "G1 final look (needs later G1 batches: only 36 frozen)",
+   "rule": "PREREG-G1 s8"
+  },
+  {
+   "id": "early-read-out re-open (upper bound)",
+   "kind": "frozen",
+   "set": "P",
+   "n_frozen": 38,
+   "count": 0,
+   "threshold": 5,
+   "crossed": false,
+   "reported_ncts": [],
+   "then": "check which reporting trials give both registered visits",
+   "rule": "rule 8 / PREREG-W3 s8"
+  },
+  {
+   "id": "O2 re-open look",
+   "kind": "frozen",
+   "set": "P",
+   "n_frozen": 38,
+   "count": 0,
+   "threshold": 20,
+   "crossed": false,
+   "reported_ncts": [],
+   "then": "recompute O2 on P per PREREG-W3 s8-s9",
+   "rule": "PREREG-W3 s8"
+  },
+  {
+   "id": "CAL1 / O1 / O3 re-open look",
+   "kind": "frozen",
+   "set": "P",
+   "n_frozen": 38,
+   "count": 0,
+   "threshold": 50,
+   "crossed": false,
+   "reported_ncts": [],
+   "then": "recompute CAL1, O1, O3 on P per PREREG-W3 s8-s9",
+   "rule": "PREREG-W3 s8"
+  },
+  {
+   "id": "G2b IgAN re-open",
+   "kind": "design",
+   "disease": "IgAN",
+   "count": 0,
+   "threshold": 2,
+   "crossed": false,
+   "new_mechanical_ncts": [],
+   "then": "adjudicate + extract new IgAN trials; G2b needs >= 8 scored (amend PREREG-G2 first)",
+   "rule": "G2b item",
+   "baseline": "experiments/g2-igan/raw/IgA_nephropathy.json"
+  },
+  {
+   "id": "G4 DKD re-open",
+   "kind": "design",
+   "disease": "DKD",
+   "count": 0,
+   "threshold": 10,
+   "crossed": false,
+   "new_mechanical_ncts": [],
+   "then": "adjudicate new DKD trials; re-open G4 only with >= 10 new results-posted",
+   "rule": "round 198",
+   "baseline": "experiments/g4-dkd/raw/DKD_p1.json"
+  },
+  {
+   "id": "cell_state re-open",
+   "kind": "manual",
+   "condition": "harmonisable open paired pre/post-therapy sc lupus set >= 30 patients, or a new data type",
+   "checked_by": "W2 weekly"
+  },
+  {
+   "id": "ZUMA-1 transfer (VC-T2)",
+   "kind": "manual",
+   "condition": "a harmonisable ZUMA-1 gene order",
+   "checked_by": "experiments/vc-transfer/FORMAT-CHECK.md"
+  },
+  {
+   "id": "patient_state consumer",
+   "kind": "manual",
+   "condition": "open IFN-stratified response data with interaction power >= 0.80",
+   "checked_by": "round 196"
+  },
+  {
+   "id": "P6 plasma-cell reservoir",
+   "kind": "manual",
+   "condition": ">= 8 CD19/CD20-only-depleted patients x >= 3 post-treatment titres, open",
+   "checked_by": "W2 weekly"
+  },
+  {
+   "id": "Q9 urine flare",
+   "kind": "manual",
+   "condition": "open patient-level longitudinal urine data with flare labels",
+   "checked_by": "Q9 blocked"
+  }
+ ],
+ "run_utc": "2026-12-04T10:26:48Z",
+ "git_head": "bcdb10e"
+}

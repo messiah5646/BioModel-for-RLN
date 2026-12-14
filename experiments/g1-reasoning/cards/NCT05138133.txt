@@ -1,0 +1,36 @@
+Trial: NCT05138133
+Brief title: Phase 3 Study of Anifrolumab in Adult Patients With Active Proliferative Lupus Nephritis
+Official title: A Multicentre Randomized Double-Blind Placebo Controlled Phase 3 Study to Evaluate the Efficacy and Safety of Anifrolumab in Adult Patients With Active Proliferative Lupus Nephritis
+Sponsor: AstraZeneca
+Conditions: Lupus Nephritis
+Phase: PHASE3
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2022-02-15
+Enrollment: 363 (ACTUAL)
+Arms:
+  - Anifrolumab [EXPERIMENTAL]: Solution for intravenous infusion
+    interventions: Drug: Anifrolumab
+  - Placebo [PLACEBO_COMPARATOR]: Solution for intravenous infusion
+    interventions: Drug: Placebo
+Interventions:
+  - DRUG: Anifrolumab: Anifrolumab intravenous infusion (IV)
+  - DRUG: Placebo: Placebo intravenous infusion (IV)
+Primary outcomes:
+  - Difference in proportion of participants with CRR (Complete Renal Response) in anifrolumab group compared with placebo group (time frame: Week 52)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+1. Active proliferative LN Class III or IV either with or without the presence of Class V according to the 2003 ISN/RPS classification
+2. Renal biopsy obtained within 6 months prior to signing the ICF or during Screening Period.
+3. Urine protein to creatinine ratio \> 1 mg/mg (113.17 mg/mmol)
+4. eGFR ≥ 35 mL/min/1.73 m2 (as calculated by the Chronic Kidney Disease Epidemiology Collaboration formula).
+5. Fulfills updated 2019 EULAR/ACR SLE classification criteria.
+6. No signs of symptoms of active TB prior to or during screening or no treatment for latent TB
+
+Exclusion Criteria:
+
+1. A diagnosis of pure Class V LN based on the renal biopsy obtained within 6 months prior to signing the ICF or during Screening.
+2. Known history of a primary immunodeficiency, splenectomy, or any underlying condition that predisposes the participant to infection, or a positive result for HIV confirmed by the central lab at Screening - an HIV test must be performed during Screening, and the result should be available prior to Week 0 (Day 1).
+3. Evidence of hepatitis C or active hepatitis B.
+4. Any history of cancer except sucessfully cured skin squamos or basal skin carcinoma and cervical cancer in situ.
+5. Receipt of the following for the current LN flare (ie, since the qualifying renal biopsy): IV cyclophosphamide \> 2 pulses of high-dose (≥ 0.5 g/m2) or \> 4 doses of low dose (500 mg every 2 weeks) or Average MMF \> 2.5 g/day (or \> 1800 mg/day of enteric coated mycophenolate

@@ -1,0 +1,60 @@
+nct,molecule,arm,date,method,lor,se,first_primary_albuminuria,note
+NCT00421733,paricalcitol,1ug,2010-09-14,b (SD/sqrt n),-0.12,0.09931,1,"per-arm mean change in log UACR (natural log; placebo -0.03 = -3% matches), SD/sqrt(n); combined arm OG001 not used (double count)"
+NCT00421733,paricalcitol,2ug,2010-09-14,b (SD/sqrt n),-0.19,0.09697,1,"per-arm mean change in log UACR (natural log; placebo -0.03 = -3% matches), SD/sqrt(n); combined arm OG001 not used (double count)"
+NCT00324675,rosiglitazone,,2011-10-21,drop,,,1,per-arm proteinuria levels at baseline/6/12 mo with SE of levels; no change SE: not in (a)-(d)
+NCT00552409,cholecalciferol,D3,2013-09-27,a (95),-0.18633,0.52975,1,"posted % difference -17 (95% CI -56 to 251); CI not log-symmetric (possible entry error), used as posted per hierarchy (a)"
+NCT01712061,PF-04634817,200/150mg,2015-10-21,a (95),-0.08338,0.09537,1,"ratio of geometric mean changes, 95% CI, week 12"
+NCT00108485,niacin-ER,,2016-05-12,drop,,,1,NUMBER without dispersion
+NCT01265563,NAC/silibin,,2017-03-31,drop,,,1,mean change mg/g with SD but no baseline albuminuria in record: (d) not computable
+NCT01683409,baricitinib,0.75QD,2017-07-02,b (SE delta),-0.25259,0.23521,1,"LS mean values are ratio-to-baseline (0.66-1.12, unit says mg/g); se_log = SE/ratio (delta method), week 24"
+NCT01683409,baricitinib,0.75BID,2017-07-02,b (SE delta),-0.27585,0.21757,1,"LS mean values are ratio-to-baseline (0.66-1.12, unit says mg/g); se_log = SE/ratio (delta method), week 24"
+NCT01683409,baricitinib,1.5mg,2017-07-02,b (SE delta),-0.20764,0.21972,1,"LS mean values are ratio-to-baseline (0.66-1.12, unit says mg/g); se_log = SE/ratio (delta method), week 24"
+NCT01683409,baricitinib,4mg,2017-07-02,b (SE delta),-0.52884,0.22775,1,"LS mean values are ratio-to-baseline (0.66-1.12, unit says mg/g); se_log = SE/ratio (delta method), week 24"
+NCT01774981,LY3016859,,2017-08-15,drop,,,1,Part B mean change g/12h with SD but no baseline proteinuria in record: (d) not computable
+NCT00130208,sulodexide,,2018-03-23,drop,,,1,counts of conversion / >50% reduction only
+NCT01214356,cholecalciferol,,2018-10-16,drop,,,1,mean change in ACR with SD but no baseline ACR in record: (d) not computable
+NCT00672451,rhubarb,,2018-11-15,drop,,,1,"end level per arm with SD 0; no change, no baseline"
+NCT01200394,PF-00489791,20mg,2019-03-12,a (95),-0.17079,0.07453,1,"geometric mean ratio, 95% credible interval, week 12"
+NCT01752985,BMS-813160,150QD,2019-06-25,c (SD/sqrt n),-0.01853,0.13481,1,per-arm arithmetic mean % change week 12 with SD -> SE = SD/sqrt(n); se = SE_p/(1+p)
+NCT01752985,BMS-813160,300BID,2019-06-25,c (SD/sqrt n),0.17053,0.14442,1,per-arm arithmetic mean % change week 12 with SD -> SE = SD/sqrt(n); se = SE_p/(1+p)
+NCT01874431,finerenone,1.25,2021-05-04,a (90),-0.07688,0.08991,1,"LS mean ratio vs placebo, 90% CI, day 90"
+NCT01874431,finerenone,2.5,2021-05-04,a (90),-0.05235,0.09032,1,"LS mean ratio vs placebo, 90% CI, day 90"
+NCT01874431,finerenone,5,2021-05-04,a (90),-0.13011,0.08935,1,"LS mean ratio vs placebo, 90% CI, day 90"
+NCT01874431,finerenone,7.5,2021-05-04,a (90),-0.23953,0.08923,1,"LS mean ratio vs placebo, 90% CI, day 90"
+NCT01874431,finerenone,10,2021-05-04,a (90),-0.28104,0.08989,1,"LS mean ratio vs placebo, 90% CI, day 90"
+NCT01874431,finerenone,15,2021-05-04,a (90),-0.39899,0.08484,1,"LS mean ratio vs placebo, 90% CI, day 90"
+NCT01874431,finerenone,20,2021-05-04,a (90),-0.4716,0.08548,1,"LS mean ratio vs placebo, 90% CI, day 90"
+NCT03804879,nidufexor,LMB763,2022-06-29,b (80),-0.21772,0.19928,1,"first primary (UACR ratio to baseline) at the last visit (day 169), per-arm 80% CI"
+NCT03449199,TMX-049,40mg,2022-08-01,a (95),-0.05,0.19898,1,"LS mean difference in change of log UACR, 95% CI, week 12"
+NCT03449199,TMX-049,200mg,2022-08-01,a (95),-0.43,0.19898,1,"LS mean difference in change of log UACR, 95% CI, week 12"
+NCT03217591,praliciguat,20mg,2022-09-15,a (90),-0.17435,0.14024,0,"outcome #2 (first primary is TEAEs); GM % change vs placebo, 90% CI; pooled arm OG003 not used"
+NCT03217591,praliciguat,40mg,2022-09-15,a (90),-0.15782,0.14462,0,"outcome #2 (first primary is TEAEs); GM % change vs placebo, 90% CI; pooled arm OG003 not used"
+NCT02251431,exenatide-ER,,2023-05-17,drop,,,1,ACR levels at baseline / week 38 with SD; no change SE: not in (a)-(d)
+NCT04419467,CSL346,low,2023-12-06,a (80),-0.00501,0.1214,1,"GM % treatment difference, 80% CI, week 16"
+NCT04419467,CSL346,high,2023-12-06,a (80),0.0825,0.12302,1,"GM % treatment difference, 80% CI, week 16"
+NCT04492722,AZD5718,dose1,2023-12-26,b (95),-0.06137,0.09545,1,"per-arm GM ratio to baseline (values 0.77-0.84), 95% CI, week 20; all arms on dapagliflozin"
+NCT04492722,AZD5718,dose2,2023-12-26,b (95),-0.03637,0.09683,1,"per-arm GM ratio to baseline (values 0.77-0.84), 95% CI, week 20; all arms on dapagliflozin"
+NCT04492722,AZD5718,dose3,2023-12-26,b (95),-0.08701,0.09464,1,"per-arm GM ratio to baseline (values 0.77-0.84), 95% CI, week 20; all arms on dapagliflozin"
+NCT04170543,MEDI3506,30mg,2024-07-10,a (90),-0.02891,0.13821,1,"""LS mean difference in percent change"" equals the ratio of (1+p) per arm (checked: 0.8275/0.8518 = -2.85%), 90% CI, day 169"
+NCT04170543,MEDI3506,60mg,2024-07-10,a (90),-0.21716,0.13852,1,"""LS mean difference in percent change"" equals the ratio of (1+p) per arm (checked: 0.8275/0.8518 = -2.85%), 90% CI, day 169"
+NCT04170543,MEDI3506,120mg,2024-07-10,a (90),-0.19201,0.14245,1,"""LS mean difference in percent change"" equals the ratio of (1+p) per arm (checked: 0.8275/0.8518 = -2.85%), 90% CI, day 169"
+NCT04170543,MEDI3506,300mg,2024-07-10,a (90),-0.07494,0.12171,1,"""LS mean difference in percent change"" equals the ratio of (1+p) per arm (checked: 0.8275/0.8518 = -2.85%), 90% CI, day 169"
+NCT04750577,avenciguat,1mg,2024-07-23,a (95),-0.103,0.10485,1,"difference in change of log UACR, 95% CI, week 20"
+NCT04750577,avenciguat,2mg,2024-07-23,a (95),-0.063,0.10842,1,"difference in change of log UACR, 95% CI, week 20"
+NCT04750577,avenciguat,3mg,2024-07-23,a (95),-0.251,0.10612,1,"difference in change of log UACR, 95% CI, week 20"
+NCT05182840,vicadrostat,3mg-pboEmpa,2024-08-29,a (95),-0.227,0.13291,1,"treatment-period arms vs placebo arm of the same background (outcomes #2 placebo-empa, #4 empa), difference of log UACR, 95% CI, week 14"
+NCT05182840,vicadrostat,10mg-pboEmpa,2024-08-29,a (95),-0.469,0.13674,1,"treatment-period arms vs placebo arm of the same background (outcomes #2 placebo-empa, #4 empa), difference of log UACR, 95% CI, week 14"
+NCT05182840,vicadrostat,20mg-pboEmpa,2024-08-29,a (95),-0.429,0.14184,1,"treatment-period arms vs placebo arm of the same background (outcomes #2 placebo-empa, #4 empa), difference of log UACR, 95% CI, week 14"
+NCT05182840,vicadrostat,3mg-empa,2024-08-29,a (95),-0.098,0.11097,1,"treatment-period arms vs placebo arm of the same background (outcomes #2 placebo-empa, #4 empa), difference of log UACR, 95% CI, week 14"
+NCT05182840,vicadrostat,10mg-empa,2024-08-29,a (95),-0.502,0.11607,1,"treatment-period arms vs placebo arm of the same background (outcomes #2 placebo-empa, #4 empa), difference of log UACR, 95% CI, week 14"
+NCT05182840,vicadrostat,20mg-empa,2024-08-29,a (95),-0.404,0.1125,1,"treatment-period arms vs placebo arm of the same background (outcomes #2 placebo-empa, #4 empa), difference of log UACR, 95% CI, week 14"
+NCT04736628,avenciguat,1mg,2024-09-04,a (95),-0.228,0.09618,1,"difference in change of log UACR, 95% CI, week 20. NOTE: record excludes diabetic kidney disease (catalogue error, see DEVIATIONS-G4.md D1)"
+NCT04736628,avenciguat,2mg,2024-09-04,a (95),-0.209,0.09643,1,"difference in change of log UACR, 95% CI, week 20. NOTE: record excludes diabetic kidney disease (catalogue error, see DEVIATIONS-G4.md D1)"
+NCT04736628,avenciguat,3mg,2024-09-04,a (95),-0.235,0.09669,1,"difference in change of log UACR, 95% CI, week 20. NOTE: record excludes diabetic kidney disease (catalogue error, see DEVIATIONS-G4.md D1)"
+NCT04595370,AZD9977,15mg+dapa,2024-11-19,b (95),-0.40956,0.31703,1,"per-arm % change, 95% CI symmetric on log scale (geometric despite MEAN label) -> (b); control = dapagliflozin alone; AZD9977-alone arm dropped (placebo CI NA)"
+NCT04595370,AZD9977,50mg+dapa,2024-11-19,b (95),-0.12585,0.33652,1,"per-arm % change, 95% CI symmetric on log scale (geometric despite MEAN label) -> (b); control = dapagliflozin alone; AZD9977-alone arm dropped (placebo CI NA)"
+NCT04595370,AZD9977,150mg+dapa,2024-11-19,b (95),-0.44827,0.32967,1,"per-arm % change, 95% CI symmetric on log scale (geometric despite MEAN label) -> (b); control = dapagliflozin alone; AZD9977-alone arm dropped (placebo CI NA)"
+NCT04515849,cotadutide,100ug,2025-01-17,b (95),-0.16106,0.17267,1,"per-arm GM % change, 95% CI, week 14"
+NCT04515849,cotadutide,300ug,2025-01-17,b (95),-0.56366,0.17319,1,"per-arm GM % change, 95% CI, week 14"
+NCT04515849,cotadutide,600ug,2025-01-17,b (95),-0.63556,0.17278,1,"per-arm GM % change, 95% CI, week 14"
+NCT02010242,GKT137831,GKT,2025-02-28,b (90),0.07236,0.07467,1,ANCOVA (log baseline) adjusted end-of-treatment GMs with 90% CI per arm; ratio of adjusted GMs = between-arm ratio; se from per-arm CIs

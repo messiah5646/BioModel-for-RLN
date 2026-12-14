@@ -1,0 +1,65 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT07044115
+Brief title: Evaluation of the Tolerance, Safety, Pharmacokinetics, Pharmacodynamics, and Efficacy of MIL62 Injection for Treating Lupus Nephritis
+Official title: A Phase 1b/2 Clinical Study Evaluating the Tolerance, Safety, Pharmacokinetics, Pharmacodynamics, and Efficacy of Recombinant Humanized Monoclonal Antibody MIL62 Injection in Subjects With Lupus Nephritis
+Sponsor: Beijing Mabworks Biotech Co., Ltd.
+Conditions: Lupus Nephritis
+Phase: PHASE1, PHASE2
+Allocation: RANDOMIZED; masking: TRIPLE
+Start date: 2021-11-26
+Enrollment: 41 (ACTUAL)
+Arms:
+  - MIL62 [EXPERIMENTAL]: 
+    interventions: Drug: Recombinant Humanized Monoclonal Antibody MIL62 Injection
+  - placebo [PLACEBO_COMPARATOR]: 
+    interventions: Drug: placebo
+Interventions:
+  - DRUG: Recombinant Humanized Monoclonal Antibody MIL62 Injection: Phase 1b:
+
+Intravenous infusion. Dose group 1 (500mg), dose group 2 (1000mg); administered on Day 1 of Weeks 1, 3, 25, 27, 53, 55, and 77. Dose group 3 (500mg), administered on Days 1, 2, 3, 4, 25, 26, 27, 28, 53, 54, 55, 56, 77, and 78 of each respective week.
+
+Phase 2:
+
+Use the dose and frequency determined in Phase 1b.
+  - DRUG: placebo: Phase 1b:
+
+Intravenous infusion. Dose group 1 (500mg), dose group 2 (1000mg); administered on Day 1 of Weeks 1, 3, 25, 27, 53, 55, and 77. Dose group 3 (500mg), administered on Days 1, 2, 3, 4, 25, 26, 27, 28, 53, 54, 55, 56, 77, and 78 of each respective week.
+
+Phase 2:
+
+Use the dose and frequency determined in Phase 1b.
+Primary outcomes:
+  - Percentage of subjects achieving complete renal remission (CRR) at 76 weeks (time frame: week 76)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+1. Age ≥18 years and \<75 years, gender not restricted;
+2. Diagnosed with systemic lupus erythematosus (SLE) according to the 2019 European League Against Rheumatism (EULAR) / American College of Rheumatology (ACR) classification criteria;
+3. Urinary protein/creatinine ratio (UPCR) \> 1.0 (24-hour urine);
+4. If the patient is taking drugs that may affect kidney function (e.g., ACE inhibitors, cholesterol-lowering drugs), the dosage must remain stable for at least 4 weeks prior to enrollment and throughout the study;
+5. No need to receive vaccination during the study or need vaccination only after at least 16 weeks following the last dose of study drug;
+6. Signed written informed consent.
+
+Exclusion Criteria:
+
+1. Screening reveals other severe kidney diseases or conditions, including: ① Need for dialysis or transplant therapy; ② Kidney biopsy within the last 6 months shows more than 50% glomerulosclerosis;
+2. Screening reveals the following diseases or conditions: ① Other autoimmune diseases besides SLE; ② Clinically significant bleeding risks, or conditions requiring plasma exchange, blood transfusion, or platelet transfusion;
+3. Positive for hepatitis B surface antigen (HBsAg) and/or hepatitis B core antibody (HBcAb), with HBV DNA levels outside normal range; positive for HCV antibody and HCV RNA; positive for HIV serum reaction; positive for syphilis test;
+4. Pregnant and breastfeeding women; for women of childbearing potential who have not undergone st
+
+LUMEN's pooled prior for this endpoint's table (ln): log OR mean 0.319, sd 0.307 (95% interval -0.28 to 0.92); share of past active arms with observed log OR > 0 in this table: 0.62; nominal control-arm rate p0 0.31; anticipated per-arm n 20.
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "MIL62" vs control arm "placebo", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

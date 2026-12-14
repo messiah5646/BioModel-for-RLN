@@ -1,0 +1,41 @@
+Trial: NCT06015230
+Brief title: Clinical Study to Investigate the Safety, Tolerability, and Pharmacokinetics of GR1603 in SLE
+Official title: A Phase Ⅰb/Ⅱ, Randomized, Double-blind, Placebo-controlled Study to Investigate the Tolerability, Safety,Pharmacokinetics and Efficacy of an Intravenous Treatment Regimen of GR1603 in Subjects with Systemic Lupus Erythematosus
+Sponsor: Genrix (Shanghai) Biopharmaceutical Co., Ltd.
+Conditions: Lupus Erythematosus, Systemic
+Phase: PHASE1, PHASE2
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2022-03-08
+Enrollment: 136 (ESTIMATED)
+Arms:
+  - Treatment group 1-Ⅰb [EXPERIMENTAL]: 6 subjects in GR1603 low dose，2 subjects in placebo
+    interventions: Biological: low dose GR1603 in phase Ⅰb
+  - Treatment group 2-Ⅰb [EXPERIMENTAL]: 6 subjects in GR1603 high dose，2 subjects in placebo
+    interventions: Biological: high dose GR1603 in phaseⅠb
+  - treatment group 3-Ⅱ [EXPERIMENTAL]: low dose GR1603 monthly
+    interventions: Biological: low dose GR1603 in phase Ⅱ
+  - treatment group 4-Ⅱ [EXPERIMENTAL]: high dose GR1603 monthly
+    interventions: Biological: high dose GR1603 in phase Ⅱ
+  - treatment group 5-Ⅱ [PLACEBO_COMPARATOR]: placebo
+    interventions: Biological: Placebo in phase Ⅱ
+Interventions:
+  - BIOLOGICAL: low dose GR1603 in phase Ⅰb: 6 subjects in GR1603 low dose，2 subjects in placebo
+  - BIOLOGICAL: high dose GR1603 in phaseⅠb: 6 subjects in GR1603 high dose，2 subjects in placebo
+  - BIOLOGICAL: low dose GR1603 in phase Ⅱ: low dose GR1603 monthly
+  - BIOLOGICAL: high dose GR1603 in phase Ⅱ: high dose GR1603 monthly
+  - BIOLOGICAL: Placebo in phase Ⅱ: Placebo
+Primary outcomes:
+  - Adverse events(phase Ib) (time frame: up to week 16)
+  - Number of participants who achieved BICLA response (phase Ⅱ) (time frame: week 24)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+* Diagnosis of SLE according to the ACR 1997 ≥24 weeks
+* Active moderate to severe SLE
+* At least one of these antibodies positive: ANA, anti-dsDNA and anti-Smith.
+
+Exclusion Criteria:
+
+* Active severe or unstable neuropsychiatric SLE
+* Clinically significant laboratory test
+* Clinically significant active infection

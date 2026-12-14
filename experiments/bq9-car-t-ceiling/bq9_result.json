@@ -1,0 +1,43 @@
+{
+ "cohorts": [
+  {
+   "pmid": "41612420",
+   "agent": "BCMA-CD19 cCAR (ICG318)",
+   "n": "10",
+   "resp": "9",
+   "note": "LN subset; CRR 9/10; P6 persistent proteinuria attributed by authors to irreversible chronic damage; supersedes 38777376"
+  },
+  {
+   "pmid": "41644365",
+   "agent": "anti-CD19 (IM19)",
+   "n": "6",
+   "resp": "4",
+   "note": "2 CR + 2 PR + 2 NR; NR biopsies: chronic changes and podocytopathy, no B cells"
+  },
+  {
+   "pmid": "41541778",
+   "agent": "CD19/22 bicistronic (paediatric)",
+   "n": "3",
+   "resp": "3",
+   "note": "all drug-free SLE or LN remission at 9-15 mo"
+  }
+ ],
+ "pool": {
+  "p": 0.7779240353082022,
+  "lo": 0.5451667208044001,
+  "hi": 0.9110122819637839,
+  "tau2": 0.0,
+  "k": 3,
+  "n": 19,
+  "verdict": "UNDERPOWERED",
+  "secondary": {
+   "X": 16,
+   "N": 19,
+   "lo1": 0.6405743503596268,
+   "strained": false
+  }
+ },
+ "run_utc": "2026-12-08T22:58:08Z",
+ "git_head": "ecc527b",
+ "prereg_commit": "501f726 2026-12-08T21:54:43+00:00"
+}

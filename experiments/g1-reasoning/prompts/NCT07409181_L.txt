@@ -1,0 +1,60 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT07409181
+Brief title: A Study to Test Whether Different Doses of BI 3000202 Help People With Systemic Lupus Erythematosus (SLE)
+Official title: Randomised, Placebo-controlled, Double-blind, Parallel-group Phase II Study to Evaluate the Efficacy and Safety of Oral BI 3000202 in Patients With Moderate to Severe Systemic Lupus Erythematosus (SLE)
+Sponsor: Boehringer Ingelheim
+Conditions: Systemic Lupus Erythematosus
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2026-04-20
+Enrollment: 405 (ESTIMATED)
+Arms:
+  - Arm 1: BI 3000202 dose 1 [EXPERIMENTAL]: 
+    interventions: Drug: BI 3000202
+  - Arm 2: BI 3000202 dose 2 [EXPERIMENTAL]: 
+    interventions: Drug: BI 3000202
+  - Arm 3: BI 3000202 dose 3 [EXPERIMENTAL]: 
+    interventions: Drug: BI 3000202
+  - Arm 4: BI 3000202 dose 4 [EXPERIMENTAL]: 
+    interventions: Drug: BI 3000202
+  - Arm 5: Placebo [PLACEBO_COMPARATOR]: 
+    interventions: Drug: Placebo
+Interventions:
+  - DRUG: BI 3000202: BI 3000202 at different doses
+  - DRUG: Placebo: Placebo matching BI 3000202
+Primary outcomes:
+  - Achievement of a Systemic Lupus Erythematosus Responder Index (SRI)-4 response (time frame: At Week 32)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+1. Male and female adult patients from ≥18 years (or alternative age for adults based on local regulations) to \<75 years
+2. Confirmed Systemic Lupus Erythematosus (SLE) diagnosis meeting the European League Against Rheumatism/American College of Rheumatology (EULAR/ACR) classification criteria at least 24 weeks prior to screening
+3. At least one of the following positive at screening: Antinuclear Antibodies (ANA) ≥1:80 or anti-double-stranded Deoxyribonucleic Acid (dsDNA) antibody or anti-Smith antibody
+
+   \- Total Systemic Lupus Erythematosus Disease Activity Index 2000 (SLEDAI-2K) score ≥6 points and clinical SLEDAI-2K score ≥4 points
+4. At least 1 British Isles Lupus Assessment Group (BILAG) A and/or 1 BILAG B grade at screening, with sufficient disease activity according to both investigator and adjudicator
+5. On SLE background therapy with a maximum of 1 immunosuppressant and/or 1 antimalarial for ≥8 weeks and at a stable dose for ≥4 weeks before screening and/or oral corticosteroids at a dose of ≤30 mg/day prednisone or equivalent, stable for ≥2 weeks before screening (Visit 1) Further inclusion criteria apply.
+
+Exclusion Criteria:
+
+1. Drug-induced SLE
+2. Scleroderma (except linear scleroderma that does not interfere with assessments of SLE disease activity) or in the opinion of the investigator or adjudicator elements of other connective tissue disease that would interfere with interpretation of test results or SLE clinical assessments
+3. Active 
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "Arm 1: BI 3000202 dose 1" vs control arm "Arm 5: Placebo", endpoint SRI-4 at week 32
+[1] arm "Arm 2: BI 3000202 dose 2" vs control arm "Arm 5: Placebo", endpoint SRI-4 at week 32
+[2] arm "Arm 3: BI 3000202 dose 3" vs control arm "Arm 5: Placebo", endpoint SRI-4 at week 32
+[3] arm "Arm 4: BI 3000202 dose 4" vs control arm "Arm 5: Placebo", endpoint SRI-4 at week 32
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

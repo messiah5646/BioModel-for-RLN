@@ -1,0 +1,55 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT05126277
+Brief title: Safety, Efficacy and Tolerability of Ianalumab Versus Placebo, Combination With SoC Therapy, in Participants With Active Lupus Nephritis
+Official title: A Randomized, Double-blind, Parallel Group, Placebo-controlled, Multicenter Phase 3 Trial to Evaluate Efficacy, Safety and Tolerability of Ianalumab on Top of Standard-of-care Therapy in Participants With Active Lupus Nephritis (SIRIUS-LN).
+Sponsor: Novartis Pharmaceuticals
+Conditions: Lupus Nephritis
+Phase: PHASE3
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2022-07-14
+Enrollment: 452 (ACTUAL)
+Arms:
+  - Arm 1 - ianalumab s.c. q4w [EXPERIMENTAL]: ianalumab s.c. q4w in addition to standard of care (SoC)
+    interventions: Drug: ianalumab s.c. q4w
+  - Arm 2 - ianalumab s.c. q12w [EXPERIMENTAL]: ianalumab s.c. q12w in addition to SoC
+    interventions: Drug: ianalumab s.c. q12w
+  - Arm 3 - placebo s.c. q4w [PLACEBO_COMPARATOR]: Placebo s.c. q4w in addition to SoC
+    interventions: Drug: placebo s.c.
+Interventions:
+  - DRUG: ianalumab s.c. q4w: ianalumab s.c. q4w in addition to SoC
+  - DRUG: ianalumab s.c. q12w: ianalumab s.c. q12w in addition to SoC
+  - DRUG: placebo s.c.: placebo s.c. q4w in addition to SoC
+Primary outcomes:
+  - Frequency and percentage of participants achieving stable Complete Renal Response (CRR) (time frame: Week 72)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+Participants eligible for inclusion in this study must meet all of the following criteria:
+
+* Adult male and female participants aged 18 years or older at the time of screening
+* Weigh at least 35 kg at screening
+* Have a confirmed clinical diagnosis of SLE according to European League Against Rheumatism/American College of Rheumatology (EULAR/ACR) Systemic Lupus Erythematosus (SLE) classification criteria
+* Have a positive anti-nuclear antibody (ANA) test result; ANA titer ≥ 1:80 at screening visit based on central or local laboratory result
+* Active LN at screening, as defined by meeting the 3 following criteria:
+* Renal biopsy within 6 months prior to screening period indicating ISN/RPS class III or IV active glomerulonephritis with or without co-existing class V features, or pure class V membranous LN. If no biopsy was performed within 6 months prior to screening period, a biopsy will need to be performed during the screening period after having met all other inclusion/exclusion criteria.
+* UPCR ≥ 1.0 g/g on 24h urine collection at Screening
+* eGFR ≥ 25mL/min/1.73 m2. Participants with eGFR \< 30 mL/min/1.73 m2 require renal biopsy during the screening period showing sclerosis in ≤ 50% of glomeruli
+* Newly diagnosed participants as well as pre-treated LN participants (including refractory cases) can be included, as long as they are currently on, or willing to initiate SoC induction therapy for LN using MPA
+
+  * Induction therapy, as defined by treatme
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "Arm 1 - ianalumab s.c. q4w" vs control arm "Arm 3 - placebo s.c. q4w", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint
+[1] arm "Arm 2 - ianalumab s.c. q12w" vs control arm "Arm 3 - placebo s.c. q4w", endpoint complete renal response (CRR, protocol-defined; a CRR secondary if the primary is not CRR) at the registered primary timepoint
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

@@ -1,0 +1,4 @@
+trial	pmid	x	n	endpoint	week	note
+LUNAR	22231479	33	72	ORR	52	placebo+MMF+steroids 45.8%
+AURORA-subgroup UPCR>=3	38110196	37	72	PRR (>=50% UPCR fall)	52	control 51%; subgroup of a phase 3
+BELONG	23740801	41	75	ORR	48	placebo 54.7%; arm n inferred (223 efficacy pts/3 arms; 41/75 and 44/75 reproduce 54.7% and 58.7% exactly)

@@ -1,0 +1,1 @@
+Read the file {PROMPT_PATH} with the Read tool; it is your only input, and you must not open any other file, run any command, or use any web tool. Follow the instructions in that file exactly and use the Write tool to write your single JSON reply (and nothing else) to {REPLY_PATH}. Then answer only "ok".

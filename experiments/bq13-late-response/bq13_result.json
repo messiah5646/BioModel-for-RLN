@@ -1,0 +1,36 @@
+{
+ "rows": [
+  {
+   "trial": "NOBILITY",
+   "pmid": "34615636",
+   "n_t": "63",
+   "n_c": "62",
+   "t52": "22",
+   "c52": "14",
+   "t104": "26",
+   "c104": "14",
+   "endpoint": "CRR"
+  }
+ ],
+ "result": {
+  "primary": {
+   "k": 1,
+   "n": 125,
+   "dd": 0.06349206349206349,
+   "lo": -0.16078783039020486,
+   "hi": 0.2877719573743318,
+   "per_trial": [
+    0.063
+   ],
+   "verdict": "UNDERPOWERED"
+  },
+  "without_memory_trial": {
+   "k": 0,
+   "n": 0,
+   "verdict": "UNDERPOWERED"
+  }
+ },
+ "run_utc": "2026-12-09T09:56:51Z",
+ "git_head": "1c89922",
+ "prereg_commit": "1c89922 2026-12-09T09:24:54+00:00"
+}

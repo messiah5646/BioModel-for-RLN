@@ -1,0 +1,50 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT07299422
+Brief title: A Study of SHR-2173 in Participants With Systemic Lupus Erythematosus
+Official title: A Multi-center, Randomized, Double-blind, Placebo-controlled Phase II Clinical Study to Evaluate the Efficacy and Safety of SHR-2173 Injection in Patients With Systemic Lupus Erythematosus
+Sponsor: Guangdong Hengrui Pharmaceutical Co., Ltd
+Conditions: Systemic Lupus Erythematosus
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2026-04-03
+Enrollment: 248 (ESTIMATED)
+Arms:
+  - SHR-2173 Injection Group [EXPERIMENTAL]: 
+    interventions: Drug: SHR-2173 Injection
+  - SHR-2173 Injection Placebo Group [PLACEBO_COMPARATOR]: 
+    interventions: Drug: SHR-2173 Injection Placebo
+Interventions:
+  - DRUG: SHR-2173 Injection: SHR-2173 injection in different doses.
+  - DRUG: SHR-2173 Injection Placebo: SHR-2173 injection placebo.
+Primary outcomes:
+  - The proportion of participants achieving Systemic Lupus Erythematosus Responder Index-4 (SRI-4) at Week 24. (time frame: At Week 24.)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+1. Male and female participants aged 18 through 65 years (including boundary value)at the time of screening.
+2. The Body Mass Index (BMI) ≥18 kg/m ² at the time of screening.
+3. Diagnosed with SLE for at least 6 months prior to screening.
+4. ANA≥1:80, or anti-dsDNA antibodies and/or anti-Sm antibodies above the upper limit of the normal range as determined by a central laboratory at the time of screening.
+5. High disease activity at screening and at baseline.
+6. Currently receiving at least one or more of the following standard therapies for SLE at stable doses: oral corticosteroids (OCS), antimalarial drugs, and conventional immunosuppressants.
+7. Participants thoroughly understand the content, process and possible adverse reactions before the trial, and voluntarily sign the written informed Consent Form (ICF).
+8. Female subjects with fertility or male participants whose partners are women of childbearing age must avoid donating sperm/eggs from the date of signing the ICF until 12 weeks after the last study medication, and agree to take contraceptive measures as specified in the protocol.
+
+Exclusion Criteria:
+
+1. The presence of any of the following medical histories or comorbidities: a) Severe lupus-related kidney disease and/or kidney damage; b) Active neuropsychiatric SLE occurred 6 months prior to screening; c) Autoimmune, inflammatory or joint diseases other than SLE and LN that may interfere with the interpretation of the test results or clinical a
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "SHR-2173 Injection Group" vs control arm "SHR-2173 Injection Placebo Group", endpoint SRI-4 at week 24
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

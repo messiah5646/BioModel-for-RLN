@@ -1,0 +1,34 @@
+{
+ "included": [
+  [
+   "42044932",
+   2,
+   6
+  ],
+  [
+   "40131447",
+   11,
+   12
+  ],
+  [
+   "35568438",
+   11,
+   18
+  ]
+ ],
+ "p_act": {
+  "p": 0.6372245708247598,
+  "lo": 0.334008961313571,
+  "hi": 0.8601798675263286,
+  "tau2": 0.7399217522579514,
+  "k": 3,
+  "n": 36
+ },
+ "p_act_q": null,
+ "verdict": "UNDERPOWERED",
+ "screened_unique": 262,
+ "note": "p_act_q: no included study reports activity within a serology-quiescent subset",
+ "run_utc": "2026-12-08T16:29:48Z",
+ "git_head": "12c3483",
+ "prereg_commit": "bda1121 2026-12-08T15:24:24+00:00"
+}

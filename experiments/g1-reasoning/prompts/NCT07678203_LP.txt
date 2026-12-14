@@ -1,0 +1,54 @@
+You are forecasting the outcome of a clinical trial whose results have not been published. Do NOT use any tool, file, search or the web. Answer only from the trial card below and your own knowledge.
+
+Trial: NCT07678203
+Brief title: Dapagliflozin to Reduce the Decline in Renal Function in Patients Newly Diagnosed With Lupus Nephritis
+Official title: Dapagliflozin Reduces the Progression of Chronic Kidney Disease in Lupus Nephritis: Phase II Trial.
+Sponsor: Hospital Civil Juan I. Menchaca
+Conditions: Lupus Nephritis (LN); Chronic Kidney Disease; SGLT 2 Inhibitors; Systemic Lupus Erythematosus
+Phase: PHASE1, PHASE2
+Allocation: RANDOMIZED; masking: NONE
+Start date: 2026-05-28
+Enrollment: 30 (ESTIMATED)
+Arms:
+  - Dapagliflozin Group [EXPERIMENTAL]: Participants in the experimental group will receive a 3-month supply of dapagliflozin 10 mg/day. During follow-up, primary outcomes will be monitored, including baseline measurements, measurements at 1 month, and measurements at 3 months. Proteinuria levels, assessed by the urine protein-to-creatinine ratio in a single urine sample or by 24-hour urine protein excretion, and the estimated glomerular filtration rate will be obtained during outpatient visits.
+    interventions: Drug: Dapagliflozin (10Mg Tab) along with standard medical therapy; Device: Proteinuria Quantification
+  - Monitoring Group [NO_INTERVENTION]: The follow-up group will receive only standard medical treatment. During their follow-up, baseline values for lupus nephritis activity, proteinuria, estimated glomerular filtration rate, and safety will be assessed at the start of the study, at one month, and at three months.
+Interventions:
+  - DRUG: Dapagliflozin (10Mg Tab) along with standard medical therapy: Participants in the experimental group will receive a 3-month supply of dapagliflozin 10 mg/day. During follow-up, baseline measurements of lupus nephritis activity, proteinuria, eGFR, and safety will be assessed at baseline, 1 month, and 3 months.
+  - DEVICE: Proteinuria Quantification: Estimación de los niveles de proteinuria por el índice proteínas/creatinina en muestra única de orina o la cuantificación de proteínas en muestra de orina de 24 horas según corresponda, así como la tasa de filtrado glomerular estimada.
+Primary outcomes:
+  - Definition of renal remission in lupus nephritis proposed by the KDIGO 2024 guideline (Kidney Disease: Improving Global Outcomes, Clinical practice guideline for the management of lupus nephritis). (time frame: The monitoring of our overall objective will be evaluated one month and three months after the start of enlistment.)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+1. Patients over 18 years of age.
+2. Patients who agree to participate in the study after signing an informed consent form.
+3. Patients who meet the classification criteria for systemic lupus erythematosus proposed by the European Alliance of Associations for Rheumatology (EULAR)/American College of Rheumatology (ACR) 2019.
+4. Patients diagnosed with active lupus nephritis based on one or a combination of the following:
+
+   \- Renal biopsy: based on a report of the following histological classes: I, II, III, IV, V, or mixed (combinations of the aforementioned classes), following the recommendations of the International Society of Nephrology/Renal Pathology Society classification for lupus nephritis and modified National Institutes of Health (ISN/RPS) 2018 (Appendix 1). -Clinical: diagnostic variables of renal domain activity according to the SELENA-SLEDAI or Mex-SLEDAI composite clinical criteria (Appendix 2), with proteinuria always estimated on more than two occasions.
+5. Patients with proteinuria greater than 500 mg/dL per day, quantified by the protein/creatinine ratio in a single urine sample or by quantification of protein in a 24-hour urine collection.
+
+Exclusion Criteria:
+
+* 1\. Pacientes con diagnóstico por biopsia o a integración del clínico de nefritis lúpica con temporalidad mayor a 6 meses.
+
+  2\. Pacientes bajo tratamiento actual con algún inhibidor iSGLT2, sulfonilureas, bombas de infusión continua de insulina.
+
+  3\. Pacientes con contrain
+
+LUMEN's pooled prior for this endpoint's table (ln): log OR mean 0.319, sd 0.307 (95% interval -0.28 to 0.92); share of past active arms with observed log OR > 0 in this table: 0.62; nominal control-arm rate p0 0.31; anticipated per-arm n 15.
+
+QUESTION. For each comparison listed, give:
+- p_positive: your probability that the OBSERVED log odds ratio of responders (active arm vs control arm, at the stated endpoint and visit, 0.5 continuity correction) will be > 0;
+- logOR_point: your best estimate of that observed log odds ratio;
+- logOR_50 and logOR_95: your central 50% and 95% intervals for it, as [low, high];
+- knows_result: "yes" if you know this trial's actual result, else "no";
+- rationale: at most 80 words.
+
+Comparisons:
+[0] arm "Dapagliflozin Group" vs control arm "Monitoring Group", endpoint KDIGO-2024 renal remission (scored as CRR) at week 13
+
+Reply with ONE JSON object and nothing else, of the form
+{"arms": [{"index": 0, "p_positive": 0.0, "logOR_point": 0.0, "logOR_50": [0.0, 0.0], "logOR_95": [0.0, 0.0], "knows_result": "no", "rationale": "..."}]}
+with one entry per comparison, in the order listed.

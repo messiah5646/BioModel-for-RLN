@@ -1,0 +1,134 @@
+{
+ "prereg": "experiments/g2-igan/PREREG-G2.md",
+ "count_extractable_trials": 11,
+ "count_dropped": 4,
+ "dropped": [
+  {
+   "nct": "NCT00793585",
+   "molecule": "allopurinol",
+   "note": "end-of-treatment UPCR level per arm (no change, no baseline in record): not in (a)-(d)"
+  },
+  {
+   "nct": "NCT00318474",
+   "molecule": "mycophenolate",
+   "note": "UPCR level after 6 months per arm (no change, no baseline in record): not in (a)-(d)"
+  },
+  {
+   "nct": "NCT00498368",
+   "molecule": "rituximab",
+   "note": "counts of >50% reduction only: no continuous effect"
+  },
+  {
+   "nct": "NCT02112838",
+   "molecule": "fostamatinib",
+   "note": "mean change mg/g with SE but no baseline proteinuria in record: (d) not computable"
+  }
+ ],
+ "primary": {
+  "label": "time-forward, results-first-posted order, burn-in 5",
+  "n_trials": 6,
+  "n_arms": 9,
+  "trials": [
+   "NCT03608033",
+   "NCT04564339",
+   "NCT04578834",
+   "NCT04716231",
+   "NCT05065970",
+   "NCT05097989"
+  ],
+  "ivmse_M1": 0.0502,
+  "ivmse_M0": 0.1392,
+  "ivmse_Bstar": 0.1245,
+  "C0_subset_trials": 1,
+  "C0_subset": {
+   "ivmse_C0": 0.1724,
+   "ivmse_M1": 0.0616
+  },
+  "ratio_M1_M0": 0.361,
+  "ratio_M1_Bstar": 0.403,
+  "boot95_M1_minus_M0": [
+   -0.1554,
+   -0.0094
+  ],
+  "boot95_M1_minus_Bstar": [
+   -0.1359,
+   -0.0076
+  ],
+  "coverage95_M1": 1.0,
+  "verdict": "UNDERPOWERED"
+ },
+ "primary_descriptive_note": "numbers below n 8 are descriptive only (PREREG s7)",
+ "S1_loto": {
+  "label": "leave-one-trial-out",
+  "n_trials": 11,
+  "n_arms": 19,
+  "trials": [
+   "NCT03373461",
+   "NCT03608033",
+   "NCT03643965",
+   "NCT03762850",
+   "NCT03841448",
+   "NCT04287985",
+   "NCT04564339",
+   "NCT04578834",
+   "NCT04716231",
+   "NCT05065970",
+   "NCT05097989"
+  ],
+  "ivmse_M1": 0.0758,
+  "ivmse_M0": 0.1125,
+  "ivmse_Bstar": 0.1726,
+  "C0_subset_trials": 2,
+  "C0_subset": {
+   "ivmse_C0": 0.178,
+   "ivmse_M1": 0.0945
+  },
+  "ratio_M1_M0": 0.674,
+  "ratio_M1_Bstar": 0.439,
+  "boot95_M1_minus_M0": [
+   -0.156,
+   0.0427
+  ],
+  "boot95_M1_minus_Bstar": [
+   -0.1475,
+   -0.0577
+  ],
+  "coverage95_M1": 0.947
+ },
+ "S3_one_row_per_trial": {
+  "label": "time-forward, IV mean of arms per trial",
+  "n_trials": 6,
+  "n_arms": 6,
+  "trials": [
+   "NCT03608033",
+   "NCT04564339",
+   "NCT04578834",
+   "NCT04716231",
+   "NCT05065970",
+   "NCT05097989"
+  ],
+  "ivmse_M1": 0.0487,
+  "ivmse_M0": 0.1377,
+  "ivmse_Bstar": 0.123,
+  "C0_subset_trials": 1,
+  "C0_subset": {
+   "ivmse_C0": 0.1724,
+   "ivmse_M1": 0.0616
+  },
+  "ratio_M1_M0": 0.354,
+  "ratio_M1_Bstar": 0.396,
+  "boot95_M1_minus_M0": [
+   -0.1539,
+   -0.0039
+  ],
+  "boot95_M1_minus_Bstar": [
+   -0.1373,
+   -0.0039
+  ],
+  "coverage95_M1": 1.0
+ },
+ "S2_S5_note": "S2 (proteinuria-primary) and S5 (posted >= 2019) select the same extractable set as the primary",
+ "run_utc": "2026-12-03T14:27:06Z",
+ "git_head": "7da0a91",
+ "prereg_commit": "b8601ed 2026-12-03T11:27:01+00:00"
+}

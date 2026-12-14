@@ -1,0 +1,34 @@
+{
+ "SRI4_primary": {
+  "k": 40,
+  "years": [
+   2007.0,
+   2024.0
+  ],
+  "OR_per_decade": 0.994,
+  "CI": [
+   0.783,
+   1.262
+  ],
+  "p": 0.9637,
+  "tau2": 0.0452,
+  "OR_at_2015": 1.381,
+  "verdict": "INCONCLUSIVE"
+ },
+ "BICLA_secondary": {
+  "k": 26,
+  "years": [
+   2012.0,
+   2024.0
+  ],
+  "OR_per_decade": 1.063,
+  "CI": [
+   0.633,
+   1.785
+  ],
+  "p": 0.8179,
+  "tau2": 0.0442,
+  "OR_at_2015": 1.315,
+  "verdict": "INCONCLUSIVE"
+ }
+}

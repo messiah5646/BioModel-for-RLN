@@ -1,0 +1,192 @@
+{
+ "what": "lumen gates --eta: projected crossing of frozen-set re-open gates (status fields only; no outcome values)",
+ "today": "2026-12-04",
+ "draws": 4000,
+ "seed": 20261204,
+ "history": {
+  "n": 502,
+  "n_by_class": {
+   "INDUSTRY": 246,
+   "OTHER": 256
+  },
+  "n_posted_by_class": {
+   "INDUSTRY": 143,
+   "OTHER": 71
+  },
+  "window": [
+   "2008-01-01",
+   "2024-12-31"
+  ],
+  "statuses": [
+   "COMPLETED",
+   "TERMINATED"
+  ],
+  "pooled_for": [],
+  "km": {
+   "INDUSTRY": {
+    "S_365": 0.955,
+    "S_730": 0.602,
+    "S_1095": 0.535,
+    "plateau_never_posts": 0.388,
+    "median_lag_days": 1375
+   },
+   "OTHER": {
+    "S_365": 0.961,
+    "S_730": 0.824,
+    "S_1095": 0.8,
+    "plateau_never_posts": 0.681,
+    "median_lag_days": null
+   }
+  }
+ },
+ "frozen_trials_missing_from_registry": [],
+ "frozen_trials_by_class": {
+  "INDUSTRY": 35,
+  "OTHER": 3
+ },
+ "caveats": [
+  "registered primary completion taken as is (no slip): optimistic",
+  "hasResults is an upper bound on scorable; paper toplines also count and are not modelled",
+  "history = lupus trials 2008-2024; reporting practice may differ for the frozen trials"
+ ],
+ "gates": [
+  {
+   "id": "W1-LN scoring due",
+   "set": "W1-LN",
+   "threshold": 1,
+   "n_frozen": 13,
+   "n_posted_now": 0,
+   "n_no_pcd": 0,
+   "p_by": {
+    "2026-12-31": 0.056,
+    "2027-12-31": 0.623,
+    "2028-12-31": 0.972
+   },
+   "median": "2027-08-19",
+   "p_never_by_2030": 0.0
+  },
+  {
+   "id": "W1-SLE decision look",
+   "set": "W1-SLE",
+   "threshold": 5,
+   "n_frozen": 8,
+   "n_posted_now": 0,
+   "n_no_pcd": 0,
+   "p_by": {
+    "2026-12-31": 0.0,
+    "2027-12-31": 0.0,
+    "2028-12-31": 0.09
+   },
+   "median": "not by 2030",
+   "p_never_by_2030": 0.63
+  },
+  {
+   "id": "REC1 decision look",
+   "set": "REC1",
+   "threshold": 5,
+   "n_frozen": 21,
+   "n_posted_now": 0,
+   "n_no_pcd": 0,
+   "p_by": {
+    "2026-12-31": 0.0,
+    "2027-12-31": 0.003,
+    "2028-12-31": 0.726
+   },
+   "median": "2028-09-04",
+   "p_never_by_2030": 0.013
+  },
+  {
+   "id": "REC1 SWITCH look",
+   "set": "REC1",
+   "threshold": 10,
+   "n_frozen": 21,
+   "n_posted_now": 0,
+   "n_no_pcd": 0,
+   "p_by": {
+    "2026-12-31": 0.0,
+    "2027-12-31": 0.0,
+    "2028-12-31": 0.028
+   },
+   "median": "not by 2030",
+   "p_never_by_2030": 0.541
+  },
+  {
+   "id": "G1 decision look",
+   "set": "G1",
+   "threshold": 20,
+   "n_frozen": 36,
+   "n_posted_now": 0,
+   "n_no_pcd": 0,
+   "p_by": {
+    "2026-12-31": 0.0,
+    "2027-12-31": 0.0,
+    "2028-12-31": 0.0
+   },
+   "median": "not by 2030",
+   "p_never_by_2030": 0.924
+  },
+  {
+   "id": "G1 final look",
+   "set": "G1",
+   "threshold": 50,
+   "n_frozen": 36,
+   "n_posted_now": 0,
+   "n_no_pcd": 0,
+   "p_by": {
+    "2026-12-31": 0.0,
+    "2027-12-31": 0.0,
+    "2028-12-31": 0.0
+   },
+   "median": "not by 2030",
+   "p_never_by_2030": 1.0
+  },
+  {
+   "id": "early-read-out re-open (upper bound)",
+   "set": "P",
+   "threshold": 5,
+   "n_frozen": 38,
+   "n_posted_now": 0,
+   "n_no_pcd": 0,
+   "p_by": {
+    "2026-12-31": 0.0,
+    "2027-12-31": 0.015,
+    "2028-12-31": 0.893
+   },
+   "median": "2028-06-30",
+   "p_never_by_2030": 0.0
+  },
+  {
+   "id": "O2 re-open look",
+   "set": "P",
+   "threshold": 20,
+   "n_frozen": 38,
+   "n_posted_now": 0,
+   "n_no_pcd": 0,
+   "p_by": {
+    "2026-12-31": 0.0,
+    "2027-12-31": 0.0,
+    "2028-12-31": 0.0
+   },
+   "median": "not by 2030",
+   "p_never_by_2030": 0.855
+  },
+  {
+   "id": "CAL1 / O1 / O3 re-open look",
+   "set": "P",
+   "threshold": 50,
+   "n_frozen": 38,
+   "n_posted_now": 0,
+   "n_no_pcd": 0,
+   "p_by": {
+    "2026-12-31": 0.0,
+    "2027-12-31": 0.0,
+    "2028-12-31": 0.0
+   },
+   "median": "not by 2030",
+   "p_never_by_2030": 1.0
+  }
+ ],
+ "source": "experiments/gates/raw-eta-2026-12-04",
+ "run_utc": "2026-12-04T15:27:25Z",
+ "git_head": "44e35f7"
+}

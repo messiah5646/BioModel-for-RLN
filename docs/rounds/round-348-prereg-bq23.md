@@ -1,0 +1,2 @@
+# Round 348 (2026-12-10, 12:53 trigger): PREREG-BQ23, LUMEN class ranking vs real LN RCTs
+New value: first real-trial check of LUMEN's only output (class ranking). Testable pair: B-cell depletion (CD20, k 4) > activation block (CD80/86, CD40; k 5), fixed from committed BQ2 outputs. Random-effects pooled risk differences; power 0.50-0.66 for a 0.10 class gap. Outcomes known to the project (disclosed). Run from 14:05 UTC.

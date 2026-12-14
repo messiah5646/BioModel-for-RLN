@@ -1,0 +1,16 @@
+{"_note": "Per trial: [low-exposure arm, high-exposure arm], by total exposure (mg x frequency; Q2W > Q4W; BID counts twice). Fixed before any outcome is read. Endpoint table: sri4 > bicla > ln.",
+ "sri4": {
+  "ADDRESS-II": ["Atacicept 75 mg", "Atacicept 150 mg"], "BLISS-52": ["Belimumab 1 mg/kg", "Belimumab 10 mg/kg"], "BLISS-76": ["Belimumab 1 mg/kg", "Belimumab 10 mg/kg"],
+  "CARE-cenerimod": ["Cenerimod 0.5 mg", "Cenerimod 4 mg"], "ILLUMINATE-1": ["LY2127399 Every 4 Wks", "LY2127399 Every 2 Weeks"], "ILLUMINATE-2": ["LY2127399 Every 4 Weeks", "LY2127399 Every 2 Weeks"],
+  "LILAC": ["Part A: BIIB059 50 mg", "Part A: BIIB059 450 mg"], "LY3471851-ph2": ["LY3471851 Low Dose", "LY3471851 High Dose"], "MK-6194-ph2": ["MK-6194 3 mg Q4W", "MK-6194 3 mg Q2W"],
+  "PAISLEY": ["BMS-986165 3 mg", "BMS-986165 12 mg"], "PF-04236921-ph2": ["PF-04236921 10 Milligram (10 mg)", "PF-04236921 50 mg"], "SLE-BRAVE-I": ["2 mg Baricitinib", "4 mg Baricitinib"],
+  "SLE-BRAVE-II": ["2 mg Baricitinib", "4 mg Baricitinib"], "TULIP-1": ["Anifrolumab 150 mg", "Anifrolumab 300 mg"], "baricitinib-ph2": ["2 mg Baricitinib", "4 mg Baricitinib"],
+  "brepocitinib-ph2": ["PF-06700841 15 mg", "PF-06700841 45 mg"], "efavaleukin-ph2": ["Efavaleukin Alfa Low Dose", "Efavaleukin Alfa High Dose"],
+  "evobrutinib-ph2": ["DBPC Period: M2951 25 mg QD", "DBPC Period: M2951 50 mg BID"], "fenebrutinib-ph2": ["GDC-0853 (150mg) QD", "GDC-0853 (200mg) BID"],
+  "iberdomide-ph2": ["0.15 mg QD", "0.45 mg QD"], "lenabasum-ph2": ["Low: JBT-101 5mg/5mg", "High: JBT-101 20mg/20mg"],
+  "lulizumab-ph2": ["Experimental: 1.25mg SCBMS-931699 Every Other Week", "Experimental: 12.5mg SC BMS-931699 Weekly"],
+  "rozibafusp-ph2": ["Rozibafusp Alfa 70mg", "Rozibafusp Alfa 420mg"], "sifalimumab-ph2": ["Sifalimumab 200 Milligram (mg)", "Sifalimumab 1,200 mg"]},
+ "bicla": {"dapirolizumab-ph2": ["SOC + DZP 6mg/kg iv Q4W (FAS)", "SOC + DZP 45mg/kg iv Q4W (FAS)"], "vobarilizumab-ph2": ["ALX-0061 75 mg q4w", "ALX-0061 225 mg q2w"]},
+ "ln": {"ALXN2050": ["fD_120", "fD_180"], "ATLAS": ["biib_3", "biib_20"], "AURA-LV": ["vocl_low", "vocl_high"], "BELONG": ["ocre_400", "ocre_1000"], "BI655064": ["bi_120", "bi_240"],
+  "BMS-LN": ["abata_10", "abata_30"], "PALIZADE": ["zeto_30", "zeto_60"], "TULIP-LN1": ["anifro_basic", "anifro_int"]},
+ "excluded": {"WILLOW": "doses in different cohort parts (not concurrently randomized)"}}

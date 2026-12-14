@@ -1,0 +1,29 @@
+# COMPLETED_WORK (Part 0, s0.8) - do not redo (status 1 unless a re-open condition is met)
+
+Detail and n for each line: docs/RESEARCH-LEDGER.md and the round doc named.
+
+- Pooled-prior trial forecaster, shipped (r127; refinements O1-O3 do not beat it, r151-154). Calibration fails (CAL1, r161).
+- Settled FAIL, not to be re-tested (rule 8): early read-out update (RT-1..4, r136/141), control-arm rates (O2, r154), blood IFN as a
+  usable state (r117-123, G3 r196), learned virtual cell (VC-1 r142, VC-T r187), flare prediction (r122), mechanistic prediction
+  (r50-85).
+- Identifiability of the six-state core: structural zero, feedback cannot rescue it, severity worth 437x, chronicity falsified (r40-61).
+- Transfer: IgAN underpowered (G2 r194), DKD inconclusive (G4 r198).
+- Cure / immune reset: gated, open data cannot identify cure (CURE1-4, r173-174).
+- Tooling: gates, gate ETA, score, score_w1, extract, repro (C1-C7, r199-207); power calculators (C11 r228); gate-check CLI (C12 r229).
+- Controllability layer + harm readout (C8 r208, C10 r212); robustness G5 (r214).
+- Gated delivery, fully mapped: depends on damage form (G6 r218), holds for all classes (G8 r222), strength-specific for activation
+  blocking (G9 r224), tolerates quarterly lag only above floor (G10 r227); open data cannot tell damage form (r219, C11 r228).
+- Refractoriness as a state: parked, underpowered (C9 r211).
+- Published low-range proteinuria vs kidney outcome: too thin to tell damage shape (G11 r233, 2 sources, n 259).
+- Flagship preprint v0.4.0 (2026-12-08): narrowed to the trial-forecasting claim; supplement + changelog split out; reviewer pack v0.4. No new analysis.
+- Effector-class combinations: always better than either alone, never synergistic in the core (G12 r236, 64 sets).
+- Audit 240 PASS (G12, C13 bit-reproducible; G12 sequencing wording corrected). BQ3 part A: 0/38 frozen trials have posted results (r240).
+- Does H-04's discordance signature appear in patients? Seen in 3 patients after deep B-lineage therapy, all attributed to chronic damage; not specific to S4 (G13 r241).
+- Which regimen for refractory LN types? None robust across S1/S4/S5 and damage forms; S4 needs a kidney-local arm; trial must stratify (BQ2 r242, simulation).
+- What makes LN refractory (per-patient, after deep B-lineage therapy)? UNDERPOWERED: 6 eligible patients (5 concordant, 1 S2) (BQ1 r243).
+- Audit 245 PASS (241-244; BQ2 bit-reproducible; G13 count rule-dependence clarified).
+- Is there a type marker for S4 vs damage? Candidate usCD163 / uTWEAK, not validated; never measured after deep B-lineage therapy (BQ4 r247-249).
+- Does a proteinuria repair lag change trial size? Yes: tau 90 d -> 38-43 to 15 per arm (H-11 r250, simulation). Audit 250 PASS.
+- r255 audit PASS + S4-share correction (experiments/audit-r255/AUDIT-r255.md)
+- r260 audit PASS (rounds 256-259)
+- r265 audit PASS (rounds 261-264; r263 overstatement corrected)

@@ -1,0 +1,35 @@
+Trial: NCT07760155
+Brief title: A Phase 2 Study on the Safety and Efficacy of the Anti-BAFF-R Monoclonal Antibody, ESG206, in Patients With Systemic Lupus Erythematosus
+Official title: A Phase 2 Study on the Safety and Efficacy of the Anti-BAFF-R Monoclonal Antibody, ESG206, in Patients With Systemic Lupus Erythematosus
+Sponsor: Shanghai Escugen Biotechnology Co., Ltd
+Conditions: Systemic Lupus Erythematosus (SLE)
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: QUADRUPLE
+Start date: 2026-09-01
+Enrollment: 40 (ESTIMATED)
+Arms:
+  - ESG206 High Dose [EXPERIMENTAL]: 
+    interventions: Drug: ESG206
+  - ESG206 Low Dose [EXPERIMENTAL]: 
+    interventions: Drug: ESG206
+  - Placebo [PLACEBO_COMPARATOR]: 
+    interventions: Drug: Placebo
+Interventions:
+  - DRUG: ESG206: Anti-BAFF-R Monoclonal Antibody
+  - DRUG: ESG206: Anti-BAFF-R Monoclonal Antibody
+  - DRUG: Placebo: Placebo
+Primary outcomes:
+  - SLE Responder Index (SRI)-4 response rate at Week 25 compared with placebo (time frame: Up to approximately 25 weeks)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+* Adults (≥18 years of age) with a confirmed diagnosis of Systemic Lupus Erythematosus
+* Evidence of active disease at screening
+* Willing and able to provide written informed consent
+
+Exclusion Criteria:
+
+* Have other autoimmune diseases that may interfere with the assessment of SLE
+* Prior or recent use of prohibited immunomodulatory therapies
+* Clinically significant infections, malignancies, or uncontrolled medical conditions
+* Pregnancy or breastfeeding
