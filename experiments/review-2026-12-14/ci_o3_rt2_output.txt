@@ -1,0 +1,8 @@
+O3 check: IV-MSE M1 0.1606 P1 0.1674 (committed 0.1606, 0.1674)
+O3 combined: trials 50 ratio P1/M1 1.043 (95% CI 0.988 to 1.107); share of resamples < 1: 0.07
+O3 LN: trials 15 ratio P1/M1 1.113 (95% CI 0.971 to 1.305); share of resamples < 1: 0.07
+O3 SLE: trials 35 ratio P1/M1 1.013 (95% CI 0.971 to 1.061); share of resamples < 1: 0.31
+RT-2 check: IV-MSE M1 0.2365 B1 0.2270 B2 0.2232 (committed 0.236, 0.227, 0.223)
+RT-2 combined: trials 60 ratio M1/best 1.060 (95% CI 0.917 to 1.306); share of resamples < 1: 0.18
+RT-2 LN: trials 20 ratio M1/best 1.170 (95% CI 0.897 to 2.201); share of resamples < 1: 0.11
+RT-2 SLE: trials 40 ratio M1/best 0.986 (95% CI 0.882 to 1.210); share of resamples < 1: 0.47
