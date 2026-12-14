@@ -175,7 +175,7 @@ All data are public (ClinicalTrials.gov, GEO, CELLxGENE, FDA/EMA documents, open
 - [ ] Thomas: enter the frozen forecasts in the CT Open forecasting challenge (outside, prospective scoring).
 - [ ] Thomas: merge branch `rounds-70-72`; send `docs/REVIEWER-PACK-LUMEN.md` to one nephrologist and one trial statistician or pharmacometrician.
 - [ ] Next audit checks v0.4.0 against the committed files (all numbers are copied verbatim from v0.3.3 or from round docs 193, 201, 203 and 209).
-- [ ] Before any scoring look and before the deposit: re-run the results watch, and check congress abstracts and company reports for the six frozen trials past primary completion, obexelimab (NCT06559163) now among them (`RESULTS-WATCH-2026-12-14.md`).
+- [ ] Before any scoring look and before the deposit: re-run the results watch, and check congress abstracts and company reports for the six frozen trials past primary completion, obexelimab (NCT06559163) now among them, and date the abstract-level open-label data already public for IMC-002 (NCT06535412) (`RESULTS-WATCH-2026-12-14.md`).
 - [ ] Reviewers can rebuild the checked numbers with `bash scripts/reproduce_paper.sh`; `docs/LIMITS-OF-OPEN-DATA.md` lists what would move the work further.
 - [ ] Decide target venue: medRxiv first; then CPT: Pharmacometrics & Systems Pharmacology (forecasting) or Lupus Science & Medicine.
 - [x] Narrowed to one flagship claim; supplement and changelog split out (v0.4.0).
