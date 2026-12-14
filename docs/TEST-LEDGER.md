@@ -2,7 +2,7 @@
 
 Every pre-registration file in this repository, when it was first committed, and the first verdict word found in a RESULT file in the same folder. Only the six tests marked confirmatory support the paper's primary claims; all others are exploratory or procedural. Many tests reuse the same 50-60 trial table, so a reader should weigh any single exploratory result against this whole list. Verdicts are scraped automatically: check the RESULT file before relying on one.
 
-Count: 97 PREREG files (template excluded); 6 confirmatory.
+Count: 98 PREREG files (template excluded); 6 confirmatory.
 
 | Test | PREREG file | First committed | Verdict (auto-scraped) | Role |
 |---|---|---|---|---|
@@ -73,6 +73,7 @@ Count: 97 PREREG files (template excluded); 6 confirmatory.
 | Q53 | experiments/lumen-bench/PREREG-Q53.md | 2026-11-23 | no RESULT file beside PREREG (see round docs) | exploratory |
 | r86 | experiments/lumen-bench/PREREG-r86.md | 2026-11-21 | no RESULT file beside PREREG (see round docs) | exploratory |
 | lumen-bench | experiments/lumen-bench/PREREG.md | 2026-11-21 | no RESULT file beside PREREG (see round docs) | exploratory |
+| RT6 | experiments/lumen-bench/calib/PREREG-RT6.md | 2026-12-14 | no RESULT file beside PREREG (see round docs) | exploratory |
 | RT2 | experiments/lumen-bench/control-arm/PREREG-RT2.md | 2026-11-23 | INCONCLUSIVE overall, LN FAIL (preprint 3.1) | confirmatory (paper primary) |
 | RT3 | experiments/lumen-bench/newtrials/PREREG-RT3.md | 2026-11-24 | no RESULT file beside PREREG (see round docs) | exploratory |
 | W1-2026-11-21 | experiments/lumen-bench/prospective/w1/PREREG-W1-2026-11-21.md | 2026-11-21 | no RESULT file beside PREREG (see round docs) | exploratory |
