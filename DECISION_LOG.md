@@ -105,3 +105,4 @@
 | 2026-12-11 r380 | Audit 376-379 PASS: reviewer fixes verified; RT-SITE M0/M1 construction difference disclosed; no shipped forecast changed in r366-379 |
 | 2026-12-11 r382 | RT-SITE frozen: 16 SRI-4-type trials, shares 0-0.30 (test mostly of level, not slope); md5 4930036 |
 | 2026-12-14 | r383 | W1 weekly: 0/38 frozen trials posted; BQ18 still UNAVAILABLE; no decision changed | check_2026-12-14.md |
+| 2026-12-15 | r384 | W-H04 weekly: NCT07760480 recruiting (completion 2028-04), no results; no decision changed | round-384-wh04-weekly.md |
