@@ -454,6 +454,115 @@
 "type": "PRIMARY"
 }
 ]
+},
+{
+"nct_id": "NCT06535412",
+"brief_title": "A Study of IMC-002 for the Treatment of Active Systemic Lupus Erythematosus",
+"status": "RECRUITING",
+"phase": [
+"PHASE1",
+"PHASE2"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Systemic Lupus Erythematosus"
+],
+"interventions": [
+"IMC-002 + SOC",
+"Placebo + SOC",
+"IMM0306S + SOC"
+],
+"arms": [
+{
+"label": "IMC-002 + SOC",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "Placebo + SOC",
+"type": "PLACEBO_COMPARATOR",
+"description": null
+},
+{
+"label": "IMM0306S + SOC",
+"type": "EXPERIMENTAL",
+"description": null
+}
+],
+"sponsor": "ImmuneCare Biopharmaceuticals (Shanghai) Co., Ltd.",
+"enrollment": 218,
+"start_date": "2024-10-10",
+"primary_completion_date": "2028-12-17",
+"primary_outcomes": [
+{
+"measure": "SLE Responder Index (SRI-4)",
+"time_frame": "week 24",
+"type": "PRIMARY"
+},
+{
+"measure": "AEs and SAEs",
+"time_frame": "week 52",
+"type": "PRIMARY"
+},
+{
+"measure": "Pharmacokinetics profiles",
+"time_frame": "week 52",
+"type": "PRIMARY"
+}
+],
+"has_results": false
+},
+{
+"nct_id": "NCT07937501",
+"brief_title": "A Study of IPG11406 Tablets in Participants With Lupus Nephritis",
+"status": "NOT_YET_RECRUITING",
+"phase": [
+"PHASE2"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Lupus Nephritis"
+],
+"interventions": [
+"IPG11406 tablet",
+"placebo"
+],
+"arms": [
+{
+"label": "10mg IPG11406 tablet group",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "20mg IPG11406 tablet group",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "40mg IPG11406 tablet group",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "the placebo group",
+"type": "PLACEBO_COMPARATOR",
+"description": null
+}
+],
+"sponsor": "Nanjing Immunophage Biotech Co., Ltd",
+"enrollment": 192,
+"start_date": "2026-11-20",
+"primary_completion_date": "2028-11-20",
+"primary_outcomes": [
+{
+"measure": "The proportion of participants who achieved complete renal remission (Completerenalresponse, CRR) at the 24th week.",
+"time_frame": "From enrollment to the end of treatment at 24 weeks",
+"type": "PRIMARY"
+}
+],
+"has_results": false
 }
 ]
 }
