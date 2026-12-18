@@ -1,0 +1,76 @@
+{
+ "hasResults": false,
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT07968116",
+   "briefTitle": "To Evaluate the Efficacy and Safety of WD-890 Tablets in Patients With Active SLE"
+  },
+  "conditionsModule": {
+   "conditions": [
+    "SLE - Systemic Lupus Erythematosus"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED"
+   },
+   "enrollmentInfo": {
+    "count": 100
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "WD-890, 6 mg BID",
+     "type": "EXPERIMENTAL",
+     "description": ""
+    },
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": ""
+    },
+    {
+     "label": "WD-890, 12 mg QD",
+     "type": "EXPERIMENTAL",
+     "description": ""
+    }
+   ],
+   "interventions": [
+    {
+     "name": "WD-890"
+    },
+    {
+     "name": "Placebo"
+    }
+   ]
+  },
+  "statusModule": {
+   "overallStatus": "RECRUITING",
+   "studyFirstPostDateStruct": {
+    "date": "NA (connector)"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2028-10-30"
+   }
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "proportion of participants who meet response criteria for SRI-4 at week 32",
+     "timeFrame": "at week 32",
+     "description": ""
+    }
+   ]
+  },
+  "sponsorCollaboratorsModule": {
+   "leadSponsor": {
+    "name": "Zhejiang Wenda Pharma Technology LTD."
+   }
+  }
+ }
+}

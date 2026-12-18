@@ -1,0 +1,274 @@
+{
+ "_meta": {
+  "prereg": "experiments/lumen-bench/prospective/w3/PREREG-W3.md",
+  "amendment": "experiments/lumen-bench/prospective/w3/AMENDMENT-W3-batchK.md",
+  "item": "W3",
+  "batch": 2,
+  "round": 393,
+  "event": "registered endpoint at registered visit, each active arm vs its own control, log OR (PREREG-W3 s6)",
+  "inclusion": "experiments/lumen-bench/prospective/w3-batchK/w3_targets_batchK.csv (eligible in experiments/lumen-bench/prospective/w3-batchK/manual_screen_batchK.csv)",
+  "inclusion_md5": "a2e545b0f9feaa719bf11d8476dd53ee",
+  "excluded": [],
+  "exclusion_screen": "experiments/lumen-bench/prospective/w3-batchK/topline_screen_batchK_2026-12-18.md",
+  "sources_manifest": "experiments/lumen-bench/prospective/w3/sources/MANIFEST.tsv",
+  "targets": "experiments/lumen-bench/prospective/w3-batchK/w3_targets_batchK.csv (registry text; unknown -> unknown)",
+  "rec1_params": {
+   "w_mixture": 0.26,
+   "T_descriptive": 1.58,
+   "from": "frozen_REC1_2026-11-28.json"
+  },
+  "p0_nominal_control_rate": {
+   "ln": {
+    "median": 0.3058,
+    "n_trials": 20
+   },
+   "sri4": {
+    "median": 0.4234,
+    "n_trials": 40
+   },
+   "bicla": {
+    "median": 0.3288,
+    "n_trials": 26
+   }
+  },
+  "O1_inputs": "full-table late arms (<= 104 wk), as run_o1.freeze_w1",
+  "O3_inputs": "as run_o3.freeze_w1, registry phase",
+  "O2": {
+   "note": "control-rate predictives for the TRUE control logit (no arm se2), trained on all O2 units of the stratum; BICLA: not frozen (no BICLA control pool in RT-2/O2)",
+   "by_table": {
+    "ln": {
+     "n_units": 20,
+     "R1": {
+      "mean_logit": -0.9163,
+      "rate_at_mean": 0.2857,
+      "rate_95_true": [
+       0.0377,
+       0.8029
+      ]
+     },
+     "B1": {
+      "mean_logit": -0.7826,
+      "rate_at_mean": 0.3138,
+      "rate_95_true": [
+       0.129,
+       0.5853
+      ]
+     },
+     "B2": {
+      "mean_logit": -0.9567,
+      "rate_at_mean": 0.2775,
+      "rate_95_true": [
+       0.0923,
+       0.592
+      ]
+     }
+    },
+    "sri4": {
+     "n_units": 40,
+     "R1": {
+      "mean_logit": -0.3266,
+      "rate_at_mean": 0.4191,
+      "rate_95_true": [
+       0.0674,
+       0.8781
+      ]
+     },
+     "B1": {
+      "mean_logit": -0.3483,
+      "rate_at_mean": 0.4138,
+      "rate_95_true": [
+       0.2613,
+       0.5849
+      ]
+     },
+     "B2": {
+      "mean_logit": -0.4159,
+      "rate_at_mean": 0.3975,
+      "rate_95_true": [
+       0.1506,
+       0.7106
+      ]
+     }
+    }
+   }
+  },
+  "assurance_formula": "Phi((M1 - 1.96 se_ant) / sqrt(sd^2 + se_ant^2)); se_ant = freeze_rec1.se_ant2(enrolment/n_arms, table median p0, M1)",
+  "lumen_forecast_md5": "2c11b9a5aba5c047c0817140c7d5cbe6",
+  "tables_md5": {
+   "ln": "3ce67bdb51c6597bce6666d914618778",
+   "sri4": "b37dd7cd72c9e912ba079088532c3765",
+   "bicla": "99eb279e207302973fef6899f0e86722"
+  },
+  "frozen_utc": "2026-12-18T20:56:58Z",
+  "git_head": "a80b703",
+  "prereg_commit": "ec6a487 2026-11-28T13:28:35+00:00"
+ },
+ "NCT07968116": {
+  "trial": "WD-890 ph2",
+  "molecule": "WD-890",
+  "target": "TYK2",
+  "target_source": "registry intervention description 'WD-890 is a oral TYK2 inhibitor'",
+  "table": "sri4",
+  "endpoint": "SRI-4",
+  "primary_week": 32,
+  "primary_registry": [
+   {
+    "measure": "proportion of participants who meet response criteria for SRI-4 at week 32",
+    "timeFrame": "at week 32"
+   }
+  ],
+  "status": "RECRUITING",
+  "primary_completion": "2028-10-30",
+  "registry_phases": [
+   "PHASE2"
+  ],
+  "enrollment": {
+   "count": 100
+  },
+  "n_arms": 3,
+  "control_arms": [
+   "Placebo"
+  ],
+  "active_arms": [
+   "WD-890, 6 mg BID",
+   "WD-890, 12 mg QD"
+  ],
+  "M0_null": {
+   "logOR": 0.0
+  },
+  "M1_pooled": {
+   "prior_logOR": 0.313,
+   "prior_sd": 0.17,
+   "OR": 1.37,
+   "OR_95": [
+    0.98,
+    1.91
+   ],
+   "logOR_95": [
+    -0.02,
+    0.646
+   ],
+   "P_benefit_legacy": 0.97
+  },
+  "M3_anchored_secondary": {
+   "anchor": "target",
+   "prior_logOR": 0.344,
+   "prior_sd": 0.196
+  },
+  "n_per_arm_anticipated": 33.33,
+  "se_ant": 0.4928,
+  "REC1_style": {
+   "P1": 0.7259,
+   "P_a": 0.6671,
+   "P_b": 0.6464,
+   "P_c": 0.7259,
+   "P_cf_member": 0.74,
+   "B": 0.74,
+   "D_legacy_latent": 0.9672,
+   "C05": 0.5,
+   "P_T_descriptive": 0.648,
+   "vz_posterior": {
+    "z": 1.8412,
+    "q": [
+     0.2775,
+     0.3555,
+     0.3265,
+     0.0405
+    ],
+    "m": [
+     0.4993,
+     1.2308,
+     1.5162,
+     1.7851
+    ]
+   },
+   "intervals_logOR": {
+    "P1_and_c_member_50": [
+     -0.0386,
+     0.6646
+    ],
+    "a_50": [
+     -0.1288,
+     0.5905
+    ],
+    "b_50": [
+     -0.1539,
+     0.5419
+    ],
+    "P1_and_c_member_95": [
+     -0.7088,
+     1.3348
+    ],
+    "a_95": [
+     -0.8063,
+     1.2778
+    ],
+    "b_95": [
+     -0.8143,
+     1.2075
+    ]
+   }
+  },
+  "O1": {
+   "O1a": {
+    "mean": 0.3,
+    "sd": 0.171,
+    "df": 78,
+    "logOR_95": [
+     -0.041,
+     0.641
+    ]
+   },
+   "O1b": {
+    "mean": 0.3,
+    "sd": 0.174,
+    "logOR_95": [
+     -0.04,
+     0.641
+    ]
+   }
+  },
+  "O3_P1": {
+   "registry_phases": [
+    "PHASE2"
+   ],
+   "ph3": 0,
+   "fallback": false,
+   "mean": 0.257,
+   "sd": 0.174,
+   "logOR_95": [
+    -0.083,
+    0.597
+   ]
+  },
+  "O2_control_rate": {
+   "n_units": 40,
+   "R1": {
+    "mean_logit": -0.3266,
+    "rate_at_mean": 0.4191,
+    "rate_95_true": [
+     0.0674,
+     0.8781
+    ]
+   },
+   "B1": {
+    "mean_logit": -0.3483,
+    "rate_at_mean": 0.4138,
+    "rate_95_true": [
+     0.2613,
+     0.5849
+    ]
+   },
+   "B2": {
+    "mean_logit": -0.4159,
+    "rate_at_mean": 0.3975,
+    "rate_95_true": [
+     0.1506,
+     0.7106
+    ]
+   }
+  },
+  "assurance": 0.1052,
+  "C0_slots": []
+ }
+}

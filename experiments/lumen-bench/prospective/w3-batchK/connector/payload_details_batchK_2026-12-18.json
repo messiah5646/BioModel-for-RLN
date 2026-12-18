@@ -1,0 +1,95 @@
+{
+ "_format": "AMENDMENT-W3-connector-2 s2 field-subset transcription of mcp__Clinical_Trials__get_trial_details records; long free-text (brief_summary, detailed_description, eligibility_criteria) and locations omitted; fetched 2026-12-18 20:55-20:57 UTC for the two NEW ids of the AMENDMENT-W3-connector-3 enumeration",
+ "trials": [
+  {
+   "nct_id": "NCT07968116",
+   "brief_title": "To Evaluate the Efficacy and Safety of WD-890 Tablets in Patients With Active SLE",
+   "status": "RECRUITING",
+   "phase": [
+    "PHASE2"
+   ],
+   "study_type": "INTERVENTIONAL",
+   "allocation": "RANDOMIZED",
+   "conditions": [
+    "SLE - Systemic Lupus Erythematosus"
+   ],
+   "interventions": [
+    "WD-890",
+    "Placebo"
+   ],
+   "arms": [
+    {
+     "label": "WD-890, 6 mg BID",
+     "type": "EXPERIMENTAL",
+     "description": null
+    },
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": null
+    },
+    {
+     "label": "WD-890, 12 mg QD",
+     "type": "EXPERIMENTAL",
+     "description": null
+    }
+   ],
+   "sponsor": "Zhejiang Wenda Pharma Technology LTD.",
+   "enrollment": 100,
+   "start_date": "2026-08-24",
+   "primary_completion_date": "2028-10-30",
+   "primary_outcomes": [
+    {
+     "measure": "proportion of participants who meet response criteria for SRI-4 at week 32",
+     "time_frame": "at week 32",
+     "description": null,
+     "type": "PRIMARY"
+    }
+   ],
+   "has_results": false
+  },
+  {
+   "nct_id": "NCT08003983",
+   "brief_title": "A Study to Evaluate Efficacy of LY3985297 in Systemic Lupus Erythematosus With Active Skin Manifestations",
+   "status": "NOT_YET_RECRUITING",
+   "phase": [
+    "PHASE2"
+   ],
+   "study_type": "INTERVENTIONAL",
+   "allocation": "RANDOMIZED",
+   "conditions": [
+    "Systemic Lupus Erythematosus",
+    "Cutaneous Lupus Erythematosus"
+   ],
+   "interventions": [
+    "LY3985297",
+    "Placebo"
+   ],
+   "arms": [
+    {
+     "label": "LY3985297",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive LY3985297 administered intravenously."
+    },
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Participants will receive Placebo administered intravenously."
+    }
+   ],
+   "sponsor": "Eli Lilly and Company",
+   "enrollment": 50,
+   "start_date": "2026-12",
+   "primary_completion_date": "2028-06",
+   "primary_outcomes": [
+    {
+     "measure": "To assess the efficacy of LY3985297 in Participants with SLE with active skin manifestations.",
+     "time_frame": "Baseline, Week 14",
+     "description": "Percentage change from baseline in Cutaneous Lupus Erythematosus Disease Area and Severity Index-Activity (CLASI-A) Score at Week 14.",
+     "type": "PRIMARY"
+    }
+   ],
+   "has_results": false
+  }
+ ]
+}
