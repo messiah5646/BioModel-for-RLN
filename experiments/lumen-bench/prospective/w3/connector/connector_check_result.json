@@ -1,0 +1,128 @@
+{
+ "amendment": "experiments/lumen-bench/prospective/w3/AMENDMENT-W3-connector.md",
+ "n_trials_expected": 17,
+ "n_trials_in_snapshot": 17,
+ "n_trials_returned": 17,
+ "min_trials_rule": 16,
+ "fields_present": {
+  "nctId": 17,
+  "briefTitle": 17,
+  "conditions": 17,
+  "studyType": 17,
+  "allocation": 0,
+  "phases": 17,
+  "enrollmentCount": 17,
+  "armGroups": 0,
+  "interventions": 17,
+  "primaryOutcomes": 0,
+  "overallStatus": 17,
+  "firstPostedDate": 0,
+  "primaryCompletion": 17,
+  "leadSponsor": 17,
+  "hasResults": 0
+ },
+ "fields_missing": [
+  "allocation",
+  "armGroups",
+  "primaryOutcomes",
+  "firstPostedDate",
+  "hasResults"
+ ],
+ "control_agreement": {
+  "nctId": 17,
+  "studyType": 17,
+  "allocation": 0,
+  "firstPostedDate": 0,
+  "leadSponsor": 17
+ },
+ "control_disagreements": {},
+ "control_pass": false,
+ "mutable_drift": {
+  "briefTitle": [
+   {
+    "nct": "NCT03673748",
+    "snapshot": "treatment of lupus nephritis with allogeneic mesenchymal stem cells",
+    "requery": "phase ii, double-blind, placebo-controlled clinical trial to evaluate safety and efficacy of mesenchymal stem cells (msv-allo) in the treatment of lupus nephritis"
+   },
+   {
+    "nct": "NCT05835310",
+    "snapshot": "an efficacy and safety study of intravenous anifrolumab to treat systemic lupus erythematosus in pediatric participants",
+    "requery": "a phase iii, randomized, double-blind, parallel-group, placebo-controlled study to evaluate the pharmacokinetics, pharmacodynamics, efficacy, and safety of iv anifrolumab in pediatric participants 5 to < 18 years of age with moderate to severe active systemic lupus erythematosus while on background standard of care therapy"
+   },
+   {
+    "nct": "NCT06535412",
+    "snapshot": "a study of imc-002 for the treatment of active systemic lupus erythematosus",
+    "requery": "a multi-center, randomized, double-blind, placebo control phase 1b/ii study to evaluate the safety and efficacy of imc-002 for the treatment of active systemic lupus erythematosus"
+   },
+   {
+    "nct": "NCT06617325",
+    "snapshot": "a study to evaluate the efficacy and safety of dapirolizumab pegol in study participants with moderately to severely active systemic lupus erythematosus",
+    "requery": "a multicenter, randomized, double-blind, placebo-controlled, parallel-group study to evaluate the efficacy and safety of dapirolizumab pegol in study participants with moderately to severely active systemic lupus erythematosus"
+   },
+   {
+    "nct": "NCT06791772",
+    "snapshot": "study of cm313(sc) injection in systemic lupus erythematosus(sle)",
+    "requery": "a randomized, double-blind, placebo-controlled phase ii clinical study evaluating the efficacy and safety of cm313(sc) injection in subjects with systemic lupus erythematosus"
+   },
+   {
+    "nct": "NCT06859931",
+    "snapshot": "clinical trial of tqb3702 tablets in subjects with systemic lupus erythematosus (sle)",
+    "requery": "a randomized, double-blind, placebo-controlled, multicenter phase ii clinical trial evaluating the efficacy and safety of tqb3702 tablets in patients with systemic lupus erythematosus"
+   },
+   {
+    "nct": "NCT07299422",
+    "snapshot": "a study of shr-2173 in participants with systemic lupus erythematosus",
+    "requery": "a multi-center, randomized, double-blind, placebo-controlled phase ii clinical study to evaluate the efficacy and safety of shr-2173 injection in patients with systemic lupus erythematosus"
+   },
+   {
+    "nct": "NCT07311200",
+    "snapshot": "a study of d-2570 in patients with active systemic lupus erythematosus (sle)",
+    "requery": "a phase ii, multicenter, randomized, double-blind, placebo-controlled clinical study to evaluate the efficacy and safety of d-2570 in patients with active systemic lupus erythematosus"
+   },
+   {
+    "nct": "NCT07405970",
+    "snapshot": "a phase 3 clinical study of mil62 in systemic lupus erythematosus",
+    "requery": "a phase 3 clinical study to evaluate the safety and efficacy of recombinant humanized monoclonal antibody mil62 injection in the treatment of systemic lupus erythematosus."
+   },
+   {
+    "nct": "NCT07409181",
+    "snapshot": "a study to test whether different doses of bi 3000202 help people with systemic lupus erythematosus (sle)",
+    "requery": "randomised, placebo-controlled, double-blind, parallel-group phase ii study to evaluate the efficacy and safety of oral bi 3000202 in patients with moderate to severe systemic lupus erythematosus (sle)"
+   },
+   {
+    "nct": "NCT07438496",
+    "snapshot": "a study of nipocalimab in adults with moderate to severe systemic lupus erythematosus",
+    "requery": "a phase 3, randomized, double-blind, placebo-controlled, multicenter study of nipocalimab in adults with moderate to severe systemic lupus erythematosus"
+   },
+   {
+    "nct": "NCT07447986",
+    "snapshot": "to evaluate the efficacy and safety of sg301 sc injection in systemic lupus erythematosus",
+    "requery": "a randomized, double-blind, placebo-controlled phase 2 clinical study to evaluate the efficacy and safety of sg301 sc injection in patients with systemic lupus erythematosus"
+   },
+   {
+    "nct": "NCT07509892",
+    "snapshot": "a clinical trial on the efficacy and safety of tqh3906 in the treatment of systemic lupus erythematosus",
+    "requery": "a randomized, double-blind, placebo-controlled, multi-center phase ii clinical trial evaluating the efficacy and safety of tqh3906 in the treatment of systemic lupus erythematosus"
+   },
+   {
+    "nct": "NCT07515014",
+    "snapshot": "a study of e6742 in participants with systemic lupus erythematosus",
+    "requery": "a phase 2, randomized, double-blind, placebo-controlled, multicenter, dose response study to evaluate the efficacy and safety of e6742 in subjects with systemic lupus erythematosus"
+   },
+   {
+    "nct": "NCT07678203",
+    "snapshot": "dapagliflozin to reduce the decline in renal function in patients newly diagnosed with lupus nephritis",
+    "requery": "dapagliflozin reduces the progression of chronic kidney disease in lupus nephritis: phase ii trial."
+   },
+   {
+    "nct": "NCT07937501",
+    "snapshot": "a study of ipg11406 tablets in participants with lupus nephritis",
+    "requery": "a phase iib, multicenter, randomized, double-blind, placebo-controlled clinical trial to evaluate the safety, efficacy, and pharmacokinetics of ipg11406 tablets in participants with lupus nephritis"
+   }
+  ]
+ },
+ "verdict": "NOT-EQUIVALENT",
+ "run_utc": "2026-12-18T13:55:36Z",
+ "git_head": "be63cef",
+ "prereg_commit": "ab22aa6 2026-12-18T12:28:23+00:00"
+}

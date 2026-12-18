@@ -65,4 +65,7 @@ These are model gaps that no round has closed. Listed so they are not rediscover
 3. **Audit round 210** (rule 10) over rounds 206–209.
 4. Keep the weekly watchers running: W1 (frozen-trial results), W2 (new open single-cell lupus data), `lumen gates`.
 
+## Status note (round 387, 2026-12-18)
+The prospective registry pipeline (W3 re-pull, W3 batch-K freeze, G1 batch freezes) is **permanently blocked pending an egress change**, not merely waiting: the Clinical Trials MCP connector was tested against the 15 fields `catalogue_w3.py` reads and came out NOT-EQUIVALENT (5 absent for 17/17 batch-1 trials; the registry first-posted date is absent from every connector path, so the positive control cannot run). See `experiments/lumen-bench/prospective/w3/AMENDMENT-W3-connector.md` and `connector/RESULT-connector.md`. The weekly results check through the connector is unaffected. Re-open gates (CAL1 50, O1/O3 50, W1-SLE and REC1 5, G1 20, RT-SITE 10) are unreachable until clinicaltrials.gov is allowed from the cloud shell.
+
 *Research and simulation only. Not clinical or drug-development guidance.*

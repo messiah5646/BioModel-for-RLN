@@ -108,3 +108,4 @@
 | 2026-12-15 | r384 | W-H04 weekly: NCT07760480 recruiting (completion 2028-04), no results; no decision changed | round-384-wh04-weekly.md |
 | 2026-12-15 | r385 | Audit 381-384 PASS: RT-SITE md5 intact; slope-vs-level wording reconciled (test covers low-US range only); no forecast changed | round-385-audit.md |
 | 2026-12-18 | r386 | PREREG AMENDMENT-W3-connector: standard for connector-sourced registry provenance (field equivalence + positive control, "12b-timed (connector provenance)" label); nothing harvested | round-386-prereg-connector-provenance.md |
+| 2026-12-18 | r387 | Connector NOT-EQUIVALENT to fetch.sh for the W3/G1 pipeline (5 of 15 fields absent for 17/17 trials; first-posted date absent from every connector path, so the control cannot run). W3 re-pull, batch-K and G1 freezes marked permanently blocked pending egress; weekly "still blocked" line dropped. No forecast or label changed | round-387-connector-not-equivalent.md |
