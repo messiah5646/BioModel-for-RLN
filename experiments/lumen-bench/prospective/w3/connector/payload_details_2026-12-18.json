@@ -1,0 +1,237 @@
+{
+"_format": "AMENDMENT-W3-connector-2 s2 field-subset transcription of mcp__Clinical_Trials__get_trial_details records; long free-text (brief_summary, detailed_description, eligibility_criteria) and locations omitted; NCT07678203 transcribed from the record read in the r387 probe at ~13:55 UTC, the other records fetched 2026-12-18 15:54-15:58 UTC",
+"trials": [
+{
+"nct_id": "NCT06791772",
+"brief_title": "Study of CM313(SC) Injection in Systemic Lupus Erythematosus(SLE)",
+"status": "NOT_YET_RECRUITING",
+"phase": [
+"PHASE2"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Systemic Lupus Erythematosus"
+],
+"interventions": [
+"CM313 injection",
+"CM313 injection",
+"Placebo"
+],
+"arms": [
+{
+"label": "Group A",
+"type": "EXPERIMENTAL",
+"description": "CM313"
+},
+{
+"label": "Group B",
+"type": "EXPERIMENTAL",
+"description": "CM313"
+},
+{
+"label": "Group C",
+"type": "PLACEBO_COMPARATOR",
+"description": "Placebo"
+}
+],
+"sponsor": "Keymed Biosciences Co.Ltd",
+"enrollment": 150,
+"start_date": "2025-02",
+"primary_completion_date": "2026-10",
+"primary_outcomes": [
+{
+"measure": "Proportion of subjects achieving Systemic Lupus Erythematosus Responder Index -4 (SRI-4)",
+"time_frame": "Up to week 24",
+"type": "PRIMARY"
+}
+],
+"has_results": false
+},
+{
+"nct_id": "NCT06859931",
+"brief_title": "Clinical Trial of TQB3702 Tablets in Subjects With Systemic Lupus Erythematosus (SLE)",
+"status": "NOT_YET_RECRUITING",
+"phase": [
+"PHASE2"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Systemic Lupus Erythematosus"
+],
+"interventions": [
+"TQB3702 Tablets",
+"TQB3702 Tablets+TQB3702 Placebo",
+"TQB3702 Placebo"
+],
+"arms": [
+{
+"label": "TQB3702 Tablets",
+"type": "EXPERIMENTAL",
+"description": "Administer orally on an empty stomach, once daily, for 24 consecutive weeks."
+},
+{
+"label": "TQB3702 Tablets+TQB3702 Placebo",
+"type": "EXPERIMENTAL",
+"description": "Administer orally on an empty stomach, once daily, for 24 consecutive weeks. Placebo was administered orally once a day for 24 weeks."
+},
+{
+"label": "TQB3702 Placebo",
+"type": "PLACEBO_COMPARATOR",
+"description": "Placebo was administered orally once a day for 24 weeks."
+}
+],
+"sponsor": "Chia Tai Tianqing Pharmaceutical Group Co., Ltd.",
+"enrollment": 120,
+"start_date": "2025-03",
+"primary_completion_date": "2026-12",
+"primary_outcomes": [
+{
+"measure": "SLE response index -4 (SRI-4)",
+"time_frame": "Baseline to week 24",
+"type": "PRIMARY"
+}
+],
+"has_results": false
+},
+{
+"nct_id": "NCT07678203",
+"brief_title": "Dapagliflozin to Reduce the Decline in Renal Function in Patients Newly Diagnosed With Lupus Nephritis",
+"status": "ACTIVE_NOT_RECRUITING",
+"phase": [
+"PHASE1",
+"PHASE2"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Lupus Nephritis (LN)",
+"Chronic Kidney Disease",
+"SGLT 2 Inhibitors",
+"Systemic Lupus Erythematosus"
+],
+"interventions": [
+"Dapagliflozin (10Mg Tab) along with standard medical therapy",
+"Proteinuria Quantification"
+],
+"arms": [
+{
+"label": "Dapagliflozin Group",
+"type": "EXPERIMENTAL",
+"description": "Participants in the experimental group will receive a 3-month supply of dapagliflozin 10 mg/day."
+},
+{
+"label": "Monitoring Group",
+"type": "NO_INTERVENTION",
+"description": "The follow-up group will receive only standard medical treatment."
+}
+],
+"sponsor": "Hospital Civil Juan I. Menchaca",
+"enrollment": 30,
+"start_date": "2026-05-28",
+"primary_completion_date": "2027-01-28",
+"primary_outcomes": [
+{
+"measure": "Definition of renal remission in lupus nephritis proposed by the KDIGO 2024 guideline",
+"time_frame": "The monitoring of our overall objective will be evaluated one month and three months after the start of enlistment.",
+"type": "PRIMARY"
+}
+],
+"has_results": false
+},
+{
+"nct_id": "NCT07447986",
+"brief_title": "To Evaluate the Efficacy and Safety of SG301 SC Injection in Systemic Lupus Erythematosus",
+"status": "RECRUITING",
+"phase": [
+"PHASE2"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Systemic Lupus Erythematosus (SLE)"
+],
+"interventions": [
+"SG301 SC Injection",
+"SG301 SC Injection",
+"SG301 SC placebo"
+],
+"arms": [
+{
+"label": "SG301 SC - A",
+"type": "EXPERIMENTAL",
+"description": "SG301 SC Injection"
+},
+{
+"label": "SG301 SC -B",
+"type": "EXPERIMENTAL",
+"description": "SG301 SC Injection"
+},
+{
+"label": "Placebo",
+"type": "PLACEBO_COMPARATOR",
+"description": "SG301 SC Placebo"
+}
+],
+"sponsor": "Hangzhou Sumgen Biotech Co., Ltd.",
+"enrollment": 120,
+"start_date": "2026-03-26",
+"primary_completion_date": "2027-09-30",
+"primary_outcomes": [
+{
+"measure": "Proportion of subjects achieving Systemic Lupus Erythematosus Responder Index -4 (SRI-4)",
+"time_frame": "From baseline to week 25",
+"type": "PRIMARY"
+}
+],
+"has_results": false
+},
+{
+"nct_id": "NCT07509892",
+"brief_title": "A Clinical Trial on the Efficacy and Safety of TQH3906 in the Treatment of Systemic Lupus Erythematosus",
+"status": "RECRUITING",
+"phase": [
+"PHASE2"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Systemic Lupus Erythematosus"
+],
+"interventions": [
+"TQH3906 capsule",
+"TQH3906 placebo"
+],
+"arms": [
+{
+"label": "16 mg TQH3906 capsule",
+"type": "EXPERIMENTAL",
+"description": "16 mg TQH3906 capsule, oral administration, once daily, for a duration of 48 weeks."
+},
+{
+"label": "24 mg TQH3906 capsules",
+"type": "EXPERIMENTAL",
+"description": "24 mg TQH3906 capsule, oral administration, once daily, for a duration of 48 weeks."
+},
+{
+"label": "TQH3906 placebo",
+"type": "PLACEBO_COMPARATOR",
+"description": "Placebo, oral administration, once daily, for a duration of 48 weeks."
+}
+],
+"sponsor": "Chia Tai Tianqing Pharmaceutical Group Co., Ltd.",
+"enrollment": 198,
+"start_date": "2026-06-22",
+"primary_completion_date": "2027-11",
+"primary_outcomes": [
+{
+"measure": "The percentage of participants who achieved Systemic Lupus Erythematosus Responder Index 4 (SRI-4)",
+"time_frame": "Baseline to week 32.",
+"type": "PRIMARY"
+}
+],
+"has_results": false
+}
+]
+}
