@@ -67,3 +67,13 @@ If the enumeration shows no new ids, the result is "no batch K this cycle" and n
 possible outcome of this amendment and is reported as such, not retried with a looser query.
 
 Research and simulation only. Not clinical or drug-development guidance.
+
+## 6. Implementation note (round 392, 2026-12-18 19:25 UTC) - CLOCK RESTARTED
+`experiments/lumen-bench/prospective/w3-batchK/` is created with `catalogue_w3.py` copied at the committed md5
+`2ad1a322cb8f5b46aa44681300185a99` (verified equal), `committed_ids_2026-11-28.txt` (259 ids, md5
+303227bd9f0e5b4d14fad68551fb0505, derived from the committed raw pull) and `build_batchk_raw.py` (md5
+669ee344b64500a1717ed80b7ebdcd9f, `--selftest` PASS), which implements s2.4 and the s3 guards: it refuses a payload id
+already in the committed set or absent from the enumeration, drops a record without `has_results`, lists NEW ids with
+no payload, and writes `studyFirstPostDateStruct.date` as `NA (connector)`. No screening rule, inclusion rule, field or
+threshold changes. Conservatively (rule 12b, as AMENDMENT-W3-batchK did for a code-path change), this push restarts the
+1-h clock: the enumeration and every later step run no earlier than 1 h after it.
