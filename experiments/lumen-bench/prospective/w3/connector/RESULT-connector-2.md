@@ -47,4 +47,11 @@ resume on the connector path, with `catalogue_w3.py` fed from per-trial `get_tri
 - Each call's UTC is the agent's observation to the minute; the connector returns no timestamp.
 - A connector-sourced batch cannot record the registry first-posted date at all.
 
+## Added by the round-390 audit
+- The manifest's 17 per-trial rows were appended while the payload file was still growing, so each row's md5 is a
+  snapshot of the file at that moment and only the last two match the final md5 above. Read the rows in order. For the
+  next batch: one payload file per call, or one stamp after the payload is complete.
+- NCT07678203's per-trial row names the round-387 key-presence probe, not a value-level payload. Dropping that trial
+  leaves both tests at 16/17, the pre-registered threshold, so the USABLE verdict does not rest on it.
+
 Research and simulation only. Not clinical or drug-development guidance.
