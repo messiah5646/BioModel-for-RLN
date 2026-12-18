@@ -273,6 +273,104 @@
 }
 ],
 "has_results": false
+},
+{
+"nct_id": "NCT07760155",
+"brief_title": "A Phase 2 Study on the Safety and Efficacy of the Anti-BAFF-R Monoclonal Antibody, ESG206, in Patients With Systemic Lupus Erythematosus",
+"status": "NOT_YET_RECRUITING",
+"phase": [
+"PHASE2"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Systemic Lupus Erythematosus (SLE)"
+],
+"interventions": [
+"ESG206",
+"ESG206",
+"Placebo"
+],
+"arms": [
+{
+"label": "ESG206 High Dose",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "ESG206 Low Dose",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "Placebo",
+"type": "PLACEBO_COMPARATOR",
+"description": null
+}
+],
+"sponsor": "Shanghai Escugen Biotechnology Co., Ltd",
+"enrollment": 40,
+"start_date": "2026-09-01",
+"primary_completion_date": "2028-03-31",
+"primary_outcomes": [
+{
+"measure": "SLE Responder Index (SRI)-4 response rate at Week 25 compared with placebo",
+"time_frame": "Up to approximately 25 weeks",
+"type": "PRIMARY"
+}
+],
+"has_results": false
+},
+{
+"nct_id": "NCT07311200",
+"brief_title": "A Study of D-2570 in Patients With Active Systemic Lupus Erythematosus (SLE)",
+"status": "RECRUITING",
+"phase": [
+"PHASE2"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Active Systemic Lupus Erythematosus"
+],
+"interventions": [
+"D-2570",
+"D-2570 Placebo"
+],
+"arms": [
+{
+"label": "Group A: D-2570 and placebo",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "Group B: D-2570 and placebo",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "Group C: D-2570",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "Placebo Control Group",
+"type": "PLACEBO_COMPARATOR",
+"description": null
+}
+],
+"sponsor": "InventisBio Co., Ltd",
+"enrollment": 120,
+"start_date": "2026-02-12",
+"primary_completion_date": "2028-08-31",
+"primary_outcomes": [
+{
+"measure": "Proportion of subjects achieving the Systemic Lupus Erythematosus Responder Index-4 (SRI-4) at Week 32",
+"time_frame": "Week 32",
+"type": "PRIMARY"
+}
+],
+"has_results": false
 }
 ]
 }
