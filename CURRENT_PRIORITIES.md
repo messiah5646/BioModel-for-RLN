@@ -1,5 +1,7 @@
 # CURRENT_PRIORITIES (Part 0, s0.4) - re-ranked 2026-12-10 11:50 UTC (rule 9g)
 
+**Now (2026-12-18, after round 396):** nothing is [todo]. Next scheduled: W1 weekly on 2026-12-21 (results check through the connector, plus the BQ18 efgartigimod NCT05810948 fixed harvest, plus a connector-path batch-K/G1 cycle if any new trial appears) > W-H04 re-check 2026-12-22 (NCT07760480) > next audit r400. The re-open gates (CAL1 50, O1/O3 50, W1-SLE and REC1 5, G1 20, RT-SITE 10) all need trials with POSTED results; W3 now holds 39 frozen trials, none of which can report before 2027-06 at the earliest.
+
 **Now (2026-12-10, rule 9g, Thomas):** real-data questions first: BQ22 (does antibody lowering predict benefit across real trials) > BQ23 (LUMEN class ranking vs LN RCT effects) > BQ24 (serious-infection cost by class) > BQ25 (genetic support vs trial effect) > W1 weekly 2026-12-14 (incl. BQ18 re-harvest). Simulation-only work only as a follow-up of a real-data result, at most one round per 6 h. Idle slots are silent.
 
 **Now (r306):** RT-20261209-1, calibrate s_inf on the CAC arms and validate on the r264 rescue > T's recalibrate-or-wait decision (CAC-2 parked, n 287) > W1 weekly 2026-12-14. Recent: BQ13 UNDERPOWERED (r294); S1W withdrawn (r293); SINF ROBUST (r304). Audit checklist: header dates must fall inside the audit window.
@@ -37,5 +39,10 @@ Discovery registry: docs/DISCOVERY-REGISTRY.md (Part 0.13 s10/s11). Items 4 and 
 
 Flagship (Thomas, 2026-12-08; not a loop item): preprint v0.4.0 is ready for outside reading. Time-critical Thomas steps: Zenodo/OSF DOI for the frozen files, CT Open entry, send REVIEWER-PACK-LUMEN.md. The next audit should check v0.4.0 numbers against the committed files.
 
-Blocked (not ranked): W2 single-cell scans, W3 batch-K, G1 batches - need fetch.sh hosts allowed by the network policy.
+Blocked (not ranked): W2 single-cell scans - need NCBI/GEO and CELLxGENE allowed by the network policy.
+UNBLOCKED 2026-12-18 (rounds 389-396): W3 batch-K and G1 batches run on the Clinical Trials connector path.
+W3 batch 2 (round 393) and G1 batch K (round 396) are frozen; `fetch.sh` is still refused by the proxy, so
+everything frozen that way is labelled "12b-timed (connector provenance)", "provenance standard rests on a post
+hoc amendment" and "candidate universe is a diff, not a fresh screen". Procedure: experiments/lumen-bench/
+prospective/w3/AMENDMENT-W3-connector-3.md and experiments/g1-reasoning/AMENDMENT-G1-batchK.md.
 Skipped as no new value (s0.3 / rule 9c): further gating variants (damage form, class, strength, lag, power, CLI are all done).
