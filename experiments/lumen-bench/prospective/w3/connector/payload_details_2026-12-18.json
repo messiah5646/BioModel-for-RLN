@@ -371,6 +371,89 @@
 }
 ],
 "has_results": false
+},
+{
+"nct_id": "NCT07405970",
+"brief_title": "A Phase 3 Clinical Study of MIL62 in Systemic Lupus Erythematosus",
+"status": "RECRUITING",
+"phase": [
+"PHASE3"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Systemic Lupus Erythematosus"
+],
+"interventions": [
+"MIL62",
+"Placebo"
+],
+"arms": [
+{
+"label": "MIL62",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "Placebo",
+"type": "PLACEBO_COMPARATOR",
+"description": null
+}
+],
+"sponsor": "Beijing Mabworks Biotech Co., Ltd.",
+"enrollment": 316,
+"start_date": "2026-04-10",
+"primary_completion_date": "2028-12",
+"primary_outcomes": [
+{
+"measure": "Percentage of participants achieving SRI-4 at Week 52",
+"time_frame": "at Week 52",
+"type": "PRIMARY"
+}
+],
+"has_results": false
+},
+{
+"nct_id": "NCT07438496",
+"brief_title": "A Study of Nipocalimab in Adults With Moderate to Severe Systemic Lupus Erythematosus",
+"status": "RECRUITING",
+"phase": [
+"PHASE3"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Lupus Erythematosus, Systemic"
+],
+"interventions": [
+"Nipocalimab",
+"Placebo",
+"Standard of care treatment"
+],
+"sponsor": "Janssen Research & Development, LLC",
+"enrollment": 600,
+"start_date": "2026-03-05",
+"primary_completion_date": "2028-12-06",
+"has_results": false,
+"arms": [
+{
+"label": "Nipocalimab",
+"type": "EXPERIMENTAL",
+"description": "Participants will receive nipocalimab up to Week 52 in the double blind treatment period along with standard of care treatments. At Week 52, eligible participants from both studies will have the optio"
+},
+{
+"label": "Placebo",
+"type": "PLACEBO_COMPARATOR",
+"description": "Participants will receive placebo up to Week 52 in the double blind treatment period along with standard of care treatment. At Week 52, eligible participants from both studies will have the option to "
+}
+],
+"primary_outcomes": [
+{
+"measure": "Percentage of Participants Achieving Systemic Lupus Erythematosus (SLE) Responder Index (SRI)-4 Composite Response at Week 52",
+"time_frame": "Week 52",
+"type": "PRIMARY"
+}
+]
 }
 ]
 }
