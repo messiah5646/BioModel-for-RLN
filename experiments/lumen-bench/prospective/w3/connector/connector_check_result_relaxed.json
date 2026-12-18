@@ -1,0 +1,39 @@
+{
+ "amendment": "experiments/lumen-bench/prospective/w3/AMENDMENT-W3-connector-2.md",
+ "field_set": "relaxed (r388, first-posted date dropped; start date in the control set)",
+ "n_trials_expected": 17,
+ "n_trials_in_snapshot": 17,
+ "n_trials_returned": 17,
+ "min_trials_rule": 16,
+ "fields_present": {
+  "nctId": 17,
+  "briefTitle": 17,
+  "conditions": 17,
+  "studyType": 17,
+  "allocation": 17,
+  "phases": 17,
+  "enrollmentCount": 17,
+  "armGroups": 17,
+  "interventions": 17,
+  "primaryOutcomes": 17,
+  "overallStatus": 17,
+  "primaryCompletion": 17,
+  "leadSponsor": 17,
+  "hasResults": 17
+ },
+ "fields_missing": [],
+ "control_agreement": {
+  "nctId": 17,
+  "studyType": 17,
+  "allocation": 17,
+  "startDate": 17,
+  "leadSponsor": 17
+ },
+ "control_disagreements": {},
+ "control_pass": true,
+ "mutable_drift": {},
+ "verdict": "USABLE",
+ "run_utc": "2026-12-18T17:24:22Z",
+ "git_head": "23c27fb",
+ "prereg_commit": "5216fc2 2026-12-18T14:25:17+00:00"
+}

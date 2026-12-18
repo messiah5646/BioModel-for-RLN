@@ -717,6 +717,93 @@
 }
 ],
 "has_results": false
+},
+{
+"nct_id": "NCT06617325",
+"brief_title": "A Study to Evaluate the Efficacy and Safety of Dapirolizumab Pegol in Study Participants With Moderately to Severely Active Systemic Lupus Erythematosus",
+"status": "RECRUITING",
+"phase": [
+"PHASE3"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Systemic Lupus Erythematosus"
+],
+"interventions": [
+"DZP",
+"Placebo"
+],
+"sponsor": "UCB Biopharma SRL",
+"enrollment": 450,
+"start_date": "2024-11-21",
+"primary_completion_date": "2028-05-31",
+"has_results": false,
+"arms": [
+{
+"label": "Dapirolizumab pegol",
+"type": "EXPERIMENTAL",
+"description": "Study participants will receive dapriolizumab pegol throughout the Treatment Period."
+},
+{
+"label": "Placebo",
+"type": "PLACEBO_COMPARATOR",
+"description": "Study participants will receive placebo throughout the Treatment Period."
+}
+],
+"primary_outcomes": [
+{
+"measure": "Achievement of British Isles Lupus Assessment Group Disease Activity Index 2004 (BILAG 2004)-based Composite Lupus Assessment (BICLA) response at Week 48",
+"time_frame": "Week 48",
+"type": "PRIMARY"
+}
+]
+},
+{
+"nct_id": "NCT05835310",
+"brief_title": "An Efficacy and Safety Study of Intravenous Anifrolumab to Treat Systemic Lupus Erythematosus in Pediatric Participants",
+"status": "RECRUITING",
+"phase": [
+"PHASE3"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Systemic Lupus Erythematosus"
+],
+"interventions": [
+"Anifrolumab",
+"Placebo"
+],
+"arms": [
+{
+"label": "Anifrolumab",
+"type": "EXPERIMENTAL",
+"description": "Randomized participants will receive anifrolumab via intravenous (IV) infusion every 4 weeks"
+},
+{
+"label": "Placebo",
+"type": "PLACEBO_COMPARATOR",
+"description": "Randomized participants will receive matching placebo via IV infusion"
+}
+],
+"sponsor": "AstraZeneca",
+"enrollment": 100,
+"start_date": "2024-03-14",
+"primary_completion_date": "2028-10-05",
+"primary_outcomes": [
+{
+"measure": "Part A- Anifrolumab serum concentration",
+"time_frame": "Pre-dose Day 29",
+"type": "PRIMARY"
+},
+{
+"measure": "Part B - Number of participants who are British Isles Lupus Assessment Group-based Composite Lupus Assessment (BICLA) responders (yes/no)",
+"time_frame": "At Week 52",
+"type": "PRIMARY"
+}
+],
+"has_results": false
 }
 ]
 }

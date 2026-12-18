@@ -1,0 +1,127 @@
+{
+ "amendment": "experiments/lumen-bench/prospective/w3/AMENDMENT-W3-connector-2.md",
+ "field_set": "relaxed (r388, first-posted date dropped; start date in the control set)",
+ "n_trials_expected": 17,
+ "n_trials_in_snapshot": 17,
+ "n_trials_returned": 17,
+ "min_trials_rule": 16,
+ "fields_present": {
+  "nctId": 17,
+  "briefTitle": 17,
+  "conditions": 17,
+  "studyType": 17,
+  "allocation": 17,
+  "phases": 17,
+  "enrollmentCount": 17,
+  "armGroups": 17,
+  "interventions": 17,
+  "primaryOutcomes": 17,
+  "overallStatus": 17,
+  "primaryCompletion": 17,
+  "leadSponsor": 17,
+  "hasResults": 17
+ },
+ "fields_missing": [],
+ "control_agreement": {
+  "nctId": 17,
+  "studyType": 17,
+  "allocation": 17,
+  "startDate": 0,
+  "leadSponsor": 17
+ },
+ "control_disagreements": {
+  "startDate": [
+   {
+    "nct": "NCT03673748",
+    "snapshot": "{'date': '2022-12-27', 'type': 'actual'}",
+    "requery": "2022-12-27"
+   },
+   {
+    "nct": "NCT05835310",
+    "snapshot": "{'date': '2024-03-14', 'type': 'actual'}",
+    "requery": "2024-03-14"
+   },
+   {
+    "nct": "NCT06535412",
+    "snapshot": "{'date': '2024-10-10', 'type': 'actual'}",
+    "requery": "2024-10-10"
+   },
+   {
+    "nct": "NCT06617325",
+    "snapshot": "{'date': '2024-11-21', 'type': 'actual'}",
+    "requery": "2024-11-21"
+   },
+   {
+    "nct": "NCT06791772",
+    "snapshot": "{'date': '2025-02', 'type': 'estimated'}",
+    "requery": "2025-02"
+   },
+   {
+    "nct": "NCT06859931",
+    "snapshot": "{'date': '2025-03', 'type': 'estimated'}",
+    "requery": "2025-03"
+   },
+   {
+    "nct": "NCT07299422",
+    "snapshot": "{'date': '2026-04-03', 'type': 'actual'}",
+    "requery": "2026-04-03"
+   },
+   {
+    "nct": "NCT07311200",
+    "snapshot": "{'date': '2026-02-12', 'type': 'actual'}",
+    "requery": "2026-02-12"
+   },
+   {
+    "nct": "NCT07405970",
+    "snapshot": "{'date': '2026-04-10', 'type': 'actual'}",
+    "requery": "2026-04-10"
+   },
+   {
+    "nct": "NCT07409181",
+    "snapshot": "{'date': '2026-04-20', 'type': 'actual'}",
+    "requery": "2026-04-20"
+   },
+   {
+    "nct": "NCT07438496",
+    "snapshot": "{'date': '2026-03-05', 'type': 'actual'}",
+    "requery": "2026-03-05"
+   },
+   {
+    "nct": "NCT07447986",
+    "snapshot": "{'date': '2026-03-26', 'type': 'actual'}",
+    "requery": "2026-03-26"
+   },
+   {
+    "nct": "NCT07509892",
+    "snapshot": "{'date': '2026-06-22', 'type': 'actual'}",
+    "requery": "2026-06-22"
+   },
+   {
+    "nct": "NCT07515014",
+    "snapshot": "{'date': '2026-03-31', 'type': 'actual'}",
+    "requery": "2026-03-31"
+   },
+   {
+    "nct": "NCT07678203",
+    "snapshot": "{'date': '2026-05-28', 'type': 'actual'}",
+    "requery": "2026-05-28"
+   },
+   {
+    "nct": "NCT07760155",
+    "snapshot": "{'date': '2026-09-01', 'type': 'estimated'}",
+    "requery": "2026-09-01"
+   },
+   {
+    "nct": "NCT07937501",
+    "snapshot": "{'date': '2026-11-20', 'type': 'estimated'}",
+    "requery": "2026-11-20"
+   }
+  ]
+ },
+ "control_pass": false,
+ "mutable_drift": {},
+ "verdict": "CONTROL-FAIL",
+ "run_utc": "2026-12-18T17:24:06Z",
+ "git_head": "23c27fb",
+ "prereg_commit": "5216fc2 2026-12-18T14:25:17+00:00"
+}

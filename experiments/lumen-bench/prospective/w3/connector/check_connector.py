@@ -86,7 +86,11 @@ def norm(field, v):
     """Reduce a value to a comparable scalar/string."""
     if v is None:
         return None
-    if field == 'firstPostedDate' or field == 'primaryCompletion':
+    if field in ('firstPostedDate', 'primaryCompletion', 'startDate'):
+        # startDate added to this branch 2026-12-18 (round 389), disclosed parsing fix: the CT.gov
+        # snapshot stores it as {'date': ..., 'type': ...} like the other two date fields, and the
+        # first run compared that dict against the connector's plain date string. The fix changes no
+        # trial, no field and no threshold.
         if isinstance(v, dict):
             v = v.get('date', '')
         return str(v)[:10]
