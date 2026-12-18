@@ -661,6 +661,62 @@
 }
 ],
 "has_results": false
+},
+{
+"nct_id": "NCT07409181",
+"brief_title": "A Study to Test Whether Different Doses of BI 3000202 Help People With Systemic Lupus Erythematosus (SLE)",
+"status": "RECRUITING",
+"phase": [
+"PHASE2"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Systemic Lupus Erythematosus"
+],
+"interventions": [
+"BI 3000202",
+"Placebo"
+],
+"arms": [
+{
+"label": "Arm 1: BI 3000202 dose 1",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "Arm 2: BI 3000202 dose 2",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "Arm 3: BI 3000202 dose 3",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "Arm 4: BI 3000202 dose 4",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "Arm 5: Placebo",
+"type": "PLACEBO_COMPARATOR",
+"description": null
+}
+],
+"sponsor": "Boehringer Ingelheim",
+"enrollment": 405,
+"start_date": "2026-04-20",
+"primary_completion_date": "2029-02-04",
+"primary_outcomes": [
+{
+"measure": "Achievement of a Systemic Lupus Erythematosus Responder Index (SRI)-4 response",
+"time_frame": "At Week 32",
+"type": "PRIMARY"
+}
+],
+"has_results": false
 }
 ]
 }
