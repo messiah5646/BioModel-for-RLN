@@ -563,6 +563,104 @@
 }
 ],
 "has_results": false
+},
+{
+"nct_id": "NCT03673748",
+"brief_title": "Treatment of Lupus Nephritis With Allogeneic Mesenchymal Stem Cells",
+"status": "RECRUITING",
+"phase": [
+"PHASE2"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Lupus Nephritis",
+"Lupus Erythematosus"
+],
+"interventions": [
+"Mesenchymal stem cells (MSC)",
+"Placebo"
+],
+"arms": [
+{
+"label": "Mesenchymal stem cells (MSC)",
+"type": "EXPERIMENTAL",
+"description": "Participants will receive a single Intravenous infusion of Mesenchymal Stem Cells (MSV) 2 million cells per kg wt suspended in 100 ml of physiological saline solution."
+},
+{
+"label": "Placebo",
+"type": "PLACEBO_COMPARATOR",
+"description": "Participants will receive a placebo infusion (100 ml of physiological saline solution) that does not contain any mesenchymal stem cells."
+}
+],
+"sponsor": "Red de Terapia Celular",
+"enrollment": 20,
+"start_date": "2022-12-27",
+"primary_completion_date": "2027-12",
+"primary_outcomes": [
+{
+"measure": "Proportion of patients who have achieved complete response",
+"time_frame": "0-24 weeks",
+"type": "PRIMARY"
+},
+{
+"measure": "Proportion of patients who have achieved partial response",
+"time_frame": "0-24 weeks",
+"type": "PRIMARY"
+}
+],
+"has_results": false
+},
+{
+"nct_id": "NCT07515014",
+"brief_title": "A Study of E6742 in Participants With Systemic Lupus Erythematosus",
+"status": "RECRUITING",
+"phase": [
+"PHASE2"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Systemic Lupus Erythematosus"
+],
+"interventions": [
+"E6742",
+"Placebo"
+],
+"arms": [
+{
+"label": "Placebo",
+"type": "PLACEBO_COMPARATOR",
+"description": null
+},
+{
+"label": "E6742 Dose A",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "E6742 Dose B",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "E6742 Dose C",
+"type": "EXPERIMENTAL",
+"description": null
+}
+],
+"sponsor": "Eisai Co., Ltd.",
+"enrollment": 256,
+"start_date": "2026-03-31",
+"primary_completion_date": "2028-08-05",
+"primary_outcomes": [
+{
+"measure": "Percentage of Participants who Achieve a BICLA Response with Low Dose of OCS (Prednisone or Equivalent) at Week 24",
+"time_frame": "At Week 24",
+"type": "PRIMARY"
+}
+],
+"has_results": false
 }
 ]
 }
