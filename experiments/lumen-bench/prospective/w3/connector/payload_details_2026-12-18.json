@@ -232,6 +232,47 @@
 }
 ],
 "has_results": false
+},
+{
+"nct_id": "NCT07299422",
+"brief_title": "A Study of SHR-2173 in Participants With Systemic Lupus Erythematosus",
+"status": "RECRUITING",
+"phase": [
+"PHASE2"
+],
+"study_type": "INTERVENTIONAL",
+"allocation": "RANDOMIZED",
+"conditions": [
+"Systemic Lupus Erythematosus"
+],
+"interventions": [
+"SHR-2173 Injection",
+"SHR-2173 Injection Placebo"
+],
+"arms": [
+{
+"label": "SHR-2173 Injection Group",
+"type": "EXPERIMENTAL",
+"description": null
+},
+{
+"label": "SHR-2173 Injection Placebo Group",
+"type": "PLACEBO_COMPARATOR",
+"description": null
+}
+],
+"sponsor": "Guangdong Hengrui Pharmaceutical Co., Ltd",
+"enrollment": 248,
+"start_date": "2026-04-03",
+"primary_completion_date": "2028-03",
+"primary_outcomes": [
+{
+"measure": "The proportion of participants achieving Systemic Lupus Erythematosus Responder Index-4 (SRI-4) at Week 24.",
+"time_frame": "At Week 24.",
+"type": "PRIMARY"
+}
+],
+"has_results": false
 }
 ]
 }
