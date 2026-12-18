@@ -1,0 +1,35 @@
+Trial: NCT07968116
+Brief title: To Evaluate the Efficacy and Safety of WD-890 Tablets in Patients With Active SLE
+Official title: A Randomized, Double-blind, Placebo-controlled Multicenter Phase II Clinical Study to Evaluate the Efficacy and Safety of Wd-890 Tablets in Patients With Active Systemic Lupus Erythematosus
+Sponsor: Zhejiang Wenda Pharma Technology LTD.
+Conditions: SLE - Systemic Lupus Erythematosus
+Phase: PHASE2
+Allocation: RANDOMIZED; masking: TRIPLE
+Start date: 2026-08-24
+Enrollment: 100 (ESTIMATED)
+Arms:
+  - WD-890, 6 mg BID [EXPERIMENTAL]: 
+    interventions: Drug: WD-890
+  - Placebo [PLACEBO_COMPARATOR]: 
+    interventions: Drug: Placebo
+  - WD-890, 12 mg QD [EXPERIMENTAL]: 
+    interventions: Drug: WD-890
+Interventions:
+  - DRUG: WD-890: WD-890 is a oral TYK2 inhibitor
+  - DRUG: Placebo: placebo, comparetor
+Primary outcomes:
+  - proportion of participants who meet response criteria for SRI-4 at week 32 (time frame: at week 32)
+Eligibility (first 1500 characters):
+Inclusion Criteria:
+
+\- 1) Signed Written Informed Consent
+
+a) Willing to participate in the study and have the ability to give informed consent b) Willing and able to complete all study-specific procedures and visits 2) Diagnosed ≥ 24 weeks before the screening visit b) Meets the Systemic Lupus International Collaborating Clinics (SLICC) classification criteria for SLE c) One of the following: elevated antinuclear antibodies (ANA) ≥ 1:80 or positive anti-dsDNA (positive includes indeterminate results) or positive anti-Smith (anti-Sm) as determined by the central laboratory d) Total SLEDAI-2K score ≥ 6 points and clinical SLEDAI-2K score ≥ 4 points with joint involvement and/or rash (score must be confirmed by CRS) i) Lupus headache, alopecia, organic brain syndrome, and mucosal ulcers cannot count toward the points required for screening at entry.
+
+ii) Clinical SLEDAI-2K excludes laboratory abnormalities such as hematuria, pyuria,urinary casts, proteinuria, positive anti-dsDNA, decreased complement, thrombocytopenia, and leukopenia. e) At least 1 of the following BILAG-based protocol-specific manifestations of SLE 3)Medications for SLE
+
+a) Background therapy is required for ≥ 12 weeks before the screening visit and must be at a stable dose for ≥ 8 weeks before the screening visit and remain stable until randomization and throughout study participation. Details for specific medications are as follows:
+
+Immunosuppressants (combinations of these are NOT permitted):
+
+* azathiopr
