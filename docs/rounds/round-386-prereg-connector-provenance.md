@@ -1,4 +1,4 @@
-# Round 386 (2026-12-18, 12:23-12:50 UTC) - PREREG: a checkable connector provenance path for the prospective record
+# Round 386 (2026-12-18, 12:23-12:28 UTC) - PREREG: a checkable connector provenance path for the prospective record
 
 **Item:** RT-20261218-1 (reviewer route, commit 93963f3, taken first per rule 13 / AUTONOMOUS-PROMPT line 1).
 **Branch:** rounds-70-72. **Nothing was harvested in this round** - rule 12b, the check runs >= 1 h after the push.
@@ -42,8 +42,8 @@ pushed.
 
 ## Next
 Run `python3 experiments/lumen-bench/prospective/w3/connector/check_connector.py --requery <payload> --out
-experiments/lumen-bench/prospective/w3/connector/connector_check_result.json` in a slot at or after 13:55 UTC
-(the 13:53 slot is too early by two minutes; use the 14:23 slot), after querying the two MANIFEST row 1-2 query strings
+experiments/lumen-bench/prospective/w3/connector/connector_check_result.json` in a slot at or after 13:28 UTC
+(the amendment was pushed 12:28 UTC, so the 13:53 slot is the first eligible one), after querying the two MANIFEST row 1-2 query strings
 through the Clinical Trials connector restricted to the 17 batch-1 NCTs and stamping the payload.
 
 Research and simulation only. Not clinical or drug-development guidance.
