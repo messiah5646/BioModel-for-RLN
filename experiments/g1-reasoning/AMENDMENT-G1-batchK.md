@@ -41,3 +41,15 @@ A one-trial, two-arm batch moves no G1 gate: the re-open n is 20 scored trials a
 2028. The batch is worth freezing only because the forecasts must be made before any outcome exists.
 
 Research and simulation only. Not clinical or drug-development guidance.
+
+## Implementation note (round 394, 2026-12-18 21:55 UTC) - clock NOT restarted, and why
+`build_cards.py` and `render_prompts.py` now carry exactly the arguments s1-s2 specify, and nothing else. This is the
+code the amendment itself pre-registered, not a new change of model, data, rule or inclusion, so it runs under this
+amendment's own clock (push 21:24:41 UTC -> forecasts no earlier than 22:24:41 UTC) rather than restarting it. Round
+392 restarted the W3 clock for a code change that the amendment had NOT specified; that is the difference.
+
+Checks run before the first forecast:
+- With no arguments, `build_cards.py` reproduces the committed 2026-12-04 output byte-identically (36 trials, 60 arms,
+  `git status` clean on cards/, questions.csv and lp_blocks.json).
+- `--only` naming a trial absent from the given freeze raises `NCT99999999 is not in ...` and writes nothing.
+- `--only` naming a trial carded in an earlier batch raises `NCT06791772 already carded in an earlier G1 batch`.

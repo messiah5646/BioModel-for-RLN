@@ -1,11 +1,29 @@
 """G1 (PREREG-G1 s4-s6): build one plain-text trial card + question per trial from the re-fetched CT.gov JSON.
 Writes cards/<NCT>.txt (card only), questions.csv, lp_blocks.json. No outcome data are read (hasResults false 38/38).
 Run: python3 -I experiments/g1-reasoning/build_cards.py   (from repo root)"""
-import json, csv, os, math
+import json, csv, os, math, argparse
+# AMENDMENT-G1-batchK (round 394): --freeze/--only let a later W3 batch be carded with the same functions.
+# With no arguments this file behaves exactly as the committed 2026-12-04 run did.
+_ap = argparse.ArgumentParser()
+_ap.add_argument('--freeze', help='source freeze to card in place of the three 2026-11/12 freezes')
+_ap.add_argument('--only', help='comma-separated NCTs from that freeze')
+_ap.add_argument('--questions', default=None, help='output questions CSV (default questions.csv)')
+_ap.add_argument('--blocks', default=None, help='output LP-block JSON (default lp_blocks.json)')
+A = _ap.parse_args()
 D = 'experiments/g1-reasoning'; P = 'experiments/lumen-bench/prospective'
 REC1 = json.load(open(f'{P}/rec1/frozen_REC1_2026-11-28.json'))
 W3 = json.load(open(f'{P}/w3/frozen_W3_batch1_2026-11-28.json'))
 SLE = json.load(open(f'{P}/w1-sle/frozen_2026-11-26.json'))
+BATCH = None
+if A.freeze:
+    assert A.only, '--freeze needs --only'
+    W3 = json.load(open(A.freeze))
+    BATCH = [n.strip() for n in A.only.split(',') if n.strip()]
+    for n in BATCH:
+        assert n in W3, f'{n} is not in {A.freeze}'                      # guard: --only must name trials in the freeze
+        assert not os.path.exists(f'{D}/cards/{n}.txt'), f'{n} already carded in an earlier G1 batch'
+Q_OUT = A.questions or f'{D}/questions.csv'
+LP_OUT = A.blocks or f'{D}/lp_blocks.json'
 EXCLUDED = {  # listed, not frozen (topline_screen_2026-12-03.md)
     'NCT06559163': 'topline reported ~2026-11-30 (Zenas press release: BICLA primary endpoint missed)',
     'NCT07038382': 'no control arm in armGroups; source freeze: unscorable unless results name a comparator',
@@ -44,7 +62,7 @@ def card(ps):
     return '\n'.join(L)
 rows, lp = [], {}
 meta_p0 = REC1['_meta']['p0_nominal_control_rate']
-for nct in sorted(l.strip() for l in open(f'{D}/trials.txt') if l.strip()):
+for nct in (sorted(BATCH) if BATCH else sorted(l.strip() for l in open(f'{D}/trials.txt') if l.strip())):
     if nct in EXCLUDED: continue
     ps = json.load(open(f'{D}/sources/{nct}.json'))['protocolSection']
     labels = [a['label'] for a in ps['armsInterventionsModule']['armGroups']]
@@ -70,7 +88,7 @@ for nct in sorted(l.strip() for l in open(f'{D}/trials.txt') if l.strip()):
                f"{B:.2f}; nominal control-arm rate p0 {p0:.2f}; anticipated per-arm n {nA:.0f}.")
     for k, (a, c) in enumerate(pairs):
         rows.append({'nct': nct, 'arm_index': k, 'active_arm': a, 'control_arm': c, 'question': q[k], 'P1': f.get('P1', f.get('REC1_style', {}).get('P1')), 'B': B})
-with open(f'{D}/questions.csv', 'w', newline='') as fh:
+with open(Q_OUT, 'w', newline='') as fh:
     w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
-json.dump(lp, open(f'{D}/lp_blocks.json', 'w'), indent=1)
+json.dump(lp, open(LP_OUT, 'w'), indent=1)
 print(len(lp), 'trials,', len(rows), 'arms; excluded:', list(EXCLUDED))
