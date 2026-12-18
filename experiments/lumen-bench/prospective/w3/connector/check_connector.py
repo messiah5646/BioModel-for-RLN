@@ -52,9 +52,18 @@ ALIASES = {
                            'primary_completion_date'],
     'leadSponsor':        ['leadSponsor', 'lead_sponsor', 'sponsor'],
     'hasResults':         ['hasResults', 'has_results', 'results_posted', 'resultsPosted'],
+    # added by AMENDMENT-W3-connector-2 (round 388); used only in the --relaxed control set
+    'startDate':          ['startDateStruct', 'startDate', 'start_date'],
 }
-REQUIRED = list(ALIASES)
+REQUIRED = [f for f in ALIASES if f != 'startDate']
 IMMUTABLE = ['nctId', 'studyType', 'allocation', 'firstPostedDate', 'leadSponsor']
+# AMENDMENT-W3-connector-2 (round 388), POST HOC: the registry first-posted date is recorded by
+# catalogue_w3.py but used by none of its screening rules, so the relaxed set drops it from the
+# required fields and replaces it in the control set with the study start date, which cannot change
+# for a trial that has started. Everything else is unchanged; the default path is byte-for-byte the
+# round-387 test.
+REQUIRED_RELAXED = [f for f in REQUIRED if f != 'firstPostedDate']
+IMMUTABLE_RELAXED = ['nctId', 'studyType', 'allocation', 'startDate', 'leadSponsor']
 MUTABLE_REPORTED = ['briefTitle', 'phases', 'overallStatus', 'enrollmentCount', 'primaryCompletion', 'hasResults']
 
 
@@ -126,40 +135,44 @@ def records_of(payload):
     return recs
 
 
-def run(requery_path):
+def run(requery_path, relaxed=False):
+    required = REQUIRED_RELAXED if relaxed else REQUIRED
+    immutable = IMMUTABLE_RELAXED if relaxed else IMMUTABLE
     ncts, snap = snapshot_records()
     recs = records_of(json.load(open(requery_path)))
-    present = {f: 0 for f in REQUIRED}
+    present = {f: 0 for f in required}
     values = {}
     for n in sorted(ncts):
         r = recs.get(n)
         values[n] = {}
-        for f in REQUIRED:
+        for f in sorted(set(required) | set(immutable)):
             v = deep_get(r, ALIASES[f]) if r is not None else None
             # hasResults False is a legitimate value, not an absence
             if f == 'hasResults' and r is not None and v is None:
                 found = any(a in json.dumps(r) for a in ALIASES[f])
                 v = False if found else None
             values[n][f] = norm(f, v)
-            if v is not None:
+            if v is not None and f in present:
                 present[f] += 1
-    missing = [f for f in REQUIRED if present[f] < MIN_TRIALS]
+    missing = [f for f in required if present[f] < MIN_TRIALS]
 
-    agree, disagree = {f: 0 for f in IMMUTABLE}, {}
+    agree, disagree = {f: 0 for f in immutable}, {}
     for n in sorted(ncts):
         if n not in snap:
             continue
-        for f in IMMUTABLE:
+        for f in immutable:
             want = norm(f, deep_get(snap[n], ALIASES[f]))
             got = values[n][f]
             if got is not None and got == want:
                 agree[f] += 1
             elif got is not None:
                 disagree.setdefault(f, []).append({'nct': n, 'snapshot': want, 'requery': got})
-    control_pass = bool(snap) and all(agree[f] >= MIN_TRIALS for f in IMMUTABLE)
+    control_pass = bool(snap) and all(agree[f] >= MIN_TRIALS for f in immutable)
 
     drift = {}
     for f in MUTABLE_REPORTED:
+        if f not in required:
+            continue
         for n in sorted(ncts):
             if n in snap:
                 want, got = norm(f, deep_get(snap[n], ALIASES[f])), values[n][f]
@@ -168,7 +181,10 @@ def run(requery_path):
 
     verdict = 'USABLE' if not missing and control_pass else ('NOT-EQUIVALENT' if missing else 'CONTROL-FAIL')
     return {
-        'amendment': 'experiments/lumen-bench/prospective/w3/AMENDMENT-W3-connector.md',
+        'amendment': ('experiments/lumen-bench/prospective/w3/AMENDMENT-W3-connector-2.md' if relaxed else
+                      'experiments/lumen-bench/prospective/w3/AMENDMENT-W3-connector.md'),
+        'field_set': 'relaxed (r388, first-posted date dropped; start date in the control set)' if relaxed else
+                     'as pre-registered r386',
         'n_trials_expected': N_EXPECTED, 'n_trials_in_snapshot': len(snap),
         'n_trials_returned': len([n for n in ncts if n in recs]),
         'min_trials_rule': MIN_TRIALS,
@@ -201,6 +217,18 @@ def _selftest():
     bp = os.path.join(d, 'bad.json'); json.dump({'studies': bad}, open(bp, 'w'))
     r3 = run(bp)
     assert r3['verdict'] == 'CONTROL-FAIL', r3['verdict']
+    # (d) relaxed set: a payload with everything but the first-posted date must be USABLE
+    import copy as _c
+    nofp = _c.deepcopy([snap[n] for n in sorted(snap)])
+    for s_ in nofp:
+        s_['protocolSection']['statusModule'].pop('studyFirstPostDateStruct', None)
+        s_['protocolSection']['statusModule'].pop('studyFirstPostDate', None)
+    np_ = os.path.join(d, 'nofp.json'); json.dump({'studies': nofp}, open(np_, 'w'))
+    assert run(np_)['verdict'] == 'NOT-EQUIVALENT', 'default set must still require the first-posted date'
+    rr = run(np_, relaxed=True)
+    assert rr['verdict'] == 'USABLE', (rr['verdict'], rr['fields_missing'], rr['control_agreement'])
+    # and the relaxed set must still catch a thin payload
+    assert run(thin, relaxed=True)['verdict'] == 'NOT-EQUIVALENT'
     print(f'check_connector selftest PASS (snapshot has {len(snap)}/{len(ncts)} batch-1 trials)')
 
 
@@ -208,15 +236,16 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--selftest', action='store_true')
     ap.add_argument('--requery'); ap.add_argument('--out')
+    ap.add_argument('--relaxed', action='store_true', help='AMENDMENT-W3-connector-2 field set (round 388)')
     a = ap.parse_args()
     if a.selftest:
         _selftest(); sys.exit(0)
     if not a.requery:
         ap.error('--requery is required')
-    res = run(a.requery)
+    res = run(a.requery, relaxed=a.relaxed)
     sys.path.insert(0, os.path.join(W3, '..', '..', '..', '..', 'scripts', 'provenance'))
     from stamp import stamp
-    res = stamp(res, prereg='experiments/lumen-bench/prospective/w3/AMENDMENT-W3-connector.md')
+    res = stamp(res, prereg=res['amendment'])
     print(json.dumps(res, indent=1)[:2000])
     if a.out:
         json.dump(res, open(a.out, 'w'), indent=1)
