@@ -37,3 +37,7 @@ pre-registered threshold of 10, and the decision rested on criterion (a) alone.
 Nothing is `[todo]`. The ranked work, per the round-399 decision: the **weekly** `hasResults` check on the 39 frozen
 trials (the 7 overdue ones first) > BQ18 efgartigimod NCT05810948 fixed harvest at each weekly > W-H04 re-check
 2026-12-22 (NCT07760480) > next audit r405. Registry diffs for newly registered trials are **no longer** a priority.
+
+## Notion sync (audit round)
+
+Daily Log entry added for rounds 396-400 (commits 1e12568, ca936f6, 311dbd3, bb210d2, 2bb5996, 85e7fd4); rounds 397-400 appended to the Round log; "Where this stands" updated and retitled "Where this stands (after round 400)". Only material already in the repo was copied; no new claims.
