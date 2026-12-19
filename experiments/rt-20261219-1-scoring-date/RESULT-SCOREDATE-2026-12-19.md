@@ -8,11 +8,11 @@
 | pre-registered criterion | threshold | observed | met |
 |---|---|---|---|
 | (a) frozen trials with primary completion before 2027-07-01 | >= 5 | **18 of 39** | **yes** |
-| (b) screenable results-due unreported lupus trials | >= 10 | 137 upper bound x p 0.069 = **9.5** | **no** |
+| (b) screenable results-due unreported lupus trials | >= 10 | 137 upper bound x p 0.069 = **9.4** | **no** |
 
 Criterion (a) is met more than threefold, so the decision is **TARGET-FINISHING**: the next prospective batch targets
 FINISHING trials rather than new registrations, and the first scoring look gets a dated entry. Criterion (b), computed
-exactly as pre-registered (p = 18 frozen of the 261 candidates the committed W3 screens examined), comes out at 9.5 and
+exactly as pre-registered (p = 18 frozen of the 261 candidates the committed W3 screens examined), comes out at 9.4 and
 does **not** clear 10. A post hoc variant that drops the screens' rule-1 and rule-2b failures from the denominator
 (because the s3b query already excludes results-posted trials) gives p 0.119 and 16.3 — stated here as post hoc and not
 used for the decision, which rests on (a) alone.
