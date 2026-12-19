@@ -1,0 +1,103 @@
+{
+ "_note": "field subset transcribed from the search_trials payload: nct_id, status, primary_completion_date only",
+ "count": 19,
+ "total": 19,
+ "next_page_token": null,
+ "items": [
+  {
+   "nct_id": "NCT06791772",
+   "overall_status": "NOT_YET_RECRUITING",
+   "primary_completion_date": "2026-10"
+  },
+  {
+   "nct_id": "NCT06859931",
+   "overall_status": "NOT_YET_RECRUITING",
+   "primary_completion_date": "2026-12"
+  },
+  {
+   "nct_id": "NCT07038382",
+   "overall_status": "RECRUITING",
+   "primary_completion_date": "2027-01"
+  },
+  {
+   "nct_id": "NCT07044115",
+   "overall_status": "ACTIVE_NOT_RECRUITING",
+   "primary_completion_date": "2025-01-16"
+  },
+  {
+   "nct_id": "NCT07201129",
+   "overall_status": "RECRUITING",
+   "primary_completion_date": "2029-08"
+  },
+  {
+   "nct_id": "NCT07229742",
+   "overall_status": "RECRUITING",
+   "primary_completion_date": "2027-06"
+  },
+  {
+   "nct_id": "NCT07299422",
+   "overall_status": "RECRUITING",
+   "primary_completion_date": "2028-03"
+  },
+  {
+   "nct_id": "NCT07311200",
+   "overall_status": "RECRUITING",
+   "primary_completion_date": "2028-08-31"
+  },
+  {
+   "nct_id": "NCT07363460",
+   "overall_status": "RECRUITING",
+   "primary_completion_date": "2027-11-05"
+  },
+  {
+   "nct_id": "NCT07405970",
+   "overall_status": "RECRUITING",
+   "primary_completion_date": "2028-12"
+  },
+  {
+   "nct_id": "NCT07409181",
+   "overall_status": "RECRUITING",
+   "primary_completion_date": "2029-02-04"
+  },
+  {
+   "nct_id": "NCT07438496",
+   "overall_status": "RECRUITING",
+   "primary_completion_date": "2028-12-06"
+  },
+  {
+   "nct_id": "NCT07447986",
+   "overall_status": "RECRUITING",
+   "primary_completion_date": "2027-09-30"
+  },
+  {
+   "nct_id": "NCT07509892",
+   "overall_status": "RECRUITING",
+   "primary_completion_date": "2027-11"
+  },
+  {
+   "nct_id": "NCT07515014",
+   "overall_status": "RECRUITING",
+   "primary_completion_date": "2028-08-05"
+  },
+  {
+   "nct_id": "NCT07678203",
+   "overall_status": "ACTIVE_NOT_RECRUITING",
+   "primary_completion_date": "2027-01-28"
+  },
+  {
+   "nct_id": "NCT07760155",
+   "overall_status": "NOT_YET_RECRUITING",
+   "primary_completion_date": "2028-03-31"
+  },
+  {
+   "nct_id": "NCT07937501",
+   "overall_status": "NOT_YET_RECRUITING",
+   "primary_completion_date": "2028-11-20"
+  },
+  {
+   "nct_id": "NCT07968116",
+   "overall_status": "RECRUITING",
+   "primary_completion_date": "2028-10-30"
+  }
+ ]
+}
