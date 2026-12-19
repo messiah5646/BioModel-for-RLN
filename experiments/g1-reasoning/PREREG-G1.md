@@ -83,3 +83,13 @@
     (b) Model identity can change between calls; the configured id is recorded per call. (c) The analyst (this loop)
     knows LUMEN's numbers; that is why forecasts come from fresh subagents and LP gets LUMEN's numbers only through
     the fixed block.
+
+---
+
+**ADDENDUM 2026-12-19 (round 397, reviewer item R-20261219-1): per-record model id.** s6's "the run records the
+configured model id" is implemented from this round as a `model` field on every forecast record, read from the
+committed sidecar `experiments/g1-reasoning/MODEL-MAP.tsv` (2026-12-04 freeze = `claude-opus-5-5`; batch K,
+round 396 = `claude-opus-5`); `freeze_g1.py` refuses a batch whose trials are not in the map. The eventual G1
+verdict is therefore about "the configured reasoning models across freezes", and a look reports per-model Brier
+scores beside the pooled ones. Thresholds in s8 are unchanged. Details and limitations:
+`experiments/g1-reasoning/ADDENDUM-G1-model-field.md`.

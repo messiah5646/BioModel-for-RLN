@@ -42,3 +42,9 @@ needs >= 20 scored trials and this trial cannot report before 2028.
 
 Freeze md5 8907b1e88f0fd9b4084ca36a48b746ba, appended to FROZEN-MD5.tsv. Card md5 faf765a1953b494ec4487ed6ae4dc3af,
 committed before any forecast (commit 3f56a43).
+
+**Follow-up (round 397, 2026-12-19).** Disclosure 2 above (the hard-coded `_meta.model_configured`) is now fixed for
+future batches by ADDENDUM-G1-model-field.md: every forecast record carries a `model` field from the committed
+sidecar MODEL-MAP.tsv, and `freeze_g1.py` refuses any batch whose trials are not in that map. The two existing
+freezes are write-once and unchanged, so `frozen_G1_batchK_2026-12-18.json` still reads `claude-opus-5-5` in
+`_meta.model_configured`; the correct value for its 4 new records is `claude-opus-5`, carried by the map.

@@ -41,6 +41,11 @@ IMPL_NOTES = [
     "G1 ADD by both L and LP -> label 'reasoning alone' (L); only LP -> 'reasoning on top of LUMEN's prior'.",
     "G1 final look = any look with >= 50 scored trials; there, no ADD -> FAIL (s3).",
     "G1 P1 and B per trial come from the source freeze: REC1 record, else the W3 batch record's REC1_style block.",
+    "G1 freezes span model versions (ADDENDUM-G1-model-field.md): every record carries `model` from "
+    "experiments/g1-reasoning/MODEL-MAP.tsv (2026-12-04 freeze = claude-opus-5-5, batch K = claude-opus-5). A look "
+    "reports per-model Brier scores beside the pooled ones; the pooled result is labelled 'reasoning model of the "
+    "Claude 5 family as configured at each freeze'. If the per-model scores disagree at a look with >= 20 scored "
+    "trials, the split is reported beside the pooled number and the ADD/FAIL label names the models it rests on.",
     "Press-release rows are scored in the primary and dropped in a sensitivity (as PREREG-W3 s6).",
 ]
 
