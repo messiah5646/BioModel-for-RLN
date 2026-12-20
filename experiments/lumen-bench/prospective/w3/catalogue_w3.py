@@ -4,10 +4,18 @@ Input: raw/ctgov_lupus_open.json (RECRUITING|NOT_YET_RECRUITING|ENROLLING_BY_INV
 (ACTIVE_NOT_RECRUITING|COMPLETED), fetched via scripts/provenance/fetch.sh (MANIFEST.tsv). Rules mirror
 w1-sle/catalogue_w1sle.py, extended to renal trials and open statuses.
 Output: w3_screen.csv (first failed rule per study), w3_candidates.csv (passed registry rules), accrual table on stdout.
+Rule 8 (reportability, AMENDMENT-W3-reportability, rounds 414/417) applies to NEW batches only: a candidate needs an
+INDUSTRY lead sponsor and at least one listed US facility. Pass --no-rule8 to reproduce the rules 1-7 screen that
+batches 1-2 were frozen under. See test_rule8.py.
 """
-import json, re, csv, os
+import json, re, csv, os, sys
 from collections import Counter
 D = os.path.dirname(os.path.abspath(__file__)); B = os.path.join(D, '..', '..')
+# Rule 8 (reportability), AMENDMENT-W3-reportability, rounds 414/417. New batches only:
+# --no-rule8 restores the rules 1-7 screen that batches 1-2 were frozen under, byte-identically.
+RULE8_ON = '--no-rule8' not in sys.argv
+RULE8_STR = '8 reportability (no industry sponsor or no US site)'
+missing_class = []
 seen = set()
 for f in ['resp_table.csv', 'sle/sri4_table.csv', 'sle/bicla_table.csv', 'regdocs/rt4_rows.csv',
           'newtrials/candidates_frozen.csv', 'newtrials/ctgov_candidates.csv']:
@@ -61,6 +69,14 @@ for nct, s in sorted(studies.items()):
     prim = p.get('outcomesModule', {}).get('primaryOutcomes', [])
     resp = [o for o in prim if RESP.search(o.get('measure', '') + ' ' + o.get('description', '')[:300])]
     if not resp: fail('7 primary endpoint not a responder proportion'); continue
+    if RULE8_ON:
+        lead = p.get('sponsorCollaboratorsModule', {}).get('leadSponsor', {}) or {}
+        if 'class' not in lead:
+            missing_class.append(nct)          # absent class FAILS the rule, never passes by default
+        locs = (p.get('contactsLocationsModule', {}) or {}).get('locations', []) or []
+        if lead.get('class') != 'INDUSTRY' or not any(
+                (l.get('country') or '') == 'United States' for l in locs):
+            fail(RULE8_STR); continue
     o = resp[0]
     renal = bool(re.search(r'nephrit|kidney|renal', conds + ' ' + title, re.I))
     cands.append(dict(nct=nct, title=title, renal=int(renal), phase='/'.join(dm.get('phases', [])),
@@ -76,8 +92,24 @@ for nct, s in sorted(studies.items()):
 
 with open(os.path.join(D, 'w3_screen.csv'), 'w', newline='') as f:
     w = csv.DictWriter(f, fieldnames=['nct', 'title', 'failed_rule']); w.writeheader(); w.writerows(screen)
+# Rounds 414/417, disclosed deviation: rule 8 can screen out every trial in a batch, which is a
+# legitimate outcome (AMENDMENT-W3-batchK already allows "no new ids -> no batch this cycle"), and
+# the original line raised IndexError on an empty candidate list. The header is taken from the data
+# whenever there is any, so a non-empty run is byte-identical to before; FIELDS is used only when
+# the list is empty, and is asserted against the data otherwise so the two cannot drift apart.
+FIELDS = ['nct', 'title', 'renal', 'phase', 'status', 'first_posted', 'primary_completion', 'enrolled',
+          'sponsor', 'interventions', 'n_arms', 'ctrl_arms', 'primary_measure', 'primary_timeframe',
+          'primary_weeks', 'nonDA_flag']
+if cands:
+    assert list(cands[0].keys()) == FIELDS, 'FIELDS is out of step with the candidate record'
 with open(os.path.join(D, 'w3_candidates.csv'), 'w', newline='') as f:
-    w = csv.DictWriter(f, fieldnames=list(cands[0].keys())); w.writeheader(); w.writerows(sorted(cands, key=lambda r: r['primary_completion']))
+    w = csv.DictWriter(f, fieldnames=list(cands[0].keys()) if cands else FIELDS)
+    w.writeheader(); w.writerows(sorted(cands, key=lambda r: r['primary_completion']))
 print(Counter(r['failed_rule'] for r in screen)); print('candidates:', len(cands), 'renal:', sum(c['renal'] for c in cands))
+if RULE8_ON:
+    print('rule 8 (reportability) ON; screened out:', sum(1 for r in screen if r['failed_rule'] == RULE8_STR),
+          '| missing leadSponsor.class (failed, not passed):', len(missing_class), sorted(missing_class))
+else:
+    print('rule 8 (reportability) OFF (--no-rule8): rules 1-7 only, as batches 1-2 were screened')
 print('first-posted year:', sorted(Counter(c['first_posted'][:4] for c in cands).items()))
 print('status:', Counter(c['status'] for c in cands))

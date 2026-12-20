@@ -155,4 +155,20 @@ screen. Descriptive, no test claimed; the queued confirmatory version must use t
 labelled a re-description, because testing it on the same 39 re-uses the data that generated the hypothesis.
 See `experiments/rt-20261220-5-us-site-share/`.
 
+## The reportability screen, and what it costs (round 417)
+
+Rule 8 is implemented: a new W3 candidate needs an `INDUSTRY` lead sponsor and at least one listed US facility
+(round 412, 93/108 = 0.861 posted against 126/231 = 0.545 unscreened). Test committed failing first (5b0b8b7); the
+committed 2026-11-28 screen reproduces byte-identically under `--no-rule8`, so batches 1-2 stay reproducible; a payload
+with no sponsor class fails rather than passing, and the tally is printed.
+**The measured cost is the finding.** Applied retrospectively to the committed universe, rule 8 cuts the candidate pool
+from **22 to 5** and removes **all four lupus-nephritis candidates** (NCT07678203, NCT07340463, NCT03673748,
+NCT07937501), with zero failures from a missing sponsor field. This is round 415's STRUCTURAL result from the other
+direction, and it states the project's real trade-off: on today's registrations the prospective record can be scorable,
+or it can be about refractory LN, not both - because the LN trials now registering are largely Chinese and
+investigator-initiated. That is a decision about what the record is for, so it is written into
+`docs/TODO-for-Thomas.md` with three options rather than settled here; rule 8 stays on meanwhile, because reversing a
+pre-registered rule once its cost proved unwelcome is the fitting the amendment forbade.
+See `experiments/lumen-bench/prospective/w3/RESULT-RULE8-2026-12-20.md`.
+
 *Research and simulation only. Not clinical or drug-development guidance.*
