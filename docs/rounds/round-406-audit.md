@@ -31,3 +31,9 @@ story, which is the direction to watch.
   R-20261220-4 (rewrite the preprint's prospective section once R-3 gives it).
 - Unchanged and still scheduled: W1 weekly 2026-12-21 with the BQ18 efgartigimod harvest; W-H04 re-check 2026-12-22.
 - Next audit: round 410.
+
+## Notion sync (done in this round)
+
+Daily Log entry for rounds 401–406 created (page `43c48c61-45ac-81dc-a193-c996c8328057`), the six rounds appended to
+the Round log child page, and "Where this stands" updated and retitled **"Where this stands (after round 406)"**.
+Only material already in the repo was copied across; no new claim was added there.
