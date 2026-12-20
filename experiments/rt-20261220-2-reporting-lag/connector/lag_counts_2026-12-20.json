@@ -1,0 +1,10 @@
+{
+  "transcription_kind": "condensed (query, total) - NOT the connector's full JSON payload",
+  "tool": "mcp__Clinical_Trials__search_trials",
+  "step": "PREREG-LAG s2b: two count_total calls over trials whose primary completion was at least 24 months ago",
+  "calls": [
+    {"query": "AREA[ConditionSearch]lupus AND AREA[Phase](PHASE2 OR PHASE3) AND AREA[DesignAllocation]RANDOMIZED AND AREA[PrimaryCompletionDate]RANGE[MIN,2024-12-20] AND AREA[HasResults]true", "total": 126},
+    {"query": "AREA[ConditionSearch]lupus AND AREA[Phase](PHASE2 OR PHASE3) AND AREA[DesignAllocation]RANDOMIZED AND AREA[PrimaryCompletionDate]RANGE[MIN,2024-12-20] AND AREA[HasResults]false", "total": 105}
+  ],
+  "unposted_at_24_months": {"posted": 126, "unposted": 105, "denominator": 231, "fraction": 0.4545}
+}

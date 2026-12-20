@@ -28,3 +28,4 @@ Detail and n for each line: docs/RESEARCH-LEDGER.md and the round doc named.
 - r260 audit PASS (rounds 256-259)
 - r265 audit PASS (rounds 261-264; r263 overstatement corrected)
 - r404 PUBLOOK: 0 of 7 overdue frozen trials has an extractable published primary endpoint -> CONFIRMED-NO-LOOK (experiments/rt-20261220-1-published-results/)
+- r405 LAG: unposted-at-24-months fraction 105/231 = 0.455 -> DESIGN-UNSOUND; median lag NOT OBTAINABLE (no connector returns results-first-posted) (experiments/rt-20261220-2-reporting-lag/)

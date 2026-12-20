@@ -1,0 +1,11 @@
+{
+  "transcription_kind": "condensed (query, total, field-availability finding) - NOT the connector's full JSON payload",
+  "tool": "mcp__Clinical_Trials__search_trials",
+  "query": "AREA[ConditionSearch]lupus AND AREA[Phase](PHASE2 OR PHASE3) AND AREA[DesignAllocation]RANDOMIZED AND AREA[HasResults]true",
+  "page_size": 5,
+  "count_total": true,
+  "total": 135,
+  "first_page_ids": ["NCT02975336", "NCT02081183", "NCT03978520", "NCT02533570", "NCT01838694"],
+  "fields_present_per_study": ["nct_id", "title", "status", "status_verified_date", "phase", "conditions", "interventions", "sponsor", "collaborators", "enrollment", "start_date", "primary_completion_date", "locations_count", "study_type", "minimum_age", "maximum_age"],
+  "finding": "results_first_posted_date is ABSENT from the search payload. Paging was stopped after the first page because the date the check needs is not in it."
+}

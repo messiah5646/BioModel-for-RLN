@@ -93,4 +93,21 @@ Distinction worth keeping: NCT06559163's topline is publicly known (press releas
 endpoint) and still fails every element of the extractability test - known is not scorable.
 See `experiments/rt-20261219-1-scoring-date/` and `experiments/rt-20261220-1-published-results/`.
 
+## How often do results arrive at all (round 405)
+
+Of lupus phase-2/3 randomised trials whose primary completion was at least 24 months ago (on or before 2024-12-20),
+**126 have posted results and 105 have not: an unposted fraction of 105/231 = 0.455**, against a pre-registered
+DESIGN-UNSOUND threshold of 0.33. The median lag could **not** be measured - no connector surface returns the
+registry's results-first-posted date, in the search payload or in `get_trial_details`, which also voided the
+pre-declared sampling fallback; the lag statistics are UNDERPOWERED as pre-registered (0 trials with both dates) and
+the verdict rests on the unposted-fraction limb alone.
+
+Read together with round 404 (0 of 7 overdue frozen trials published), the registry path is unsound as built and the
+path pre-registered to replace it is empty for the frozen set. The honest statement for the preprint is that **a
+material share of the 39 frozen forecasts may never be scorable from either source**, not that the first look is 2028.
+Not claimed: 0.455 is not the probability that a frozen trial never posts - the denominator is historical, spans
+reporting regimes and includes small investigator-initiated studies; the restricted sponsor-run phase-2 figure is
+queued (R-20261220-3) and is the number the preprint should carry.
+See `experiments/rt-20261220-2-reporting-lag/`.
+
 *Research and simulation only. Not clinical or drug-development guidance.*

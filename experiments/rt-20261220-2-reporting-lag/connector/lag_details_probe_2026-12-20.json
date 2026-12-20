@@ -1,0 +1,8 @@
+{
+  "transcription_kind": "condensed (fields present, finding) - NOT the connector's full JSON payload",
+  "tool": "mcp__Clinical_Trials__get_trial_details",
+  "query": "nct_id=NCT03978520 (probe: does the per-trial payload carry results_first_posted_date?)",
+  "date_fields_present": ["status_verified_date", "start_date", "primary_completion_date", "completion_date"],
+  "has_results": true,
+  "finding": "results_first_posted_date is ABSENT from get_trial_details too. The payload carries has_results and the full results tables, but no date on which results were first posted. The PREREG's pre-declared fallback (get_trial_details on a random sample of 30) therefore cannot supply the missing date either, and s2a is not executable through any connector surface."
+}
