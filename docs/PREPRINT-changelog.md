@@ -42,3 +42,17 @@
 - [x] MBMA comparison (§4; descriptive, post hoc; no comparable held-out errors published) (v0.3.0, round 179).
 - [ ] Audit 180 checks v0.3.0 numbers against the committed files (figures, MBMA check, CURE and F1 rows).
 - (Audit 180 item: done in round 180, see `docs/rounds` / project round-180 doc.)
+
+## 2026-12-20 (round 419) — scorability stated as structural
+
+- §3.3 gains a bullet, and abstract point 4 is rewritten, to carry the measurement rather than the expectation: only
+  **17 of the 39 frozen trials have a listed US site** (0.436, Wilson 0.293–0.590), against a posting rate of 0.861
+  (n 108) for trials that have one. Batches 1–2 are therefore described as **structurally unlikely to report in full**
+  rather than pending or slow.
+- The round-417 figure is added beside it: a reportability screen cuts the candidate universe from 22 trials to 5 and
+  removes all four lupus-nephritis candidates, so the paper now states the trade-off — a prospective lupus record can be
+  scorable or about LN, not both — instead of presenting the screen as a neutral improvement.
+- Round 415's post hoc age gradient is **named as not claimed here**, pending its own pre-registration (round 418).
+- Sources line extended with BQ26, the US-site run and the reportability amendment with its test and code commits.
+- No number was changed, no label upgraded, and no new analysis was run for this edit.
+
