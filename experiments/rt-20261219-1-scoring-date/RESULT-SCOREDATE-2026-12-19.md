@@ -75,3 +75,23 @@ or more since.
 
 **Evidence label:** the counts are Established as registry contents on 2026-12-19 (n 39 frozen trials, 4 stamped
 calls); every statement about *when* trials will report is a forecast, labelled Hypothetical.
+
+---
+
+## Addendum, round 401 (2026-12-20, reviewer item R-20261220-1): the month-only date convention
+
+The reviewer found that "7 already past primary completion" depends on a convention this file never stated. Twelve of
+the 39 completion dates are **month-only** (no day), and the count used in round 399 treats such a date as past only
+**after that month ends** — so 2026-10 counted as past on 2026-12-19, while 2026-12 did not. The convention is now
+stated here, and `dates_39.tsv` carries a `date_precision` column (`day` or `month`) so anyone can recount either way.
+
+**The eighth trial.** Under the other reading — month-only as the first of the month — the list would be 8, the extra
+one being **NCT06859931** (TQB3702, SLE, primary completion 2026-12, status NOT_YET_RECRUITING, last verified
+2024-12). It was correctly outside the round-399 count and outside the stamped `AREA[HasResults]true` call on the
+overdue set. **At the first weekly on or after 2027-01-01 it joins the overdue list, making the count 8, and must be
+included in that weekly's stamped query (which should then list 8 ids).**
+
+Nothing else changes: the "0 of the overdue trials have posted results" statement is unaffected either way, since
+NCT06859931 was never counted among those that had. Its status of NOT_YET_RECRUITING against a 2026-12 completion date
+cannot both be current, which is exactly the mutability this result already flags; if the date moves, the move is
+recorded rather than the count quietly adjusted.
