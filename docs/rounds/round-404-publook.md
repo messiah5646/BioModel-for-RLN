@@ -9,8 +9,8 @@ check of whether they arrive through the literature instead. Counts and citation
 None of the 7 overdue frozen trials (NCT04643470, NCT05039840, NCT05268289, NCT05810948, NCT06559163, NCT06791772,
 NCT07044115) has a published report of its pre-registered primary endpoint with arm-level numbers. Fourteen PubMed
 searches returned 20 candidate articles; all 20 were fetched and all 20 fail element (a) — none reports the frozen
-trial. Twelve reviews, five case reports, one editorial, one preclinical paper, and two RCT reports of *different*
-trials of the same drug (obexelimab NCT02867098 in healthy volunteers; CM313 NCT05465707).
+trial. Eleven reviews, four case reports, one editorial, one genetic-association study, one preclinical paper, and two
+RCT reports of *different* trials of the same drug (obexelimab NCT02867098 in healthy volunteers; CM313 NCT05465707).
 
 Round 399's "no gate can cross before 2028" now rests on two independent sources instead of registry behaviour alone.
 No threshold, forecast or scoring rule changed.

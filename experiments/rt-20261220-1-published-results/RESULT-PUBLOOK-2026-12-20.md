@@ -31,8 +31,8 @@ Full table in `publook_7.tsv`. Summary (according to PubMed):
 | NCT07044115 | MIL62 | 0 | 0 | none | no hit for the committed queries |
 
 All 20 candidate articles were fetched and judged. Every one fails element **(a)** — none reports the frozen trial.
-Twelve are reviews, five are case reports, one is an editorial, one is preclinical, and two are RCT reports of
-*other* trials of the same drug (obexelimab NCT02867098 in healthy volunteers; CM313 NCT05465707 phase Ib/IIa IV).
+Eleven are reviews, four are case reports, one is an editorial, one is a genetic-association study, one is
+preclinical, and two are RCT reports of *other* trials of the same drug (obexelimab NCT02867098 in healthy volunteers; CM313 NCT05465707 phase Ib/IIa IV).
 Because (a) fails everywhere, (b), (c) and (d) were never reached for any trial.
 
 Citations, with DOIs, for the articles named above (PubMed):
@@ -43,6 +43,11 @@ Citations, with DOIs, for the articles named above (PubMed):
 [42842810](https://doi.org/10.1177/09612033261493822),
 [41290616](https://doi.org/10.1038/s41392-025-02487-2).
 Remaining candidates are listed in `connector/pubmed_metadata_2026-12-20.json`.
+
+**Correction (round 406 audit).** The article tally above was first written as twelve reviews and five case reports.
+Re-derived from the committed metadata file it is **eleven reviews and four case reports**, with one genetic-association
+study (PMID 41233983) that the first count folded into "editorial". The total is 20 either way and every one fails
+element (a), so the verdict is unchanged.
 
 ## 3. Deviation from the pre-registration (disclosed)
 

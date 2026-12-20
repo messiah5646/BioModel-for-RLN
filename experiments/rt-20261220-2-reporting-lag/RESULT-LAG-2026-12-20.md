@@ -1,7 +1,7 @@
 # RESULT-LAG (round 405, 2026-12-20): DESIGN-UNSOUND on one limb; the median lag is NOT OBTAINABLE
 
 **Pre-registration:** `PREREG-LAG.md`, commit 511755e, pushed 2026-12-20 12:56:31 UTC.
-**Run:** 2026-12-20 14:49–14:54 UTC, **1 h 53 min** after the PREREG commit (rule 12b satisfied).
+**Run:** 2026-12-20 14:49–14:54 UTC, **1 h 52 min** after the PREREG commit (rule 12b satisfied).
 **Provenance:** 12b-timed (connector provenance). 4 calls, 3 stamped rows, `connector/CONNECTOR-MANIFEST-lag.tsv`.
 **New value:** the first measurement of how long lupus trial results actually take to appear in the registry, against
 which the whole 39-trial prospective design was built without ever being checked.

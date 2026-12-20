@@ -1,6 +1,6 @@
 # Round 405 (2026-12-20) — LAG: nearly half of comparable lupus trials never post results
 
-**Item:** RT-20261220-2, pre-registered at round 403 (commit 511755e, 12:56:31 UTC), run 14:49–14:54 UTC (1 h 53 min later).
+**Item:** RT-20261220-2, pre-registered at round 403 (commit 511755e, 12:56:31 UTC), run 14:49–14:54 UTC (1 h 52 min later).
 **New value:** the project built a 39-trial prospective record on registry postings and never measured how often those
 postings happen. This measures it.
 
