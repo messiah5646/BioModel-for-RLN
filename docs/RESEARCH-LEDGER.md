@@ -110,4 +110,17 @@ reporting regimes and includes small investigator-initiated studies; the restric
 queued (R-20261220-3) and is the number the preprint should carry.
 See `experiments/rt-20261220-2-reporting-lag/`.
 
+## The number that applies to the frozen set (round 408)
+
+Round 405's 0.455 was over all sponsors. Restricting to an **industry lead sponsor** - every other clause identical -
+gives **42 of 146 never posted, 0.288** (enrolment >= 50: 27 of 114, 0.237). The 85 non-industry trials carry 63 of
+the 105 non-postings, so most non-reporting in this field sits outside the population the frozen set belongs to.
+**MATERIAL-RISK** against the pre-registered cut of 0.20, so the substance is unchanged: a material share of the 39
+frozen forecasts may never be scorable from the registry, on the order of 11 of 39 applied naively, and round 404
+showed the literature does not cover the ones already late. The preprint prints 0.288 with 0.455 beside it.
+**Supported (n 146)** as a base rate from a related population, never the frozen set's own rate - "industry lead
+sponsor" is a declared proxy, because the W3 screen also requires a dichotomous primary endpoint that no registry
+field expresses. Round 405's DESIGN-UNSOUND verdict is not withdrawn; it was taken on the wider population.
+See `experiments/rt-20261220-3-restricted-unposted/`.
+
 *Research and simulation only. Not clinical or drug-development guidance.*

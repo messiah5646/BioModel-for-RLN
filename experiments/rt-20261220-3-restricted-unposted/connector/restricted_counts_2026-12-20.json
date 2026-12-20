@@ -1,0 +1,19 @@
+{
+  "transcription_kind": "condensed (query, total) - NOT the connector's full JSON payload",
+  "step": "PREREG-RESTRICTED: primary cut (industry lead sponsor) and secondary cut (industry + enrollment >= 50)",
+  "field_validity": "AREA[LeadSponsorClass]INDUSTRY IS a valid search field - the pre-stated failure mode did not occur.",
+  "primary": [
+    {"query": "AREA[ConditionSearch]lupus AND AREA[Phase](PHASE2 OR PHASE3) AND AREA[DesignAllocation]RANDOMIZED AND AREA[LeadSponsorClass]INDUSTRY AND AREA[PrimaryCompletionDate]RANGE[MIN,2024-12-20] AND AREA[HasResults]true", "total": 104},
+    {"query": "AREA[ConditionSearch]lupus AND AREA[Phase](PHASE2 OR PHASE3) AND AREA[DesignAllocation]RANDOMIZED AND AREA[LeadSponsorClass]INDUSTRY AND AREA[PrimaryCompletionDate]RANGE[MIN,2024-12-20] AND AREA[HasResults]false", "total": 42}
+  ],
+  "secondary": [
+    {"query": "... AND AREA[LeadSponsorClass]INDUSTRY AND AREA[EnrollmentCount]RANGE[50,MAX] AND AREA[PrimaryCompletionDate]RANGE[MIN,2024-12-20] AND AREA[HasResults]true", "total": 87},
+    {"query": "... AND AREA[LeadSponsorClass]INDUSTRY AND AREA[EnrollmentCount]RANGE[50,MAX] AND AREA[PrimaryCompletionDate]RANGE[MIN,2024-12-20] AND AREA[HasResults]false", "total": 27}
+  ],
+  "fractions": {
+    "primary": {"posted": 104, "unposted": 42, "denominator": 146, "fraction": 0.2877},
+    "secondary": {"posted": 87, "unposted": 27, "denominator": 114, "fraction": 0.2368},
+    "round_405_wide": {"posted": 126, "unposted": 105, "denominator": 231, "fraction": 0.4545}
+  },
+  "first_unposted_id_returned": {"primary": "NCT05278663 (E6742, Eisai, n 26, completed 2023-09)", "secondary": "NCT00657189 (MEDI-545, MedImmune, n 87, completed 2010-05)"}
+}

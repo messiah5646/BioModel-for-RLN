@@ -1,0 +1,2 @@
+call_utc	stamp_utc	tool	query	outfile	bytes	md5	transcription	note
+2026-12-20T16:54:00Z	2026-12-20T16:54:03Z	mcp__Clinical_Trials__search_trials	PREREG-RESTRICTED: 4 count_total calls - industry lead sponsor, HasResults true/false, then the same with enrollment >= 50	restricted_counts_2026-12-20.json	1704	693e89df04978fa79080d2396837d920	agent-written (not byte-exact HTTP)	4 calls; block-level call_utc to the minute, not per-call clock readings. Condensed transcription (query, total).
