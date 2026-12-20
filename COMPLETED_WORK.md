@@ -32,3 +32,4 @@ Detail and n for each line: docs/RESEARCH-LEDGER.md and the round doc named.
 - r408 RESTRICTED: industry-restricted unposted-at-24-months fraction 42/146 = 0.288 (vs 0.455 all sponsors) -> MATERIAL-RISK (experiments/rt-20261220-3-restricted-unposted/)
 - r412 BQ26: industry lead sponsor + >= 1 US site -> 93/108 = 0.861 posted (vs 0.712 industry-only, 0.545 unscreened) -> SCREENABLE (experiments/bq26-posting-propensity/)
 - r415 USSITE: 17 of 39 frozen trials have a US site (0.436) -> STRUCTURAL; post hoc, newer registrations 3/19 vs older 14/20 (experiments/rt-20261220-5-us-site-share/)
+- r416 audit of 411-415: PASS, one correction (NCT id order is a proxy for registration order, not an identity); docs/rounds/round-416-audit.md

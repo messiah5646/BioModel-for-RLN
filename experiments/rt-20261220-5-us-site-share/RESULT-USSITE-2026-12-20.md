@@ -34,8 +34,11 @@ correctly and missed zanubrutinib. It is now a measurement, which is the only re
 
 ## 3. Post hoc, not pre-registered, and the most important thing in this run
 
-The two chunks were defined by the committed file's order, which is sorted by NCT id — and NCT ids run in
-registration order. The chunk split is therefore accidentally a **time split**, and the two halves differ sharply:
+The two chunks were defined by the committed file's order, which is sorted by NCT id — and NCT ids are assigned in
+broadly increasing order as trials register, so id order is a close but **imperfect proxy** for registration order
+(round-416 correction: the first version of this line said NCT ids *run in* registration order, which is tidier than
+the truth; ids are allocated in blocks and no connector path returns the registry first-posted date to check it,
+round 387). The chunk split is therefore an approximate **time split**, and the two halves differ sharply:
 
 | chunk | ids | with a US site | fraction | 95% CI |
 |---|---|---|---|---|

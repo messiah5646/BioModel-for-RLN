@@ -23,7 +23,8 @@ being asserted.
 
 ## Post hoc, not pre-registered — and the most important finding here
 
-The two chunks follow the committed file's id order, and NCT ids run in registration order, so the split is
+The two chunks follow the committed file's id order, and NCT ids are assigned in broadly increasing order as trials
+register, so id order is a close but imperfect proxy for registration order (corrected in round 416) and the split is
 accidentally a time split:
 
 | chunk | ids | US site | fraction | 95% CI |

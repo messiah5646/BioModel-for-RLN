@@ -147,7 +147,8 @@ the pre-registered 0.60 threshold) -> **STRUCTURAL**: batches 1-2 are structural
 than merely pending, and round 412's 0.861 posting rate does not apply to the record as it stands. Four of the seven
 overdue trials have no US site (zanubrutinib, the Chinese efgartigimod study, CM313, MIL62).
 **Post hoc, explicitly not pre-registered, and the sharpest thing in the run:** the chunks followed NCT-id order,
-which is registration order, so they are accidentally a time split - older registrations 14/20 = 0.700 have a US site
+which is a close but imperfect proxy for registration order (round-416 correction), so they are approximately a time
+split - older registrations 14/20 = 0.700 have a US site
 against newer 3/19 = 0.158. If that holds, the project's own diff-based batch growth has been selecting against its
 own scorability and doing so faster over time, which would mean the growth procedure needs changing and not only the
 screen. Descriptive, no test claimed; the queued confirmatory version must use trials outside the frozen 39 or be
