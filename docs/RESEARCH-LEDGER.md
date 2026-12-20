@@ -140,4 +140,18 @@ predicts best, so screened batches answer a narrower question than batches 1-2 a
 Corollary, queued and NOT measured: several overdue frozen trials appear to be run wholly outside the US, which would
 make batches 1-2 structurally unlikely to report rather than slow. See `experiments/bq26-posting-propensity/`.
 
+## Which side of the feature does the frozen record sit on? (round 415)
+
+The wrong side. **17 of the 39 frozen trials have at least one US site** (0.436; Wilson 0.293-0.590, upper bound below
+the pre-registered 0.60 threshold) -> **STRUCTURAL**: batches 1-2 are structurally unlikely to report in full rather
+than merely pending, and round 412's 0.861 posting rate does not apply to the record as it stands. Four of the seven
+overdue trials have no US site (zanubrutinib, the Chinese efgartigimod study, CM313, MIL62).
+**Post hoc, explicitly not pre-registered, and the sharpest thing in the run:** the chunks followed NCT-id order,
+which is registration order, so they are accidentally a time split - older registrations 14/20 = 0.700 have a US site
+against newer 3/19 = 0.158. If that holds, the project's own diff-based batch growth has been selecting against its
+own scorability and doing so faster over time, which would mean the growth procedure needs changing and not only the
+screen. Descriptive, no test claimed; the queued confirmatory version must use trials outside the frozen 39 or be
+labelled a re-description, because testing it on the same 39 re-uses the data that generated the hypothesis.
+See `experiments/rt-20261220-5-us-site-share/`.
+
 *Research and simulation only. Not clinical or drug-development guidance.*

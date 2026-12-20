@@ -1,0 +1,18 @@
+{
+  "transcription_kind": "condensed (query, total, matched ids) - NOT the connector's full JSON payload",
+  "tool": "mcp__Clinical_Trials__search_trials",
+  "source_of_ids": "experiments/rt-20261219-1-scoring-date/universe_39.txt, md5 eb73443c96c24150f57b1296409d30e4, in its committed order",
+  "field_validity": "AREA[LocationCountry] DOES combine with AREA[NCTId] in one query; the pre-registered fallback to the committed cards was not needed.",
+  "chunks": [
+    {"chunk": 1, "ids": 20, "control_total": 20, "us_site_total": 14,
+     "us_site_ids": ["NCT05039619","NCT05039840","NCT05126277","NCT05138133","NCT05201469","NCT05268289","NCT05624749","NCT05639114","NCT05648500","NCT05672576","NCT05835310","NCT05843643","NCT06559163","NCT06617325"],
+     "no_us_site_ids": ["NCT03673748","NCT04643470","NCT05810948","NCT06015230","NCT06406205","NCT06535412"]},
+    {"chunk": 2, "ids": 19, "control_total": 19, "us_site_total": 3,
+     "us_site_ids": ["NCT07201129","NCT07409181","NCT07438496"],
+     "no_us_site_ids": ["NCT06791772","NCT06859931","NCT07038382","NCT07044115","NCT07229742","NCT07299422","NCT07311200","NCT07363460","NCT07405970","NCT07447986","NCT07509892","NCT07515014","NCT07678203","NCT07760155","NCT07937501","NCT07968116"]}
+  ],
+  "secondary_overdue_7": {"control_total": 7, "us_site_total": 3,
+     "us_site_ids": ["NCT05039840","NCT05268289","NCT06559163"],
+     "no_us_site_ids": ["NCT04643470","NCT05810948","NCT06791772","NCT07044115"]},
+  "totals": {"us_site": 17, "n": 39, "fraction": 0.4359, "controls_all_full": true}
+}
