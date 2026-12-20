@@ -77,4 +77,20 @@ its provenance standard rests on a post hoc amendment. See `experiments/lumen-be
 (`RESULT-connector.md`, `RESULT-connector-2.md`). The re-open gates (CAL1 50, O1/O3 50, W1-SLE and REC1 5, G1 20, RT-SITE 10)
 are reachable again.
 
+## When the prospective record can be scored (rounds 399, 404)
+
+Round 399 (connector, 4 stamped calls): 18 of the 39 frozen trials have primary completion before 2027-07-01, but
+**7 are already past primary completion and none has posted results** (three of them 17-23 months late). The binding
+constraint is the reporting lag, not the completion date.
+
+Round 404 (PubMed, 18 stamped calls): those same 7 trials have **no published, arm-level report of their
+pre-registered primary endpoint either** - 0 of 7, against a pre-registered threshold of 3. All 20 candidate articles
+are reviews, case reports, an editorial, a preclinical paper, or reports of *different* trials of the same drug.
+So **CONFIRMED-NO-LOOK**: no scoring look is possible before 2028 on either source, and the preprint says so plainly
+instead of leaving the prospective line open-ended. Disclosed deviation: the bioRxiv connector has no keyword search,
+so the pre-registered preprint step could not run; it could only have added hits, so 0 is an upper bound.
+Distinction worth keeping: NCT06559163's topline is publicly known (press release: SunStone missed its primary BICLA
+endpoint) and still fails every element of the extractability test - known is not scorable.
+See `experiments/rt-20261219-1-scoring-date/` and `experiments/rt-20261220-1-published-results/`.
+
 *Research and simulation only. Not clinical or drug-development guidance.*

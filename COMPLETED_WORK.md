@@ -27,3 +27,4 @@ Detail and n for each line: docs/RESEARCH-LEDGER.md and the round doc named.
 - r255 audit PASS + S4-share correction (experiments/audit-r255/AUDIT-r255.md)
 - r260 audit PASS (rounds 256-259)
 - r265 audit PASS (rounds 261-264; r263 overstatement corrected)
+- r404 PUBLOOK: 0 of 7 overdue frozen trials has an extractable published primary endpoint -> CONFIRMED-NO-LOOK (experiments/rt-20261220-1-published-results/)

@@ -1,0 +1,28 @@
+{
+  "transcription_kind": "condensed (pmid, title, article_types, trial registered in the article, verdict) - NOT the connector's full JSON payload",
+  "tool": "mcp__PubMed__get_article_metadata",
+  "query_form": "PREREG-PUBLOOK s3: metadata for every candidate pmid returned by steps 1-2, to judge (a)-(d)",
+  "articles": [
+    {"pmid": "37528520", "title": "Management of Lupus Nephritis: New Treatments and Updated Guidelines", "types": ["Review"], "reports_trial": null, "fails": "a"},
+    {"pmid": "39899371", "title": "What Are Baskets, Umbrellas, and Platforms Doing in Nephrology Clinical Trials?", "types": ["Journal Article (editorial/commentary)"], "reports_trial": null, "fails": "a"},
+    {"pmid": "41233983", "title": "Single-cell transcriptome-wide Mendelian randomization and colocalization reveal cell-specific mechanisms in SLE", "types": ["Journal Article"], "reports_trial": null, "fails": "a"},
+    {"pmid": "39169436", "title": "Targeting Bruton's tyrosine kinase (BTK) as a signaling pathway in immune-mediated diseases", "types": ["Review"], "reports_trial": null, "fails": "a"},
+    {"pmid": "39649860", "title": "Frexalimab (SAR441344) as a potential multiautoimmune disorder tackling mAB targeting the CD40-CD40L pathway undergoing clinical trials: a review", "types": ["Review"], "reports_trial": null, "fails": "a"},
+    {"pmid": "42710066", "title": "Complement targeting in autoimmune diseases", "types": ["Review"], "reports_trial": null, "fails": "a"},
+    {"pmid": "41587026", "title": "IgA Nephropathy in Adults: A Review", "types": ["Review"], "reports_trial": null, "fails": "a"},
+    {"pmid": "41493087", "title": "Nephrology highlights in 2025", "types": ["Journal Article (review)"], "reports_trial": null, "fails": "a"},
+    {"pmid": "41961736", "title": "New Anticomplement Drugs in Nephrology: Mechanism and Indication", "types": ["Review"], "reports_trial": null, "fails": "a"},
+    {"pmid": "40996634", "title": "Iptacopan/LNP023 and rituximab as rescue therapy in a patient with SLE-associated aHUS", "types": ["Case Reports"], "reports_trial": null, "fails": "a, c, d"},
+    {"pmid": "43061234", "title": "Autoimmune Overlap of SLE and Myasthenia Gravis: A Case Report", "types": ["Case Reports"], "reports_trial": null, "fails": "a, c, d"},
+    {"pmid": "42922945", "title": "Neurexin-3alpha IgG-mediated autoimmune encephalitis: case report and review", "types": ["Case Reports", "Review"], "reports_trial": null, "fails": "a, c, d"},
+    {"pmid": "42836361", "title": "Targeted therapies in pemphigus vulgaris: Emerging horizons beyond rituximab", "types": ["Review"], "reports_trial": null, "fails": "a (wrong disease)"},
+    {"pmid": "42471968", "title": "Perioperative Use of Efgartigimod Alfa ... in a Kidney Transplant Recipient", "types": ["Case Reports"], "reports_trial": null, "fails": "a, c, d"},
+    {"pmid": "42257855", "title": "Targeting FcRn for immunomodulation ... in autoimmune inflammatory rheumatic diseases", "types": ["Review"], "reports_trial": null, "fails": "a"},
+    {"pmid": "41112287", "title": "From promise to practice: evaluating the clinical impact of FcRn inhibition", "types": ["Review"], "reports_trial": null, "fails": "a"},
+    {"pmid": "42842810", "title": "Beyond monospecificity in SLE: Emerging roles of bispecific and trispecific antibodies", "types": ["Review"], "reports_trial": null, "fails": "a"},
+    {"pmid": "39636565", "title": "Pharmacokinetics ... of Obexelimab Following Subcutaneous Administration in Healthy Japanese and Non-Japanese Volunteers", "types": ["Clinical Trial, Phase I", "RCT"], "reports_trial": "NCT02867098", "fails": "a (different trial; healthy volunteers)"},
+    {"pmid": "41290616", "title": "Anti-CD38 monoclonal antibody CM313 for SLE: a randomized, double-blind, placebo-controlled phase Ib/IIa trial", "types": ["RCT", "Phase I", "Phase II"], "reports_trial": "NCT05465707", "fails": "a (different trial: IV phase Ib/IIa, not the frozen NCT06791772 SC phase II)"},
+    {"pmid": "38765013", "title": "Preclinical characterization of a novel investigational monoclonal antibody CM313", "types": ["Journal Article (preclinical)"], "reports_trial": null, "fails": "a"}
+  ],
+  "note": "All 20 candidate pmids returned by steps 1-2 were fetched and judged against (a)-(d). None reports the frozen trial."
+}

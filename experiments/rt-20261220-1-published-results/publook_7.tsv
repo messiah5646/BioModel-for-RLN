@@ -1,0 +1,8 @@
+nct	intervention	step1_bare_nct_hits	step2_intervention_hits	best_candidate	extractable	which_of_a_to_d_failed
+NCT04643470	zanubrutinib	0	2	PMID 41233983 (sc-eQTL MR in SLE; mentions zanubrutinib as a BLK-targeting drug)	no	(a) no article reports this trial
+NCT05039840	frexalimab (SAR441344)	1	1	PMID 39899371 (editorial on basket/umbrella/platform nephrology trials)	no	(a) no article reports this trial
+NCT05268289	iptacopan (LNP023)	1	5	PMID 37528520 (2023 LN management review, names the trial as ongoing)	no	(a) no article reports this trial's results
+NCT05810948	efgartigimod	0	6	PMID 42471968 (efgartigimod case report, APS kidney transplant)	no	(a) no article reports this trial
+NCT06559163	obexelimab	0	2	PMID 42842810 (review; states the SunStone phase 2 missed its primary endpoint)	no	(a) review, not a trial report; (c) no arm-level numbers; (d) no control-arm numbers
+NCT06791772	CM313 (SC)	0	2	PMID 41290616 (CM313 phase Ib/IIa RCT in SLE - NCT05465707, a DIFFERENT trial)	no	(a) reports another trial of the same drug, not the frozen one
+NCT07044115	MIL62	0	0	none	no	(a) no hit for the committed queries

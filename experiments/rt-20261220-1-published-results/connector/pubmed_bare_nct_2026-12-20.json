@@ -1,0 +1,14 @@
+{
+  "transcription_kind": "condensed (query, total count, pmid list) - NOT the connector's full JSON payload",
+  "tool": "mcp__PubMed__search_articles",
+  "query_form": "PREREG-PUBLOOK s3 step 1: the bare NCT id",
+  "calls": [
+    {"query": "NCT04643470", "count": 0, "pmids": [], "note": "PubMed reported it could not search this term as written"},
+    {"query": "NCT05039840", "count": 1, "pmids": ["39899371"]},
+    {"query": "NCT05268289", "count": 1, "pmids": ["37528520"]},
+    {"query": "NCT05810948", "count": 0, "pmids": [], "note": "PubMed reported it could not search this term as written"},
+    {"query": "NCT06559163", "count": 0, "pmids": []},
+    {"query": "NCT06791772", "count": 0, "pmids": []},
+    {"query": "NCT07044115", "count": 0, "pmids": []}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "transcription_kind": "condensed (query, total count, pmid list) - NOT the connector's full JSON payload",
+  "tool": "mcp__PubMed__search_articles",
+  "query_form": "PREREG-PUBLOOK s3 step 2: <intervention> AND (lupus nephritis OR systemic lupus erythematosus), from 2024-01-01, sorted by publication date",
+  "calls": [
+    {"nct": "NCT04643470", "query": "zanubrutinib AND (lupus nephritis OR systemic lupus erythematosus)", "count": 2, "pmids": ["41233983", "39169436"]},
+    {"nct": "NCT05039840", "query": "SAR441344 AND (lupus nephritis OR systemic lupus erythematosus)", "count": 1, "pmids": ["39649860"]},
+    {"nct": "NCT05268289", "query": "iptacopan AND (lupus nephritis OR systemic lupus erythematosus)", "count": 5, "pmids": ["42710066", "41587026", "41493087", "41961736", "40996634"]},
+    {"nct": "NCT05810948", "query": "efgartigimod AND (lupus nephritis OR systemic lupus erythematosus)", "count": 6, "pmids": ["43061234", "42922945", "42836361", "42471968", "42257855", "41112287"]},
+    {"nct": "NCT06559163", "query": "obexelimab AND (lupus nephritis OR systemic lupus erythematosus)", "count": 2, "pmids": ["42842810", "39636565"]},
+    {"nct": "NCT06791772", "query": "CM313 AND (lupus nephritis OR systemic lupus erythematosus)", "count": 2, "pmids": ["41290616", "38765013"]},
+    {"nct": "NCT07044115", "query": "MIL62 AND (lupus nephritis OR systemic lupus erythematosus)", "count": 0, "pmids": []}
+  ]
+}
