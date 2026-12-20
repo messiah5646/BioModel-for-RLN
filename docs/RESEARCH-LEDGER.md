@@ -123,4 +123,21 @@ sponsor" is a declared proxy, because the W3 screen also requires a dichotomous 
 field expresses. Round 405's DESIGN-UNSOUND verdict is not withdrawn; it was taken on the wider population.
 See `experiments/rt-20261220-3-restricted-unposted/`.
 
+## Is the design repairable? (BQ26, round 412)
+
+Yes, by selection, and the lever is a legal obligation rather than trial size. Posted fraction over the same base
+population as rounds 405 and 408: unscreened 126/231 = 0.545; industry lead sponsor 104/146 = 0.712; **industry plus
+at least one US trial site 93/108 = 0.861** (Wilson 0.783-0.914) - **SCREENABLE** against the pre-registered cut of
+0.85 on n >= 40. Phase 3 adds +0.013 over industry sponsorship (nothing) and enrolment >= 200 adds +0.079 and misses
+the cut, while a US site adds +0.149; adding enrolment on top of the US filter moves the fraction by 0.001 and halves
+the pool, so the **simplest rule is the strongest**. Reading: FDAAA applicability, the only mechanism by which a
+sponsor must post, is what moves posting - **Emerging**, inferred from the pattern across features, not tested, and a
+US site also correlates with sponsor size and regulatory intent. **Supported (n 108)** as a base rate, never a fitted
+model. Stated against interest: the interval does not stay above 0.85, so at its lower bound a 24-trial batch expects
+18.8 postings and still misses a 20-trial gate; this is never reported as "at least 85% will post". Declared cost of
+the repair: a US-site screen over-weights trials run for US registration, which are also the trials a pooled prior
+predicts best, so screened batches answer a narrower question than batches 1-2 and are never pooled with them.
+Corollary, queued and NOT measured: several overdue frozen trials appear to be run wholly outside the US, which would
+make batches 1-2 structurally unlikely to report rather than slow. See `experiments/bq26-posting-propensity/`.
+
 *Research and simulation only. Not clinical or drug-development guidance.*

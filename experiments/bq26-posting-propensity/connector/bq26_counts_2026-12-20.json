@@ -1,0 +1,15 @@
+{
+  "transcription_kind": "condensed (feature, query tail, totals) - NOT the connector's full JSON payload",
+  "tool": "mcp__Clinical_Trials__search_trials",
+  "base_population": "AREA[ConditionSearch]lupus AND AREA[Phase](PHASE2 OR PHASE3) AND AREA[DesignAllocation]RANDOMIZED AND AREA[PrimaryCompletionDate]RANGE[MIN,2024-12-20]  (identical to rounds 405 and 408)",
+  "field_validity": "AREA[LeadSponsorClass], AREA[LocationCountry] and AREA[EnrollmentCount] are all valid search fields; no feature had to be dropped.",
+  "features": [
+    {"id": 1, "feature": "AREA[LeadSponsorClass]INDUSTRY", "posted": 104, "unposted": 42, "n": 146, "posted_fraction": 0.7123, "source": "carried in from round 408, not re-queried"},
+    {"id": 2, "feature": "AREA[LeadSponsorClass]INDUSTRY AND AREA[Phase]PHASE3", "posted": 37, "unposted": 14, "n": 51, "posted_fraction": 0.7255},
+    {"id": 3, "feature": "AREA[LeadSponsorClass]INDUSTRY AND AREA[EnrollmentCount]RANGE[200,MAX]", "posted": 53, "unposted": 14, "n": 67, "posted_fraction": 0.7910},
+    {"id": 4, "feature": "AREA[LeadSponsorClass]INDUSTRY AND AREA[LocationCountry]\"United States\"", "posted": 93, "unposted": 15, "n": 108, "posted_fraction": 0.8611},
+    {"id": 5, "feature": "feature 4 AND AREA[EnrollmentCount]RANGE[200,MAX]", "posted": 50, "unposted": 8, "n": 58, "posted_fraction": 0.8621}
+  ],
+  "baselines": {"unscreened_round_405": {"posted": 126, "n": 231, "fraction": 0.5455}, "industry_only_round_408": {"posted": 104, "n": 146, "fraction": 0.7123}},
+  "first_unposted_id_returned": {"f2": "NCT02514967 (blisibimod, Anthera, n 3, terminated)", "f3": "NCT04882878 (nipocalimab, Janssen, n 228, completed 2024-04)", "f4": "NCT00657189 (MEDI-545, MedImmune, n 87)", "f5": "NCT04882878"}
+}
