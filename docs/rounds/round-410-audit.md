@@ -22,3 +22,9 @@ numbers that had already passed round 406.
 Queue holds **0 `[todo]`**. Next scheduled: W1 weekly 2026-12-21 (connector `hasResults` over the 39 frozen trials,
 the 7 overdue first, with the BQ18 efgartigimod NCT05810948 fixed harvest); W-H04 re-check 2026-12-22 (NCT07760480);
 next audit round 415. A new big question is pre-registered this slot as round 411.
+
+## Notion sync (done in this round)
+
+Daily Log entry for rounds 407–411 created (page `43c48c61-45ac-81ad-a589-c99946355720`), the five rounds appended to
+the Round log child page, and "Where this stands" updated and retitled **"Where this stands (after round 411)"**.
+Only material already in the repo was copied across; no new claim was added there.
