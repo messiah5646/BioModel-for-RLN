@@ -171,4 +171,20 @@ investigator-initiated. That is a decision about what the record is for, so it i
 pre-registered rule once its cost proved unwelcome is the fitting the amendment forbade.
 See `experiments/lumen-bench/prospective/w3/RESULT-RULE8-2026-12-20.md`.
 
+## Is the US-site share of registering lupus trials really falling? (round 420)
+
+**INCONCLUSIVE** by the pre-registered rules. Over the 259 studies of the committed 2026-11-28 pull (all with a registry
+first-posted date, 250 with a locations key, no connector call), the US-site share trends **downward in every cut** -
+primary p 0.00047, sensitivity p 0.0042, and p 0.0187 with the 37 overlapping frozen trials removed. But the
+pre-registered verdict also required a period gap of at least 10 points, and on the de-overlapped set - which section 6
+of the PREREG made binding - the gap is **9.84 points**. Disclosed: the PREREG's NO-DECLINE and INCONCLUSIVE branches
+both matched this result, the more specific clause was taken, and that choice spares a withdrawal of round 415's
+observation, so it runs in the project's favour; under the other reading that observation would be withdrawn outright.
+Also disclosed: the run began 55 minutes after the PREREG, not 60, so it is labelled **12b-short**.
+**What is true apart from the labels:** the direction is real and the magnitude is about a fifth of what round 415
+implied (54-point gap claimed, 9.84 measured), the drift sits in 2023-2026 where the pre-stated incompleteness bias
+lives, and the frozen record at 0.436 sits **below** the landscape at 0.636 rather than merely tracking its decline -
+a sharper statement than the trend, and one that needed no test. Batch growth is not redesigned; nothing is upgraded.
+See `experiments/rt-20261220-7-ussite-trend/`.
+
 *Research and simulation only. Not clinical or drug-development guidance.*

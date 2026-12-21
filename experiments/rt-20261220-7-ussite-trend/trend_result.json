@@ -1,0 +1,90 @@
+{
+ "counts": {
+  "total": 259,
+  "dated": 259,
+  "primary": 250
+ },
+ "overlap_with_frozen": [
+  "NCT03673748",
+  "NCT04643470",
+  "NCT05039619",
+  "NCT05039840",
+  "NCT05126277",
+  "NCT05138133",
+  "NCT05201469",
+  "NCT05624749",
+  "NCT05639114",
+  "NCT05648500",
+  "NCT05672576",
+  "NCT05810948",
+  "NCT05835310",
+  "NCT05843643",
+  "NCT06015230",
+  "NCT06406205",
+  "NCT06535412",
+  "NCT06559163",
+  "NCT06617325",
+  "NCT06791772",
+  "NCT06859931",
+  "NCT07038382",
+  "NCT07044115",
+  "NCT07201129",
+  "NCT07229742",
+  "NCT07299422",
+  "NCT07311200",
+  "NCT07363460",
+  "NCT07405970",
+  "NCT07409181",
+  "NCT07438496",
+  "NCT07447986",
+  "NCT07509892",
+  "NCT07515014",
+  "NCT07678203",
+  "NCT07760155",
+  "NCT07937501"
+ ],
+ "results": {
+  "primary": {
+   "label": "PRIMARY - 250 studies with both fields",
+   "n": 250,
+   "k": 159,
+   "z": -3.497193733942177,
+   "p": 0.00047018024390397335,
+   "period": {
+    "early_k": 71,
+    "early_n": 98,
+    "late_k": 88,
+    "late_n": 152,
+    "diff": -0.14554242749731472
+   }
+  },
+  "sensitivity": {
+   "label": "SENSITIVITY - the 9 missing-locations studies counted as no US site",
+   "n": 259,
+   "k": 159,
+   "z": -2.8614647602813674,
+   "p": 0.004216883800004543,
+   "period": {
+    "early_k": 71,
+    "early_n": 102,
+    "late_k": 88,
+    "late_n": 157,
+    "diff": -0.13556887723242161
+   }
+  },
+  "no_frozen": {
+   "label": "WITHOUT the frozen 39 (the hypothesis-generating trials)",
+   "n": 213,
+   "k": 143,
+   "z": -2.3520061903724994,
+   "p": 0.018672464183877423,
+   "period": {
+    "early_k": 71,
+    "early_n": 98,
+    "late_k": 72,
+    "late_n": 115,
+    "diff": -0.0984028393966282
+   }
+  }
+ }
+}

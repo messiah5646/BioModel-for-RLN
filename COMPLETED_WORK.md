@@ -34,3 +34,4 @@ Detail and n for each line: docs/RESEARCH-LEDGER.md and the round doc named.
 - r415 USSITE: 17 of 39 frozen trials have a US site (0.436) -> STRUCTURAL; post hoc, newer registrations 3/19 vs older 14/20 (experiments/rt-20261220-5-us-site-share/)
 - r416 audit of 411-415: PASS, one correction (NCT id order is a proxy for registration order, not an identity); docs/rounds/round-416-audit.md
 - r417 rule 8 (reportability) coded, tests first, old screen byte-identical under --no-rule8; measured cost 22 -> 5 candidates and 4 -> 0 renal, decision put to Thomas
+- r420 TREND: US-site decline real in direction (p 0.0187 de-overlapped) but 9.84 points vs a 10-point threshold -> INCONCLUSIVE; batch growth not redesigned; 12b-short (55 min) and a PREREG branch conflict both disclosed
