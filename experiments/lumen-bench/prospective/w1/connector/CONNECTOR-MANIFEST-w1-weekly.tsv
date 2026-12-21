@@ -1,0 +1,2 @@
+call_utc	stamp_utc	tool	query	outfile	bytes	md5	transcription	note
+2026-12-21T01:24:00Z	2026-12-21T01:24:37Z	mcp__Clinical_Trials__search_trials + mcp__PubMed__search_articles	W1 weekly 2026-12-21: AREA[NCTId](39 frozen, 3 chunks) AND AREA[HasResults]true; 2 findability controls; lupus ph2/3 randomised HasResults positive control; PubMed 'efgartigimod AND "lupus nephritis"'	w1_weekly_2026-12-21.json	1230	d4089048efa847d6272f83a09740db54	agent-written (not byte-exact HTTP)	7 calls; 0 of 39 posted, 0 of 7 overdue posted; controls 20/20, 19/19, positive control 135

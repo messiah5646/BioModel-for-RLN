@@ -36,3 +36,4 @@ Detail and n for each line: docs/RESEARCH-LEDGER.md and the round doc named.
 - r417 rule 8 (reportability) coded, tests first, old screen byte-identical under --no-rule8; measured cost 22 -> 5 candidates and 4 -> 0 renal, decision put to Thomas
 - r420 TREND: US-site decline real in direction (p 0.0187 de-overlapped) but 9.84 points vs a 10-point threshold -> INCONCLUSIVE; batch growth not redesigned; PREREG branch conflict disclosed; the self-reported 12b shortfall withdrawn at r421 (the gap was 60 min 22 s)
 - r421 audit of 416-420 + R-20261221-1: PASS; withdrew round 420's false self-reported 12b breach (the gap was 60 min 22 s); all eight gaps in 398-420 verified from commit timestamps
+- r422 W1 weekly: 0/39 posted, 0/7 overdue, BQ18 still UNAVAILABLE; controls all full; next weekly 2026-12-28

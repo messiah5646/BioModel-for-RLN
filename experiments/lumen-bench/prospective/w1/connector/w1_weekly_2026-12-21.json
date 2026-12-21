@@ -1,0 +1,20 @@
+{
+ "transcription_kind": "condensed (query, total, verdict) - NOT the connector's full JSON payload",
+ "tools": ["mcp__Clinical_Trials__search_trials", "mcp__PubMed__search_articles"],
+ "source_of_ids": "experiments/rt-20261219-1-scoring-date/universe_39.txt, md5 eb73443c96c24150f57b1296409d30e4, committed order",
+ "results_check": [
+  {"q": "AREA[NCTId](7 overdue) AND AREA[HasResults]true", "total": 0},
+  {"q": "AREA[NCTId](chunk 1, 20 ids) AND AREA[HasResults]true", "total": 0},
+  {"q": "AREA[NCTId](chunk 2, 19 ids) AND AREA[HasResults]true", "total": 0},
+  {"q": "AREA[NCTId](chunk 1, 20 ids)  [findability control, no HasResults]", "total": 20},
+  {"q": "AREA[NCTId](chunk 2, 19 ids)  [findability control, no HasResults]", "total": 19},
+  {"q": "AREA[ConditionSearch]lupus AND AREA[Phase](PHASE2 OR PHASE3) AND AREA[DesignAllocation]RANDOMIZED AND AREA[HasResults]true  [positive control]", "total": 135}
+ ],
+ "bq18_efgartigimod_NCT05810948": {
+  "ctgov_has_results": false,
+  "pubmed_q": "efgartigimod AND \"lupus nephritis\"",
+  "pubmed_total": 0,
+  "verdict": "UNAVAILABLE, unchanged since round 329"
+ },
+ "totals": {"frozen": 39, "results_posted": 0, "overdue": 7, "overdue_posted": 0, "controls_all_full": true}
+}
