@@ -159,3 +159,24 @@ Data: SRI-4 table, 40 trials; attenuation-corrected slope of drug-arm logit on c
 **BQ30 result (r373): SMALLER-IN-US (primary).** OR 0.52 all-US vs no-US (CI 0.30-0.90), k 40 SRI-4; BICLA 1.00 (no replication). Emerging; BQ30-F queued.
 
 **BQ30F result (r376): SITE-TERM-HELPS (thin).** SRI-4 held-out error -11% (boot -19% to +2%); BICLA +7%; within-target OR 0.52. Optional Emerging site adjustment queued (H-SITE).
+
+## BQ31: which registry-visible feature predicts whether a lupus trial ever posts results?
+Data: ClinicalTrials.gov counts over lupus phase-2/3 randomised trials whose primary completion was at least 24 months
+ago (the same base population as rounds 405 and 408), four features, trivial baselines 0.545 unscreened and 0.712
+industry-only. Decision: whether the prospective record can be screened for reportability at all. PREREG r411
+(commit 58003c6), result r412 (e50456b).
+
+**BQ31 result (r412): SCREENABLE.** Industry lead sponsor + at least one listed US site = 93/108 posted, **0.861**
+(Wilson 0.783-0.914), against 0.545 unscreened and 0.712 industry-only - **Supported, n 108 trials**; FDAAA
+applicability as mechanism is **Emerging**, because a US site is a proxy for the obligation and not the obligation.
+Phase 3 adds +0.013, enrolment >= 200 adds +0.079, the US site adds +0.149, and the pair adds 0.001 while halving the
+pool, so the simplest rule is the strongest. Implemented as screen rule 8 in r417; its measured cost (22 -> 5
+candidates, all four LN candidates removed) is with Thomas in `docs/TODO-for-Thomas.md`.
+
+**Numbering correction (round 423).** Rounds 411-412 and 417-421 call this question **BQ26**, which was already taken by
+the dose-response question of round 359. Two different questions therefore carry the same label in the queue, the
+decision log, COMPLETED_WORK, the preprint's sources line and the Notion log. **The question is BQ31 from here on.** The
+directory `experiments/bq26-posting-propensity/` keeps its name on purpose: its path is cited in the preprint and in
+published Notion entries, and breaking those citations to tidy a label would cost more than the label is worth. A
+reader meeting "BQ26" in anything dated 2026-12-20 should read BQ31; anything dated 2026-12-10 is the dose question.
+

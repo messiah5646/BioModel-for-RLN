@@ -1,5 +1,9 @@
 # PREREG-BQ26: is the prospective design repairable? Posting propensity as a screening rule
 
+> **Numbering correction (round 423): this question is BQ31, not BQ26.** BQ26 was already the dose-response
+> question of round 359 (`experiments/bq26-dose-response/`). This directory and these filenames keep the wrong
+> label because their paths are cited in the preprint and in published Notion entries. See `docs/BIG-QUESTIONS.md`.
+
 **Item.** New big question, round 411, 2026-12-20 UTC, branch rounds-70-72. Queue was at 0 `[todo]`.
 **This run commits and pushes this file and ENDS (rule 12b).** Counts are read no earlier than one hour after this push.
 
