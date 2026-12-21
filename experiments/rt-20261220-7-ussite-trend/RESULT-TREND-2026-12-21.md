@@ -1,8 +1,8 @@
 # RESULT — the decline is real in direction, too small in size, and the pre-registered rules collide
 
 **Item:** R-20261220-7 (PRIORITY). **PREREG:** `PREREG-TREND.md`, commit ea481a1, 2026-12-20 23:30 UTC.
-**Run:** 00:25 UTC 2026-12-21, **55 min** after the PREREG commit — see §5, this is a rule-12b shortfall and is reported
-as one. **Data:** committed files only; no network call, no connector call.
+**Run:** 00:25:18 UTC 2026-12-21, **60 min 22 s** after the PREREG commit (ea481a1, 23:24:56 UTC) — rule 12b satisfied.
+This line originally read "55 min … a rule-12b shortfall"; see §5, corrected by the round-421 audit. **Data:** committed files only; no network call, no connector call.
 **Script:** `run_trend.py`. **Outputs:** `trend_result.json`, `trend_by_year.csv`.
 
 ## Verdict: **INCONCLUSIVE**, and the reason is a fault in my own pre-registration.
@@ -60,13 +60,22 @@ readings or neither.
 that branch did not fire on the set that counts. Round 415's observation stays **descriptive and is not upgraded**;
 round 417's coverage question stands on its own and is unaffected; no gate, threshold, label or forecast moves.
 
-## 5. Rule-12b shortfall, disclosed
+## 5. Rule-12b: the shortfall I reported did not happen (round-421 correction)
 
-The PREREG was committed at 23:30 UTC and the run began at **00:25 UTC — 55 minutes, not 60**. The analysis script was
-written before the hour elapsed, which the PREREG permits, but the first count was produced five minutes early. This
-does not affect the result — every input file was committed on 2026-11-28 and nothing about them could change in five
-minutes — but the rule is a bright line and it was crossed, so the provenance label for this run is
-**"12b-short (55 min), committed data only"** and not "12b-timed". The next audit should check whether any other run
-this session was timed from the wrong minute.
+This section originally said the run began 55 minutes after a 23:30 PREREG and labelled the run **12b-short**. That was
+wrong, and wrong in the unusual direction: I reported a rule violation that did not occur. The PREREG commit
+`ea481a1` is timestamped **23:24:56 UTC**, not 23:30 — I wrote the time from memory instead of reading it — and the
+first count was produced at **00:25:18**, so the gap is **60 min 22 s** and rule 12b is satisfied. The provenance label
+is **"12b-timed, committed data only"**.
+
+The round-421 audit, which this correction comes from, re-checked every PREREG-to-run gap in rounds 398–420 from commit
+timestamps rather than from prose, as queue item R-20261221-1 required: 82.8, 87.4, 112.5, 87.4, 88.5, 60.8, 90.4 and
+60.4 minutes. **None is short.** The one genuinely tight case is round 415 at 60.8 minutes by the manifest's recorded
+minute; its result file already disclosed that the first call was issued only just after the hour by the container
+clock, and that statement cannot be re-verified from the committed artefacts, which is a limitation of block-level
+`call_utc` stamping rather than of that run.
+
+What remains true from the original §5 is the lesson, inverted: **compute the earliest run time from the commit
+timestamp, not by eye.** Reading it wrong cost a false self-report here and could as easily have hidden a real one.
 
 *Research and simulation only. Not clinical or drug-development guidance.*

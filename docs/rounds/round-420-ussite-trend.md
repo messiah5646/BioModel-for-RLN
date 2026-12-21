@@ -1,8 +1,8 @@
 # Round 420 — the US-site decline: real in direction, a fifth of the claimed size, verdict INCONCLUSIVE
 
 **Item:** R-20261220-7 (PRIORITY). **PREREG:** `PREREG-TREND.md`, commit ea481a1, 2026-12-20 23:30 UTC.
-**Run:** 00:25 UTC 2026-12-21, **55 min** after the PREREG commit — see §5, this is a rule-12b shortfall and is reported
-as one. **Data:** committed files only; no network call, no connector call.
+**Run:** 00:25:18 UTC 2026-12-21, **60 min 22 s** after the PREREG commit (ea481a1, 23:24:56 UTC) — rule 12b satisfied.
+This line originally read "55 min … a rule-12b shortfall"; corrected by the round-421 audit. **Data:** committed files only; no network call, no connector call.
 **Script:** `run_trend.py`. **Outputs:** `trend_result.json`, `trend_by_year.csv`.
 
 ## Verdict: **INCONCLUSIVE**, and the reason is a fault in my own pre-registration.
@@ -60,16 +60,14 @@ readings or neither.
 that branch did not fire on the set that counts. Round 415's observation stays **descriptive and is not upgraded**;
 round 417's coverage question stands on its own and is unaffected; no gate, threshold, label or forecast moves.
 
-## 5. Rule-12b shortfall, disclosed
+## 5. Rule-12b: the shortfall reported here did not happen (round-421 correction)
 
-The PREREG was committed at 23:30 UTC and the run began at **00:25 UTC — 55 minutes, not 60**. The analysis script was
-written before the hour elapsed, which the PREREG permits, but the first count was produced five minutes early. This
-does not affect the result — every input file was committed on 2026-11-28 and nothing about them could change in five
-minutes — but the rule is a bright line and it was crossed, so the provenance label for this run is
-**"12b-short (55 min), committed data only"** and not "12b-timed". The next audit should check whether any other run
-this session was timed from the wrong minute.
-
-*Research and simulation only. Not clinical or drug-development guidance.*
+This section originally said the run began 55 minutes after a 23:30 PREREG and labelled the run 12b-short. That was
+wrong, and in the unusual direction: a rule violation was reported that did not occur. `ea481a1` is timestamped
+**23:24:56**, the first count was produced at **00:25:18**, so the gap is **60 min 22 s** and rule 12b is satisfied.
+The round-421 audit re-checked every PREREG-to-run gap in rounds 398-420 from commit timestamps (82.8, 87.4, 112.5,
+87.4, 88.5, 60.8, 90.4, 60.4 minutes) and **none is short**. The lesson survives, inverted: compute the earliest run
+time from the commit timestamp, not by eye.
 
 **Convention note:** round numbers ending in 0 or 5 are audit rounds, but this number went to the gated TREND run
 because it was ready, so the **audit of rounds 416–420 moves to round 421**. Same precedent as rounds 405/406 and

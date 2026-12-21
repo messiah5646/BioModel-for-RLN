@@ -180,7 +180,7 @@ pre-registered verdict also required a period gap of at least 10 points, and on 
 of the PREREG made binding - the gap is **9.84 points**. Disclosed: the PREREG's NO-DECLINE and INCONCLUSIVE branches
 both matched this result, the more specific clause was taken, and that choice spares a withdrawal of round 415's
 observation, so it runs in the project's favour; under the other reading that observation would be withdrawn outright.
-Also disclosed: the run began 55 minutes after the PREREG, not 60, so it is labelled **12b-short**.
+(A self-reported 12b shortfall in this round was **withdrawn by the round-421 audit**: the PREREG commit is timestamped 23:24:56 and the first count ran at 00:25:18, a gap of 60 min 22 s, so rule 12b was satisfied and the run is 12b-timed. Every gap in rounds 398-420 was re-checked from commit timestamps and none is short.)
 **What is true apart from the labels:** the direction is real and the magnitude is about a fifth of what round 415
 implied (54-point gap claimed, 9.84 measured), the drift sits in 2023-2026 where the pre-stated incompleteness bias
 lives, and the frozen record at 0.436 sits **below** the landscape at 0.636 rather than merely tracking its decline -
