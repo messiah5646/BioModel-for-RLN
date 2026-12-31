@@ -1,0 +1,35 @@
+target	genes	note
+BAFF	TNFSF13B	belimumab, tabalumab
+BAFF/APRIL	TNFSF13B,TNFSF13	atacicept
+BAFF/ICOSL	TNFSF13B,ICOSLG	rozibafusp
+BDCA2	CLEC4C	litifilimab
+BTK	BTK	evobrutinib, fenebrutinib, branebrutinib
+BTLA	BTLA	LY3361237
+C5	C5	ravulizumab
+CB2	CNR2	lenabasum
+CD20	MS4A1	rituximab, obinutuzumab, ocrelizumab
+CD28	CD28	lulizumab
+CD32B/CD79B	FCGR2B,CD79B	PRV-3279
+CD40	CD40	BI655064, iscalimab
+CD40L	CD40LG	dapirolizumab
+CD80/86	CD80,CD86	abatacept
+ICOSL/CD86	ICOSLG,CD86	acazicolcept
+IFN-alpha	IFNA1,IFNA2	sifalimumab, IFN-kinoid
+IFNAR	IFNAR1,IFNAR2	anifrolumab
+IL-12/23	IL12B	ustekinumab
+IL-17A	IL17A	secukinumab
+IL-21	IL21	BOS161721
+IL-23	IL23A	guselkumab
+IL-2R	IL2RA	efavaleukin, LY3471851, MK-6194
+IL-6	IL6,IL6R	PF-04236921, vobarilizumab
+JAK	JAK1,JAK2	baricitinib
+S1P1	S1PR1	cenerimod
+TLR7/8	TLR7,TLR8	enpatoran
+TWEAK	TNFSF12	BIIB023
+TYK2	TYK2	brepocitinib, deucravacitinib
+calcineurin	PPP3CA,PPP3R1	voclosporin
+cereblon	CRBN	iberdomide
+factor D	CFD	ALXN2050
+immunoproteasome	PSMB8,PSMB9	zetomipzomib
+P140 peptide	EXCLUDE	rigerimod - no single protein target
+RNA	EXCLUDE	RSLV-132 - RNase fusion, no SLE target gene

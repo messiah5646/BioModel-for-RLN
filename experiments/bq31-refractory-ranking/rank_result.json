@@ -1,0 +1,32 @@
+{
+ "ln_plus_pub": {
+  "table": "ln_plus_pub",
+  "n_arms": 29,
+  "n_trials": 20,
+  "n_molecules": 15,
+  "corpus_mean_logOR": 0.34,
+  "corpus_tau2": 0.0687,
+  "n_separated": 3,
+  "distinguishable_pairs": "1/105"
+ },
+ "sri4": {
+  "table": "sri4",
+  "n_arms": 80,
+  "n_trials": 40,
+  "n_molecules": 31,
+  "corpus_mean_logOR": 0.313,
+  "corpus_tau2": 0.0281,
+  "n_separated": 6,
+  "distinguishable_pairs": "0/465"
+ },
+ "bicla": {
+  "table": "bicla",
+  "n_arms": 53,
+  "n_trials": 26,
+  "n_molecules": 24,
+  "corpus_mean_logOR": 0.259,
+  "corpus_tau2": 0.0538,
+  "n_separated": 5,
+  "distinguishable_pairs": "1/276"
+ }
+}
