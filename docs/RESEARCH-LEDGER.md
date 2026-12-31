@@ -66,3 +66,21 @@ These are model gaps that no round has closed. Listed so they are not rediscover
 4. Keep the weekly watchers running: W1 (frozen-trial results), W2 (new open single-cell lupus data), `lumen gates`.
 
 *Research and simulation only. Not clinical or drug-development guidance.*
+
+## Status note (round 426, 2026-12-31)
+Three pre-registered test beds, built at T's request alongside the refractory ranking.
+- **BQ31 (rank identifiability, Supported):** `lumen forecast` emits the identical pooled prior for
+  every molecule, and the corpus itself separates only 11 of 45 molecules from the pooled mean while
+  **2 of 846 molecule pairs** are rank-distinguishable. **LUMEN ships tiers, never a 1..N ranking.**
+  Pre-registered prediction 1 (n_separated <= 4) FAILED in 2 of 3 tables; prediction 2 (< 20% of
+  pairs distinguishable) held at 0.24%.
+- **BQ32 / H-12 (genetic support, INCONCLUSIVE, leaning negative):** Spearman rho -0.074 (SRI-4,
+  n 23), +0.198 (BICLA), +0.116 (LN); pre-registered rho > +0.3 FAILED; the positive signal was
+  entirely the two targets declared as a pre-registration leak. Target genetic support is NOT a
+  LUMEN ranking input. Re-open at >= 40 scorable targets.
+- **BQ33 / H-14 (separation validity, SUPPORTED, Emerging):** separation sign concordant with later
+  development outcome 9/10 (p 0.0215) vs 7/30 for non-separated; positive-separation precision 0.60
+  vs base rate 0.111 (Fisher p 0.0065). Confound declared in advance: outcome is not independent of
+  the corpus. Re-score as PENDING molecules read out.
+Deliverable: `docs/RANKING-refractory-SLE-LN-2026-12-31.md` (tiers, relative only, untestable
+assumptions flagged). Round doc: `docs/rounds/round-426-*.md`.

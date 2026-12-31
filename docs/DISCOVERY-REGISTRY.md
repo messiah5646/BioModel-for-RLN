@@ -191,3 +191,24 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
   make. Across LN renal response, SRI-4 and BICLA, **2 of 846 molecule pairs** have non-overlapping
   95% bootstrap rank intervals, and `lumen forecast` emits the identical pooled prior for every
   molecule. **Supported** (property of the committed corpus). Consequence: tiers only, never 1..N.
+
+### H-14 Separation from the corpus mean carries information; pairwise rank does not (BQ33, round 426)
+- **Hypothesis:** the sign of a molecule's separation from the pooled corpus mean predicts what
+  happened to its SLE/LN programme, even though pairwise rank order is unidentified (BQ31).
+- **Result (PREREG-BQ33, pre-registered before outcome ascertainment):** concordance **9/10**
+  (binomial p 0.0215) among separated molecules; **7/30** among non-separated (sign of raw pooled
+  log OR); blind-only subset 5/6 (p 0.2188); excluding obinutuzumab 8/9 (p 0.0391). Positive
+  separation as a screen for ADVANCED: precision 0.60 (n 5) vs corpus base rate 0.111, Fisher
+  one-sided p 0.0065. Single discordant case: PF-04236921 (positively separated, programme stopped).
+- **Verdict by the pre-registered rule: SUPPORTED. Evidence: Emerging** (n 10 scorable molecules).
+- **Declared confound, not removable:** development outcome is not independent of the corpus - a
+  sponsor reads its own phase 2 and decides whether to continue. The statistic recovers the field's
+  own judgement; it is NOT shown to predict clinical truth. The ADVANCED half (approvals, positive
+  phase 3) is the informative half; the STOPPED half is close to circular.
+- **Post hoc note:** the pre-registered negative control (7/30) is structurally low because the
+  corpus mean is positive, so nearly every non-separated molecule carries a positive sign while
+  nearly every programme stops. The screen statistic was added for this reason and is reported
+  beside, not instead of, the pre-registered numbers.
+- **Consequence for LUMEN:** tiers built on separation sign are defensible; a 1..N ranking is not.
+  Used in `docs/RANKING-refractory-SLE-LN-2026-12-31.md`. **Class:** C. **Status:** OPEN, re-score
+  as PENDING molecules (deucravacitinib, litifilimab, enpatoran, cenerimod, rituximab) read out.
