@@ -84,6 +84,18 @@ so INCONCLUSIVE is the likeliest honest verdict. Declared before ascertainment.
 
 ## Deviations
 
-Record any deviation here before reading results.
+1. **Trial NCT07138898 excluded from the active-trial sweep.** It matched six corpus molecules
+   (abatacept, ustekinumab, guselkumab, secukinumab, rituximab, belimumab) but is a perioperative
+   immunosuppressant-management study in rheumatic disease at NYU Langone, not an SLE/LN efficacy
+   trial of those agents. Counting it would have coded four stopped lupus programmes as PENDING.
+   Decided on inspection of the record, before computing any concordance.
+2. **Added statistic, not in the original plan:** "positive separation as a screen for ADVANCED"
+   (precision vs corpus base rate, Fisher one-sided). Added because the pre-registered negative
+   control turned out to be dominated by a base-rate artefact - the corpus mean is positive, so
+   nearly every non-separated molecule carries a positive sign while nearly every programme stops,
+   which makes the negative control's 7/30 structurally low rather than informative. The screen
+   statistic is reported alongside, not instead of, the pre-registered numbers. Post hoc.
+3. `deucravacitinib` coded PENDING (met primary in 1 of 2 phase 3 trials). This is the unfavourable
+   call: coding it ADVANCED would have made the primary concordance 10/11.
 
 *Research and simulation only. Not clinical guidance.*

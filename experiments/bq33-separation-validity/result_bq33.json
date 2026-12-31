@@ -1,0 +1,76 @@
+{
+ "primary_separated": {
+  "k": 9,
+  "n": 10,
+  "concordance": 0.9,
+  "binomial_p": 0.0215,
+  "discordant": [
+   "PF-04236921"
+  ]
+ },
+ "negative_control_nonseparated": {
+  "k": 7,
+  "n": 30,
+  "concordance": 0.233,
+  "binomial_p": 0.0052,
+  "discordant": [
+   "BIIB023",
+   "BOS161721",
+   "IFN-kinoid",
+   "LY3471851",
+   "MK-6194",
+   "PRV-3279",
+   "abatacept",
+   "atacicept",
+   "baricitinib",
+   "branebrutinib",
+   "brepocitinib",
+   "evobrutinib",
+   "fenebrutinib",
+   "iberdomide",
+   "iscalimab",
+   "lenabasum",
+   "ocrelizumab",
+   "ravulizumab",
+   "rigerimod",
+   "rozibafusp",
+   "sifalimumab",
+   "tabalumab",
+   "ustekinumab"
+  ]
+ },
+ "blind_only": {
+  "k": 5,
+  "n": 6,
+  "concordance": 0.833,
+  "binomial_p": 0.2188,
+  "discordant": [
+   "PF-04236921"
+  ]
+ },
+ "excl_obinutuzumab": {
+  "k": 8,
+  "n": 9,
+  "concordance": 0.889,
+  "binomial_p": 0.0391,
+  "discordant": [
+   "PF-04236921"
+  ]
+ },
+ "positive_separation_as_screen": {
+  "n_positively_separated": 5,
+  "precision_for_ADVANCED": 0.6,
+  "base_rate_ADVANCED_in_corpus": 0.111,
+  "table_2x2": [
+   [
+    3,
+    2
+   ],
+   [
+    2,
+    38
+   ]
+  ],
+  "fisher_p_one_sided": 0.0065
+ }
+}

@@ -1,0 +1,46 @@
+molecule	outcome	basis	source
+voclosporin	ADVANCED	FDA approved for lupus nephritis (2021); AURORA-1/2	FDA label; AURORA-1
+obinutuzumab	ADVANCED	FDA approved LN 2025-10-20; FDA approved SLE 2026-12-04 (ALLEGORY ph3 n303, SRI-4 +23.2pp, NEJM 2026)	Roche release 2025-10-20; Healio 2026-12-04
+belimumab	ADVANCED	FDA approved SLE 2011, LN 2020; BLISS-76, BLISS-LN	FDA label
+deucravacitinib	PENDING	met primary in 1 of 2 phase 3 SLE trials (Nov 2026); ambiguous by the PREREG rule	AJMC 2026-11-25; 4 active trials
+PF-04236921	STOPPED	no SLE/LN trial since primary completion 2014-03; none active	CT.gov NCT01405196; active-trial sweep
+secukinumab	STOPPED	SELUNE phase 3 LN discontinued; no active LN efficacy trial	active-trial sweep
+ALXN2050	STOPPED	AstraZeneca dropped the Alexion factor-D asset; no active lupus trial	BioSpace; active-trial sweep
+acazicolcept	STOPPED	AbbVie and Alpine ended the phase 2 lupus trial early (2023-12)	BioSpace; FierceBiotech
+lulizumab	STOPPED	no lupus trial since primary completion 2017-10; none active	CT.gov NCT02265744; sweep
+efavaleukin	STOPPED	Amgen discontinued lupus programmes for futility	FierceBiotech; EMA PIP discontinuation
+vobarilizumab	STOPPED	phase 2 lupus failure; programme ended	Pharmaphorum; Citeline
+anifrolumab	ADVANCED	FDA approved SLE 2021; LAVENDER ph3 positive 2026-12	FDA label; AZ release 2026-12-22
+dapirolizumab	ADVANCED	PHOENYCS GO phase 3 met primary; second phase 3 ongoing	UCB; 2 active ph3
+litifilimab	PENDING	3 active phase 3 trials	sweep
+enpatoran	PENDING	active phase 3	sweep
+cenerimod	PENDING	active phase 3	sweep
+rituximab	PENDING	investigator-initiated lupus trials active	sweep
+iberdomide	STOPPED	no active SLE trial; >3 y since last	sweep
+atacicept	STOPPED	lupus programme not active (IgAN only)	sweep
+tabalumab	STOPPED	phase 3 programme ended	sweep
+sifalimumab	STOPPED	programme ended in favour of anifrolumab	sweep
+fenebrutinib	STOPPED	lupus programme not active	sweep
+evobrutinib	STOPPED	lupus programme not active	sweep
+baricitinib	STOPPED	phase 3 SLE programme failed	sweep
+MK-6194	STOPPED	no active lupus trial	sweep
+LY3471851	STOPPED	no active lupus trial	sweep
+BOS161721	STOPPED	no active lupus trial	sweep
+IFN-kinoid	STOPPED	no active lupus trial	sweep
+RSLV-132	STOPPED	no active lupus trial	sweep
+lenabasum	STOPPED	no active lupus trial	sweep
+LY3361237	STOPPED	no active lupus trial	sweep
+rozibafusp	STOPPED	Amgen discontinued	FierceBiotech; sweep
+rigerimod	STOPPED	no active lupus trial	sweep
+PRV-3279	STOPPED	no active lupus trial	sweep
+brepocitinib	STOPPED	lupus programme not active	sweep
+abatacept	STOPPED	lupus programme not active	sweep
+ustekinumab	STOPPED	phase 3 LOTUS discontinued	sweep
+ocrelizumab	STOPPED	BELONG terminated	sweep
+BI655064	STOPPED	no active lupus trial	sweep
+iscalimab	STOPPED	no active lupus trial	sweep
+ravulizumab	STOPPED	no active lupus trial	sweep
+guselkumab	STOPPED	no active lupus trial	sweep
+BIIB023	STOPPED	no active lupus trial	sweep
+zetomipzomib	STOPPED	PALIZADE LN discontinued after safety hold	sweep
+branebrutinib	STOPPED	no active lupus trial	sweep
