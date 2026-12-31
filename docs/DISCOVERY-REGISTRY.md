@@ -20,6 +20,7 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 | 6 | H-09 | Treatment-class combinations are no better than independent action in the core | C | TESTED (G12, simulation) |
 | 2b | H-10 | S4 local loop: systemic + kidney-local therapy needed together, above a dose threshold | C | GENERATED (C13 r237) |
 | 3b | H-11 | Proteinuria lags immunological remission by months (podocyte-repair timescale missing from the core) | C, transfer T2 | PRE-CHECKED: lag matters for trial n (r250) |
+| 7 | H-12 | Human genetic support for the target predicts relative drug effect within SLE | C, transfer T1->T2 | TESTED (BQ32 r426): INCONCLUSIVE, leaning negative, underpowered |
 | - | H-02 | Blood IFN is a stable patient set point | B (Supported) | CLOSED - true but no use found |
 | - | H-06 | A mechanistic ODE core predicts LN outcomes | - | REJECTED |
 | - | H-08 | A learned virtual cell predicts patient trajectories | - | REJECTED |
@@ -155,3 +156,38 @@ T5 clinical. **Evidence** uses the project labels with n. No row is a confirmed 
 - S1W (r291): LUMEN's 'reservoir refractory' type is a slow responder. All week-52 anti-CD19 failures respond by week 104 (64 sets x 2 forms). Hypothesis for the field: part of apparent CD19-therapy refractoriness in LN may be read-out timing. Hypothetical (simulation).
 
 - Lead (r373, BQ30): SLE drug-vs-placebo OR smaller in trials with more US sites (SRI-4 k 40, OR 0.52 all-US vs none, p 0.019); BICLA not replicated. Class: generated lead, not a discovery. Transfer tier: n/a. Next: BQ30-F time-forward test. [r378: EXPLORATORY after reviewer R-20261211-1: 1 of 5 modifier tests, Bonferroni p 0.095.]
+
+### H-12 Human genetic support for the target predicts relative drug effect *within* SLE (BQ32, round 426)
+
+- **Hypothesis:** in the SLE/LN trial corpus, drugs whose target carries human genetic association
+  evidence for SLE have larger relative effects. **Novel because:** genetic support predicting
+  *approval* across indications is class A (Nelson 2015, King 2019, Minikel 2024); predicting the
+  *graded effect size within one disease's corpus*, with indication and endpoints held fixed, has not
+  been tested, and the project had no genetics axis.
+- **Test (PREREG-BQ32, experiments/bq32-genetic-support):** Open Targets MONDO_0007915
+  `genetic_association` datatype only (`clinical` and `literature` excluded as circular), 32 mapped
+  targets, 40 genes, max-over-genes; effects = target-level inverse-variance log OR from BQ31.
+- **Result:** Spearman rho **-0.074** SRI-4 (n 23, CI -0.472 to 0.335), **+0.198** BICLA (n 17),
+  **+0.116** LN (n 12). Signs disagree; all CIs include 0; binary contrast p 0.66-0.76. Pre-registered
+  prediction (rho > +0.3) **FAILED**. Verdict by the pre-registered rule: **INCONCLUSIVE** (not
+  REFUTED - the SRI-4 CI does not exclude +0.3). Power ~0.6 at rho 0.3, declared before running.
+- **The declared leak mattered:** dropping TLR7/8 and TYK2 (the two targets whose scores I had seen
+  before pre-registering) removes all of BICLA's positive signal (+0.198 -> +0.010) and pushes SRI-4
+  to -0.240. The positive-looking result was entirely those two points.
+- **Descriptive, post hoc, Emerging (n 32 targets):** none of the 8 targets scoring >= 0.5 is the
+  target of an approved SLE/LN drug. Approved targets score BAFF 0.000, IFNAR 0.211,
+  calcineurin 0.039; CD20 - the largest relative effect in both SLE tables - scores 0.000; IL-2R
+  (0.638) sits at the bottom of both. In SLE, genetic support has tracked disease biology rather than
+  druggable intervention points. **Competing:** genetically supported targets harder to drug or
+  mis-dosed; 2026 snapshot post-dates trials; max-over-genes understates multi-subunit targets.
+- **Falsify / re-open:** >= 40 targets with both a trial effect and a genetics score (about +17, as
+  SLE pipeline trials report), or a within-target dose-response test separating "wrong target" from
+  "wrong molecule". **Evidence:** Hypothetical->INCONCLUSIVE. **Class:** C. **Status:** OPEN,
+  underpowered. **RLN relevance:** indirect (candidate prioritisation).
+- **Not added to LUMEN as a ranking input** (rule 7 decision, round 426).
+
+### H-13 note - rank identifiability is the binding constraint (BQ31, round 426)
+- Not a biological hypothesis; recorded here because it bounds every ranking claim the project can
+  make. Across LN renal response, SRI-4 and BICLA, **2 of 846 molecule pairs** have non-overlapping
+  95% bootstrap rank intervals, and `lumen forecast` emits the identical pooled prior for every
+  molecule. **Supported** (property of the committed corpus). Consequence: tiers only, never 1..N.
